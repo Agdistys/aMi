@@ -105,5 +105,85 @@
     "kind": "link",
     "label": "🪆 MétaMatrice · Classeur Excel public",
     "href": "https://agdistys.github.io/aMi/ami-metamatrice/"
+  },
+  "/ami-simulateur-du-lien/": {
+    "kind": "link",
+    "label": "💛 1 · L’Unité · La Simulation du Lien",
+    "href": "https://agdistys.github.io/aMi/ami-simulateur-du-lien/"
+  },
+  "/ami-dualite/": {
+    "kind": "link",
+    "label": "2 · La Dualité · État & Action",
+    "href": "https://agdistys.github.io/aMi/ami-dualite/"
+  },
+  "/ami-trinite/": {
+    "kind": "link",
+    "label": "3 · La Trinité · Triangulation",
+    "href": "https://agdistys.github.io/aMi/ami-trinite/"
+  },
+  "/ami-diamant/": {
+    "kind": "link",
+    "label": "4 · Le Diamant",
+    "href": "https://agdistys.github.io/aMi/ami-diamant/"
+  },
+  "/ami-octave/": {
+    "kind": "link",
+    "label": "🎼 L’Octave · Le Tore des 8 Plans",
+    "href": "https://agdistys.github.io/aMi/ami-octave/"
+  },
+  "/ami-dodecaedre/": {
+    "kind": "link",
+    "label": "La Frise du Sens de la Vie · Dodécaèdre",
+    "href": "https://agdistys.github.io/aMi/ami-dodecaedre/"
+  },
+  "/ami-table-d-or/": {
+    "kind": "link",
+    "label": "La Table d’Or",
+    "href": "https://agdistys.github.io/aMi/ami-table-d-or/"
+  },
+  "/ami-soin-semiologie/": {
+    "kind": "link",
+    "label": "🩺 Soin · La Sémiologie",
+    "href": "https://agdistys.github.io/aMi/ami-soin-semiologie/"
+  },
+  "/ami-protection-ethique/": {
+    "kind": "link",
+    "label": "🛡️ Protection · Le Traité d’Éthique",
+    "href": "https://agdistys.github.io/aMi/ami-protection-ethique/"
+  },
+  "/ami-sublimation-art/": {
+    "kind": "link",
+    "label": "Sublimation · Le Traité de l’Art",
+    "href": "https://agdistys.github.io/aMi/ami-sublimation-art/"
+  },
+  "/ami-transmission-education/": {
+    "kind": "link",
+    "label": "🎓 TransMission · Le Traité d’Éducation",
+    "href": "https://agdistys.github.io/aMi/ami-transmission-education/"
+  },
+  "/ami-conscience-theorie-du-tout/": {
+    "kind": "link",
+    "label": "ConScience · La Théorie du Tout",
+    "href": "https://agdistys.github.io/aMi/ami-conscience-theorie-du-tout/"
+  },
+  "/ami-meta-analyse/": {
+    "kind": "link",
+    "label": "Méta-analyse · Violence & Troubles",
+    "href": "https://agdistys.github.io/aMi/ami-meta-analyse/"
+  },
+  "/ami-transgenrisme/": {
+    "kind": "link",
+    "label": "Transgenrisme · Dossier",
+    "href": "https://agdistys.github.io/aMi/ami-transgenrisme/"
+  },
+  "/ami-dualite2/": {
+    "kind": "link",
+    "label": "2 · La Dualité · État & Action",
+    "href": "https://agdistys.github.io/aMi/ami-dualite/"
+  },
+  "/ami-la-table-dor/": {
+    "kind": "link",
+    "label": "La Table d’Or",
+    "href": "https://agdistys.github.io/aMi/ami-table-d-or/"
   }
 }

@@ -73,11 +73,28 @@ Le Respect, Il n'y a que ça de Vrai
 - [8.2 eXpression](https://agdistys.github.io/aMi/ami-expression/texte.md): Savoir Communiquer Assertivement, et Voir le Mensonge & La Manipulation (page complète : https://agdistys.github.io/aMi/ami-expression/)
 - [8.3 Constitution](https://agdistys.github.io/aMi/ami-constitution/texte.md): Complémentarité + eXpression = Constitution · 🫂 Le Savoir-Vivre-Ensemble (page complète : https://agdistys.github.io/aMi/ami-constitution/)
 
+## La Spirale d’Or, les Synthèses et les Recherches
+
+- [💛 1 · L’Unité · La Simulation du Lien](https://agdistys.github.io/aMi/ami-simulateur-du-lien/texte.md): Des Lumes se lient, donnent, prennent et transmettent : à quelles conditions le lien réciproque l’emporte sur la prise (page complète : https://agdistys.github.io/aMi/ami-simulateur-du-lien/)
+- [☯️ 2 · La Dualité · État & Action](https://agdistys.github.io/aMi/ami-dualite/texte.md): Le Phi ReLationnel : ce que mon geste fait vivre à l’autre (page complète : https://agdistys.github.io/aMi/ami-dualite/)
+- [🔱 3 · La Trinité · La Triangulation](https://agdistys.github.io/aMi/ami-trinite/texte.md): Voir le triangle, nommer les places, sortir du drame, témoigner juste (page complète : https://agdistys.github.io/aMi/ami-trinite/)
+- [💠 5 · Le Diamant · La QuinteSSence](https://agdistys.github.io/aMi/ami-diamant/texte.md): Le Diamant d’Alignement en volume et à plat, et la réunion des cinq Traités (page complète : https://agdistys.github.io/aMi/ami-diamant/)
+- [𑁍 8 · L’Octave · Le Tore des 8 Plans](https://agdistys.github.io/aMi/ami-octave/texte.md): Les huit Plans de ConScience, leurs cartes et le Tore (page complète : https://agdistys.github.io/aMi/ami-octave/)
+- [🔮 13 · Le Dodécaèdre · La Frise du Sens de La Vie](https://agdistys.github.io/aMi/ami-dodecaedre/texte.md): Les Règnes de la Vie, de 0 à 13, et leur Descente (page complète : https://agdistys.github.io/aMi/ami-dodecaedre/)
+- [☀️ ✱ · La Table d’Or](https://agdistys.github.io/aMi/ami-table-d-or/texte.md): Les 119 cases de la QuinteSSence et leurs échos dans les sciences (page complète : https://agdistys.github.io/aMi/ami-table-d-or/)
+- [🪨 Le Soin · Traité de SémioLogie](https://agdistys.github.io/aMi/ami-soin-semiologie/texte.md): Lire les signes, retrouver leur histoire, rouvrir le passage (page complète : https://agdistys.github.io/aMi/ami-soin-semiologie/)
+- [🔥 La Protection · Traité d’Éthique](https://agdistys.github.io/aMi/ami-protection-ethique/texte.md): Voir juste, poser la limite, répondre de ses actes, réparer (page complète : https://agdistys.github.io/aMi/ami-protection-ethique/)
+- [💧 La Sublimation · Traité d’Art](https://agdistys.github.io/aMi/ami-sublimation-art/texte.md): Donner forme à ce qui nous traverse (page complète : https://agdistys.github.io/aMi/ami-sublimation-art/)
+- [🍃 La TransMission · Traité d’Éducation](https://agdistys.github.io/aMi/ami-transmission-education/texte.md): Le souffle qui rend le savoir vivant (page complète : https://agdistys.github.io/aMi/ami-transmission-education/)
+- [✨ La ConScience · La Théorie du TouT](https://agdistys.github.io/aMi/ami-conscience-theorie-du-tout/texte.md): Théorie unifiée de la cognition et de l’éthique : ce qui est posé, ce qui reste à établir (page complète : https://agdistys.github.io/aMi/ami-conscience-theorie-du-tout/)
+- [🩸 La Part de la Violence · Méta-analyse](https://agdistys.github.io/aMi/ami-meta-analyse/texte.md): Quelle part des troubles psychiques viendrait de la violence ? Méta-analyse scellée avant tout calcul (page complète : https://agdistys.github.io/aMi/ami-meta-analyse/)
+- [⚧️ Le TransGenrisme · Dossier de Prédiction](https://agdistys.github.io/aMi/ami-transgenrisme/texte.md): De la thèse à l’instrument : une prédiction scellée à éprouver (page complète : https://agdistys.github.io/aMi/ami-transgenrisme/)
+
 ## Annexes
 
 - [BenchMark · Étude Comparative](https://agdistys.github.io/aMi/ami-benchmark/texte.md): Le Protocole aMi comparé aux autres cadres, outil par outil (page complète : https://agdistys.github.io/aMi/ami-benchmark/)
 - [Le Guide des Outils](https://agdistys.github.io/aMi/ami-catalogue-des-outils/texte.md): Les outils, applications et annexes du Protocole aMi (page complète : https://agdistys.github.io/aMi/ami-catalogue-des-outils/)
-- [La MétaMatrice](https://agdistys.github.io/aMi/ami-metamatrice/texte.md): Wikipédia du Vivant — 91 feuilles, la table entière, tous registres (page complète : https://agdistys.github.io/aMi/ami-metamatrice/ ; classeur : https://agdistys.github.io/aMi/annexes/MetaMatrice_aMi_V46_PUBLIC.xlsx)
+- [La MétaMatrice](https://agdistys.github.io/aMi/ami-metamatrice/texte.md): Wikipédia du Vivant — 110 feuilles, la table entière, tous registres (page complète : https://agdistys.github.io/aMi/ami-metamatrice/ ; classeur : https://agdistys.github.io/aMi/annexes/MetaMatrice_aMi_V65_PUBLIC_2026-12-05.xlsx)
 
 - [Contrôle Qualité](https://agdistys.github.io/aMi/ami-controle-qualite/)
 - [Mesures IA](https://agdistys.github.io/aMi/ami-tests/)
