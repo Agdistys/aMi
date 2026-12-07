@@ -1,4 +1,4 @@
-<div data-ami-volume-holder><p data-ami-volume-status role="status">Ouverture d’eXpression…</p><p data-ami-volume-fallback hidden><a href="https://agdistys.github.io/aMi/ami-expression/">Ouvrir eXpression</a></p><script type="application/json" data-ami-volume-config>{"slug": "ami-expression", "root": "ami-expression", "url": "https://agdistys.github.io/aMi/volumes_protocole/eXpression_V054_GitHub_2026-11-12.html", "sha256": "7c598fdebb06c9ffad277d76ff304f194cc0f6bb2bc930b0cc3ad123ae302bb6", "downloads": []}</script>
+<div data-ami-volume-holder><p data-ami-volume-status role="status">Ouverture d’eXpression…</p><p data-ami-volume-fallback hidden><a href="https://ami.agdistys.fr/ami-expression/">Ouvrir eXpression</a></p><script type="application/json" data-ami-volume-config>{"slug": "ami-expression", "root": "ami-expression", "url": "https://ami.agdistys.fr/volumes_protocole/eXpression_V054_GitHub_2026-11-12.html", "sha256": "7c598fdebb06c9ffad277d76ff304f194cc0f6bb2bc930b0cc3ad123ae302bb6", "downloads": []}</script>
 <script>
 (async () => {
   const holder = document.currentScript.parentElement;
@@ -76,7 +76,7 @@
 
   try {
     const expected = new URL(cfg.url);
-    if (expected.origin !== 'https://agdistys.github.io' || !expected.pathname.startsWith('/aMi/volumes_protocole/')) throw Error('Source invalide.');
+    if (expected.origin !== 'https://ami.agdistys.fr' || !expected.pathname.startsWith('/volumes_protocole/')) throw Error('Source invalide.');
     const response = await fetch(expected, { redirect:'error', credentials:'omit', cache:'force-cache' });
     if (!response.ok || response.url !== expected.href) throw Error('Le volume est indisponible.');
     const bytes = await response.arrayBuffer();

@@ -1,0 +1,3 @@
+try {
+document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("#ami-canon a[href^='#']");if(!a||a.classList.contains("c33-lien"))return;var t=document.getElementById(a.getAttribute("href").slice(1));if(!t)return;var d=t.closest("details");if(!d||d.open&&!d.parentElement.closest("details:not([open])"))return;e.preventDefault();for(var x=t.closest("details");x;x=x.parentElement&&x.parentElement.closest("details"))x.open=true;t.scrollIntoView();scrollBy(0,-150)});
+} catch(e) { console.error("Contrat · module 27", e); }

@@ -1,7 +1,7 @@
 <div data-ami-volume-loader>
   <p data-ami-volume-status role="status">Ouverture du volume aMi…</p>
-  <p data-ami-volume-fallback hidden><a href="https://agdistys.github.io/aMi/volumes_protocole/1.1_EGO_aMi_V82_GitHub_2026-11-12.html">Lire le volume sur GitHub Pages</a></p>
-  <script type="application/json" data-ami-volume-config>{"slug":"ami-ego","url":"https://agdistys.github.io/aMi/volumes_protocole/1.1_EGO_aMi_V82_GitHub_2026-11-12.html","sha256":"fe243f433178a874d7f4cecc18413425794e498e27baa461a266828509b97482","bytes":8641976,"state":"candidate","root":"ami-vol-ego","downloads":["dlHtml"],"controls":{"top":["amiHaut"],"toc":["amiSommaire"],"search":["amiRech"]}}</script>
+  <p data-ami-volume-fallback hidden><a href="https://ami.agdistys.fr/volumes_protocole/1.1_EGO_aMi_V82_GitHub_2026-11-12.html">Lire le volume sur GitHub Pages</a></p>
+  <script type="application/json" data-ami-volume-config>{"slug":"ami-ego","url":"https://ami.agdistys.fr/volumes_protocole/1.1_EGO_aMi_V82_GitHub_2026-11-12.html","sha256":"fe243f433178a874d7f4cecc18413425794e498e27baa461a266828509b97482","bytes":8641976,"state":"candidate","root":"ami-vol-ego","downloads":["dlHtml"],"controls":{"top":["amiHaut"],"toc":["amiSommaire"],"search":["amiRech"]}}</script>
   <script>(async () => {
   const holder = document.currentScript.parentElement;
   const cfg = JSON.parse(holder.querySelector('[data-ami-volume-config]').textContent);
@@ -78,7 +78,7 @@
 
   try {
     const expected = new URL(cfg.url);
-    if (expected.origin !== 'https://agdistys.github.io' || !expected.pathname.startsWith('/aMi/volumes_protocole/')) throw Error('Source invalide.');
+    if (expected.origin !== 'https://ami.agdistys.fr' || !expected.pathname.startsWith('/volumes_protocole/')) throw Error('Source invalide.');
     const response = await fetch(expected, { redirect:'error', credentials:'omit', cache:'force-cache' });
     if (!response.ok || response.url !== expected.href) throw Error('Le volume est indisponible.');
     if (!crypto.subtle) throw Error('La vérification du volume exige une page HTTPS.');

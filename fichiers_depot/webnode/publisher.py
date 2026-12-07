@@ -1,9 +1,9 @@
-"""Public origin selected at build time. Leave GitHub Pages active until cutover."""
+"""Public origin selected at build time. Since the 6 December 2026 cutover, the custom domain is the default."""
 import os
 
 GITHUB = 'https://agdistys.github.io/aMi/'
 CUSTOM = 'https://ami.agdistys.fr/'
-PUBLISHER = os.environ.get('AMI_PAGES_BASE') or GITHUB
+PUBLISHER = os.environ.get('AMI_PAGES_BASE') or CUSTOM
 if PUBLISHER not in (GITHUB, CUSTOM):
     raise ValueError('Adresse de publication aMi inconnue.')
 

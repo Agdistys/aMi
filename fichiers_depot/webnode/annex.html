@@ -1,6 +1,6 @@
 <div class="ami-annex-host" data-ami-annex-loader>
   <p role="status">Ouverture de l’annexe…</p>
-  <p data-ami-annex-fallback hidden><a href="https://agdistys.github.io/aMi/">Lire l’annexe sur GitHub Pages</a></p>
+  <p data-ami-annex-fallback hidden><a href="https://ami.agdistys.fr/">Lire l’annexe sur GitHub Pages</a></p>
   <script type="application/json" data-ami-annex-config>{}</script>
   <script>
 /* __AMI_ANNEX_SHELL__ */
@@ -25,8 +25,8 @@
   try {
     const config = JSON.parse(holder.querySelector('[data-ami-annex-config]').textContent);
     const address = new URL(config.url);
-    if (address.origin !== 'https://agdistys.github.io' ||
-        !/^\/aMi\/annexes\/[A-Za-z0-9_.%\/-]+\.html$/.test(address.pathname) ||
+    if (address.origin !== 'https://ami.agdistys.fr' ||
+        !/^\/annexes\/[A-Za-z0-9_.%\/-]+\.html$/.test(address.pathname) ||
         address.search || address.hash || address.username || address.password ||
         !/^[a-f0-9]{64}$/.test(config.sha256) || !Number.isSafeInteger(config.bytes) ||
         config.bytes < 1 || !config.slug || !config.label) {

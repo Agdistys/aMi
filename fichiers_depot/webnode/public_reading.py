@@ -20,7 +20,8 @@ ALIASES = {'ami-mesures-ia': 'ami-tests', 'ami-souvenir': 'ami-memoire', 'metaco
 HEAD = re.compile(r'<head(?:\s[^>]*)?>', re.I)
 CANONICAL = re.compile(r'<link\b[^>]*\brel=["\']canonical["\'][^>]*>', re.I)
 TAG = re.compile(r'<(?:script|style|textarea)\b[^>]*>[\s\S]*?</(?:script|style|textarea)\s*>|<!--.*?-->|<[a-z][\w:-]*(?:[^>"\']|"[^"]*"|\'[^\']*\')*>', re.I | re.S)
-ATTR = re.compile(r'(\b(?:href|src|action|poster|data)\s*=\s*)(["\'])(.*?)\2', re.I | re.S)
+# (?<![\w-]) : « data-action », « data-src »… ne sont pas des liens à réécrire.
+ATTR = re.compile(r'((?<![\w-])(?:href|src|action|poster|data)\s*=\s*)(["\'])(.*?)\2', re.I | re.S)
 NAVBAR = re.compile(r'<nav\b[^>]*\bid=["\']amiBarre["\'][^>]*>[\s\S]*?</nav>', re.I)
 ENCODED_NAVBAR = re.compile(
     r'&lt;nav\b(?:(?!&gt;).)*\bid=&quot;amiBarre&quot;(?:(?!&gt;).)*&gt;[\s\S]*?&lt;/nav&gt;'

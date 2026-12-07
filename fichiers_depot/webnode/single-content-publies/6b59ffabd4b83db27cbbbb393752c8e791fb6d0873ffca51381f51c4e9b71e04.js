@@ -1,0 +1,1 @@
+(function(){document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.v036-zoom');if(!b)return;var f=b.closest('.v036-fig'),on=!f.classList.contains('plein');f.classList.toggle('plein',on);b.setAttribute('aria-pressed',String(on));b.textContent=on?'↺ Taille normale':'🔍 Agrandir'})})();

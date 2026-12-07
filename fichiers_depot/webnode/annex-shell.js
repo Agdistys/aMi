@@ -3,7 +3,7 @@
 
   const charteNavigation = /* __AMI_CHARTE_NAV__ */ null;
   const web = 'https://www.agdistys.fr/';
-  const pages = 'https://agdistys.github.io/aMi/';
+  const pages = 'https://ami.agdistys.fr/';
   const siteRoutes = {
     'ami-tests':'ami-mesures-ia',
     'ami-memoire':'ami-souvenir',
@@ -181,6 +181,22 @@
       anchor.className = 'm';
       row.append(anchor);
     }
+  }
+
+  // Une page qui porte déjà son propre pied (sceau V4.1 ou pied de la Charte) ne reçoit pas le second.
+  function ownFooter(doc) {
+    return [...doc.querySelectorAll('.ap-v3, footer.ami-pied')].some(node => !node.closest('.ami-annex-footer'));
+  }
+
+  // V002 (06/12/2026) · une seule barre : quand la page (ou la page hôte Webnode) porte la barre commune aMi
+  // (#ami-nav-commune), la barre de la Charte n'est pas ajoutée — la barre commune porte déjà Aa (◐ 💧 ⛶ taille).
+  function commonNav(doc) {
+    return !!doc && [...doc.querySelectorAll('#ami-nav-commune')].some(node => !node.closest('.ami-annex-bar'));
+  }
+
+  function dropCharteNav(chrome) {
+    if (!chrome.nav.isConnected) return;
+    chrome.nav.remove();
   }
 
   function makeChrome(doc, config) {
@@ -375,6 +391,9 @@
     const chrome = makeChrome(doc, config);
     host.prepend(chrome.nav);
     host.append(chrome.footer);
+    if (!config.embedded && ownFooter(doc)) chrome.footer.remove();
+    if (commonNav(doc)) dropCharteNav(chrome);
+    else doc.addEventListener('ami:navbar-pret',() => dropCharteNav(chrome),{once:true});
     let scheduled = false;
     function update() {
       scheduled = false;
@@ -586,6 +605,8 @@
     let innerOffset = 0;
     style(doc, 'ami-annex-frame-flow', 'html,body{height:auto!important;min-height:0!important}html{overflow-y:hidden!important}body{overflow-x:clip}');
     enhance(doc,config);
+    if (ownFooter(doc)) chrome.footer.remove();
+    if (commonNav(doc)) dropCharteNav(chrome);
 
     function offset() {
       return Math.max(0,chrome.nav.getBoundingClientRect().bottom - frame.getBoundingClientRect().top);

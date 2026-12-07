@@ -1,6 +1,6 @@
 <div data-ami-webnode-anchor>
   <p role="status" hidden></p>
-  <p data-ami-webnode-fallback hidden><a href="https://agdistys.github.io/aMi/">Lire le Protocole aMi</a></p>
+  <p data-ami-webnode-fallback hidden><a href="https://ami.agdistys.fr/">Lire le Protocole aMi</a></p>
   <script>
   async function mountAmi(current, anchor, migration = false) {
     if (!anchor || (migration ? anchor.dataset.amiDualHost : anchor.dataset.loading)) return;
@@ -10,7 +10,7 @@
     }
     const status = anchor.querySelector('[role="status"]');
     const fallback = anchor.querySelector('[data-ami-webnode-fallback]');
-    const hosts = ['https://agdistys.github.io/aMi/', 'https://ami.agdistys.fr/'];
+    const hosts = ['https://ami.agdistys.fr/'];
     const route = location.pathname.endsWith('/') ? location.pathname : location.pathname+'/';
     let base;
     const publicURL = value => {
@@ -27,7 +27,7 @@
     };
     try {
       let entry;
-      for (const host of migration ? [hosts[1]] : hosts) {
+      for (const host of hosts) {
         base = new URL(host);
         const catalogue = new URL('webnode/catalogue-v1.json',base);
         try {
@@ -80,10 +80,9 @@
       if (migration && !anchor.dataset.amiDualHost) return;
       if (!anchor.isConnected) return;
       status.textContent = 'Le contenu intégré est momentanément indisponible.';
-      if (!anchor.closest('[data-ami-public-block]')) {
-        status.hidden = false;
-        fallback.hidden = false;
-      }
+      // Always leave a visible way to read the page, even inside a public block.
+      status.hidden = false;
+      fallback.hidden = false;
       console.warn('Protocole aMi',error.message);
     }
   }

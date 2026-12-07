@@ -1,7 +1,7 @@
 <div data-ami-volume-loader>
   <p data-ami-volume-status role="status">Ouverture du volume aMi…</p>
-  <p data-ami-volume-fallback hidden><a href="https://agdistys.github.io/aMi/volumes_protocole/2.1_ECO_Bonus-Plaisir_aMi_V38_GitHub_2026-11-12.html">Lire le volume sur GitHub Pages</a></p>
-  <script type="application/json" data-ami-volume-config>{"slug":"ami-eco","url":"https://agdistys.github.io/aMi/volumes_protocole/2.1_ECO_Bonus-Plaisir_aMi_V38_GitHub_2026-11-12.html","sha256":"0c2480bec2087e5238a5e8f51f75f0a4a76bd46717edd5a84330e1b7c92e4696","bytes":923996,"state":"candidate","root":"ami-vol-eco","downloads":["dlHtml"],"controls":{"top":["amiHaut"],"toc":["ami-toc-toggle"],"search":["amiRech"]}}</script>
+  <p data-ami-volume-fallback hidden><a href="https://ami.agdistys.fr/volumes_protocole/2.1_ECO_Bonus-Plaisir_aMi_V38_GitHub_2026-11-12.html">Lire le volume sur GitHub Pages</a></p>
+  <script type="application/json" data-ami-volume-config>{"slug":"ami-eco","url":"https://ami.agdistys.fr/volumes_protocole/2.1_ECO_Bonus-Plaisir_aMi_V38_GitHub_2026-11-12.html","sha256":"0c2480bec2087e5238a5e8f51f75f0a4a76bd46717edd5a84330e1b7c92e4696","bytes":923996,"state":"candidate","root":"ami-vol-eco","downloads":["dlHtml"],"controls":{"top":["amiHaut"],"toc":["ami-toc-toggle"],"search":["amiRech"]}}</script>
   <script>(async () => {
   const holder = document.currentScript.parentElement;
   const cfg = JSON.parse(holder.querySelector('[data-ami-volume-config]').textContent);
@@ -78,7 +78,7 @@
 
   try {
     const expected = new URL(cfg.url);
-    if (expected.origin !== 'https://agdistys.github.io' || !expected.pathname.startsWith('/aMi/volumes_protocole/')) throw Error('Source invalide.');
+    if (expected.origin !== 'https://ami.agdistys.fr' || !expected.pathname.startsWith('/volumes_protocole/')) throw Error('Source invalide.');
     const response = await fetch(expected, { redirect:'error', credentials:'omit', cache:'force-cache' });
     if (!response.ok || response.url !== expected.href) throw Error('Le volume est indisponible.');
     if (!crypto.subtle) throw Error('La vérification du volume exige une page HTTPS.');

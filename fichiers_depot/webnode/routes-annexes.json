@@ -2,57 +2,57 @@
   "/ami-benchmark/": {
     "kind": "link",
     "label": "📊 BenchMark",
-    "href": "https://agdistys.github.io/aMi/ami-benchmark/"
+    "href": "https://ami.agdistys.fr/ami-benchmark/"
   },
   "/ami-catalogue-des-outils/": {
     "kind": "link",
     "label": "🧰 Guide des Outils",
-    "href": "https://agdistys.github.io/aMi/ami-catalogue-des-outils/"
+    "href": "https://ami.agdistys.fr/ami-catalogue-des-outils/"
   },
   "/ami-metamatrice/": {
     "kind": "link",
     "label": "🪆 MétaMatrice · Classeur Excel public",
-    "href": "https://agdistys.github.io/aMi/ami-metamatrice/"
+    "href": "https://ami.agdistys.fr/ami-metamatrice/"
   },
   "/ami-controle-qualite/": {
     "kind": "link",
     "label": "✅ Contrôle Qualité",
-    "href": "https://agdistys.github.io/aMi/ami-controle-qualite/"
+    "href": "https://ami.agdistys.fr/ami-controle-qualite/"
   },
   "/ami-tests/": {
     "kind": "link",
     "label": "📏 Campagnes de Mesures IA",
-    "href": "https://agdistys.github.io/aMi/ami-tests/"
+    "href": "https://ami.agdistys.fr/ami-tests/"
   },
   "/ami-registre/": {
     "kind": "link",
     "label": "🔏 Registre public",
-    "href": "https://agdistys.github.io/aMi/ami-registre/"
+    "href": "https://ami.agdistys.fr/ami-registre/"
   },
   "/ami-citer-contester-contribuer/": {
     "kind": "link",
     "label": "📜 Citer · Contester · Contribuer",
-    "href": "https://agdistys.github.io/aMi/ami-citer-contester-contribuer/"
+    "href": "https://ami.agdistys.fr/ami-citer-contester-contribuer/"
   },
   "/ami-tuto-esprit-critique/": {
     "kind": "link",
     "label": "🧠 Tuto d’Esprit Critique",
-    "href": "https://agdistys.github.io/aMi/ami-tuto-esprit-critique/"
+    "href": "https://ami.agdistys.fr/ami-tuto-esprit-critique/"
   },
   "/ami-graphe/": {
     "kind": "link",
     "label": "🗺️ Graphe du corpus public",
-    "href": "https://agdistys.github.io/aMi/lecture/graphe/"
+    "href": "https://ami.agdistys.fr/lecture/graphe/"
   },
   "/ami-mesures-ia/": {
     "kind": "link",
     "label": "📏 Campagnes de Mesures IA",
-    "href": "https://agdistys.github.io/aMi/ami-tests/"
+    "href": "https://ami.agdistys.fr/ami-tests/"
   },
   "/lettre-ouverte/": {
     "kind": "link",
     "label": "📜 Citer · Contester · Contribuer",
-    "href": "https://agdistys.github.io/aMi/ami-citer-contester-contribuer/"
+    "href": "https://ami.agdistys.fr/ami-citer-contester-contribuer/"
   },
   "/ami-annexes/": {
     "kind": "links",
@@ -60,130 +60,125 @@
     "links": [
       {
         "label": "🗺️ Graphe du corpus public",
-        "href": "https://agdistys.github.io/aMi/lecture/graphe/"
+        "href": "https://ami.agdistys.fr/lecture/graphe/"
       },
       {
         "label": "📊 BenchMark",
-        "href": "https://agdistys.github.io/aMi/ami-benchmark/"
+        "href": "https://ami.agdistys.fr/ami-benchmark/"
       },
       {
         "label": "🧰 Guide des Outils",
-        "href": "https://agdistys.github.io/aMi/ami-catalogue-des-outils/"
+        "href": "https://ami.agdistys.fr/ami-catalogue-des-outils/"
       },
       {
         "label": "🪆 MétaMatrice · Classeur Excel public",
-        "href": "https://agdistys.github.io/aMi/ami-metamatrice/"
+        "href": "https://ami.agdistys.fr/ami-metamatrice/"
       },
       {
         "label": "✅ Contrôle Qualité",
-        "href": "https://agdistys.github.io/aMi/ami-controle-qualite/"
+        "href": "https://ami.agdistys.fr/ami-controle-qualite/"
       },
       {
         "label": "📏 Campagnes de Mesures IA",
-        "href": "https://agdistys.github.io/aMi/ami-tests/"
+        "href": "https://ami.agdistys.fr/ami-tests/"
       },
       {
         "label": "🔏 Registre public",
-        "href": "https://agdistys.github.io/aMi/ami-registre/"
+        "href": "https://ami.agdistys.fr/ami-registre/"
       },
       {
         "label": "📜 Citer · Contester · Contribuer",
-        "href": "https://agdistys.github.io/aMi/ami-citer-contester-contribuer/"
+        "href": "https://ami.agdistys.fr/ami-citer-contester-contribuer/"
       },
       {
         "label": "🧠 Tuto d’Esprit Critique",
-        "href": "https://agdistys.github.io/aMi/ami-tuto-esprit-critique/"
+        "href": "https://ami.agdistys.fr/ami-tuto-esprit-critique/"
       }
     ]
   },
   "/metaconscience/": {
     "kind": "link",
     "label": "🪆 MétaMatrice · Classeur Excel public",
-    "href": "https://agdistys.github.io/aMi/ami-metamatrice/"
+    "href": "https://ami.agdistys.fr/ami-metamatrice/"
   },
   "/metamatrice/": {
     "kind": "link",
     "label": "🪆 MétaMatrice · Classeur Excel public",
-    "href": "https://agdistys.github.io/aMi/ami-metamatrice/"
+    "href": "https://ami.agdistys.fr/ami-metamatrice/"
   },
   "/ami-simulateur-du-lien/": {
     "kind": "link",
     "label": "💛 1 · L’Unité · La Simulation du Lien",
-    "href": "https://agdistys.github.io/aMi/ami-simulateur-du-lien/"
+    "href": "https://ami.agdistys.fr/ami-simulateur-du-lien/"
   },
   "/ami-dualite/": {
     "kind": "link",
     "label": "2 · La Dualité · État & Action",
-    "href": "https://agdistys.github.io/aMi/ami-dualite/"
+    "href": "https://ami.agdistys.fr/ami-dualite/"
   },
   "/ami-trinite/": {
     "kind": "link",
     "label": "3 · La Trinité · Triangulation",
-    "href": "https://agdistys.github.io/aMi/ami-trinite/"
+    "href": "https://ami.agdistys.fr/ami-trinite/"
   },
   "/ami-diamant/": {
     "kind": "link",
     "label": "4 · Le Diamant",
-    "href": "https://agdistys.github.io/aMi/ami-diamant/"
+    "href": "https://ami.agdistys.fr/ami-diamant/"
   },
   "/ami-octave/": {
     "kind": "link",
     "label": "🎼 L’Octave · Le Tore des 8 Plans",
-    "href": "https://agdistys.github.io/aMi/ami-octave/"
+    "href": "https://ami.agdistys.fr/ami-octave/"
   },
   "/ami-dodecaedre/": {
     "kind": "link",
     "label": "La Frise du Sens de la Vie · Dodécaèdre",
-    "href": "https://agdistys.github.io/aMi/ami-dodecaedre/"
+    "href": "https://ami.agdistys.fr/ami-dodecaedre/"
   },
   "/ami-table-d-or/": {
     "kind": "link",
     "label": "La Table d’Or",
-    "href": "https://agdistys.github.io/aMi/ami-table-d-or/"
+    "href": "https://ami.agdistys.fr/ami-table-d-or/"
   },
   "/ami-soin-semiologie/": {
     "kind": "link",
     "label": "🩺 Soin · La Sémiologie",
-    "href": "https://agdistys.github.io/aMi/ami-soin-semiologie/"
+    "href": "https://ami.agdistys.fr/ami-soin-semiologie/"
   },
   "/ami-protection-ethique/": {
     "kind": "link",
     "label": "🛡️ Protection · Le Traité d’Éthique",
-    "href": "https://agdistys.github.io/aMi/ami-protection-ethique/"
+    "href": "https://ami.agdistys.fr/ami-protection-ethique/"
   },
   "/ami-sublimation-art/": {
     "kind": "link",
     "label": "Sublimation · Le Traité de l’Art",
-    "href": "https://agdistys.github.io/aMi/ami-sublimation-art/"
+    "href": "https://ami.agdistys.fr/ami-sublimation-art/"
   },
   "/ami-transmission-education/": {
     "kind": "link",
     "label": "🎓 TransMission · Le Traité d’Éducation",
-    "href": "https://agdistys.github.io/aMi/ami-transmission-education/"
+    "href": "https://ami.agdistys.fr/ami-transmission-education/"
   },
   "/ami-conscience-theorie-du-tout/": {
     "kind": "link",
     "label": "ConScience · La Théorie du Tout",
-    "href": "https://agdistys.github.io/aMi/ami-conscience-theorie-du-tout/"
+    "href": "https://ami.agdistys.fr/ami-conscience-theorie-du-tout/"
   },
   "/ami-meta-analyse/": {
     "kind": "link",
     "label": "Méta-analyse · Violence & Troubles",
-    "href": "https://agdistys.github.io/aMi/ami-meta-analyse/"
+    "href": "https://ami.agdistys.fr/ami-meta-analyse/"
   },
   "/ami-transgenrisme/": {
     "kind": "link",
     "label": "Transgenrisme · Dossier",
-    "href": "https://agdistys.github.io/aMi/ami-transgenrisme/"
+    "href": "https://ami.agdistys.fr/ami-transgenrisme/"
   },
-  "/ami-dualite2/": {
-    "kind": "link",
-    "label": "2 · La Dualité · État & Action",
-    "href": "https://agdistys.github.io/aMi/ami-dualite/"
-  },
-  "/ami-la-table-dor/": {
+  "/ami-table-dor/": {
     "kind": "link",
     "label": "La Table d’Or",
-    "href": "https://agdistys.github.io/aMi/ami-table-d-or/"
+    "href": "https://ami.agdistys.fr/ami-table-d-or/"
   }
 }

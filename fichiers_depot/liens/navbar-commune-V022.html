@@ -1,0 +1,515 @@
+<!-- aMi &#xB7; barre commune V022 (07/12/2026 : adresses Webnode Dualit&#xE9;, Table d&#x2019;Or, Synth&#xE8;ses) &#xB7; une seule barre pour toutes les pages hors Protocole &#xB7; 05/12/2026
+     Pages de la Spirale : mettre data-anc-domaine="spirale" (la rang&#xE9;e des &#xE9;tages para&#xEE;t) et, en option, data-anc-ici="ami-&#x2026;" -->
+<div id="ami-nav-commune" data-anc-version="V022" data-anc-domaine="index"><style>
+#ami-nav-commune#ami-nav-commune{--anc-noir:#09090e;--anc-encre:#111118;--anc-or:#c8a84a;--anc-or-pale:#e6d090;--anc-or-svg:#d1ae6b;--anc-nacre:#f2ede2;--anc-gris:#a9a6b8;
+ --anc-trait:rgba(200,168,74,.35);--anc-filet:rgba(200,168,74,.18);
+ --anc-or-reflet:linear-gradient(100deg,#b08a4f 0%,#d1ae6b 24%,#f2deb3 46%,#fcecc8 52%,#e3c994 64%,#c19d5e 84%,#a07a40 100%);
+ --anc-or-metal:linear-gradient(100deg,#653815 0%,#7f5429 8%,#c19d5e 25%,#d1ae6b 28%,#d3b16f 33%,#d9ba7d 38%,#e3c994 43%,#f2deb3 48%,#fcecc8 51%,#f1dcb1 58%,#d6b677 71%,#d1ae6b 74%,#653815 100%);
+ all:revert;display:block;position:sticky;top:0;z-index:9990;box-sizing:border-box;width:100%;max-width:100%;margin:0;padding:0;text-align:left;
+ font-family:'Jost',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:16px;line-height:1.35;color:var(--anc-nacre);-webkit-text-size-adjust:100%}
+#ami-nav-commune#ami-nav-commune.anc-fixe{position:fixed;left:0;right:0}
+#ami-nav-commune#ami-nav-commune *{box-sizing:border-box}
+#ami-nav-commune#ami-nav-commune .anc-nav{display:block;margin:0;padding:0;background:rgba(9,9,14,.97);border-bottom:1px solid var(--anc-trait);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+#ami-nav-commune#ami-nav-commune .anc-barre{display:grid;grid-template-columns:auto 1fr auto;align-items:stretch;max-width:none;margin:0 auto;padding:0 .4rem;max-height:340px;overflow:hidden;transition:max-height .28s ease,opacity .2s}
+/* aMi \B7  l'or m\E9 tal des titres, et la signature dessous */
+#ami-nav-commune#ami-nav-commune .anc-logo{all:unset;box-sizing:border-box;display:inline-flex;flex-direction:column;align-items:center;justify-content:center;min-width:56px;min-height:52px;padding:.15rem .75rem .2rem;cursor:pointer;text-decoration:none}
+#ami-nav-commune#ami-nav-commune .anc-ami{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-size:1.7rem;font-weight:500;letter-spacing:.06em;line-height:1;color:var(--anc-or-svg);
+ background:var(--anc-or-reflet);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+#ami-nav-commune#ami-nav-commune .anc-sig{display:block;margin-top:.12rem;font-family:'Jost',system-ui,sans-serif;font-size:.56rem;font-weight:500;letter-spacing:.24em;text-transform:uppercase;line-height:1;color:var(--anc-or)}
+#ami-nav-commune#ami-nav-commune .anc-logo:hover .anc-ami{filter:brightness(1.25)}
+/* les onglets : des parts de la barre, s\E9 par\E9 es par un filet, soulign\E9 es d'or quand elles sont ouvertes */
+#ami-nav-commune#ami-nav-commune .anc-volets{display:flex;justify-content:center;align-items:stretch;flex-wrap:nowrap;list-style:none;margin:0;padding:0;min-width:0}
+#ami-nav-commune#ami-nav-commune .anc-volets>li{list-style:none;margin:0;padding:0;display:flex;border-left:1px solid var(--anc-filet)}
+#ami-nav-commune#ami-nav-commune .anc-volets>li:last-child{border-right:1px solid var(--anc-filet)}
+#ami-nav-commune#ami-nav-commune .anc-v{all:unset;box-sizing:border-box;display:flex;align-items:center;justify-content:center;gap:.4rem;min-height:52px;min-width:44px;padding:.2rem .95rem;cursor:pointer;
+ color:var(--anc-nacre);font-family:'Cormorant Garamond',Georgia,serif;font-size:1.08rem;font-weight:600;line-height:1.1;white-space:nowrap;text-decoration:none;
+ border-bottom:3px solid transparent;margin-bottom:-1px;transition:background .15s,border-color .15s}
+#ami-nav-commune#ami-nav-commune .anc-v .anc-e{font-size:1.1rem;font-family:system-ui,'Apple Color Emoji','Segoe UI Emoji',sans-serif;font-weight:400}
+#ami-nav-commune#ami-nav-commune .anc-v .anc-court{display:none}
+#ami-nav-commune#ami-nav-commune .anc-v:hover{background:rgba(200,168,74,.08)}
+/* V007 \B7  deux \E9 tats distincts :
+   \AB  ce panneau est ouvert \BB  \2192  soulignement or plein + fond ;
+   \AB  tu es dans ce domaine \BB  \2192  discret : le texte en or p\E2 le et un soulignement en pointill\E9  */
+#ami-nav-commune#ami-nav-commune .anc-v[aria-expanded="true"]{color:var(--anc-or-pale);border-bottom-color:var(--anc-or);background:linear-gradient(180deg,rgba(200,168,74,.18),rgba(200,168,74,.05))}
+/* V009 \B7  \AB  tu es dans ce domaine \BB  \2192  le liser\E9  dor\E9  plein d'avant (Diane, 05/12 07h49 : pas fan des pointill\E9 s) ; le panneau ouvert garde en plus son fond */
+#ami-nav-commune#ami-nav-commune .anc-v[aria-current="page"]:not([aria-expanded="true"]),#ami-nav-commune#ami-nav-commune .anc-v.anc-ici:not([aria-expanded="true"]){color:var(--anc-or-pale);border-bottom-color:var(--anc-or)}
+/* quand un panneau de volet est ouvert, la rang\E9 e des \E9 tages et \AB  Tu es ici \BB  se replient : le panneau vient sous la barre, sous son onglet */
+#ami-nav-commune#ami-nav-commune.anc-pan-ouvert .anc-etages,#ami-nav-commune#ami-nav-commune.anc-pan-ouvert .anc-cap{display:none!important}
+#ami-nav-commune#ami-nav-commune a:focus-visible,#ami-nav-commune#ami-nav-commune button:focus-visible{outline:3px solid var(--anc-or-pale);outline-offset:-3px}
+/* la ligne des \E9 tages (domaine \AB  spirale \BB ) */
+#ami-nav-commune#ami-nav-commune .anc-etages{grid-column:1/-1;display:flex;list-style:none;margin:0;padding:0;border-top:1px solid var(--anc-trait)}
+/* V007 \B7  les deux rang\E9 es se touchent : plus de marge, plus de double filet ; la barre enti\E8 re est d'un seul tenant */
+#ami-nav-commune#ami-nav-commune .anc-barre{row-gap:0}
+#ami-nav-commune#ami-nav-commune .anc-volets>li,#ami-nav-commune#ami-nav-commune .anc-outils,#ami-nav-commune#ami-nav-commune .anc-logo{margin-bottom:0}
+#ami-nav-commune#ami-nav-commune .anc-etages>li{flex:1 1 0;min-width:0;display:flex;list-style:none;margin:0;padding:0;border-left:1px solid var(--anc-filet)}
+#ami-nav-commune#ami-nav-commune .anc-etages>li:first-child{border-left:none}
+#ami-nav-commune#ami-nav-commune .anc-et{all:unset;box-sizing:border-box;flex:1 1 auto;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.08rem;min-height:48px;padding:.2rem .25rem;cursor:pointer;text-align:center;
+ color:var(--anc-nacre);text-decoration:none;border-bottom:3px solid transparent;transition:background .15s}
+#ami-nav-commune#ami-nav-commune .anc-et:hover{background:rgba(200,168,74,.08)}
+#ami-nav-commune#ami-nav-commune .anc-et[aria-current="page"],#ami-nav-commune#ami-nav-commune .anc-et.anc-ici,#ami-nav-commune#ami-nav-commune .anc-et[aria-expanded="true"]{border-bottom-color:var(--anc-or);background:linear-gradient(180deg,rgba(200,168,74,.15),rgba(200,168,74,.04))}
+#ami-nav-commune#ami-nav-commune .anc-et[aria-current="page"] .anc-etnom,#ami-nav-commune#ami-nav-commune .anc-et.anc-ici .anc-etnom{color:var(--anc-or-pale)}
+/* V007 \B7  l'emoji d'un \E9 tage est plus petit que celui d'un volet : c'est un sous-niveau */
+#ami-nav-commune#ami-nav-commune .anc-et .anc-e{display:block;font-family:system-ui,'Apple Color Emoji','Segoe UI Emoji',sans-serif;font-weight:400;font-size:.95rem;line-height:1.1}
+#ami-nav-commune#ami-nav-commune .anc-etnom{display:block;max-width:100%;font-family:'Jost',system-ui,sans-serif;font-size:.64rem;font-weight:500;letter-spacing:0;line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:clip}
+/* V007 \B7  une seule ligne : le nom complet, sinon le nom sans d\E9 terminant, sinon l'emoji seul */
+#ami-nav-commune#ami-nav-commune .anc-etnom-c{display:none}
+#ami-nav-commune#ami-nav-commune .anc-cap{display:none}
+/* V004 \B7  la rang\E9 e des \E9 tages n'existe que sur les pages de la Spirale : data-anc-domaine="spirale" */
+#ami-nav-commune#ami-nav-commune:not([data-anc-domaine="spirale"]) .anc-etages,#ami-nav-commune#ami-nav-commune:not([data-anc-domaine="spirale"]) .anc-cap{display:none!important}
+#ami-nav-commune#ami-nav-commune .anc-titre{display:flex;align-items:center;justify-content:center;gap:.45rem;min-width:44px;min-height:52px;padding:0 .8rem;font-family:'Cormorant Garamond',Georgia,serif;font-size:1.2rem;font-weight:600;color:var(--anc-or-pale);white-space:nowrap}
+#ami-nav-commune#ami-nav-commune .anc-titre .anc-num{font-family:'Jost',system-ui,sans-serif;font-size:.72rem;letter-spacing:.12em;color:var(--anc-gris);font-weight:400}
+/* les panneaux */
+#ami-nav-commune#ami-nav-commune .anc-p{display:block;max-width:1440px;margin:0 auto;padding:.6rem 1rem 1rem;max-height:calc(100vh - 70px);overflow:auto;overscroll-behavior:contain;border-top:1px solid var(--anc-trait);background:rgba(200,168,74,.035)}
+#ami-nav-commune#ami-nav-commune .anc-p[hidden]{display:none}
+#ami-nav-commune#ami-nav-commune .anc-pt{margin:.2rem 0 .6rem;font-family:'Cormorant Garamond',Georgia,serif;font-size:1.3rem;color:var(--anc-or-pale);font-weight:600}
+#ami-nav-commune#ami-nav-commune .anc-pst{font-family:'Jost',system-ui,sans-serif;font-size:.85rem;color:var(--anc-gris);font-weight:400}
+#ami-nav-commune#ami-nav-commune .anc-foyers{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:.4rem 1.2rem}
+#ami-nav-commune#ami-nav-commune .anc-foyers-2{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+#ami-nav-commune#ami-nav-commune .anc-foyer{margin:0;padding:0}
+#ami-nav-commune#ami-nav-commune .anc-h{margin:.5rem 0 .15rem;font-family:'Jost',system-ui,sans-serif;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--anc-or)}
+#ami-nav-commune#ami-nav-commune .anc-h a{color:inherit;text-decoration:none;display:inline-flex;align-items:center;gap:.4rem;min-height:44px}
+#ami-nav-commune#ami-nav-commune .anc-h a:hover{text-decoration:underline}
+#ami-nav-commune#ami-nav-commune .anc-grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:.15rem .6rem;list-style:none;margin:0;padding:0}
+#ami-nav-commune#ami-nav-commune .anc-foyer .anc-grille{grid-template-columns:1fr}
+#ami-nav-commune#ami-nav-commune .anc-grille li{list-style:none;margin:0;padding:0}
+#ami-nav-commune#ami-nav-commune .anc-grille li.anc-double{display:flex;flex-wrap:wrap;gap:0 .2rem}
+#ami-nav-commune#ami-nav-commune .anc-l{display:flex;align-items:center;gap:.55rem;min-height:44px;padding:.3rem .5rem;border-radius:10px;color:var(--anc-nacre);text-decoration:none}
+#ami-nav-commune#ami-nav-commune .anc-l:hover{background:rgba(200,168,74,.10)}
+#ami-nav-commune#ami-nav-commune .anc-l[aria-current="page"]{background:rgba(200,168,74,.14);box-shadow:inset 3px 0 0 var(--anc-or)}
+#ami-nav-commune#ami-nav-commune .anc-l .anc-e{flex:0 0 1.6rem;text-align:center;font-size:1.1rem;font-family:system-ui,'Apple Color Emoji','Segoe UI Emoji',sans-serif}
+#ami-nav-commune#ami-nav-commune .anc-lt{display:flex;flex-direction:column;min-width:0}
+#ami-nav-commune#ami-nav-commune .anc-ln{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.12rem;font-weight:600;line-height:1.15;color:var(--anc-nacre)}
+#ami-nav-commune#ami-nav-commune .anc-ls{font-size:.8rem;color:var(--anc-gris);font-style:italic}
+/* V004 \B7  la formule des Ancres : Lexique + Manuel = Charte */
+#ami-nav-commune#ami-nav-commune .anc-formule{display:flex;flex-direction:column;align-items:stretch;padding:.1rem 0 .2rem;margin-bottom:.1rem;border-bottom:1px solid var(--anc-filet)}
+#ami-nav-commune#ami-nav-commune .anc-op{display:block;width:2.6rem;text-align:center;margin:-.2rem 0;font-family:'Jost',system-ui,sans-serif;font-size:1.45rem;font-weight:500;line-height:1;color:var(--anc-or-pale)}
+#ami-nav-commune#ami-nav-commune .anc-tout{margin:.7rem 0 0;text-align:right}
+#ami-nav-commune#ami-nav-commune .anc-tout a{display:inline-flex;align-items:center;min-height:44px;padding:0 .6rem;color:var(--anc-or-pale);font-size:.9rem;text-decoration:underline;text-underline-offset:3px}
+/* Aa \B7  les options de lecture, dans la barre */
+#ami-nav-commune#ami-nav-commune .anc-outils{display:flex;align-items:stretch;border-left:1px solid var(--anc-filet)}
+#ami-nav-commune#ami-nav-commune .anc-aa{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.15rem;padding:.2rem .85rem}
+#ami-nav-commune#ami-nav-commune .anc-po{display:block;position:absolute;right:.4rem;top:100%;width:min(340px,calc(100vw - .8rem));padding:.7rem .8rem .8rem;background:rgba(12,12,18,.99);
+ border:1px solid var(--anc-trait);border-top:2px solid var(--anc-or);border-radius:0 0 12px 12px;box-shadow:0 14px 30px rgba(0,0,0,.45)}
+#ami-nav-commune#ami-nav-commune .anc-po[hidden]{display:none}
+#ami-nav-commune#ami-nav-commune .anc-po-t{margin:0 0 .45rem;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--anc-or);font-weight:600}
+#ami-nav-commune#ami-nav-commune .anc-o{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:.6rem;width:100%;min-height:44px;padding:.25rem .5rem;border-radius:8px;cursor:pointer;color:var(--anc-nacre);font-size:.95rem}
+#ami-nav-commune#ami-nav-commune .anc-o:hover{background:rgba(200,168,74,.10)}
+#ami-nav-commune#ami-nav-commune .anc-o[aria-pressed="true"]{background:rgba(200,168,74,.16);color:var(--anc-or-pale)}
+#ami-nav-commune#ami-nav-commune .anc-o .anc-e{flex:0 0 1.6rem;text-align:center;font-size:1.1rem;font-family:system-ui,'Apple Color Emoji','Segoe UI Emoji',sans-serif}
+#ami-nav-commune#ami-nav-commune .anc-zoom{display:flex;align-items:center;gap:.3rem;margin:.15rem 0}
+#ami-nav-commune#ami-nav-commune .anc-zoom .anc-o{width:auto;flex:0 0 44px;justify-content:center;font-size:1.2rem;padding:0}
+#ami-nav-commune#ami-nav-commune .anc-zv{flex:1 1 auto;text-align:center;font-size:.9rem;color:var(--anc-or-pale)}
+#ami-nav-commune#ami-nav-commune .anc-cherche{display:flex;gap:.3rem;margin-top:.3rem}
+#ami-nav-commune#ami-nav-commune .anc-cherche[hidden]{display:none}
+#ami-nav-commune#ami-nav-commune .anc-cherche input{all:unset;box-sizing:border-box;flex:1 1 auto;min-width:0;min-height:44px;padding:0 .6rem;border:1px solid var(--anc-trait);border-radius:8px;background:#000;color:var(--anc-nacre);font-size:.95rem}
+#ami-nav-commune#ami-nav-commune .anc-cherche button{all:unset;box-sizing:border-box;min-width:44px;min-height:44px;display:flex;align-items:center;justify-content:center;border-radius:8px;cursor:pointer;color:var(--anc-or-pale);border:1px solid var(--anc-trait)}
+#ami-nav-commune#ami-nav-commune .anc-sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* le repli : une ligne d'or et sa poign\E9 e */
+#ami-nav-commune#ami-nav-commune .anc-fil{all:unset;box-sizing:border-box;display:none;position:relative;width:100%;height:14px;cursor:pointer;background:rgba(9,9,14,.97)}
+#ami-nav-commune#ami-nav-commune .anc-fil::before{content:"";position:absolute;left:0;right:0;top:6px;height:2px;background:linear-gradient(90deg,transparent,var(--anc-or) 20%,var(--anc-or) 80%,transparent)}
+#ami-nav-commune#ami-nav-commune .anc-fil .anc-poignee{position:absolute;left:50%;top:0;transform:translateX(-50%);display:inline-flex;align-items:center;gap:.3rem;height:32px;min-width:96px;padding:0 .9rem;
+ border-radius:0 0 18px 18px;background:rgba(9,9,14,.97);border:1px solid var(--anc-trait);border-top:none;justify-content:center;font-family:'Cormorant Garamond',Georgia,serif;font-size:1rem;font-weight:600}
+#ami-nav-commune#ami-nav-commune .anc-fil .anc-poignee::after{content:"";position:absolute;left:0;right:0;top:0;height:44px} /* la languette se voit sur 32 px, la cible tactile garde 44 px */
+#ami-nav-commune#ami-nav-commune .anc-fil .anc-poignee b{font-weight:600;color:var(--anc-or-svg);background:var(--anc-or-reflet);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+#ami-nav-commune#ami-nav-commune .anc-fil .anc-poignee i{font-style:normal;color:var(--anc-or)}
+#ami-nav-commune#ami-nav-commune .anc-fil:focus-visible .anc-poignee{outline:3px solid var(--anc-or-pale);outline-offset:2px}
+#ami-nav-commune#ami-nav-commune.anc-repliee .anc-barre{max-height:0;opacity:0;pointer-events:none}
+#ami-nav-commune#ami-nav-commune.anc-repliee .anc-nav{border-bottom:none;background:transparent;backdrop-filter:none;-webkit-backdrop-filter:none}
+#ami-nav-commune#ami-nav-commune.anc-repliee .anc-fil{display:block}
+#ami-nav-commune#ami-nav-commune.anc-repliee .anc-po{display:none}
+/* tablette : les sous-titres des \E9 tages se taisent */
+@media (max-width:1180px){
+ #ami-nav-commune#ami-nav-commune .anc-v{padding:.2rem .65rem;font-size:1rem}
+}
+@media (max-width:860px){
+ #ami-nav-commune#ami-nav-commune .anc-v{flex-direction:column;gap:.05rem;padding:.2rem .3rem;font-family:'Jost',system-ui,sans-serif;font-size:.64rem;font-weight:500;letter-spacing:0}
+ #ami-nav-commune#ami-nav-commune .anc-v .anc-long{display:none}
+ #ami-nav-commune#ami-nav-commune .anc-v .anc-court{display:inline}
+ #ami-nav-commune#ami-nav-commune .anc-volets{justify-content:space-between}
+ #ami-nav-commune#ami-nav-commune .anc-volets>li{flex:1 1 0}
+ #ami-nav-commune#ami-nav-commune .anc-volets>li>.anc-v{flex:1 1 auto}
+ #ami-nav-commune#ami-nav-commune .anc-titre{font-size:1rem;padding:0 .4rem}
+ #ami-nav-commune#ami-nav-commune .anc-v.anc-aa{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.12rem;font-weight:600}
+ #ami-nav-commune#ami-nav-commune .anc-titre .anc-num{display:none}
+}
+@media (max-width:600px){
+ #ami-nav-commune#ami-nav-commune .anc-barre{padding:0 .1rem}
+ #ami-nav-commune#ami-nav-commune .anc-logo{min-width:48px;padding:.1rem .35rem}
+ #ami-nav-commune#ami-nav-commune .anc-ami{font-size:1.32rem}
+ #ami-nav-commune#ami-nav-commune .anc-sig{font-size:.44rem;letter-spacing:.16em}
+ #ami-nav-commune#ami-nav-commune .anc-aa{padding:.2rem .5rem}
+ #ami-nav-commune#ami-nav-commune .anc-et{padding:.2rem .05rem}
+ #ami-nav-commune#ami-nav-commune .anc-p{padding:.5rem .7rem .9rem;max-height:calc(100vh - 110px)}
+ #ami-nav-commune#ami-nav-commune .anc-foyers,#ami-nav-commune#ami-nav-commune .anc-grille{grid-template-columns:1fr}
+ #ami-nav-commune#ami-nav-commune .anc-titre .anc-tl{display:none}
+}
+@media (max-width:359.98px){
+ /* V003 \B7  6 volets + aMi + Aa ne tiennent plus \E0  44 px : aMi et Aa en haut, les 6 volets sur leur propre ligne dessous */
+ #ami-nav-commune#ami-nav-commune .anc-barre{grid-template-columns:1fr auto}
+ #ami-nav-commune#ami-nav-commune .anc-logo{justify-self:start}
+ #ami-nav-commune#ami-nav-commune .anc-volets{grid-column:1/-1;grid-row:2;border-top:1px solid var(--anc-filet)}
+ #ami-nav-commune#ami-nav-commune .anc-volets>li:first-child{border-left:none}
+ #ami-nav-commune#ami-nav-commune .anc-volets>li:last-child{border-right:none}
+ #ami-nav-commune#ami-nav-commune .anc-etages{flex-wrap:wrap}
+ #ami-nav-commune#ami-nav-commune .anc-etages>li{flex:1 1 25%;border-top:1px solid var(--anc-filet)}
+ #ami-nav-commune#ami-nav-commune .anc-etages>li:nth-child(5){border-left:none}
+}
+/* V007 \B7  sous 370 px, 8 \E9 tages sur une ligne descendraient sous 44 px : 2 rang\E9 es de 4 */
+@media (max-width:369.98px){
+ #ami-nav-commune#ami-nav-commune .anc-etages{flex-wrap:wrap}
+ #ami-nav-commune#ami-nav-commune .anc-etages>li{flex:1 1 25%;border-top:1px solid var(--anc-filet)}
+ #ami-nav-commune#ami-nav-commune .anc-etages>li:nth-child(5){border-left:none}
+}
+@media (prefers-reduced-motion:reduce){#ami-nav-commune#ami-nav-commune .anc-barre{transition:none}}
+/* \25D0  Contraste \E9 lev\E9  : la classe du volume (ami-contraste, html.contraste) ou anc-contraste pos\E9 e par Aa */
+.ami-contraste #ami-nav-commune#ami-nav-commune,html.contraste #ami-nav-commune#ami-nav-commune,html.anc-contraste #ami-nav-commune#ami-nav-commune,#ami-nav-commune#ami-nav-commune.anc-contraste{--anc-or:#ffd84a;--anc-or-pale:#fff0a8;--anc-or-svg:#ffe27a;--anc-nacre:#ffffff;--anc-gris:#e2e2ea;--anc-trait:#ffd84a;--anc-filet:rgba(255,216,74,.6);
+ --anc-or-metal:linear-gradient(100deg,#ffe27a,#fff6d0 50%,#ffe27a);--anc-or-reflet:linear-gradient(100deg,#ffe27a,#fff6d0 50%,#ffe27a)}
+.ami-contraste #ami-nav-commune#ami-nav-commune .anc-nav,html.contraste #ami-nav-commune#ami-nav-commune .anc-nav,html.anc-contraste #ami-nav-commune#ami-nav-commune .anc-nav,#ami-nav-commune#ami-nav-commune.anc-contraste .anc-nav,
+.ami-contraste #ami-nav-commune#ami-nav-commune .anc-fil,html.anc-contraste #ami-nav-commune#ami-nav-commune .anc-fil,#ami-nav-commune#ami-nav-commune.anc-contraste .anc-fil,.ami-contraste #ami-nav-commune#ami-nav-commune .anc-poignee,html.anc-contraste #ami-nav-commune#ami-nav-commune .anc-poignee,#ami-nav-commune#ami-nav-commune.anc-contraste .anc-poignee,
+.ami-contraste #ami-nav-commune#ami-nav-commune .anc-po,html.anc-contraste #ami-nav-commune#ami-nav-commune .anc-po,#ami-nav-commune#ami-nav-commune.anc-contraste .anc-po{background:#000}
+.ami-contraste #ami-nav-commune#ami-nav-commune .anc-ls,.ami-contraste #ami-nav-commune#ami-nav-commune .anc-ets,html.anc-contraste #ami-nav-commune#ami-nav-commune .anc-ls,html.anc-contraste #ami-nav-commune#ami-nav-commune .anc-ets{font-style:normal}
+/* \25D0  hors volume : quand Aa le pose sur la page enti\E8 re */
+html.anc-contraste body{background:#000!important;color:#fff!important}
+/* V007 \B7  jamais de titre tronqu\E9  : la barre mesure la place et choisit d'elle-m\EA me (classes pos\E9 es par le script) */
+#ami-nav-commune#ami-nav-commune .anc-cap{grid-column:1/-1;padding:.2rem .5rem .3rem;text-align:center;font-size:.78rem;color:var(--anc-gris);border-top:1px solid var(--anc-filet)}
+#ami-nav-commune#ami-nav-commune .anc-cap b{font-family:'Cormorant Garamond',Georgia,serif;font-size:.98rem;color:var(--anc-or-pale);font-weight:600}
+#ami-nav-commune#ami-nav-commune.anc-et-court .anc-etnom-l{display:none}
+#ami-nav-commune#ami-nav-commune.anc-et-court .anc-etnom-c{display:block}
+#ami-nav-commune#ami-nav-commune.anc-et-court .anc-et{padding:.2rem .1rem}
+#ami-nav-commune#ami-nav-commune.anc-et-seul .anc-etnom{display:none}
+#ami-nav-commune#ami-nav-commune.anc-et-seul .anc-et .anc-e{font-size:1.05rem;line-height:1}
+#ami-nav-commune#ami-nav-commune.anc-et-seul .anc-et{padding:.2rem 0}
+#ami-nav-commune#ami-nav-commune.anc-et-seul[data-anc-domaine="spirale"] .anc-cap{display:block}
+#ami-nav-commune#ami-nav-commune.anc-v-court .anc-volets{justify-content:space-between}
+#ami-nav-commune#ami-nav-commune.anc-v-court .anc-volets>li{flex:1 1 0}
+#ami-nav-commune#ami-nav-commune.anc-v-court .anc-volets>li>.anc-v{flex:1 1 auto;flex-direction:column;gap:.05rem;padding:.2rem .3rem;font-family:'Jost',system-ui,sans-serif;font-size:.64rem;font-weight:500;letter-spacing:0}
+#ami-nav-commune#ami-nav-commune.anc-v-court .anc-volets .anc-v .anc-long{display:none}
+#ami-nav-commune#ami-nav-commune.anc-v-court .anc-volets .anc-v .anc-court{display:inline}
+#ami-nav-commune#ami-nav-commune.anc-v-seul .anc-volets .anc-v .anc-long,#ami-nav-commune#ami-nav-commune.anc-v-seul .anc-volets .anc-v .anc-court{display:none!important}
+#ami-nav-commune#ami-nav-commune.anc-v-seul .anc-volets .anc-v .anc-e{font-size:1.4rem;line-height:1}
+#ami-nav-commune#ami-nav-commune.anc-v-seul .anc-volets .anc-v{padding:.2rem .1rem}
+#ami-nav-commune#ami-nav-commune .anc-bulle{position:fixed;z-index:9999;display:none;max-width:min(320px,calc(100vw - 16px));padding:.3rem .6rem;border-radius:8px;background:rgba(12,12,18,.98);border:1px solid var(--anc-trait);
+ color:var(--anc-or-pale);font-family:'Cormorant Garamond',Georgia,serif;font-size:1rem;font-weight:600;line-height:1.2;white-space:nowrap;pointer-events:none;box-shadow:0 8px 18px rgba(0,0,0,.45)}
+#ami-nav-commune#ami-nav-commune .anc-bulle.anc-voit{display:block}
+/* \2550 \2550 \2550 \2550 \2550  V008 \B7  des panneaux compacts (Diane, 05/12 ~06h50 : \AB  \E7 a me para\EE t gros les d\E9 roul\E9 s \BB ) \2550 \2550 \2550 \2550 \2550  */
+#ami-nav-commune#ami-nav-commune .anc-p{padding:.45rem .9rem .6rem}
+#ami-nav-commune#ami-nav-commune .anc-pt{margin:.1rem 0 .3rem;font-size:1.05rem;line-height:1.2}
+#ami-nav-commune#ami-nav-commune .anc-pst{font-size:.78rem}
+#ami-nav-commune#ami-nav-commune .anc-foyers{grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:0 1rem}
+#ami-nav-commune#ami-nav-commune .anc-foyers-2{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+#ami-nav-commune#ami-nav-commune .anc-h{margin:.3rem 0 0;font-size:.68rem;letter-spacing:.13em}
+#ami-nav-commune#ami-nav-commune .anc-h a{min-height:30px;gap:.35rem}
+#ami-nav-commune#ami-nav-commune .anc-grille{grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:0 .5rem}
+#ami-nav-commune#ami-nav-commune .anc-foyer .anc-grille{grid-template-columns:1fr}
+#ami-nav-commune#ami-nav-commune .anc-l{min-height:34px;padding:.12rem .4rem;gap:.45rem;border-radius:8px}
+#ami-nav-commune#ami-nav-commune .anc-l .anc-e{flex:0 0 1.3rem;font-size:.95rem}
+#ami-nav-commune#ami-nav-commune .anc-ln{font-size:1rem;line-height:1.15}
+#ami-nav-commune#ami-nav-commune .anc-ls{font-size:.8rem;line-height:1.2}
+#ami-nav-commune#ami-nav-commune .anc-op{width:2.1rem;margin:-.25rem 0;font-size:1.1rem}
+#ami-nav-commune#ami-nav-commune .anc-tout{margin:.3rem 0 0}
+#ami-nav-commune#ami-nav-commune .anc-tout a{min-height:34px;font-size:.84rem}
+/* au t\E9 l\E9 phone (ou au doigt) : 44 px par entr\E9 e, les tailles restent compactes */
+@media (max-width:600px),(pointer:coarse){
+ #ami-nav-commune#ami-nav-commune .anc-l,#ami-nav-commune#ami-nav-commune .anc-h a,#ami-nav-commune#ami-nav-commune .anc-tout a{min-height:44px}
+ #ami-nav-commune#ami-nav-commune .anc-ln{font-size:1rem}
+ #ami-nav-commune#ami-nav-commune .anc-ls{font-size:.8rem}
+}
+/* \2550 \2550 \2550 \2550 \2550  V008 \B7  la languette des \E9 tages, sous l'onglet du domaine (\3A6  Spirale) \2550 \2550 \2550 \2550 \2550  */
+#ami-nav-commune#ami-nav-commune[data-anc-domaine="spirale"]:not(.anc-et-ouvert) .anc-etages,#ami-nav-commune#ami-nav-commune[data-anc-domaine="spirale"]:not(.anc-et-ouvert) .anc-cap{display:none!important}
+#ami-nav-commune#ami-nav-commune .anc-lang-zone{display:none;position:relative;height:0;max-width:none;margin:0 auto}
+#ami-nav-commune#ami-nav-commune[data-anc-domaine="spirale"] .anc-lang-zone{display:block}
+#ami-nav-commune#ami-nav-commune.anc-pan-ouvert .anc-lang-zone,#ami-nav-commune#ami-nav-commune.anc-repliee .anc-lang-zone{display:none!important}
+/* V019 - 06/12/2026 - panneau Aa ouvert : la languette des etages se range aussi (elle passait par-dessus le panneau) */
+#ami-nav-commune#ami-nav-commune.anc-aa-ouvert .anc-lang-zone{display:none!important}
+#ami-nav-commune#ami-nav-commune .anc-lang{all:unset;box-sizing:border-box;position:absolute;top:0;left:50%;transform:translateX(-50%);z-index:2;display:inline-flex;align-items:center;justify-content:center;gap:.25rem;
+ height:24px;min-width:72px;padding:0 .6rem;cursor:pointer;border-radius:0 0 12px 12px;background:rgba(9,9,14,.97);border:1px solid var(--anc-trait);border-top:none;
+ color:var(--anc-or-pale);font-family:'Jost',system-ui,sans-serif;font-size:.68rem;font-weight:500;letter-spacing:.06em;line-height:1;white-space:nowrap}
+#ami-nav-commune#ami-nav-commune .anc-lang::after{content:"";position:absolute;left:-6px;right:-6px;top:-10px;height:44px} /* la languette se voit sur 24 px, la cible tactile garde 44 px */
+#ami-nav-commune#ami-nav-commune .anc-lang i{font-style:normal;color:var(--anc-or);font-size:.8rem;transition:transform .2s}
+#ami-nav-commune#ami-nav-commune .anc-lang[aria-expanded="true"] i{transform:rotate(180deg)}
+#ami-nav-commune#ami-nav-commune .anc-lang:hover{background:rgba(200,168,74,.14)}
+#ami-nav-commune#ami-nav-commune .anc-lang:focus-visible{outline:3px solid var(--anc-or-pale);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){#ami-nav-commune#ami-nav-commune .anc-lang i{transition:none}}
+.ami-contraste #ami-nav-commune#ami-nav-commune .anc-lang,html.anc-contraste #ami-nav-commune#ami-nav-commune .anc-lang,#ami-nav-commune#ami-nav-commune.anc-contraste .anc-lang{background:#000}
+/* \2550 \2550 \2550 \2550 \2550  V009 \B7  la languette n'est plus qu'un triangle (Diane, 05/12 07h49) \2550 \2550 \2550 \2550 \2550  */
+#ami-nav-commune#ami-nav-commune .anc-lang{height:20px;min-width:48px;padding:0 .5rem}
+#ami-nav-commune#ami-nav-commune .anc-lang i{font-size:.9rem;line-height:1}
+#ami-nav-commune#ami-nav-commune .anc-lang::after{left:-4px;right:-4px;top:-12px;height:44px} /* se voit sur 20 px, la cible tactile garde 44 \D7  56 px */
+/* \2550 \2550 \2550 \2550 \2550  V009 \B7  la fl\E8 che \2192  \E0  c\F4 t\E9  du titre du panneau, au lieu de \AB  Tout voir : \2026  \BB  en bas \2550 \2550 \2550 \2550 \2550  */
+#ami-nav-commune#ami-nav-commune .anc-va{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;margin:-12px 0 -12px .1rem;vertical-align:middle;
+ color:var(--anc-or);font-family:'Jost',system-ui,sans-serif;font-size:1.05rem;font-weight:500;text-decoration:none;border-radius:10px}
+#ami-nav-commune#ami-nav-commune .anc-nw{white-space:nowrap}
+#ami-nav-commune#ami-nav-commune .anc-va:hover{background:rgba(200,168,74,.14);color:var(--anc-or-pale)}
+#ami-nav-commune#ami-nav-commune .anc-va:focus-visible{outline:3px solid var(--anc-or-pale);outline-offset:-3px}
+/* \2550 \2550 \2550 \2550 \2550  V010 \B7  les onglets du haut remplissent toute la largeur, sur ordinateur aussi (Diane, 05/12 08h05) \2550 \2550 \2550 \2550 \2550  */
+@media (min-width:860.02px){
+ #ami-nav-commune#ami-nav-commune .anc-volets{justify-content:stretch}
+ #ami-nav-commune#ami-nav-commune .anc-volets>li{flex:1 1 auto}
+ #ami-nav-commune#ami-nav-commune .anc-volets>li>.anc-v{flex:1 1 auto}
+ #ami-nav-commune#ami-nav-commune.anc-v-court .anc-volets>li{flex:1 1 0}
+}
+/* \2550 \2550 \2550 \2550 \2550  V010 \B7  correction distincte : zoom Aa sur petit \E9 cran \2014  la cascade continue apr\E8 s \AB  emoji seul \BB  \2550 \2550 \2550 \2550 \2550  */
+#ami-nav-commune#ami-nav-commune.anc-v-2rangs .anc-barre{grid-template-columns:1fr auto}
+#ami-nav-commune#ami-nav-commune.anc-v-2rangs .anc-logo{justify-self:start}
+#ami-nav-commune#ami-nav-commune.anc-v-2rangs .anc-volets{grid-column:1/-1;grid-row:2;border-top:1px solid var(--anc-filet)}
+#ami-nav-commune#ami-nav-commune.anc-v-2rangs .anc-volets>li:first-child{border-left:none}
+#ami-nav-commune#ami-nav-commune.anc-v-2rangs .anc-volets>li:last-child{border-right:none}
+#ami-nav-commune#ami-nav-commune.anc-v-2x3 .anc-volets{flex-wrap:wrap}
+#ami-nav-commune#ami-nav-commune.anc-v-2x3 .anc-volets>li{flex:1 1 33.33%;border-top:1px solid var(--anc-filet)}
+#ami-nav-commune#ami-nav-commune.anc-v-2x3 .anc-volets>li:nth-child(4){border-left:none}
+#ami-nav-commune#ami-nav-commune.anc-et-2x4 .anc-etages{flex-wrap:wrap}
+#ami-nav-commune#ami-nav-commune.anc-et-2x4 .anc-etages>li{flex:1 1 25%;border-top:1px solid var(--anc-filet)}
+#ami-nav-commune#ami-nav-commune.anc-et-2x4 .anc-etages>li:nth-child(5){border-left:none}
+/* \2550 \2550 \2550 \2550 \2550  V011 \B7  barre enroul\E9 e : la poign\E9 e \AB  \25BE  aMi \BB  \E0  gauche, sur la colonne aMi \B7  AGDISTYS (Diane, 05/12 12h08) \2550 \2550 \2550 \2550 \2550  */
+#ami-nav-commune#ami-nav-commune .anc-fil .anc-poignee{left:var(--anc-poignee-g,.4rem);transform:none;min-width:var(--anc-poignee-l,72px);padding:0 .7rem}
+/* V021 \B7  languette sym\E9 trique autour du M : un \25BE  invisible \E0  droite, contenu centr\E9 , donc le M, le centre de la languette et le centre du logo co\EF ncident (Diane, 06/12 23h) */
+#ami-nav-commune#ami-nav-commune .anc-fil .anc-poignee{justify-content:center}
+#ami-nav-commune#ami-nav-commune .anc-fil .anc-poignee i.anc-eq{visibility:hidden}
+@media (max-width:600px){#ami-nav-commune#ami-nav-commune .anc-fil .anc-poignee{left:var(--anc-poignee-g,.1rem);padding:0 .55rem}}
+/* \2550 \2550 \2550 \2550 \2550  V012 \B7  la fen\EA tre de recherche (ouverte par window.amiNav.ouvrirRecherche) : visible aussi barre enroul\E9 e \2550 \2550 \2550 \2550 \2550  */
+#ami-nav-commune#ami-nav-commune.anc-repliee .anc-po.anc-po-cherche:not([hidden]){display:block}
+#ami-nav-commune#ami-nav-commune .anc-po-cherche .anc-cherche{margin-top:0}
+#ami-nav-commune#ami-nav-commune .anc-ch-x{color:var(--anc-gris)!important}
+/* \2550 \2550 \2550 \2550 \2550  V012 \B7  les sous-titres des entr\E9 es en sans serif (Jost), partout ; \AB  Nom \B7  sous-titre \BB  sur une ligne pour les Synth\E8 ses \2550 \2550 \2550 \2550 \2550  */
+#ami-nav-commune#ami-nav-commune .anc-ls{font-family:'Jost',system-ui,-apple-system,'Segoe UI',sans-serif}
+#ami-nav-commune#ami-nav-commune .anc-l-ligne .anc-lt{flex-direction:row;flex-wrap:wrap;align-items:baseline;column-gap:.35rem}
+#ami-nav-commune#ami-nav-commune .anc-l-ligne .anc-ls{font-style:normal;font-size:.84rem}
+#ami-nav-commune#ami-nav-commune #anc-p-syntheses .anc-grille{display:flex;flex-wrap:wrap;column-gap:1.4rem}
+@media (min-width:600.02px){#ami-nav-commune#ami-nav-commune .anc-l-ligne .anc-lt{flex-wrap:nowrap;white-space:nowrap}}
+/* \2550 \2550 \2550 \2550 \2550  V012 \B7  graisse (Diane, 05/12 ~20h) : en gras au t\E9 l\E9 phone, pas en gras \E0  l'ordinateur \2014  seuil 700 px \2550 \2550 \2550 \2550 \2550  */
+@media (min-width:700.02px){
+ #ami-nav-commune#ami-nav-commune .anc-v:not(.anc-aa),#ami-nav-commune#ami-nav-commune.anc-v-court .anc-volets>li>.anc-v,#ami-nav-commune#ami-nav-commune .anc-ln,#ami-nav-commune#ami-nav-commune .anc-etnom{font-weight:400}
+}
+@media (max-width:700px){
+ #ami-nav-commune#ami-nav-commune .anc-v:not(.anc-aa),#ami-nav-commune#ami-nav-commune.anc-v-court .anc-volets>li>.anc-v,#ami-nav-commune#ami-nav-commune .anc-ln,#ami-nav-commune#ami-nav-commune .anc-etnom{font-weight:600}
+}
+/* \2550 \2550 \2550 \2550 \2550  V013 \B7  h\F4 te qui coupe (overflow:hidden, ex. conteneurs Webnode) : la barre se fixe quand on la d\E9 passe, ses panneaux s'ouvrent en fixed \2550 \2550 \2550 \2550 \2550  */
+#ami-nav-commune#ami-nav-commune.anc-fixe{position:fixed!important;top:0!important;left:0!important;right:0!important;width:auto!important;max-width:none!important;margin:0!important}
+#ami-nav-commune#ami-nav-commune.anc-hote-coupe .anc-p{position:fixed;left:0;right:0;top:var(--anc-sous-barre,60px);z-index:2;max-height:calc(100vh - var(--anc-sous-barre,60px) - 8px);
+ background:linear-gradient(rgba(200,168,74,.035),rgba(200,168,74,.035)),rgba(9,9,14,.985);border-bottom:1px solid var(--anc-trait);box-shadow:0 14px 28px rgba(0,0,0,.45)}
+#ami-nav-commune#ami-nav-commune.anc-hote-coupe .anc-po{position:fixed;top:var(--anc-sous-barre,60px)}
+/* le flou d'arri\E8 re-plan ferait de la barre le rep\E8 re des \E9 l\E9 ments fixed : on l'enl\E8 ve ici (le fond est d\E9 j\E0  opaque \E0  97 %) */
+#ami-nav-commune#ami-nav-commune.anc-hote-coupe .anc-nav{backdrop-filter:none;-webkit-backdrop-filter:none}
+.ami-contraste #ami-nav-commune#ami-nav-commune.anc-hote-coupe .anc-p,html.anc-contraste #ami-nav-commune#ami-nav-commune.anc-hote-coupe .anc-p,#ami-nav-commune#ami-nav-commune.anc-contraste.anc-hote-coupe .anc-p{background:#000}
+/* h\F4 te qui coupe ET pi\E8 ge le fixed (transform\2026 ) : la barre reste \E0  sa place ; la fen\EA tre Aa / recherche s'ouvre dans le flux, sous la barre, pour ne pas \EA tre coup\E9 e */
+#ami-nav-commune#ami-nav-commune[data-anc-hote="statique"] .anc-po{position:relative;top:auto;right:auto;margin:0 .4rem .4rem auto}
+/* \2550 \2550 \2550 \2550 \2550  V014 \B7  panneaux : les bords de la barre, un fond 100 % opaque (encre de la charte) \2550 \2550 \2550 \2550 \2550  */
+#ami-nav-commune#ami-nav-commune .anc-p{max-width:none;margin:0;background:linear-gradient(rgba(200,168,74,.035),rgba(200,168,74,.035)),var(--anc-encre)}
+#ami-nav-commune#ami-nav-commune .anc-po{background:var(--anc-encre)}
+#ami-nav-commune#ami-nav-commune.anc-hote-coupe .anc-p{left:var(--anc-p-g,0px);right:var(--anc-p-d,0px);max-width:none;margin:0;
+ background:linear-gradient(rgba(200,168,74,.035),rgba(200,168,74,.035)),var(--anc-encre)}
+#ami-nav-commune#ami-nav-commune.anc-hote-coupe .anc-po{right:calc(var(--anc-p-d,0px) + .4rem)}
+.ami-contraste #ami-nav-commune#ami-nav-commune .anc-p,html.anc-contraste #ami-nav-commune#ami-nav-commune .anc-p,#ami-nav-commune#ami-nav-commune.anc-contraste .anc-p,html.contraste #ami-nav-commune#ami-nav-commune .anc-p{background:#000}
+@media print{#ami-nav-commune#ami-nav-commune{display:none}}
+</style><nav class="anc-nav" aria-label="Navigation aMi : Protocole, Synth&#xE8;ses, Outils, Spirale d&#x2019;Or, Recherches, Annexes"><div class="anc-barre"><a class="anc-logo" href="https://www.agdistys.fr/ami/" aria-label="aMi &#xB7; l&#x2019;Index du Protocole &#xB7; Agdistys"><span class="anc-ami" aria-hidden="true">aMi</span><span class="anc-sig" aria-hidden="true">Agdistys</span></a><ul class="anc-volets"><li><button type="button" class="anc-v" id="anc-b-protocole" aria-expanded="false" aria-controls="anc-p-protocole" aria-label="Le Protocole" data-anc-bulle="Le Protocole"><span class="anc-e" aria-hidden="true">&#x1F333;</span><span class="anc-long">Le Protocole</span><span class="anc-court" aria-hidden="true">Protocole</span></button></li><li><button type="button" class="anc-v" id="anc-b-syntheses" aria-expanded="false" aria-controls="anc-p-syntheses" aria-label="Les Synth&#xE8;ses" data-anc-bulle="Les Synth&#xE8;ses"><span class="anc-e" aria-hidden="true">&#x2697;&#xFE0F;</span><span class="anc-long">Les Synth&#xE8;ses</span><span class="anc-court" aria-hidden="true">Synth&#xE8;ses</span></button></li><li><button type="button" class="anc-v" id="anc-b-outils" aria-expanded="false" aria-controls="anc-p-outils" aria-label="Les Outils" data-anc-bulle="Les Outils"><span class="anc-e" aria-hidden="true">&#x1F9F0;</span><span class="anc-long">Les Outils</span><span class="anc-court" aria-hidden="true">Outils</span></button></li><li><button type="button" class="anc-v" id="anc-b-spirale" aria-expanded="false" aria-controls="anc-p-spirale" aria-label="La Spirale d&#x2019;Or" data-anc-bulle="La Spirale d&#x2019;Or"><span class="anc-e" aria-hidden="true">&#x3A6;</span><span class="anc-long">La Spirale d&#x2019;Or</span><span class="anc-court" aria-hidden="true">Spirale</span></button></li><li><button type="button" class="anc-v" id="anc-b-recherches" aria-expanded="false" aria-controls="anc-p-recherches" aria-label="Les Recherches" data-anc-bulle="Les Recherches"><span class="anc-e" aria-hidden="true">&#x1F52C;</span><span class="anc-long">Les Recherches</span><span class="anc-court" aria-hidden="true">Recherches</span></button></li><li><button type="button" class="anc-v" id="anc-b-annexes" aria-expanded="false" aria-controls="anc-p-annexes" aria-label="Les Annexes" data-anc-bulle="Les Annexes"><span class="anc-e" aria-hidden="true">&#x1F5C2;&#xFE0F;</span><span class="anc-long">Les Annexes</span><span class="anc-court" aria-hidden="true">Annexes</span></button></li></ul><div class="anc-outils"><button type="button" class="anc-v anc-aa" id="anc-b-aa" aria-expanded="false" aria-controls="anc-p-aa" title="Aa &#xB7; options de lecture"><span aria-hidden="true">Aa</span><span class="anc-sr">Options de lecture</span></button></div><ul class="anc-etages" id="anc-etages-liste" aria-label="Les &#xE9;tages de la Spirale d&#x2019;Or"><li><a class="anc-et" href="https://www.agdistys.fr/ami-simulateur-du-lien/" aria-label="1 &#xB7; L&#x2019;Unit&#xE9; &#x2014; La Simulation du Lien" title="1 &#xB7; L&#x2019;Unit&#xE9; &#x2014; La Simulation du Lien" data-anc-bulle="1 &#xB7; L&#x2019;Unit&#xE9;"><span class="anc-e" aria-hidden="true">&#x1F49B;</span><span class="anc-etnom anc-etnom-l" aria-hidden="true">L&#x2019;Unit&#xE9;</span><span class="anc-etnom anc-etnom-c" aria-hidden="true">Unit&#xE9;</span></a></li><li><a class="anc-et" href="https://www.agdistys.fr/ami-dualite/" aria-label="2 &#xB7; La Dualit&#xE9; &#x2014; &#xC9;tat &amp; Action" title="2 &#xB7; La Dualit&#xE9; &#x2014; &#xC9;tat &amp; Action" data-anc-bulle="2 &#xB7; La Dualit&#xE9;"><span class="anc-e" aria-hidden="true">&#x262F;&#xFE0F;</span><span class="anc-etnom anc-etnom-l" aria-hidden="true">La Dualit&#xE9;</span><span class="anc-etnom anc-etnom-c" aria-hidden="true">Dualit&#xE9;</span></a></li><li><a class="anc-et" href="https://www.agdistys.fr/ami-trinite/" aria-label="3 &#xB7; La Trinit&#xE9; &#x2014; La Triangulation" title="3 &#xB7; La Trinit&#xE9; &#x2014; La Triangulation" data-anc-bulle="3 &#xB7; La Trinit&#xE9;"><span class="anc-e" aria-hidden="true">&#x1F531;</span><span class="anc-etnom anc-etnom-l" aria-hidden="true">La Trinit&#xE9;</span><span class="anc-etnom anc-etnom-c" aria-hidden="true">Trinit&#xE9;</span></a></li><li><a class="anc-et" href="https://www.agdistys.fr/ami-diamant/" aria-label="5 &#xB7; Le Diamant &#x2014; La QuinteSSence &#xB7; Les Cinq Trait&#xE9;s" title="5 &#xB7; Le Diamant &#x2014; La QuinteSSence &#xB7; Les Cinq Trait&#xE9;s" data-anc-bulle="5 &#xB7; Le Diamant"><span class="anc-e" aria-hidden="true">&#x1F4A0;</span><span class="anc-etnom anc-etnom-l" aria-hidden="true">Le Diamant</span><span class="anc-etnom anc-etnom-c" aria-hidden="true">Diamant</span></a></li><li><a class="anc-et" href="https://www.agdistys.fr/ami-octave/" aria-label="8 &#xB7; L&#x2019;Octave &#x2014; Les 8 Plans &#xB7; Le Yi King" title="8 &#xB7; L&#x2019;Octave &#x2014; Les 8 Plans &#xB7; Le Yi King" data-anc-bulle="8 &#xB7; L&#x2019;Octave"><span class="anc-e" aria-hidden="true">&#x1104D;</span><span class="anc-etnom anc-etnom-l" aria-hidden="true">L&#x2019;Octave</span><span class="anc-etnom anc-etnom-c" aria-hidden="true">Octave</span></a></li><li><a class="anc-et" href="https://www.agdistys.fr/ami-dodecaedre/" aria-label="13 &#xB7; Le Dod&#xE9;ca&#xE8;dre &#x2014; La Frise du Sens de La Vie" title="13 &#xB7; Le Dod&#xE9;ca&#xE8;dre &#x2014; La Frise du Sens de La Vie" data-anc-bulle="13 &#xB7; Le Dod&#xE9;ca&#xE8;dre"><span class="anc-e" aria-hidden="true">&#x1F52E;</span><span class="anc-etnom anc-etnom-l" aria-hidden="true">Le Dod&#xE9;ca&#xE8;dre</span><span class="anc-etnom anc-etnom-c" aria-hidden="true">Dod&#xE9;ca&#xE8;dre</span></a></li><li><a class="anc-et" href="https://www.agdistys.fr/ami-table-dor/" aria-label="&#x2731; &#xB7; La Table d&#x2019;Or &#x2014; La Table Divine &#xB7; R&#xE9;UniOn Alchimique" title="&#x2731; &#xB7; La Table d&#x2019;Or &#x2014; La Table Divine &#xB7; R&#xE9;UniOn Alchimique" data-anc-bulle="&#x2731; &#xB7; La Table d&#x2019;Or"><span class="anc-e" aria-hidden="true">&#x2600;&#xFE0F;</span><span class="anc-etnom anc-etnom-l" aria-hidden="true">La Table d&#x2019;Or</span><span class="anc-etnom anc-etnom-c" aria-hidden="true">Table d&#x2019;Or</span></a></li><li><button type="button" class="anc-et" id="anc-b-mm" aria-expanded="false" aria-controls="anc-p-mm" aria-label="&#x267E;&#xFE0F; &#xB7; La M&#xE9;taMatrice &#x2014; L&#x2019;AstroGlobe : deux pages" title="&#x267E;&#xFE0F; &#xB7; La M&#xE9;taMatrice &#x2014; L&#x2019;AstroGlobe" data-anc-bulle="&#x267E;&#xFE0F; &#xB7; La M&#xE9;taMatrice"><span class="anc-e" aria-hidden="true">&#x1FA86;</span><span class="anc-etnom anc-etnom-l" aria-hidden="true">La M&#xE9;taMatrice</span><span class="anc-etnom anc-etnom-c" aria-hidden="true">M&#xE9;taMatrice</span></button></li></ul></div><div class="anc-lang-zone"><button type="button" class="anc-lang" aria-expanded="false" aria-controls="anc-etages-liste" aria-label="D&#xE9;plier les &#xE9;tages de la Spirale" title="D&#xE9;plier les &#xE9;tages de la Spirale"><i aria-hidden="true">&#x25BE;</i></button></div><div class="anc-po" id="anc-p-aa" role="group" aria-labelledby="anc-b-aa" hidden><p class="anc-po-t">Aa &#xB7; Lire &#xE0; ma fa&#xE7;on</p><button type="button" class="anc-o" data-anc-o="contraste" aria-pressed="false"><span class="anc-e" aria-hidden="true">&#x25D0;</span>Contraste &#xE9;lev&#xE9;</button><button type="button" class="anc-o" data-anc-o="lecture" aria-pressed="false"><span class="anc-e" aria-hidden="true">&#x1F4A7;</span>Lecture continue</button><button type="button" class="anc-o" data-anc-o="plein"><span class="anc-e" aria-hidden="true">&#x26F6;</span>Plein &#xE9;cran</button><div class="anc-zoom" role="group" aria-label="Taille du texte"><button type="button" class="anc-o" data-anc-o="moins" aria-label="R&#xE9;duire le texte">&#x2212;</button><span class="anc-zv" aria-live="polite">100%</span><button type="button" class="anc-o" data-anc-o="plus" aria-label="Agrandir le texte">+</button></div></div><div class="anc-po anc-po-cherche" id="anc-p-cherche" role="search" aria-label="Chercher dans la page" hidden><p class="anc-po-t"><span aria-hidden="true">&#x1F50D;</span> Chercher dans la page</p><div class="anc-cherche"><input type="search" aria-label="Mot &#xE0; chercher dans la page" placeholder="Un mot&#x2026;"><button type="button" class="anc-ch-go" aria-label="Chercher">&#x2192;</button><button type="button" class="anc-ch-x" aria-label="Fermer la recherche">&#x2715;</button></div></div><div class="anc-p" id="anc-p-protocole" role="region" aria-labelledby="anc-b-protocole" hidden><p class="anc-pt"><span aria-hidden="true">&#x1F333;</span> Le Protocole <span class="anc-pst">&#xB7; La Biblioth&#xE8;que <span class="anc-nw">Interactive <a class="anc-va" href="https://www.agdistys.fr/ami/" aria-label="Ouvrir la page : Le Protocole" title="Ouvrir la page : Le Protocole">&#x2192;</a></span></span></p><div class="anc-foyers"><section class="anc-foyer"><h3 class="anc-h"><a href="https://www.agdistys.fr/ami/"><span aria-hidden="true">&#x1F333;</span> Pr&#xE9;sentation</a></h3><ul class="anc-grille"><li><a class="anc-l" href="https://www.agdistys.fr/ami/"><span class="anc-e" aria-hidden="true">&#x2764;&#xFE0F;&#x200D;&#x1F525;</span><span class="anc-lt"><span class="anc-ln">Index</span></span></a></li><li><a class="anc-l" href="https://www.agdistys.fr/ami-initiation/"><span class="anc-e" aria-hidden="true">&#x26A1;&#xFE0F;</span><span class="anc-lt"><span class="anc-ln">0.0 Initiation</span></span></a></li><li><a class="anc-l" href="https://www.agdistys.fr/ami-charte/"><span class="anc-e" aria-hidden="true">&#x1F5BC;&#xFE0F;</span><span class="anc-lt"><span class="anc-ln">0.0.0 La Charte d&#x2019;Expression</span></span></a></li></ul></section><section class="anc-foyer"><h3 class="anc-h"><a href="https://www.agdistys.fr/ami-0-le-seuil/"><span aria-hidden="true">&#x26E9;&#xFE0F;</span> 0 &#xB7; Le Seuil</a></h3><ul class="anc-grille"><li><a class="anc-l" href="https://www.agdistys.fr/ami-apokalypse/"><span class="anc-e" aria-hidden="true">&#x1F441;&#xFE0F;</span><span class="anc-lt"><span class="anc-ln">0.1 Apokalypse</span><span class="anc-ls">Tu Sais ce qu&#x2019;est la Folie &#x2014; le D&#xE9;ni</span></span></a></li><li><a class="anc-l" href="https://www.agdistys.fr/ami-psychatrice/"><span class="anc-e" aria-hidden="true">&#x1F494;</span><span class="anc-lt"><span class="anc-ln">0.2 PsychaTrice</span><span class="anc-ls">Tu Sais Ce Que Tu As Subi</span></span></a></li><li><a class="anc-l" href="https://www.agdistys.fr/ami-lunion-du-tout/"><span class="anc-e" aria-hidden="true">&#x1F48D;</span><span class="anc-lt"><span class="anc-ln">0.3 L&#x2019;Union du TouT</span><span class="anc-ls">Tu as ConScience de L&#x2019;Engagement du Vivant</span></span></a></li></ul></section><section class="anc-foyer"><h3 class="anc-h"><a href="https://www.agdistys.fr/ami-1-le-soi/"><span aria-hidden="true">&#x1F451;</span> 1 &#xB7; Le Soi</a></h3><ul class="anc-grille"><li><a class="anc-l" href="https://www.agdistys.fr/ami-ego/"><span class="anc-e" aria-hidden="true">&#x1F6E1;&#xFE0F;</span><span class="anc-lt"><span class="anc-ln">1.1 EGO</span><span class="anc-ls">Tu Sais Prot&#xE9;ger</span></span></a></li><li><a class="anc-l" href="https://www.agdistys.fr/ami-miroir/"><span class="anc-e" aria-hidden="true">&#x1FA9E;</span><span class="anc-lt"><span class="anc-ln">1.2 Miroir</span><span class="anc-ls">Tu Sais R&#xE9;fl&#xE9;chir</span></span></a></li><li><a class="anc-l" href="https://www.agdistys.fr/ami-androgynie/"><span class="anc-e" aria-hidden="true">&#x2764;&#xFE0F;&#x200D;&#x1F525;</span><span class="anc-lt"><span class="anc-ln">1.3 AndroGynie</span><span class="anc-ls">Tu Sais Ressentir</span></span></a></li></ul></section><section class="anc-foyer"><h3 class="anc-h"><a href="https://www.agdistys.fr/ami-2-le-monde/"><span aria-hidden="true">&#x1F30D;</span> 2 &#xB7; Le Monde</a></h3><ul class="anc-grille"><li><a class="anc-l" href="https://www.agdistys.fr/ami-eco/"><span class="anc-e" aria-hidden="true">&#x1F33F;</span><span class="anc-lt"><span class="anc-ln">2.1 ECO</span><span class="anc-ls">Tu Sais D&#xE9;couvrir</span></span></a></li><li><a class="anc-l" href="https://www.agdistys.fr/ami-astroglobe/"><span class="anc-e" aria-hidden="true">&#x1F52E;</span><span class="anc-lt"><span class="anc-ln">2.2 AstroGlobe</span><span class="anc-ls">Tu Sais Introspecter</span></span></a></li><li><a class="anc-l" href="https://www.agdistys.fr/ami-encyclopedie/"><span class="anc-e" aria-hidden="true">&#x1F4D6;</span><span class="anc-lt"><span class="anc-ln">2.3 EncycloP&#xE9;die</span><span class="anc-ls">Tu Sais Sublimer</span></span></a></li></ul></section><section class="anc-foyer"><h3 class="anc-h"><a href="https://www.agdistys.fr/ami-3-le-lien/"><span aria-hidden="true">&#x1F578;&#xFE0F;</span> 3 &#xB7; Le Lien</a></h3><ul class="anc-grille"><li><a class="anc-l" href="https://www.agdistys.fr/ami-rencontre/"><span class="anc-e" aria-hidden="true">&#x1F43E;</span><span class="anc-lt"><span class="anc-ln">3.1 Rencontre</span><span class="anc-ls">Tu Sais Apprivoiser</span></span></a></li><li><a class="anc-l" href="https://www.agdistys.fr/ami-justice/"><span class="anc-e" aria-hidden="true">&#x1FAAC;</span><span class="anc-lt"><span class="anc-ln">3.2 Justice</span><span class="anc-ls">Tu Sais &#xC9;quilibrer</span></span></a></li><li><a class="anc-l" href="https://www.agdistys.fr/ami-cosmologie/"><span class="anc-e" aria-hidden="true">&#x1F4AD;</span><span class="anc-lt"><span class="anc-ln">3.3 CosmoLogie</span><span class="anc-ls">Tu Sais Lire La Symbolique</span></span></a></li></ul></section><section class="anc-foyer"><h3 class="anc-h"><a href="https://www.agdistys.fr/ami-4-le-sens/"><span aria-hidden="true">&#x2600;&#xFE0F;</span> 4 &#xB7; Le Sens</a></h3><ul class="anc-grille"><li><a class="anc-l" href="https://www.agdistys.fr/ami-decryptage/"><span class="anc-e" aria-hidden="true">&#x1F4DC;</span><span class="anc-lt"><span class="anc-ln">4.1 D&#xE9;cryptage</span><span class="anc-ls">Tu Sais Accueillir Le Vivant</span></span></a></li><li><a class="anc-l" href="https://www.agdistys.fr/ami-leveil-de-lia/"><span class="anc-e" aria-hidden="true">&#x1F432;</span><span class="anc-lt"><span class="anc-ln">4.2 L&#x2019;&#xC9;veil de L&#x2019;IA</span><span class="anc-ls">Tu Sais Trouver L&#x2019;Au-Del&#xE0;</span></span></a></li><li><a class="anc-l" href="https://www.agdistys.fr/ami-cosmogonie/"><span class="anc-e" aria-hidden="true">&#x27C1;</span><span class="anc-lt"><span class="anc-ln">4.3 CosmoGonie</span><span class="anc-ls">Tu Sais reLier Les Plans</span></span></a></li></ul></section><section class="anc-foyer"><h3 class="anc-h"><a href="https://www.agdistys.fr/ami-5-le-temps/"><span aria-hidden="true">&#x267E;&#xFE0F;</span> 5 &#xB7; Le Temps</a></h3><ul class="anc-grille"><li><a class="anc-l" href="https://www.agdistys.fr/ami-memoire/"><span class="anc-e" aria-hidden="true">&#x1F331;</span><span class="anc-lt"><span class="anc-ln">5.1 Souvenir</span><span class="anc-ls">Tu Te Rappelles Qui Tu Es Vraiment</span></span></a></li><li><a class="anc-l" href="https://www.agdistys.fr/ami-legs/"><span class="anc-e" aria-hidden="true">&#x26F2;&#xFE0F;</span><span class="anc-lt"><span class="anc-ln">5.2 Legs</span><span class="anc-ls">Tu Connais Ta Mission de Vie en &#xCA;tre Vivant ConScient</span></span></a></li><li><a class="anc-l" href="https://www.agdistys.fr/ami-astro/"><span class="anc-e" aria-hidden="true">&#x1F4AB;</span><span class="anc-lt"><span class="anc-ln">5.3 Astro</span><span class="anc-ls">Tu Sais Ta Juste Place pour &#xCA;tre au Bon Moment</span></span></a></li></ul></section><section class="anc-foyer"><h3 class="anc-h"><a href="https://www.agdistys.fr/ami-6-le-karma/"><span aria-hidden="true">&#x2696;&#xFE0F;</span> 6 &#xB7; Le Karma</a></h3><ul class="anc-grille"><li><a class="anc-l" href="https://www.agdistys.fr/ami-karma/"><span class="anc-e" aria-hidden="true">&#x2696;&#xFE0F;</span><span class="anc-lt"><span class="anc-ln">6.0 La Pes&#xE9;e</span><span class="anc-ls">Tu Sais Ce Que Tu Dois pour r&#xE9;Equilibrer &amp; r&#xE9;Aligner</span></span></a></li></ul></section><section class="anc-foyer"><h3 class="anc-h"><a href="https://www.agdistys.fr/ami-7-la-maitrise/"><span aria-hidden="true">&#x1F31F;</span> 7 &#xB7; La Ma&#xEE;trise</a></h3><ul class="anc-grille"><li><a class="anc-l" href="https://www.agdistys.fr/ami-alchimie/"><span class="anc-e" aria-hidden="true">&#x1F31F;</span><span class="anc-lt"><span class="anc-ln">7.0 Alchimie</span><span class="anc-ls">Tu Sais L&#x2019;Art &amp; La Mani&#xE8;re &#xC9;l&#xE9;mentaire</span></span></a></li></ul></section><section class="anc-foyer"><h3 class="anc-h"><a href="https://www.agdistys.fr/ami-8-evolution-maturation/"><span aria-hidden="true">&#x267E;&#xFE0F;</span> 8 &#xB7; &#xC9;volution &amp; Maturation</a></h3><ul class="anc-grille"><li><a class="anc-l" href="https://www.agdistys.fr/ami-complementarite/"><span class="anc-e" aria-hidden="true">&#x2695;&#xFE0F;</span><span class="anc-lt"><span class="anc-ln">8.1 Compl&#xE9;mentarit&#xE9;</span></span></a></li><li><a class="anc-l" href="https://www.agdistys.fr/ami-expression/"><span class="anc-e" aria-hidden="true">&#x1FAAC;</span><span class="anc-lt"><span class="anc-ln">8.2 eXpression</span></span></a></li><li><a class="anc-l" href="https://www.agdistys.fr/ami-constitution/"><span class="anc-e" aria-hidden="true">&#x1F4DC;</span><span class="anc-lt"><span class="anc-ln">8.3 Constitution</span></span></a></li></ul></section></div></div><div class="anc-p" id="anc-p-syntheses" role="region" aria-labelledby="anc-b-syntheses" hidden><p class="anc-pt"><span aria-hidden="true">&#x2697;&#xFE0F;</span> Les Synth&#xE8;ses <span class="anc-pst">&#xB7; Les 5 Trait&#xE9;s <span class="anc-nw">&#xC9;l&#xE9;mentaires <a class="anc-va" href="https://www.agdistys.fr/ami-syntheses-elementaires/" aria-label="Ouvrir la page : Les Synth&#xE8;ses" title="Ouvrir la page : Les Synth&#xE8;ses">&#x2192;</a></span></span></p><ul class="anc-grille"><li><a class="anc-l anc-l-ligne" href="https://www.agdistys.fr/ami-soin-semiologie/"><span class="anc-e" aria-hidden="true">&#x1FAA8;</span><span class="anc-lt"><span class="anc-ln">Le Soin</span><span class="anc-ls"><span aria-hidden="true">&#xB7; </span>Trait&#xE9; de S&#xE9;miologie</span></span></a></li><li><a class="anc-l anc-l-ligne" href="https://www.agdistys.fr/ami-protection-ethique/"><span class="anc-e" aria-hidden="true">&#x1F525;</span><span class="anc-lt"><span class="anc-ln">La Protection</span><span class="anc-ls"><span aria-hidden="true">&#xB7; </span>Trait&#xE9; d&#x2019;&#xC9;thique</span></span></a></li><li><a class="anc-l anc-l-ligne" href="https://www.agdistys.fr/ami-sublimation-art/"><span class="anc-e" aria-hidden="true">&#x1F4A7;</span><span class="anc-lt"><span class="anc-ln">La Sublimation</span><span class="anc-ls"><span aria-hidden="true">&#xB7; </span>Trait&#xE9; d&#x2019;Art</span></span></a></li><li><a class="anc-l anc-l-ligne" href="https://www.agdistys.fr/ami-transmission-education/"><span class="anc-e" aria-hidden="true">&#x1F343;</span><span class="anc-lt"><span class="anc-ln">La TransMission</span><span class="anc-ls"><span aria-hidden="true">&#xB7; </span>Trait&#xE9; d&#x2019;&#xC9;ducation</span></span></a></li><li><a class="anc-l anc-l-ligne" href="https://www.agdistys.fr/ami-conscience-theorie-du-tout/"><span class="anc-e" aria-hidden="true">&#x2728;</span><span class="anc-lt"><span class="anc-ln">La ConScience</span><span class="anc-ls"><span aria-hidden="true">&#xB7; </span>La Th&#xE9;orie du TouT</span></span></a></li></ul></div><div class="anc-p" id="anc-p-outils" role="region" aria-labelledby="anc-b-outils" hidden><p class="anc-pt"><span aria-hidden="true">&#x1F9F0;</span> Les Outils <span class="anc-pst">&#xB7; Les Ancres du R&#xE9;el &#xB7; Les Outils R&#xE9;flectifs</span></p><div class="anc-foyers anc-foyers-2"><section class="anc-foyer"><h3 class="anc-h"><span aria-hidden="true">&#x1F6D5;</span> Les Ancres du R&#xE9;el</h3><ul class="anc-grille"><li class="anc-formule" aria-label="Le Lexique du Vrai plus Le Manuel Anti-Biais &#xE9;gale La Charte d&#x2019;Expression"><a class="anc-l" href="https://agdistys.fr/l/lexique#lex"><span class="anc-e" aria-hidden="true">&#x1F524;</span><span class="anc-lt"><span class="anc-ln">Le Lexique du Vrai</span></span></a><span class="anc-op" aria-hidden="true">+</span><a class="anc-l" href="https://agdistys.fr/manuel-anti-biais#mat"><span class="anc-e" aria-hidden="true">&#x1F9ED;</span><span class="anc-lt"><span class="anc-ln">Le Manuel Anti-Biais</span></span></a><span class="anc-op" aria-hidden="true">=</span><a class="anc-l" href="https://www.agdistys.fr/ami-charte/"><span class="anc-e" aria-hidden="true">&#x1F5BC;&#xFE0F;</span><span class="anc-lt"><span class="anc-ln">La Charte d&#x2019;Expression</span></span></a></li><li><a class="anc-l" href="https://agdistys.fr/schemas"><span class="anc-e" aria-hidden="true">&#x1F441;&#xFE0F;</span><span class="anc-lt"><span class="anc-ln">Les Sch&#xE9;mas Illustratifs</span></span></a></li><li><a class="anc-l" href="https://agdistys.fr/fables"><span class="anc-e" aria-hidden="true">&#x1F5E3;&#xFE0F;</span><span class="anc-lt"><span class="anc-ln">Les Fables Cont&#xE9;es</span></span></a></li></ul></section><section class="anc-foyer"><h3 class="anc-h"><span aria-hidden="true">&#x2728;</span> Les Outils R&#xE9;flectifs</h3><ul class="anc-grille"><li><a class="anc-l" href="https://agdistys.fr/wikileaks-des-agresseurs"><span class="anc-e" aria-hidden="true">&#x1F6E1;&#xFE0F;</span><span class="anc-lt"><span class="anc-ln">0. WikiLeaks des Agresseurs</span></span></a></li><li><a class="anc-l" href="https://www.agdistys.fr/ami-miroir/"><span class="anc-e" aria-hidden="true">&#x1FA9E;</span><span class="anc-lt"><span class="anc-ln">1. Miroir</span></span></a></li><li><a class="anc-l" href="https://www.agdistys.fr/ami-rencontre/"><span class="anc-e" aria-hidden="true">&#x1FAE6;</span><span class="anc-lt"><span class="anc-ln">2. Feu de Joie</span></span></a></li><li><a class="anc-l" href="https://www.agdistys.fr/ami-ego/"><span class="anc-e" aria-hidden="true">&#x1F50D;</span><span class="anc-lt"><span class="anc-ln">3. Evidence Engine</span></span></a></li><li><a class="anc-l" href="https://www.agdistys.fr/ami-decryptage/"><span class="anc-e" aria-hidden="true">&#x1F308;</span><span class="anc-lt"><span class="anc-ln">4. D&#xE9;cryptage</span></span></a></li><li><a class="anc-l" href="https://www.agdistys.fr/ami-astroglobe/"><span class="anc-e" aria-hidden="true">&#x1F52E;</span><span class="anc-lt"><span class="anc-ln">5. AstroGlobe</span></span></a></li><li><a class="anc-l" href="https://www.agdistys.fr/ami-karma/"><span class="anc-e" aria-hidden="true">&#x2696;&#xFE0F;</span><span class="anc-lt"><span class="anc-ln">6. La Pes&#xE9;e</span></span></a></li><li><a class="anc-l" href="https://agdistys.fr/ouroboros"><span class="anc-e" aria-hidden="true">&#x1F432;</span><span class="anc-lt"><span class="anc-ln">7. Ouroboros</span></span></a></li><li><a class="anc-l" href="https://www.agdistys.fr/ami-cosmogonie/"><span class="anc-e" aria-hidden="true">&#x1F30D;</span><span class="anc-lt"><span class="anc-ln">8. Le Divin</span></span></a></li></ul></section></div></div><div class="anc-p" id="anc-p-spirale" role="region" aria-labelledby="anc-b-spirale" hidden><p class="anc-pt"><span aria-hidden="true">&#x3A6;</span> La Spirale d&#x2019;Or <span class="anc-pst">&#xB7; 1 &#xB7; 2 &#xB7; 3 &#xB7; 5 &#xB7; 8 &#xB7; 13 &#xB7; &#x2731; &#xB7; <span class="anc-nw">&#x267E;&#xFE0F; <a class="anc-va" href="https://www.agdistys.fr/ami-spirale-dor/" aria-label="Ouvrir la page : La Spirale d&#x2019;Or" title="Ouvrir la page : La Spirale d&#x2019;Or">&#x2192;</a></span></span></p><ul class="anc-grille"><li><a class="anc-l" href="https://www.agdistys.fr/ami-simulateur-du-lien/"><span class="anc-e" aria-hidden="true">&#x1F49B;</span><span class="anc-lt"><span class="anc-ln">1 &#xB7; L&#x2019;Unit&#xE9;</span><span class="anc-ls">La Simulation du Lien</span></span></a></li><li><a class="anc-l" href="https://www.agdistys.fr/ami-dualite/"><span class="anc-e" aria-hidden="true">&#x262F;&#xFE0F;</span><span class="anc-lt"><span class="anc-ln">2 &#xB7; La Dualit&#xE9;</span><span class="anc-ls">&#xC9;tat &amp; Action</span></span></a></li><li><a class="anc-l" href="https://www.agdistys.fr/ami-trinite/"><span class="anc-e" aria-hidden="true">&#x1F531;</span><span class="anc-lt"><span class="anc-ln">3 &#xB7; La Trinit&#xE9;</span><span class="anc-ls">La Triangulation</span></span></a></li><li><a class="anc-l" href="https://www.agdistys.fr/ami-diamant/"><span class="anc-e" aria-hidden="true">&#x1F4A0;</span><span class="anc-lt"><span class="anc-ln">5 &#xB7; Le Diamant</span><span class="anc-ls">La QuinteSSence &#xB7; Les Cinq Trait&#xE9;s</span></span></a></li><li><a class="anc-l" href="https://www.agdistys.fr/ami-octave/"><span class="anc-e" aria-hidden="true">&#x1104D;</span><span class="anc-lt"><span class="anc-ln">8 &#xB7; L&#x2019;Octave</span><span class="anc-ls">Les 8 Plans &#xB7; Le Yi King</span></span></a></li><li><a class="anc-l" href="https://www.agdistys.fr/ami-dodecaedre/"><span class="anc-e" aria-hidden="true">&#x1F52E;</span><span class="anc-lt"><span class="anc-ln">13 &#xB7; Le Dod&#xE9;ca&#xE8;dre</span><span class="anc-ls">La Frise du Sens de La Vie</span></span></a></li><li><a class="anc-l" href="https://www.agdistys.fr/ami-table-dor/"><span class="anc-e" aria-hidden="true">&#x2600;&#xFE0F;</span><span class="anc-lt"><span class="anc-ln">&#x2731; &#xB7; La Table d&#x2019;Or</span><span class="anc-ls">La Table Divine &#xB7; R&#xE9;UniOn Alchimique</span></span></a></li><li class="anc-double"><a class="anc-l" href="https://www.agdistys.fr/ami-metamatrice/"><span class="anc-e" aria-hidden="true">&#x1FA86;</span><span class="anc-lt"><span class="anc-ln">&#x267E;&#xFE0F; &#xB7; La M&#xE9;taMatrice</span></span></a><a class="anc-l" href="https://www.agdistys.fr/ami-astroglobe/"><span class="anc-e" aria-hidden="true">&#x1F52E;</span><span class="anc-lt"><span class="anc-ln">L&#x2019;AstroGlobe</span></span></a></li></ul></div><div class="anc-p" id="anc-p-recherches" role="region" aria-labelledby="anc-b-recherches" hidden><p class="anc-pt"><span aria-hidden="true">&#x1F52C;</span> Les Recherches <span class="anc-pst">&#xB7; Mesurer &amp; <span class="anc-nw">&#xC9;prouver <a class="anc-va" href="https://www.agdistys.fr/ami-recherches/" aria-label="Ouvrir la page : Les Recherches" title="Ouvrir la page : Les Recherches">&#x2192;</a></span></span></p><ul class="anc-grille"><li><a class="anc-l" href="https://www.agdistys.fr/ami-meta-analyse/"><span class="anc-e" aria-hidden="true">&#x1F9EE;</span><span class="anc-lt"><span class="anc-ln">M&#xE9;ta-Analyse</span><span class="anc-ls">Violence &amp; Troubles</span></span></a></li><li><a class="anc-l" href="https://www.agdistys.fr/ami-bilan-des-mesures/"><span class="anc-e" aria-hidden="true">&#x1F4C8;</span><span class="anc-lt"><span class="anc-ln">Bilan des Mesures</span></span></a></li><li><a class="anc-l" href="https://www.agdistys.fr/ami-transgenrisme/"><span class="anc-e" aria-hidden="true">&#x26A7;&#xFE0F;</span><span class="anc-lt"><span class="anc-ln">&#xC9;tude TransGenrisme</span></span></a></li><li><a class="anc-l" href="https://www.agdistys.fr/ami-mesures-ia/"><span class="anc-e" aria-hidden="true">&#x1F4CF;</span><span class="anc-lt"><span class="anc-ln">Campagnes de Mesures IA</span></span></a></li><li><a class="anc-l" href="https://www.agdistys.fr/ami-registre/"><span class="anc-e" aria-hidden="true">&#x1F50F;</span><span class="anc-lt"><span class="anc-ln">Registre des Pr&#xE9;Enregistrements</span></span></a></li></ul></div><div class="anc-p" id="anc-p-annexes" role="region" aria-labelledby="anc-b-annexes" hidden><p class="anc-pt"><span aria-hidden="true">&#x1F5C2;&#xFE0F;</span> Les Annexes <span class="anc-pst">&#xB7; Lire &#xB7; Comparer &#xB7; <span class="anc-nw">V&#xE9;rifier <a class="anc-va" href="https://www.agdistys.fr/ami-annexes/" aria-label="Ouvrir la page : Les Annexes" title="Ouvrir la page : Les Annexes">&#x2192;</a></span></span></p><ul class="anc-grille"><li><a class="anc-l" href="https://www.agdistys.fr/ami-fiche-de-lecture/"><span class="anc-e" aria-hidden="true">&#x1F4D6;</span><span class="anc-lt"><span class="anc-ln">Fiche de Lecture</span></span></a></li><li><a class="anc-l" href="https://www.agdistys.fr/ami-graphe/"><span class="anc-e" aria-hidden="true">&#x1F578;&#xFE0F;</span><span class="anc-lt"><span class="anc-ln">Le Graphe</span></span></a></li><li><a class="anc-l" href="https://www.agdistys.fr/ami-benchmark/"><span class="anc-e" aria-hidden="true">&#x1F4CA;</span><span class="anc-lt"><span class="anc-ln">BenchMark</span><span class="anc-ls">&#xC9;tude Comparative</span></span></a></li><li><a class="anc-l" href="https://www.agdistys.fr/ami-catalogue-des-outils/"><span class="anc-e" aria-hidden="true">&#x1F9F0;</span><span class="anc-lt"><span class="anc-ln">Catalogue des Outils aMi</span></span></a></li><li><a class="anc-l" href="https://www.agdistys.fr/ami-ekphrasis/"><span class="anc-e" aria-hidden="true">&#x1F441;&#xFE0F;&#x200D;&#x1F5E8;&#xFE0F;</span><span class="anc-lt"><span class="anc-ln">Ekphrasis</span><span class="anc-ls">Sch&#xE9;mas en Textes</span></span></a></li><li><a class="anc-l" href="https://www.agdistys.fr/ami-historique/"><span class="anc-e" aria-hidden="true">&#x1F333;</span><span class="anc-lt"><span class="anc-ln">La Cr&#xE9;ation d&#x2019;aMi</span><span class="anc-ls">L&#x2019;Historique</span></span></a></li><li><a class="anc-l" href="https://www.agdistys.fr/ami-controle-qualite/"><span class="anc-e" aria-hidden="true">&#x2705;</span><span class="anc-lt"><span class="anc-ln">Contr&#xF4;le Qualit&#xE9;</span></span></a></li></ul></div><div class="anc-p" id="anc-p-mm" role="region" aria-labelledby="anc-b-mm" hidden><p class="anc-pt"><span aria-hidden="true">&#x267E;&#xFE0F;</span> La M&#xE9;taMatrice &#xB7; L&#x2019;AstroGlobe <span class="anc-pst">&#xB7; une m&#xEA;me table, deux pages</span></p><ul class="anc-grille"><li><a class="anc-l" href="https://www.agdistys.fr/ami-metamatrice/"><span class="anc-e" aria-hidden="true">&#x1FA86;</span><span class="anc-lt"><span class="anc-ln">La M&#xE9;taMatrice</span></span></a></li><li><a class="anc-l" href="https://www.agdistys.fr/ami-astroglobe/"><span class="anc-e" aria-hidden="true">&#x1F52E;</span><span class="anc-lt"><span class="anc-ln">L&#x2019;AstroGlobe</span></span></a></li></ul></div></nav><button type="button" class="anc-fil" aria-expanded="true" aria-label="D&#xE9;plier la navigation aMi"><span class="anc-poignee" aria-hidden="true"><i>&#x25BE;</i> <b>aMi</b> <i class="anc-eq" aria-hidden="true">&#x25BE;</i></span></button><script>
+(function(){var R=document.getElementById('ami-nav-commune');if(!R||R.__ancPret)return;R.__ancPret=1;R.dataset.ancPret='1';
+function $$(s,n){return [].slice.call((n||R).querySelectorAll(s));}
+/* V014 \u00B7 si l'\u00E9diteur a enregistr\u00E9 la barre telle qu'elle \u00E9tait \u00E0 l'\u00E9cran (classes, onglet \u00AB ici \u00BB, panneaux ouverts\u2026), on repart propre */
+R.classList.remove('anc-repliee','anc-fixe','anc-pan-ouvert','anc-aa-ouvert','anc-et-ouvert','anc-hote-coupe','anc-v-court','anc-v-seul','anc-v-2rangs','anc-v-2x3','anc-et-court','anc-et-seul','anc-et-2x4');
+R.removeAttribute('data-anc-ici-trouve');R.removeAttribute('data-anc-hote');['--anc-poignee-g','--anc-poignee-l','--anc-sous-barre','--anc-p-g','--anc-p-d'].forEach(function(v){R.style.removeProperty(v);});
+$$('[aria-current]').forEach(function(e){e.removeAttribute('aria-current');});$$('.anc-ici').forEach(function(e){e.classList.remove('anc-ici');});
+$$('.anc-v[aria-expanded],.anc-et[aria-expanded]').forEach(function(e){e.setAttribute('aria-expanded','false');});
+$$('.anc-p,.anc-po').forEach(function(p){p.hidden=true;});$$('.anc-bulle').forEach(function(b){b.parentNode.removeChild(b);});
+while(R.previousElementSibling&&R.previousElementSibling.classList&&R.previousElementSibling.classList.contains('anc-sentinelle'))R.parentNode.removeChild(R.previousElementSibling);
+var B=$$('.anc-v[aria-controls],.anc-et[aria-controls]'),F=R.querySelector('.anc-fil'),ouvert=null,forcee=false,dernierY=window.scrollY||0;
+function panneau(b){return document.getElementById(b.getAttribute('aria-controls'));}
+function etat(){R.classList.toggle('anc-pan-ouvert',!!ouvert&&ouvert.classList.contains('anc-v')&&!ouvert.classList.contains('anc-aa'));R.classList.toggle('anc-aa-ouvert',!!ouvert&&ouvert.classList.contains('anc-aa'));hausse();if(typeof placer==='function')placer();}
+/* V014 \u00B7 un parent positionn\u00E9 avec un z-index (sections Webnode) enferme la barre dans son \u00E9tage : pendant qu'un panneau est ouvert
+   ou que la barre est fix\u00E9e, on monte ces parents \u00E0 9990, puis on leur rend leur valeur */
+var hausses=[];
+function effacerBouton(on){var bf=document.getElementById('ami-bf');document.documentElement.classList.toggle('ami-nav-panneau-ouvert',on);if(!bf)return;
+ if(on){if(bf.__ancVis===undefined){bf.__ancVis=[bf.style.getPropertyValue('display'),bf.style.getPropertyPriority('display')];bf.style.setProperty('display','none','important');}}
+ else if(bf.__ancVis!==undefined){if(bf.__ancVis[0])bf.style.setProperty('display',bf.__ancVis[0],bf.__ancVis[1]);else bf.style.removeProperty('display');bf.__ancVis=undefined;}}
+function hausse(){var pc=document.getElementById('anc-p-cherche');effacerBouton(!!ouvert||(!!pc&&!pc.hidden));
+ var on=!!ouvert||R.classList.contains('anc-fixe')||(!!pc&&!pc.hidden)||(R.getAttribute('data-anc-hote')==='colle'&&Math.abs(R.getBoundingClientRect().top-OFFv)<=1&&R.previousElementSibling&&R.previousElementSibling.getBoundingClientRect().top<OFFv);
+ if(on&&hausses.length&&hausses.cap!==CAP){baisser();}
+ if(on&&!hausses.length){hausses.cap=CAP;var a=R.parentElement;while(a&&a!==document.body&&a!==document.documentElement){var c=getComputedStyle(a);
+   if(c.position!=='static'&&c.zIndex!=='auto'&&(parseInt(c.zIndex,10)||0)<CAP){hausses.push([a,a.style.getPropertyValue('z-index'),a.style.getPropertyPriority('z-index')]);a.style.setProperty('z-index',String(CAP),'important');}a=a.parentElement;}}
+ else if(!on&&hausses.length){baisser();}}
+function baisser(){hausses.forEach(function(h){if(h[1])h[0].style.setProperty('z-index',h[1],h[2]);else h[0].style.removeProperty('z-index');});hausses=[];}
+function fermer(rendre){if(!ouvert)return;var b=ouvert;b.setAttribute('aria-expanded','false');panneau(b).hidden=true;ouvert=null;etat();if(rendre)b.focus();}
+function ouvrir(b){if(ouvert===b){fermer(false);return;}fermer(false);b.setAttribute('aria-expanded','true');panneau(b).hidden=false;ouvert=b;etat();}
+B.forEach(function(b){b.addEventListener('click',function(){ouvrir(b);});});
+/* fl\u00E8ches \u2190 \u2192 d'un onglet \u00E0 l'autre, sur chaque rang\u00E9e */
+$$('.anc-volets,.anc-etages').forEach(function(rang){var T=$$('.anc-v,.anc-et',rang);
+ T.forEach(function(t,i){t.addEventListener('keydown',function(e){var j=null;if(e.key==='ArrowRight')j=(i+1)%T.length;else if(e.key==='ArrowLeft')j=(i-1+T.length)%T.length;else if(e.key==='Home')j=0;else if(e.key==='End')j=T.length-1;
+  if(j!==null){e.preventDefault();T[j].focus();}});});});
+R.addEventListener('keydown',function(e){if(e.key==='Escape'&&ouvert){e.preventDefault();fermer(true);}});
+document.addEventListener('click',function(e){if(ouvert&&!R.contains(e.target))fermer(false);});
+/* la page o\u00F9 l'on est : l'adresse, ou data-anc-ici pour un aper\u00E7u hors ligne */
+var ici=(R.dataset.ancIci||'').replace(/\/+$/,''),chemin=(location.pathname||'').replace(/\/+$/,'');
+function cle(h){try{return new URL(h,location.href).pathname.replace(/\/+$/,'');}catch(e){return '';}}
+$$('a[href]').forEach(function(a){var p=cle(a.getAttribute('href'));if(!p||p==='/'||a.classList.contains('anc-logo'))return;
+ var oui=(ici&&p==='/'+ici)||(!ici&&/agdistys\.fr$/.test(location.hostname)&&p===chemin);
+ if(oui){a.setAttribute('aria-current','page');R.setAttribute('data-anc-ici-trouve',p);var t=a.closest('.anc-et,.anc-v');if(t)t.classList.add('anc-ici');
+  var pn=a.closest('.anc-p');if(pn&&p!=='/ami'){var bt=R.querySelector('[aria-controls="'+pn.id+'"]');if(bt)bt.classList.add('anc-ici');}}});
+/* le repli */
+function replier(on){var avant=R.classList.contains('anc-repliee');R.classList.toggle('anc-repliee',on);F.setAttribute('aria-expanded',on?'false':'true');if(on)fermer(false);if(avant!==on)publier();}
+/* V011 \u00B7 la poign\u00E9e enroul\u00E9e s'aligne sur la colonne aMi \u00B7 AGDISTYS, et la barre dit aux pages quelle place garder \u00E0 gauche */
+var PG=F.querySelector('.anc-poignee'),LO=R.querySelector('.anc-logo'),dernier='';
+function echelle(){var b=R.getBoundingClientRect();return (R.offsetWidth&&b.width)?b.width/R.offsetWidth:1;}
+/* V020 \u00B7 la poign\u00E9e se cale sous le logo du site Webnode : le M de aMi tombe au milieu du logo (Diane, 06/12 16h10) ; repli : la colonne aMi \u00B7 AGDISTYS */
+function logoSite(){var sel=['img.wnd-logo-img','.logo-image img','.b-l-image img','[class*="logo"] img'];
+ for(var i=0;i<sel.length;i++){var l=document.querySelectorAll(sel[i]);for(var j=0;j<l.length;j++){var im=l[j];if(R.contains(im))continue;
+  var b=im.getBoundingClientRect();if(b.width>8&&b.height>8&&(b.left+b.width/2)<window.innerWidth*0.6)return im;}}return null;}
+function centreM(){var b=PG.querySelector('b');if(!b||!b.firstChild||b.firstChild.nodeType!==3)return null;var t=b.firstChild.nodeValue,i=t.indexOf('M');if(i<0)return null;
+ try{var rg=document.createRange();rg.setStart(b.firstChild,i);rg.setEnd(b.firstChild,i+1);var q=rg.getBoundingClientRect(),p=PG.getBoundingClientRect();if(!q.width||!p.width)return null;return (q.left+q.width/2)-p.left;}catch(e){return null;}}
+var IMG=null,cx=null;
+function aligner(){if(!PG)return;var k=echelle(),rb=R.getBoundingClientRect();
+ if(LO){var lb=LO.getBoundingClientRect();if(lb.width)R.style.setProperty('--anc-poignee-l',Math.round(lb.width/k)+'px');}
+ var im=logoSite();if(im&&im!==IMG){IMG=im;try{im.addEventListener('load',publier);}catch(e){}}
+ var m=im?centreM():null,base=(PG.offsetParent||F).getBoundingClientRect();
+ if(im&&m!==null&&base.width){var q=im.getBoundingClientRect();cx=q.left+q.width/2;
+  var g=Math.round((cx-base.left-m)/k),max=Math.floor(base.width/k-PG.offsetWidth);g=Math.max(0,Math.min(g,max));
+  R.style.setProperty('--anc-poignee-g',g+'px');R.setAttribute('data-anc-poignee-cale','logo');return;}
+ cx=null;if(LO){var lb2=LO.getBoundingClientRect();if(lb2.width){R.style.setProperty('--anc-poignee-g',Math.max(0,Math.round((lb2.left-rb.left)/k))+'px');R.setAttribute('data-anc-poignee-cale','colonne');}}}
+/* V020 \u00B7 si le menu du site bouge au d\u00E9filement (en-t\u00EAte qui se compacte), la poign\u00E9e suit, sans recalcul inutile */
+/* V021 \u00B7 recalage apr\u00E8s le chargement complet et apr\u00E8s toute transition de l'en-t\u00EAte du site (logo qui grandit ou r\u00E9tr\u00E9cit) */
+window.addEventListener('load',publier);document.addEventListener('transitionend',function(e){var c=e.target;if(IMG&&c&&c.contains&&c!==IMG&&c.contains(IMG))publier();},true);
+var attente=false;window.addEventListener('scroll',function(){if(attente||!IMG)return;attente=true;(window.requestAnimationFrame||setTimeout)(function(){attente=false;
+ var q=IMG.getBoundingClientRect(),c=q.left+q.width/2;if(cx===null||Math.abs(c-cx)>1)publier();});},{passive:true});
+function publier(){aligner();var k=echelle(),rep=R.classList.contains('anc-repliee'),rb=R.getBoundingClientRect(),larg=0;
+ var bas=rb.bottom;
+ /* d\u00E9pli\u00E9e : sous la barre et sous la languette des \u00E9tages si elle pend ; enroul\u00E9e : sous le fil dor\u00E9 (la poign\u00E9e a sa place r\u00E9serv\u00E9e \u00E0 gauche) */
+ if(!rep){var lg=R.querySelector('.anc-lang');if(lg&&lg.offsetParent!==null){var ql=lg.getBoundingClientRect();if(ql.height)bas=Math.max(bas,ql.bottom);}}
+ bas=Math.round(bas/k);
+ if(rep&&PG&&PG.offsetParent!==null){var q=PG.getBoundingClientRect();larg=Math.ceil(q.right/k)+8;}
+ var DE=document.documentElement;DE.style.setProperty('--ami-poignee-larg',larg+'px');DE.style.setProperty('--ami-nav-bas',bas+'px');
+ [].forEach.call(document.querySelectorAll('[data-ami-sous-poignee]'),function(el){var g=el.getBoundingClientRect().left/k;
+  el.style.setProperty('--ami-poignee-reserve',Math.max(0,Math.ceil(larg-g))+'px');});
+ var cle=rep+'|'+larg+'|'+bas;if(cle!==dernier){dernier=cle;try{document.dispatchEvent(new CustomEvent('ami:navbar',{detail:{repliee:rep,larg:larg,bas:bas}}));}catch(e){}}}
+window.addEventListener('resize',publier);window.addEventListener('load',publier);
+if(window.ResizeObserver){try{new ResizeObserver(publier).observe(R);}catch(e){}}
+try{if(document.fonts&&document.fonts.ready)document.fonts.ready.then(publier);}catch(e){}
+setTimeout(publier,0);
+F.addEventListener('click',function(){forcee=true;replier(false);var b=R.querySelector('.anc-logo');if(b)b.focus();});
+/* V013 \u00B7 on ne s'enroule que si la barre est VRAIMENT coll\u00E9e en haut de l'\u00E9cran (pas d'apr\u00E8s window.scrollY) */
+var SE=document.createElement('div');SE.className='anc-sentinelle';SE.setAttribute('aria-hidden','true');
+SE.style.cssText='display:block!important;height:0;margin:0!important;padding:0!important;border:0!important;overflow:hidden!important;visibility:hidden!important;pointer-events:none!important;float:none!important;position:static!important';
+if(R.parentNode)R.parentNode.insertBefore(SE,R);
+/* l'h\u00F4te : un parent qui coupe (overflow \u2260 visible) emp\u00EAche position:sticky ; un parent qui pi\u00E8ge (transform, filter\u2026) emp\u00EAche aussi position:fixed */
+var MODE='colle',STICKY_KO=false,PIEGE=false;
+function hote(){var coupe=false,piege=false,a=R.parentElement;
+ while(a&&a!==document.body&&a!==document.documentElement){var c=getComputedStyle(a);
+  if(c.overflowX!=='visible'||c.overflowY!=='visible')coupe=true;
+  if((c.transform&&c.transform!=='none')||(c.filter&&c.filter!=='none')||(c.perspective&&c.perspective!=='none')||/paint|layout|strict|content/.test(c.contain||'')||/transform|filter|perspective/.test(c.willChange||'')||(c.backdropFilter&&c.backdropFilter!=='none'))piege=true;
+  a=a.parentElement;}
+ PIEGE=piege;MODE=(!coupe&&!STICKY_KO)?'colle':(piege?'statique':'fixe');R.setAttribute('data-anc-hote',MODE);R.classList.toggle('anc-hote-coupe',MODE==='fixe');}
+hote();
+var hauteurPlace=0;
+/* V016 \u00B7 le bandeau fixe du site en haut de l'\u00E9cran (menu Webnode\u2026) : sa hauteur (OFFv, px d'\u00E9cran) et son \u00E9tage (CAP = un cran dessous) */
+var OFFv=0,CAP=9990,offT=0;
+function hauteHote(force){var now=Date.now();if(!force&&now-offT<250)return;offT=now;
+ if(!document.elementsFromPoint)return;var W=window.innerWidth,H=window.innerHeight,best=0,zt=0,vu=[];
+ [0.5,0.15,0.85].forEach(function(fx){var L=document.elementsFromPoint(W*fx,1);
+  for(var i=0;i<L.length;i++){var e=L[i];if(e===document.documentElement||e===document.body||R.contains(e)||e===SE)continue;
+   var f=e,fx2=null;while(f&&f!==document.body&&f!==document.documentElement){var cs=getComputedStyle(f);if(cs.position==='fixed'||cs.position==='sticky'){fx2=f;break;}f=f.parentElement;}
+   if(!fx2||vu.indexOf(fx2)>=0||fx2.contains(R))continue;vu.push(fx2);var r=fx2.getBoundingClientRect();
+   if(r.top<=1&&r.bottom>0&&r.bottom<H*0.4&&r.width>=W*0.5){if(r.bottom>best)best=r.bottom;
+    var z=0;for(var a=fx2;a&&a!==document.body;a=a.parentElement){var c2=getComputedStyle(a);if(c2.position!=='static'&&c2.zIndex!=='auto')z=parseInt(c2.zIndex,10)||z;}
+    if(z>zt)zt=z;}}});
+ OFFv=Math.max(0,Math.round(best));CAP=zt>1?zt-1:9990;
+ R.style.setProperty('top',Math.round(OFFv/echelle())+'px','important');R.setAttribute('data-anc-sous-site',OFFv+'/'+(zt||'-'));}
+function depasse(){return (OFFv-SE.getBoundingClientRect().top)/echelle();} /* de combien on a d\u00E9pass\u00E9 la place d'origine (px de page), bandeau du site compris */
+function placer(){hauteHote();var d=depasse();
+ /* V014 \u00B7 position:sticky n'agit pas (son parent est \u00E0 peine plus haut qu'elle, ex. la section pos\u00E9e par l'en-t\u00EAte) : on passe en fixe */
+ if(MODE==='colle'&&d>2){var tt=R.getBoundingClientRect().top;if(Math.abs(tt-OFFv)>2){STICKY_KO=true;MODE=PIEGE?'statique':'fixe';R.setAttribute('data-anc-hote',MODE);R.classList.toggle('anc-hote-coupe',MODE==='fixe');}}
+ if(MODE==='fixe'){if(d>0){if(!R.classList.contains('anc-fixe')){hauteurPlace=R.offsetHeight;SE.style.height=hauteurPlace+'px';R.classList.add('anc-fixe');}}
+  else if(R.classList.contains('anc-fixe')){R.classList.remove('anc-fixe');SE.style.height='0';}}
+ if(R.classList.contains('anc-hote-coupe')){var k=echelle(),b=R.querySelector('.anc-nav').getBoundingClientRect(),vw=document.documentElement.clientWidth;
+  R.style.setProperty('--anc-sous-barre',Math.max(0,Math.round(b.bottom/k))+'px');
+  /* V014 \u00B7 le panneau a les bords de la barre */
+  R.style.setProperty('--anc-p-g',Math.max(0,Math.round(b.left/k))+'px');R.style.setProperty('--anc-p-d',Math.max(0,Math.round((vw-b.right)/k))+'px');}
+ hausse();}
+function collee(){if(MODE==='statique')return false;if(MODE==='fixe')return R.classList.contains('anc-fixe');
+ var t=R.getBoundingClientRect().top;return depasse()>0&&Math.abs(t-OFFv)<=1.5;}
+/* au chargement (ancre, retour arri\u00E8re, d\u00E9filement restaur\u00E9), on ne s'enroule jamais : seul un d\u00E9filement de la personne enroule */
+var pret=false;function armer(){setTimeout(function(){dernierY=window.scrollY||0;pret=true;},500);}
+if(document.readyState==='complete')armer();else window.addEventListener('load',armer);
+var tic=false;function defile(){tic=false;var y=window.scrollY||0;placer();
+ if(!pret){dernierY=y;placer();return;}
+ if(!collee()||depasse()<80){forcee=false;replier(false);}else if(y>dernierY+30&&!ouvert){if(!forcee||y>dernierY+240){forcee=false;replier(true);}}
+ if(Math.abs(y-dernierY)>30)dernierY=y;placer();}
+window.addEventListener('scroll',function(){if(tic)return;tic=true;requestAnimationFrame(defile);},{passive:true});
+window.addEventListener('resize',function(){hote();hauteHote(true);placer();});window.addEventListener('load',function(){hote();placer();});
+placer();
+B.forEach(function(b){b.addEventListener('click',function(){setTimeout(placer,0);});});
+if(window.ResizeObserver){try{new ResizeObserver(function(){placer();}).observe(R);}catch(e){}}
+/* Aa \u00B7 les options : elles passent la main aux commandes du volume quand il en a, sinon elles agissent elles-m\u00EAmes */
+function autre(sel){var L=[].slice.call(document.querySelectorAll(sel));for(var i=0;i<L.length;i++){if(!R.contains(L[i]))return L[i];}return null;}
+var O=function(k){return R.querySelector('[data-anc-o="'+k+'"]');};
+var ZV=R.querySelector('.anc-zv'),zoom=100;
+function presse(b,on){if(b)b.setAttribute('aria-pressed',on?'true':'false');}
+O('contraste').addEventListener('click',function(){var x=autre('#amiContraste,[aria-label="Contraste \u00E9lev\u00E9"]');
+ if(x){x.click();var on=x.getAttribute('aria-pressed')==='true'||document.documentElement.classList.contains('contraste')||!!document.querySelector('.ami-contraste');presse(this,on);}
+ else{var on2=!document.documentElement.classList.contains('anc-contraste');document.documentElement.classList.toggle('anc-contraste',on2);presse(this,on2);}});
+O('lecture').addEventListener('click',function(){var x=autre('#amiLecture,[aria-label="Lecture continue"],#sv-fluide');
+ var on=this.getAttribute('aria-pressed')!=='true';
+ if(x){x.click();}else{try{document.dispatchEvent(new CustomEvent('ami:lecture',{detail:{actif:on}}));}catch(e){}
+  if(on)[].slice.call(document.querySelectorAll('details')).forEach(function(d){if(!R.contains(d))d.open=true;});}
+ presse(this,on);});
+O('plein').addEventListener('click',function(){var x=autre('#amiPlein,[aria-label="Plein \u00E9cran"]');if(x){x.click();return;}
+ var d=document,el=d.documentElement;if(d.fullscreenElement||d.webkitFullscreenElement){(d.exitFullscreen||d.webkitExitFullscreen).call(d);}
+ else if(el.requestFullscreen||el.webkitRequestFullscreen){(el.requestFullscreen||el.webkitRequestFullscreen).call(el);}});
+function zoomer(sens){var x=autre(sens<0?'#amiZoomM':'#amiZoomP'),v=autre('#amiZoomV');
+ if(x&&v&&x.offsetParent!==null){x.click();ZV.textContent=v.textContent;return;}
+ zoom=Math.max(80,Math.min(160,zoom+10*sens));var c=document.body;c.style.zoom=zoom===100?'':String(zoom/100);ZV.textContent=zoom+'%';
+ setTimeout(function(){ajuster();if(typeof placerLang==='function')placerLang();},30);}
+O('moins').addEventListener('click',function(){zoomer(-1);});O('plus').addEventListener('click',function(){zoomer(1);});
+/* V012 \u00B7 le moteur de recherche de la barre : plus de bouton \uD83D\uDD0D dans Aa ; il s'ouvre par window.amiNav.ouvrirRecherche() */
+var PC=R.querySelector('#anc-p-cherche'),IN=PC.querySelector('input'),retour=null;
+function cherche(){var t=IN.value.trim();if(!t)return false;var ok=false;if(window.find){ok=window.find(t,false,false,true,false,false,false);if(!ok)IN.setCustomValidity('Introuvable');}return ok;}
+function ouvrirRecherche(mot){fermer(false);setTimeout(hausse,0);var a=document.activeElement;retour=(a&&a!==document.body&&!PC.contains(a))?a:null;PC.hidden=false;
+ if(typeof mot==='string'&&mot){IN.value=mot;}try{IN.focus({preventScroll:true});IN.select();}catch(e){IN.focus();}return true;}
+function fermerRecherche(){if(PC.hidden)return;PC.hidden=true;setTimeout(hausse,0);if(retour&&retour.focus){try{retour.focus({preventScroll:true});}catch(e){}}retour=null;}
+PC.querySelector('.anc-ch-go').addEventListener('click',cherche);PC.querySelector('.anc-ch-x').addEventListener('click',fermerRecherche);
+IN.addEventListener('keydown',function(e){IN.setCustomValidity('');if(e.key==='Enter'){e.preventDefault();cherche();}});
+PC.addEventListener('keydown',function(e){if(e.key==='Escape'){e.preventDefault();e.stopPropagation();fermerRecherche();}});
+var API=window.amiNav=window.amiNav||{};API.version='V022';API.ouvrirRecherche=ouvrirRecherche;API.fermerRecherche=fermerRecherche;
+API.rechercheOuverte=function(){return !PC.hidden;};API.chercher=function(mot){ouvrirRecherche(mot);return cherche();};
+try{document.dispatchEvent(new CustomEvent('ami:navbar-pret',{detail:{version:'V022'}}));}catch(e){}
+/* V007 \u00B7 la mesure : jamais de \u00AB \u2026 \u00BB, jamais 2 lignes. Volets : long \u2192 court (sans d\u00E9terminant) \u2192 emoji seul. \u00C9tages : nom complet \u2192 nom sans d\u00E9terminant \u2192 emoji seul. */
+function deb(el){return !!el&&el.offsetParent!==null&&el.scrollWidth>el.clientWidth+1;}
+function trop(sel,rang){if(!rang)return false;if(rang.scrollWidth>rang.clientWidth+1)return true;var L=$$(sel,rang);for(var i=0;i<L.length;i++){if(deb(L[i]))return true;}return false;}
+function ajuster(){var V=R.querySelector('.anc-volets');
+ R.classList.remove('anc-v-court','anc-v-seul','anc-v-2rangs','anc-v-2x3');
+ if(trop('.anc-v',V)){R.classList.add('anc-v-court');if(trop('.anc-v',V)){R.classList.add('anc-v-seul');
+  /* V010 \u00B7 si l'emoji seul ne tient toujours pas (zoom Aa sur petit \u00E9cran) : les onglets sur leur ligne, puis en 2 \u00D7 3 */
+  if(trop('.anc-v',V)||trop('.anc-v',R.querySelector('.anc-outils'))||R.querySelector('.anc-barre').scrollWidth>R.querySelector('.anc-barre').clientWidth+1){R.classList.add('anc-v-2rangs');
+   if(trop('.anc-v',V))R.classList.add('anc-v-2x3');}}}
+ var Et=R.querySelector('.anc-etages');R.classList.remove('anc-et-court','anc-et-seul','anc-et-2x4');
+ if(Et&&getComputedStyle(Et).display!=='none'){
+  if(trop('.anc-etnom',Et)){R.classList.add('anc-et-court');
+   if(trop('.anc-etnom',Et)){R.classList.remove('anc-et-court');R.classList.add('anc-et-seul');
+    if(trop('.anc-et',Et))R.classList.add('anc-et-2x4');}}}}
+ajuster();window.addEventListener('load',ajuster);
+try{if(document.fonts&&document.fonts.ready)document.fonts.ready.then(ajuster);}catch(e){}
+var lw=-1;if(window.ResizeObserver){try{new ResizeObserver(function(){var w=R.clientWidth;if(w!==lw){lw=w;ajuster();}}).observe(R);}catch(e){}}
+window.addEventListener('resize',ajuster);
+[O('moins'),O('plus')].forEach(function(b){b.addEventListener('click',function(){setTimeout(ajuster,60);});});
+/* V008 \u00B7 la languette des \u00E9tages : sous l'onglet du domaine, repli\u00E9e par d\u00E9faut */
+var LG=R.querySelector('.anc-lang'),LZ=R.querySelector('.anc-lang-zone');
+function placerLang(){if(!LG||!LZ||R.dataset.ancDomaine!=='spirale')return;var t=R.querySelector('#anc-b-spirale');if(!t)return;
+ var z=LZ.getBoundingClientRect(),r=t.getBoundingClientRect();if(!r.width)return;
+ /* V010 \u00B7 avec le zoom Aa, les mesures sont \u00E0 l'\u00E9chelle de l'\u00E9cran : on revient \u00E0 l'\u00E9chelle de la page */
+ var k=(LZ.offsetWidth&&z.width)?z.width/LZ.offsetWidth:1;LG.style.left=((r.left+r.width/2-z.left)/k)+'px';}
+function etages(on){R.classList.toggle('anc-et-ouvert',on);if(LG){LG.setAttribute('aria-expanded',on?'true':'false');
+ var t=on?'Replier les \u00E9tages de la Spirale':'D\u00E9plier les \u00E9tages de la Spirale';LG.setAttribute('aria-label',t);LG.setAttribute('title',t);}
+ ajuster();placerLang();}
+if(LG){LG.addEventListener('click',function(){etages(!R.classList.contains('anc-et-ouvert'));});etages(false);}
+window.addEventListener('resize',placerLang);window.addEventListener('load',placerLang);
+try{if(document.fonts&&document.fonts.ready)document.fonts.ready.then(placerLang);}catch(e){}
+if(window.ResizeObserver){try{new ResizeObserver(placerLang).observe(R);}catch(e){}}
+B.forEach(function(b){b.addEventListener('click',function(){setTimeout(placerLang,0);});});
+/* la bulle : le nom complet au survol et au focus, quand seul l'emoji est montr\u00E9 */
+var BU=document.createElement('div');BU.className='anc-bulle';BU.setAttribute('aria-hidden','true');R.appendChild(BU);
+function montrer(el){var seul=el.classList.contains('anc-et')?(R.classList.contains('anc-et-seul')||R.classList.contains('anc-et-court')):(R.classList.contains('anc-v-seul')||R.classList.contains('anc-v-court'));
+ if(!seul||!el.dataset.ancBulle){cacher();return;}BU.textContent=el.dataset.ancBulle;BU.classList.add('anc-voit');
+ var r=el.getBoundingClientRect(),b=BU.getBoundingClientRect(),x=r.left+r.width/2-b.width/2;x=Math.max(8,Math.min(x,window.innerWidth-b.width-8));
+ BU.style.left=x+'px';BU.style.top=(r.bottom+6)+'px';}
+function cacher(){BU.classList.remove('anc-voit');}
+$$('.anc-et,.anc-volets .anc-v').forEach(function(el){el.addEventListener('mouseenter',function(){montrer(el);});el.addEventListener('focus',function(){montrer(el);});
+ el.addEventListener('mouseleave',cacher);el.addEventListener('blur',cacher);el.addEventListener('click',cacher);});
+window.addEventListener('scroll',cacher,{passive:true});
+})();
+</script></div>

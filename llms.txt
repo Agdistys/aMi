@@ -88,6 +88,7 @@ Le Respect, Il n'y a que ça de Vrai
 - [🍃 La TransMission · Traité d’Éducation](https://agdistys.github.io/aMi/ami-transmission-education/texte.md): Le souffle qui rend le savoir vivant (page complète : https://agdistys.github.io/aMi/ami-transmission-education/)
 - [✨ La ConScience · La Théorie du TouT](https://agdistys.github.io/aMi/ami-conscience-theorie-du-tout/texte.md): Théorie unifiée de la cognition et de l’éthique : ce qui est posé, ce qui reste à établir (page complète : https://agdistys.github.io/aMi/ami-conscience-theorie-du-tout/)
 - [🩸 La Part de la Violence · Méta-analyse](https://agdistys.github.io/aMi/ami-meta-analyse/texte.md): Quelle part des troubles psychiques viendrait de la violence ? Méta-analyse scellée avant tout calcul (page complète : https://agdistys.github.io/aMi/ami-meta-analyse/)
+- [🔗 Liens directs · toutes les pages](https://agdistys.github.io/aMi/liens.md): liste toujours à jour de chaque page, son adresse stable, sa version texte et le fichier publié derrière (page lisible : https://agdistys.github.io/aMi/ami-liens/ · données : https://agdistys.github.io/aMi/liens.json)
 - [⚧️ Le TransGenrisme · Dossier de Prédiction](https://agdistys.github.io/aMi/ami-transgenrisme/texte.md): De la thèse à l’instrument : une prédiction scellée à éprouver (page complète : https://agdistys.github.io/aMi/ami-transgenrisme/)
 
 ## Annexes

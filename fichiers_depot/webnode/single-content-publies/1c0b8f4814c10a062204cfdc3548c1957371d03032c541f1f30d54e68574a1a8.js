@@ -1,0 +1,1 @@
+window.__evoOuvertureSurUne=!location.hash||/^#q217-(?:synthese|lexique|integral|annexes|ateliers)$/.test(location.hash);

@@ -41,3 +41,12 @@ python3 "$source_dir/fichiers_depot/webnode/build_webnode_assets.py" \
   --annex-template "$source_dir/fichiers_depot/webnode/annex.html" \
   --annex-shell "$source_dir/fichiers_depot/webnode/annex-shell.js" \
   --bootstrap "$source_dir/fichiers_depot/webnode/bootstrap.html"
+
+# Liens directs : liste toujours à jour des adresses stables et des versions publiées.
+python3 "$source_dir/fichiers_depot/liens_directs.py" "$source_dir" "$site_dir"
+
+# Fichiers à empreinte déjà publiés (blocs Webnode collés) : jamais retirés.
+python3 "$source_dir/fichiers_depot/webnode/retention_single_content.py" "$source_dir" "$site_dir"
+
+# Mesure d’audience GoatCounter, sans cookie : un seul point d’injection, en dernier.
+python3 "$source_dir/fichiers_depot/mesure_audience.py" "$site_dir"
