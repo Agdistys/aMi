@@ -245,6 +245,8 @@ def adapter_bytes(code):
   shell.innerHTML = {json.dumps(markup,ensure_ascii=False)};
   shell.content.querySelector('[data-ami-adapter-script-slot]').replaceWith(entryScript);
   entryPoint.replaceWith(shell.content);
+  /* 07/12/2026 · un seul ⋮ : si un #ami-bf existe hors du volume monté (pied de page Webnode), celui du volume s’efface (display:none). */
+  (function(){{function d(){{var a=document.querySelectorAll('#ami-bf');if(a.length<2)return;var dehors=[].filter.call(a,function(e){{return !e.closest('#ami-volume-webnode,#ami-single-webnode,[data-ami-public-block],[data-ami-annex-loader]')}});if(!dehors.length)return;[].forEach.call(a,function(e){{if(dehors.indexOf(e)<0)e.style.setProperty('display','none','important')}})}}d();var mo=new MutationObserver(d);mo.observe(document.documentElement,{{childList:true,subtree:true}});setTimeout(function(){{mo.disconnect()}},30000);[400,1500,4000,9000,20000].forEach(function(t){{setTimeout(d,t)}})}})();
 }}\n'''
     return (prefix+script[2].strip()+'\n').encode('utf-8')
 

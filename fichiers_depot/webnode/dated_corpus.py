@@ -298,27 +298,49 @@ def publish_dated_corpus(source, site, base_url):
         for name in sorted(hashes):
             info = ZipInfo(name, date_time=(2026, 11, 14, 0, 0, 0))
             archive.writestr(info, (directory / name).read_bytes(), compress_type=ZIP_DEFLATED)
+    def _revision_courante(src):
+        try:
+            return run(['git', '-C', str(src), 'rev-parse', '--short', 'HEAD'], capture_output=True, text=True, check=True).stdout.strip()
+        except Exception:
+            return 'inconnue'
+    # Pack IA (V013, 07/12/2026) : toujours les dernières éditions publiées, régénéré à chaque publication.
+    def _num(path):
+        found = re.findall(r'_V(\d+)_PUBLIC', path.name)
+        return int(found[-1]) if found else -1
+    classeurs = sorted((site/'annexes').glob('MetaMatrice_aMi_V*_PUBLIC*.xlsx'), key=_num)
+    classeur = classeurs[-1]
     pack = {
         '01-Fiche-de-lecture.md': site/'lecture/fiche/texte.md',
-        '02-Livre-Protocole-aMi.md': directory/'protocole-aMi.md',
+        '02-Corpus-Protocole-aMi-dernieres-editions.md': site/'lecture/protocole-aMi.md',
         '03-Graphe-public-aMi.html': site/'lecture/graphe/index.html',
         '04-Graphe-public-aMi.json': site/'lecture/graphe.json',
         '05-MetaMatrice-publique.md': site/'ami-metamatrice/texte.md',
-        '06-MetaMatrice-aMi-V46-PUBLIC.xlsx': site/'annexes/MetaMatrice_aMi_V46_PUBLIC.xlsx',
+        f'06-{classeur.name}': classeur,
         '07-Benchmark-public-aMi.md': site/'ami-benchmark/texte.md',
+        '08-llms.txt': site/'llms.txt',
     }
-    guide = (f'# Pack IA · Protocole aMi\n\nAgdistys · Diane Serant · CC BY-SA 4.0.\n\n'
-             'Commence par la fiche de lecture. Joins ensuite le livre ou un chapitre ciblé. '
-             'Le graphe indique les renvois entre éditions publiques. La MétaMatrice et le Benchmark complètent la lecture.\n\n'
-             f'Sommaire du livre du {DATE_LABEL} : {canonical}\n')
+    from datetime import datetime, timezone
+    jour = datetime.now(timezone.utc).strftime('%d/%m/%Y')
+    sommes = {name: sha256(path.read_bytes()).hexdigest() for name, path in pack.items()}
+    guide = (f'# Pack IA · Protocole de ConScience aMi\n\nAgdistys · Diane Serant · Licence CC BY-SA 4.0 ({LICENSE}).\n'
+             f'Pack régénéré le {jour} à la publication (révision {_revision_courante(source)}) : '
+             'il contient toujours les dernières éditions publiques.\n\n'
+             '« Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »\n\n'
+             '## Contenu\n\n'
+             '- 01 · la fiche de lecture : commencer par là.\n'
+             '- 02 · le corpus Markdown réuni : une Version Texte par édition publique, dernières versions seulement, texte sans images. '
+             'Certains volumes reprennent des chapitres d’autres volumes (la MétaMatrice, la Table à l’épreuve…) : ces passages peuvent donc apparaître deux fois.\n'
+             '- 03 · 04 · le graphe public (HTML et JSON) : les renvois entre éditions.\n'
+             f'- 05 · la MétaMatrice en Markdown · 06 · le classeur MétaMatrice ({classeur.name}).\n'
+             '- 07 · le Benchmark public · 08 · llms.txt, la carte des adresses stables.\n\n'
+             f'En ligne : https://ami.agdistys.fr/lecture/ · adresse stable du pack : https://ami.agdistys.fr/pack-ia.zip\n\n'
+             '## Empreintes SHA-256\n\n' + ''.join(f'- `{h}`  {n}\n' for n, h in sommes.items()))
     with ZipFile(site/'lecture/Pack-IA-aMi.zip', 'w', compression=ZIP_DEFLATED) as archive:
-        archive.writestr('00-Lire-d-abord.md', guide)
-        checksums = []
+        archive.writestr('00-LISEZ-MOI.md', guide)
         for name, path in pack.items():
-            raw = path.read_bytes()
-            archive.writestr(name, raw)
-            checksums.append(f'{sha256(raw).hexdigest()}  {name}')
-        archive.writestr('SHA256SUMS.txt', '\n'.join(checksums) + '\n')
+            archive.writestr(name, path.read_bytes())
+        archive.writestr('SHA256SUMS.txt', ''.join(f'{h}  {n}\n' for n, h in sommes.items()))
+    (site/'pack-ia.zip').write_bytes((site/'lecture/Pack-IA-aMi.zip').read_bytes())
     pages = [canonical, canonical + BOOK_NAME]
     pages.extend(canonical + block['html']['fichier'] for volume in manifest_volumes for block in volume['blocs'])
     add_to_sitemap(site/'sitemap.xml', pages)

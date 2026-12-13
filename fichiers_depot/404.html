@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Adresse déplacée · Protocole de ConScience aMi</title>
+<style>
+:root{color-scheme:dark;--or:#d1ae6b;--or-pale:#f2deb3;--or-vif:#ffc545;--fond:#0b0b11;--txt:#f3e8cf;--doux:#b9b2c4}
+html,body{margin:0;background:var(--fond);color:var(--txt)}
+body{font:400 1.05rem/1.65 Jost,system-ui,sans-serif;display:flex;min-height:100vh;align-items:center;justify-content:center;padding:1.5rem 1rem;box-sizing:border-box}
+main{max-width:40rem;text-align:center}
+h1{margin:0 0 .6rem;font:700 clamp(1.7rem,4vw,2.3rem)/1.2 "Cormorant Garamond",Georgia,serif;color:var(--or-pale)}
+p{margin:.5rem 0}
+.doux{color:var(--doux);font-size:.92rem}
+a{color:var(--or-vif);text-underline-offset:3px}
+code{font-size:.85em;color:var(--or);word-break:break-all}
+nav{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin-top:1.2rem}
+nav a{display:inline-flex;align-items:center;min-height:44px;padding:.4rem 1rem;border:1px solid rgba(209,174,107,.38);border-radius:999px;text-decoration:none;color:var(--or-pale)}
+nav a:hover,nav a:focus-visible{border-color:var(--or-vif)}
+</style>
+</head>
+<body>
+<main>
+<h1 id="t">Cette adresse a changé</h1>
+<p id="m">Le Protocole ne garde en ligne que ses versions choisies. Tu vas être redirigé·e vers la version actuelle.</p>
+<p class="doux" id="d"></p>
+<nav>
+<a href="https://ami.agdistys.fr/">Le Protocole aMi</a>
+<a href="https://ami.agdistys.fr/ami-liens/">Tous les liens directs</a>
+<a href="https://www.agdistys.fr/ami/">agdistys.fr</a>
+</nav>
+<noscript><p class="doux">Sans JavaScript, la redirection ne peut pas se faire : la liste « Tous les liens directs » donne chaque version actuelle.</p></noscript>
+</main>
+<script>
+(function(){
+ var A=/*AMI_ADRESSES*/null;
+ if(!A)return;
+ var p=location.pathname,m=p.match(/^(.*\/)(volumes_protocole|annexes)\/([^\/]+)$/);
+ var cible=null;
+ if(m){
+  var cle=m[2]+'/'+decodeURIComponent(m[3]);
+  cible=A.t[cle];
+  if(!cible){var f=m[2]+'/'+decodeURIComponent(m[3]).replace(/_(?:V|I)\d+(?:\.\d+)?(?=[_.])/g,'_').replace(/_\d{4}-\d{2}-\d{2}(?=[_.])/g,'_');cible=A.f[f]||null;}
+  if(cible&&cible===cle)cible=null;
+ }
+ if(cible){
+  var url=m[1]+cible.split('/').map(encodeURIComponent).join('/')+location.search+location.hash;
+  document.getElementById('d').innerHTML='';
+  var c=document.createElement('code');c.textContent=cible.split('/').pop();
+  var a=document.createElement('a');a.href=url;a.appendChild(c);
+  document.getElementById('d').append('Version actuelle : ',a);
+  location.replace(url);
+ }else{
+  document.title='Page introuvable \u00b7 Protocole de ConScience aMi';
+  document.getElementById('t').textContent='Page introuvable';
+  document.getElementById('m').textContent='Cette adresse n’existe pas sur le site du Protocole. Les entrées ci-dessous mènent à tout le corpus.';
+ }
+})();
+</script>
+</body>
+</html>

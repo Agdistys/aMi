@@ -48,5 +48,8 @@ python3 "$source_dir/fichiers_depot/liens_directs.py" "$source_dir" "$site_dir"
 # Fichiers à empreinte déjà publiés (blocs Webnode collés) : jamais retirés.
 python3 "$source_dir/fichiers_depot/webnode/retention_single_content.py" "$source_dir" "$site_dir"
 
+# Page 404 : les anciennes adresses renvoient vers la version actuelle (aucun talon dans le dépôt).
+python3 "$source_dir/fichiers_depot/page_404.py" "$source_dir" "$site_dir"
+
 # Mesure d’audience GoatCounter, sans cookie : un seul point d’injection, en dernier.
 python3 "$source_dir/fichiers_depot/mesure_audience.py" "$site_dir"

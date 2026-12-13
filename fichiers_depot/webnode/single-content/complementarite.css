@@ -2377,6 +2377,11 @@ body.ami-contraste :where(#ami-single-webnode) #ami-vol-complementarite.evo-char
 @media (prefers-reduced-motion:reduce){:where(#ami-single-webnode) #ami-bf#ami-bf,:where(#ami-single-webnode) #ami-bf#ami-bf .bf-b{transition:none}:where(#ami-single-webnode) #ami-bf#ami-bf .bf-pile .bf-b{animation:none}}
 @media print{:where(#ami-single-webnode) #ami-bf#ami-bf{display:none!important}}
 
+/* V010 · 07/12/2026 · ◐ contraste et 💧 lecture fluide dans le ⋮ : le demi-disque est plein, la goutte au trait se remplit quand la lecture fluide est active */
+:where(#ami-single-webnode) #ami-bf#ami-bf .bf-b .bf-demi{fill:currentColor;stroke:none}
+:where(#ami-single-webnode) #ami-bf#ami-bf .bf-b[aria-pressed="true"]{border-color:#ffc545;background:rgba(40,36,30,.95)}
+:where(#ami-single-webnode) #ami-bf#ami-bf .bf-b[aria-pressed="true"] .bf-goutte{fill:currentColor}
+
 
 :where(#ami-single-webnode) #ami-vol-complementarite #evo .v040-compl.e12{max-width:none;margin:.9rem 0 .4rem;padding:.2rem 0 0;border-top:1px dashed rgba(200,168,74,.3)}
 :where(#ami-single-webnode) #ami-vol-complementarite #evo .v040-compl .e12-body{padding:0}

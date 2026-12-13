@@ -287,11 +287,11 @@ def fiche_html(data, generated):
         'd’ami.agdistys.fr (à la publication) ; le préfixe d’hôte sépare les deux sites dans les statistiques, et les pages incrustées '
         'en cadre ne sont pas comptées deux fois.</p>',
     ]))
-    barre = Path(__file__).with_name('liens') / 'navbar-commune-V022.html'
+    barre = Path(__file__).with_name('liens') / 'navbar-commune-V025.html'
     if barre.is_file():
-        out.append(card('🧭 Barre commune V022 (languette centrée sous le logo, adresses Webnode corrigées)', 'en-tête du site Webnode, une seule fois', [
-            _copy_field('En-tête du site Webnode (Paramètres du site → Code HTML de l’en-tête / haut de page)', barre.read_text(encoding='utf-8'), 'code'),
-            '<p class="note">Même barre que sur ami.agdistys.fr/ami-liens/. Remplace la V021 là où elle est collée : Dualité, Table d’Or et Synthèses pointent vers leurs adresses Webnode actuelles.</p>',
+        out.append(card('🧭 Barre commune V025 (colonnes La Raison d’Être et Les Clés, lecture fluide qui renroule ; Spirale d’Or, Φ doré, languette ▲)', 'page d’Accueil Webnode, une seule fois', [
+            _copy_field('Page d’Accueil agdistys.fr → le bloc Code HTML qui porte la barre (toutes les pages la recopient)', barre.read_text(encoding='utf-8'), 'code'),
+            '<p class="note">Même barre que sur ami.agdistys.fr/ami-liens/. Remplace la version précédente dans le bloc de la barre de l’Accueil.</p>',
         ]))
     out.append('</section>')
     out.append('<section class="rub"><h2>Pages de groupe</h2>')

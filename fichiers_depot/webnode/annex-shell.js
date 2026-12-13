@@ -595,7 +595,8 @@
     if (!doc?.body) return false;
     const host = frame.ownerDocument.defaultView;
     const body = doc.body;
-    const hostRoot = chrome.nav.closest('[data-ami-annex-chrome]');
+    /* la barre de l'annexe peut avoir ete retiree (page qui porte deja la barre commune) : la racine se lit alors depuis le cadre */
+    const hostRoot = chrome.nav.closest('[data-ami-annex-chrome]') || frame.closest('[data-ami-annex-chrome]') || frame.parentElement || frame.ownerDocument.body;
     const rawRect = win.Element.prototype.getBoundingClientRect;
     const nativeInto = win.Element.prototype.scrollIntoView;
     const nativeScroll = win.scrollTo.bind(win);

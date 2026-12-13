@@ -159,7 +159,7 @@ def publish_corpus(site, entries, base_url):
 <p>{link(contribution, 'Citer · Contester · Contribuer')}</p>
 </section>
 <h2>Accès au corpus</h2>
-<p>{link(reading_page + 'Pack-IA-aMi.zip', 'Télécharger le pack IA')}</p>
+<p>{link(reading_page + 'Pack-IA-aMi.zip', 'Télécharger le pack IA')} · corpus Markdown des dernières éditions, classeur MétaMatrice, graphe, Benchmark et llms.txt, avec empreintes SHA-256 · adresse stable : {link(base_url + 'pack-ia.zip', 'ami.agdistys.fr/pack-ia.zip')}</p>
 <p>{link(brief_url, 'Commencer par la fiche de lecture')} · {link(brief_url + 'texte.md', 'Fiche en Markdown')}</p>
 <p>{link(reading_page + 'V001_2026-11-14/', 'Édition unifiée du 14 novembre 2026 · Lire par chapitres')}</p>
 <p>{link(corpus_url, f'Télécharger les {len(md_entries)} Versions Texte réunies (Markdown, {file_size(len(corpus))})')}</p>
@@ -178,6 +178,8 @@ def publish_corpus(site, entries, base_url):
     brief_dir = site / BRIEF_PATH
     brief_dir.mkdir(exist_ok=True)
     (brief_dir / 'texte.md').write_text(brief, encoding='utf-8')
+    # 07/12/2026 · /lecture/texte.md répondait 404 : la page de lecture a désormais sa version texte (la fiche de lecture, qui y mène).
+    (directory / 'texte.md').write_text(brief, encoding='utf-8')
     brief_html = render_markdown(brief)
     (brief_dir / 'index.html').write_text(
         document('Protocole de ConScience aMi · Fiche de lecture',
