@@ -30,8 +30,8 @@ import incrustations  # noqa: E402
 
 ROUTE_FILE = 'fichiers_depot/routes-webnode.tsv'
 META_FILE = 'fichiers_depot/metadonnees-pages.csv'
-NAVBAR = Path(__file__).with_name('liens') / 'navbar-commune-V025.html'
-BOUTON = Path(__file__).with_name('liens') / 'bouton-points-V012.html'
+NAVBAR = Path(__file__).with_name('liens') / 'navbar-commune-V041.html'
+BOUTON = Path(__file__).with_name('liens') / 'bouton-points-V013.html'
 DATE = re.compile(r'(\d{4}-\d{2}-\d{2})')
 VERSION = re.compile(r'_[VI](\d+(?:\.\d+)?)(?=[_.])')
 
