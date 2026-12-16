@@ -6915,7 +6915,7 @@ Table reprise mot pour mot de 🔱 La Trinité - Le Triangle Relationnel · L’
 Licence CC BY-SA 4.0 — partage avec Nom, dans les mêmes conditions.
 
 ---
-Page lisible : https://ami.agdistys.fr/annexes/MetaMatrice_aMi_V65_PUBLIC_2026-12-05.html · Classeur : https://ami.agdistys.fr/annexes/MetaMatrice_aMi_V65_PUBLIC_2026-12-05.xlsx · Agdistys · Diane Serant — CC BY-SA 4.0
+Page lisible : https://ami.agdistys.fr/ami-metamatrice/ · Classeur : https://ami.agdistys.fr/annexes/MetaMatrice_aMi_V71_PUBLIC_2026-12-07.xlsx · Agdistys · Diane Serant — CC BY-SA 4.0
 
 ## ⚖️ Discriminations · Privilèges · Intersectionnalités
 

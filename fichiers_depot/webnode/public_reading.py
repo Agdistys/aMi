@@ -146,6 +146,9 @@ def relocate(html, target):
         value = unescape(match[3])
         if not value or value.startswith(('#', '?', '//')) or urlsplit(value).scheme:
             return match[0]
+        # Adresse fabriquee par du JavaScript ('+esc(b.url)+', ${...}) : ce n'est pas un lien a reloger (16/12/2026).
+        if value.startswith(("'", '"', '+')) or "'+" in value or "+'" in value or '${' in value or '"+' in value or '+"' in value:
+            return match[0]
         return match[1] + match[2] + escape(urljoin(original, value), quote=True) + match[2]
 
     def tag(match):
