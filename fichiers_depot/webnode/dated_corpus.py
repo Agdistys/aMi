@@ -298,6 +298,14 @@ def publish_dated_corpus(source, site, base_url):
         for name in sorted(hashes):
             info = ZipInfo(name, date_time=(2026, 11, 14, 0, 0, 0))
             archive.writestr(info, (directory / name).read_bytes(), compress_type=ZIP_DEFLATED)
+    publish_pack_ia(source, site)
+    pages = [canonical, canonical + BOOK_NAME]
+    pages.extend(canonical + block['html']['fichier'] for volume in manifest_volumes for block in volume['blocs'])
+    add_to_sitemap(site/'sitemap.xml', pages)
+
+def publish_pack_ia(source, site):
+    """Pack IA (V013, 07/12/2026) ; separe de l'edition datee le 16/12/2026, quand celle-ci part dans ami-archives."""
+    from corpus_reading import LICENSE
     def _revision_courante(src):
         try:
             return run(['git', '-C', str(src), 'rev-parse', '--short', 'HEAD'], capture_output=True, text=True, check=True).stdout.strip()
@@ -341,6 +349,3 @@ def publish_dated_corpus(source, site, base_url):
             archive.writestr(name, path.read_bytes())
         archive.writestr('SHA256SUMS.txt', ''.join(f'{h}  {n}\n' for n, h in sommes.items()))
     (site/'pack-ia.zip').write_bytes((site/'lecture/Pack-IA-aMi.zip').read_bytes())
-    pages = [canonical, canonical + BOOK_NAME]
-    pages.extend(canonical + block['html']['fichier'] for volume in manifest_volumes for block in volume['blocs'])
-    add_to_sitemap(site/'sitemap.xml', pages)

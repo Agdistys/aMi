@@ -9,7 +9,7 @@ from pathlib import Path
 from urllib.parse import urljoin, urlparse
 import json
 import re
-from dated_corpus import publish_dated_corpus
+from dated_corpus import publish_pack_ia
 from plans_tore import publish_plans_tore
 from publisher import GITHUB, PUBLISHER, adapter_links, publisher_links
 from public_reading import (
@@ -545,7 +545,9 @@ def main():
     (args.site/'webnode/chargement-en-tete.txt').write_text(loading_head, encoding='utf-8')
     (args.site/'webnode/migration-en-tete.txt').write_text(loading_head + bridge, encoding='utf-8')
     publish(args.source,args.site,routes,volumes['ami'],snippet)
-    publish_dated_corpus(args.source, args.site, PUBLISHER)
+    # 16/12/2026 : l'edition datee V001 du 14/11 est rangee dans le depot ami-archives (copie identique,
+    # empreintes verifiees) ; le site renvoie ses adresses vers elle (fichiers_depot/adresses-archivees.tsv).
+    publish_pack_ia(args.source, args.site)
     publish_plans_tore(args.source, args.site, routes, PUBLISHER)
     if graph and args.annex_template:
         slug, path = 'ami-graphe', 'annexes/Graphe_Public_aMi.html'

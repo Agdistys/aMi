@@ -48,14 +48,24 @@ def main(source, site):
             print(f'Adresse ancienne sans cible publiée : {ancien} → {actuel}', file=sys.stderr)
             sys.exit(1)
         table[ancien] = actuel
+    archives = []
+    fa = source / 'fichiers_depot' / 'adresses-archivees.tsv'
+    if fa.is_file():
+        for ligne in fa.read_text(encoding='utf-8').splitlines():
+            if ligne and not ligne.startswith('#'):
+                chemin, url = ligne.split('	')
+                if (site / chemin).exists():
+                    print(f'Adresse archivée encore publiée sur le site : {chemin}', file=sys.stderr)
+                    sys.exit(1)
+                archives.append([chemin, url])
     gabarit = (source / 'fichiers_depot' / '404.html').read_text(encoding='utf-8')
-    donnees = json.dumps({'t': table, 'f': familles}, ensure_ascii=False, separators=(',', ':'))
+    donnees = json.dumps({'t': table, 'f': familles, 'x': archives}, ensure_ascii=False, separators=(',', ':'))
     donnees = donnees.replace('</', '<\\/')
     if gabarit.count('/*AMI_ADRESSES*/null') != 1:
         print('404.html : marqueur des adresses absent ou double', file=sys.stderr)
         sys.exit(1)
     (site / '404.html').write_text(gabarit.replace('/*AMI_ADRESSES*/null', donnees), encoding='utf-8')
-    print(f'404.html : {len(table)} anciennes adresses, {len(familles)} familles')
+    print(f'404.html : {len(table)} anciennes adresses, {len(familles)} familles, {len(archives)} adresses archivées')
 
 
 if __name__ == '__main__':

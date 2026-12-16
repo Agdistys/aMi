@@ -36,7 +36,12 @@ nav a:hover,nav a:focus-visible{border-color:var(--or-vif)}
 (function(){
  var A=/*AMI_ADRESSES*/null;
  if(!A)return;
- var p=location.pathname,m=p.match(/^(.*\/)(volumes_protocole|annexes)\/([^\/]+)$/);
+ var p=location.pathname,rel=decodeURIComponent(p.replace(/^\/+/,''));
+ for(var i=0;i<(A.x||[]).length;i++){var k=A.x[i][0],u=A.x[i][1];
+  if(k.slice(-1)==='/'?(rel+'/').indexOf(k)===0:rel===k){
+   var reste=k.slice(-1)==='/'?rel.slice(k.length):'';
+   location.replace(u+reste.split('/').map(encodeURIComponent).join('/')+location.search+location.hash);return;}}
+ var m=p.match(/^(.*\/)(volumes_protocole|annexes)\/([^\/]+)$/);
  var cible=null;
  if(m){
   var cle=m[2]+'/'+decodeURIComponent(m[3]);

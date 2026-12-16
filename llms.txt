@@ -7,7 +7,7 @@ Les pages Webnode sont sur https://www.agdistys.fr. Les adresses stables ci-dess
 ## Entrée en matière
 
 - [Fiche de lecture aMi](https://ami.agdistys.fr/lecture/fiche/): Présentation courte du cadre éthique et des sources ([Markdown](https://ami.agdistys.fr/lecture/fiche/texte.md)).
-- [Édition unifiée du 14 novembre 2026](https://ami.agdistys.fr/lecture/V001_2026-11-14/): Édition publique datée, avec sommaire par volume et chapitres courts en HTML et Markdown.
+- [Édition unifiée du 14 novembre 2026](https://agdistys.github.io/ami-archives/lecture/V001_2026-11-14/): Édition publique datée, avec sommaire par volume et chapitres courts en HTML et Markdown.
 
 - [Lire le Protocole aMi](https://ami.agdistys.fr/lecture/): Repères éthiques et éditions de lecture en HTML statique.
 - [Corpus public réuni](https://ami.agdistys.fr/lecture/protocole-aMi.md): Versions Texte réunies en Markdown, avec sources et périmètre. Pour une question ciblée, ouvrir le volume concerné depuis l’accueil de lecture.
