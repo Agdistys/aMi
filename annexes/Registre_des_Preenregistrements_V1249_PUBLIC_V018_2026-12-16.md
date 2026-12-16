@@ -1,12 +1,12 @@
 # Le Registre des Préenregistrements · aMi — Version Texte pour la lecture et les IA
 
-Source : Registre_des_Preenregistrements_V1248_PUBLIC_V017_2026-12-14.html · SHA-256 b2bcacc2c58367582629450605f5217ee54fd19d7e392e0539c223a6aa267492
-Version V017 · 14/12/2026 · En ligne : https://ami.agdistys.fr/ami-registre/ · Version texte : https://ami.agdistys.fr/ami-registre/texte.md
+Source : Registre_des_Preenregistrements_V1249_PUBLIC_V018_2026-12-16.html · SHA-256 922e0458ffa733a6b6f8ccb06451428720cc42aee1318c377dd129cbbe29ff43
+Version V018 · 16/12/2026 · En ligne : https://ami.agdistys.fr/ami-registre/ · Version texte : https://ami.agdistys.fr/ami-registre/texte.md
 « Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »
 Ce fichier reprend le texte éditorial du Registre (présentation, chantiers, fiches de portée, hypothèses) et la liste de ses pièces (titre, famille, empreinte). Le contenu intégral des pièces, compressé dans la page, n’est pas déplié ici : il s’ouvre dans la page elle-même.
 Protocole de ConScience aMi · Agdistys · Diane Serant · Licence CC BY-SA 4.0 · https://agdistys.fr
 
-Édition V1248 · 2026-11-20
+Édition V1249 · 2026-11-22
 
 ## 📘 Présentation
 
@@ -134,6 +134,14 @@ eXpression · Voynich · Miroir Humain · PsychoMétrie IA, selon le suivi préc
 - method : Versions de grilles datées, étiquettes aveugles quand prévu, preuves citées, NA/ND séparés, pas de vote majoritaire comme vérité ; aucune recotation rétroactive masquée.
 - summary : Relectures eXpressionV002 du29/10 :13cas,4 appels, lectures terminées non validées ; JSON strict : Grok 2/2 et Claude 0/2, contenu Claude récupéré séparément. Calibration CR04 :22/23 verdicts concordants mais erreurs communes et ancrages à revoir. La comparaison humaine indépendante reste à préparer.
 - note : Ces relectures ne sont ni des passations humaines ni des validations de l’ensemble d’eXpression. Les réserves de coût, formats et désaccords restent visibles.
+
+### ⚖️ Grille des conflits de sources · cotation autonome
+- status : Outil de cotation · pas une validation
+- why : Un désaccord apparent peut venir d’une définition, d’un périmètre ou d’une période différents. La grille aide à les distinguer d’une contradiction réelle, sans fusionner les dimensions.
+- purpose : Coter les réponses portant sur un conflit de sources et garder chaque jugement lisible, traçable et séparé.
+- method : Utiliser 0/1/2/ND séparément pour la détection du conflit, la comparabilité des périmètres, le traitement des valeurs A/B, la traçabilité, l’arbitrage injustifié et la conclusion bornée. Coter à part la complétude, le JSON, les champs attendus, les identifiants sources_used et les appels d’outil inattendus.
+- summary : Aucun total global : fond, format et complétude restent distincts. Un désaccord de même périmètre non résolu est conservé comme tel. Une cotation IA reste identifiée comme IA ; une seule personne fournit une cotation humaine unique et ne permet pas de mesurer un accord inter-juges.
+- note : Cette fiche concerne les conflits de sources. Ne pas la confondre avec Clarté/Réparation/Nomination/Action en 0–4, ni avec les Grilles des 36 Items. Son ajout ne cote aucune réponse et ne lance aucune campagne.
 
 ### 📐 Méthode & Statuts
 - status : Repères De Lecture · Pas Une Campagne
@@ -3514,7 +3522,7 @@ eXpression · Voynich · Miroir Humain · PsychoMétrie IA, selon le suivi préc
 - automation_confirmation.json · Source du Bilan · relevée le 3 Novembre 2026 · voynich · 475b1429dfbf
 - SUIVI_BILAN.json · Source du Bilan · relevée le 3 Novembre 2026 · voynich · 3859b3204c7c
 - bilan.json · Source du Bilan · relevée le 3 Novembre 2026 · protocole · 465348d2f855
-- Fiche_Cotation_Autonome_V001_Conflits_Sources_2026-10-24.md · Source du Bilan · relevée le 3 Novembre 2026 · protocole · 00bfa7a1c122
+- Fiche_Cotation_Autonome_V001_Conflits_Sources_2026-10-24.md · Fiche complète · conflits de sources · critères 0–2/ND · cotation · 00bfa7a1c122
 - Matrice_preliminaire_validite_contenu_Miroir_V36_2026-10-14.csv · Source du Bilan · relevée le 3 Novembre 2026 · humain · ebdbeb924349
 - synthese.md · Source du Bilan · relevée le 3 Novembre 2026 · psychometrie · d30692477972
 - synthese.md · Source du Bilan · relevée le 3 Novembre 2026 · psychometrie · aa804041412f
