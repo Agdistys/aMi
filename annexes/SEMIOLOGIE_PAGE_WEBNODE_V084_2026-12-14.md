@@ -1,6 +1,6 @@
 # Soin · Traité de SémioLogie · L’Équilibre du Sens de La Vie — Version Texte pour la lecture et les IA
 
-Source : SEMIOLOGIE_PAGE_WEBNODE_V084_2026-12-14.html · SHA-256 5c6237c0a128666b08b99d451b7f39c0348f63dca3006d1b45c33a04ab82e1f7
+Source : SEMIOLOGIE_PAGE_WEBNODE_V084_2026-12-14.html · SHA-256 0bab4dd591f6f3ed92d0947714fd5e62b1705eb5547ad60bc13734f135765b67
 Version V084 · 14/12/2026 · En ligne : https://ami.agdistys.fr/ami-soin-semiologie/ · Version texte : https://ami.agdistys.fr/ami-soin-semiologie/texte.md
 « Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »
 Ce fichier contient le texte éditorial de la page (titres, paragraphes, tableaux, fiches, onglets et chapitres repliés compris), sans scripts, styles ni images. Les widgets interactifs n’y fonctionnent pas : leurs textes et données éditoriales sont repris quand ils existent dans la page.
@@ -385,6 +385,7 @@ Contrôle coercitif = agir sans se voir ; Emprise = ne plus se percevoir clairem
 | 🗣️ Parole abondante | enthousiasme, pensée vive, TDAH, anxiété, manie, défense |
 | 🔳 Routine forte ou désorganisation | besoin de prévisibilité, neurodivergence, compulsion, peur, culture |
 | 🌈 Sensibilité sensorielle | autisme, migraine, trauma, surcharge, environnement toxique |
+| 🩹 Douleur absente, ou qui vient tard | analgésie de stress (danger aigu), sidération, dissociation, choc, neuropathie ; après un stress qui dure, l’inverse : hyperalgésie |
 Cette table n’abolit pas le diagnostic : elle oblige à ne pas sauter par-dessus le réel. La Maladie n’est pas l’Intensité ; la Santé n’est pas l’Anesthésie. Un comportement n’est pas pathologique parce qu’il est atypique ; il le devient quand il entraîne une souffrance importante, une perte de liberté, une rigidité majeure, une altération du fonctionnement ou un risque réel (cohérent avec l’OMS et les critères modernes, notamment pour le TOC et l’autisme).
 🧭 Le Tableau Sémiologique Réparé. Trois axes : le vivant (intensité, sensibilité, réactivité), l’éthique (respect de soi et de l’autre), la régulation (transformer, intégrer, ajuster). La santé est un équilibre dynamique, pas un point fixe.
 | Dimension | Expression saine | Déséquilibre possible | Erreur de lecture classique |
