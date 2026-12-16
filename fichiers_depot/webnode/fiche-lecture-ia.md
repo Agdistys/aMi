@@ -85,4 +85,4 @@ Sources : [Les deux grilles](https://ami.agdistys.fr/ami-lunion-du-tout/bareme/)
 
 Indiquer l’adresse et la version effectivement lues, puis les passages qui étayent chaque observation. Si l’accès s’arrête à cette fiche, limiter la revue à cette fiche. Pour aller plus loin, ouvrir le chapitre concerné dans le sommaire de l’édition datée.
 
-[Édition unifiée du 14 novembre 2026, par chapitres](https://agdistys.github.io/ami-archives/lecture/V001_2026-11-14/) · [Catalogue des éditions publiques](https://ami.agdistys.fr/lecture/).
+[Édition unifiée du 14 novembre 2026, par chapitres](https://ami.agdistys.fr/lecture/V001_2026-11-14/) · [Catalogue des éditions publiques](https://ami.agdistys.fr/lecture/).

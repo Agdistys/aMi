@@ -14,6 +14,8 @@ dans le <head> de chaque page servie par ami.agdistys.fr.
   (catalogue webnode/catalogue-v1.json) ne sont pas modifiés : leur empreinte
   resterait sinon fausse et, montés dans Webnode, ils compteraient une seconde
   fois la page Webnode.
+- L'édition datée lecture/V001_2026-11-14/ n'est pas touchée : elle est figée et doit concorder
+  avec ses empreintes SHA256SUMS.txt (16/12/2026).
 - Les talons de redirection, la page 404 (qui redirige) et le fichier de validation Google ne sont pas comptés.
 """
 import json, re, sys
@@ -42,7 +44,8 @@ def main(site):
     poses = sautes = 0
     for page in sorted(site.rglob('*.html')):
         rel = page.relative_to(site).as_posix()
-        if rel.startswith('webnode/') or rel in proteges or rel == '404.html' or re.fullmatch(r'google[0-9a-f]+\.html', rel):
+        # L'edition datee V001 est figee : ses octets doivent rester ceux de SHA256SUMS.txt (16/12/2026).
+        if rel.startswith('lecture/V001_2026-11-14/') or rel.startswith('webnode/') or rel in proteges or rel == '404.html' or re.fullmatch(r'google[0-9a-f]+\.html', rel):
             sautes += 1
             continue
         texte = page.read_text(encoding='utf-8', errors='surrogateescape')
