@@ -3868,3 +3868,10 @@ body.ami-contraste :where(#ami-single-webnode) #ami-vol-complementarite #ami-can
 
 /* Pied V3.6 B (05/12/2026) — sceau CONTROLE QUALITE/outils/pied_V3_6B_fragment.html (sha256 eb5e693bb07b), validé par Diane le 05/12 vers 04h40 : le & et sa colonne d'emojis centrés sur le « = » de Legs. Identifiants des dégradés préfixés ap36-. Au téléphone (≤ 600 px) : un espace sous le sceau, pour que les boutons flottants (☰ ↑ 🔍) ne recouvrent aucun texte du sceau quand on arrive en bas de page. */
 @media (max-width:600px){:where(#ami-single-webnode) #ami-vol-complementarite .ami-pied .ap-v3.ap-v36:not(#ap36-a):not(#ap36-b){margin-bottom:var(--pied-dessous,160px)}}
+
+:where(#ami-single-webnode) #ami-vol-complementarite details > .ami-bottomfold-row{display:flex;justify-content:flex-end;clear:both;padding:.7rem 1rem 1rem;margin-top:.7rem;border-top:1px solid rgba(200,168,74,.2)}
+:where(#ami-single-webnode) #ami-vol-complementarite details:not([open]) > .ami-bottomfold-row{display:none}
+:where(#ami-single-webnode) #ami-vol-complementarite .ami-bottomfold-row .ami-bottomfold{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;min-height:44px;max-width:100%;padding:.55rem .9rem;margin:0;border:1px solid #a68835;border-radius:999px;background:rgba(200,168,74,.07);color:var(--or-pale,#e6d090);font:700 1rem/1.35 Jost,system-ui,sans-serif;text-align:center;cursor:pointer;touch-action:manipulation;white-space:normal}
+:where(#ami-single-webnode) #ami-vol-complementarite .ami-bottomfold:focus-visible{outline:3px solid var(--or,#ffc545);outline-offset:3px}
+:where(#ami-single-webnode) #ami-vol-complementarite .ami-bottomfold:hover{background:rgba(200,168,74,.14)}
+@media print{:where(#ami-single-webnode) #ami-vol-complementarite .ami-bottomfold-row{display:none!important}}

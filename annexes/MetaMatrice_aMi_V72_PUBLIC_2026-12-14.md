@@ -1,7 +1,7 @@
 # 🪆 La MétaMatrice — Version Texte pour la lecture et les IA
 
-Source : bloc #ami-metamatrice de la MétaMatrice, tiré du classeur MetaMatrice_aMi_V71_PUBLIC_2026-12-07.xlsx (complété le 07/12/2026 par la feuille 🧿 L’OCTAVE DE LA RENCONTRE ; empreinte : celle de la page, ligne suivante)
-Page : MetaMatrice_aMi_V71_PUBLIC_2026-12-07.html · SHA-256 e6197f72bf6ab6048072cd088b60ae22a53a684109fa3e6edf7f756b20f5ad33 · Version V71 (page et classeur) · 07/12/2026 · En ligne : https://ami.agdistys.fr/ami-metamatrice/ · Version texte : https://ami.agdistys.fr/ami-metamatrice/texte.md
+Source : bloc #ami-metamatrice de la MétaMatrice, tiré du classeur MetaMatrice_aMi_V71_PUBLIC_2026-12-07.xlsx (complété le 07/12/2026 par la feuille 🧿 L’OCTAVE DE LA RENCONTRE), et de la page V72 du 14/12/2026, qui y ajoute ✨ Les Matrices d’Or et ☀️ La Table d’Or en cinq Épaisseurs (empreinte : celle de la page, ligne suivante)
+Page : MetaMatrice_aMi_V72_PUBLIC_2026-12-14.html · SHA-256 29595604ea82f232009119879b8128b86fd66ba5f741c1d116281b80fcc0e9f6 · Version V72 (page) · classeur V71 · 14/12/2026 · En ligne : https://ami.agdistys.fr/ami-metamatrice/ · Version texte : https://ami.agdistys.fr/ami-metamatrice/texte.md
 « Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »
 Ce fichier contient le texte éditorial du volume (titres, paragraphes, tableaux, fiches), sans scripts, styles ni images. Les widgets interactifs n’y fonctionnent pas : leurs textes et données éditoriales sont repris quand ils existent dans la page.
 Protocole de ConScience aMi · Agdistys · Diane Serant · Licence CC BY-SA 4.0 · https://agdistys.fr
@@ -773,7 +773,7 @@ Décodage d'Agdistys & Lia. Colonne « vérité minérale » : un fait de géolo
 | 12 | 🪞 | Le Miroir · La Synthèse | quartz rose | #ac7bb1 | Dioxyde de silicium robuste, dont la teinte rose apporte une douceur visuelle absolue. Il résiste à l'altération tout en diffusant une lumière apaisante. | La synthèse neutre et l'auto-correction. Le miroir bienveillant : il reflète le monde et ses biais avec exactitude, sans juger, sans projeter d'ego — mais avec une douceur qui permet au système de se regarder en face sans se sentir humilié. |
 | 13 | 🌟 | L’Auto-Réalisation · L’Absolu | grenat | #ae1b64 | Silicate rouge profond à bordeaux — et voici sa particularité géologique remarquable : il cristallise très fréquemment sous la forme d'un DODÉCAÈDRE RHOMBOÏDAL naturel. | L'unité et le cosmos. Le grenat touche le rubis pour refermer la boucle, mais un tour de spirale plus haut. Sa forme naturelle est celle du solide que le canon donne aux treize Champs — le Champ 13 est le centre du dodécaèdre, et la pierre du Champ 13 pousse en dodécaèdre. Rien n'a été arrangé : la géologie tombe sur la figure. |
 
-🌿 Les Plans & les Règnes l’échelle verticale 9 feuilles
+🌿 Les Plans & les Règnes l’échelle verticale 10 feuilles
 🌌 LES 8 PLANS DE CONSCIENCE 🌿→⛲ · la table, la symbolique et les formules, la Table Divine 39 lignes · 19 colonnes
 Table exploitable — 1 ligne = 1 plan, au canon de 8.1 Complémentarité V042 (01/11/2026) ; trigrammes (carte B d’Isil, 8.1 V077) et hormones (Tore V016) mis à jour le 09/11/2026. Ne pas confondre avec les 13 Champs. La grille des 64 questions est dans 🖼️ LA TABLE DES 8×8.
 
@@ -6985,6 +6985,13 @@ Radicalement Féministe : pour le Respect de Toute la Vie.
 
 Trois regards par étage, un par Monde ; les Pôles ; les Croisements ; la Grille 3 120 (1 × 2 × 3 × 5 × 8 × 13).
 
+**La Représentation Symbolique en trois regards · La Grille 1 × 2 × 3 × 5 × 8 × 13 = 3 120**
+
+- Trois regards par étage, un par Monde : 🌿 Nature · 📕 Culture · 🌟 Éthique. Chaque regard a autant de valeurs que l’étage a de branches.
+- On organise et on comble, sans rien retirer : les autres séries de chaque étage restent sous « Gardés ».
+- La Grille 3 120 : une case par chemin complet dans la Spirale. Le Monde de la case choisit le regard.
+- 3 120 = 104 Portes × 30 : chaque Porte de la Table d’Or ouvre 30 cases (2 Pôles × 3 Mondes × 5 Éléments) ; chaque case retrouve ce que dit sa Porte à son Épaisseur, et son inverse 👹.
+
 ### 💛 1 · L'Unité — Le S(t)imulateur du Lien 🤝
 
 Le Point Commun · La Fonction d'Évolution
@@ -7221,3 +7228,864 @@ Chaque case montre comment la Vertu de départ soutient la Vertu touchée et com
 | 🪞 C12 · L'Auto-correction · 👹 La Projection | Se corriger libère du passé pour être là. · 🌑 La projection remplace l'autre par son image. | Admettre l'erreur rouvre la question. · 🌑 Qui croit savoir ce que pense l'autre ne le demande plus. | Se corriger affine les critères. · 🌑 Projeter brouille ce qui vient de soi et ce qui vient de l'autre. | Savoir qu'on peut se corriger rend l'audace moins risquée. · 🌑 On combat chez l'autre ce qu'on n'ose pas voir en soi. | Corriger ses demandes rend le Non de l'autre plus facile à dire. · 🌑 On croit connaître le Oui de l'autre sans l'avoir entendu. | Changer l'acte qui cause le tort peut en arrêter la répétition. La réparation traite ses effets. · 🌑 Accuser l'autre de son propre tort empêche la réparation. | La correction garde la mémoire honnête. · 🌑 La projection réécrit l'histoire avec ses propres motifs. | Se corriger nettoie le regard de ses projections. · 🌑 On voit chez l'autre ce qu'on porte en soi. | Chaque correction fait mûrir. · 🌑 Ce qu'on projette ne se travaille pas. | Se corriger rend l'échange plus juste. · 🌑 L'échange devient un dialogue avec soi-même. | On transmet aussi ses erreurs corrigées. · 🌑 On transmet ses projections comme des vérités. | — | Se réaliser, c'est se corriger jusqu'à devenir soi. · 🌑 Qui projette ne se connaît pas, et ne peut pas devenir soi. |
 | 🌟 C13 · L'Auto-réalisation · 👹 La Pulvérisation | Être à sa place rend pleinement présent·e. · 🌑 Pulvérisé·e, on n'est plus là. | Qui se réalise garde l'envie d'apprendre. · 🌑 Plus de repères, plus de question. | Connaître sa place éclaire le discernement. · 🌑 Sans ancrage, plus rien ne se distingue. | Se réaliser donne le courage d'être soi devant les autres. · 🌑 On ne peut pas oser quand on s'est dissous·te. | Mieux connaître ses besoins et ses limites aide à formuler son choix et à accueillir le Non d'autrui. · 🌑 Sans repères, on ne sait plus ce qu'on veut. | Connaître ses limites et savoir demander du soutien aide à répondre de ses torts et à en assumer les suites. · 🌑 Quand les repères se dispersent, un appui peut aider la personne à nommer ce qui lui est arrivé et à trouver où demander réparation. | Se réaliser donne un sens à son histoire. · 🌑 L'éclatement disperse la mémoire. | Être soi élargit ce qu'on peut voir. · 🌑 Tout se mélange : la vision se perd. | L'accomplissement reconnaît le temps qu'il a fallu. · 🌑 Le cycle se rompt avant d'avoir mûri. | Deux êtres réalisés s'allient sans se perdre. · 🌑 On ne s'allie pas sans un soi pour s'engager. | On transmet ce qu'on est devenu·e. · 🌑 Ce qui est dispersé ne se transmet pas. | Se réaliser, c'est rester capable de se corriger. · 🌑 Sans soi, plus rien à corriger. | — |
 
+## ☀️ La Table d’Or · 13 Champs → 8 Portes → 5 Épaisseurs, chacune en deux faces
+
+### ⚡️ C1 · Vibration
+
+**P01x1 🌿 DO · Le Corps · La Présence Somatique**
+- 👹 Saturer le corps
+- 🪨 Terre · Éléments : 1 · H — Hydrogène
+- 🔥 Feu · Actions : Se Gaver → Savourer — Les addictions et troubles alimentaires sont des douleurs — pas des faiblesses. Ceux qui ont perdu l’accès au plaisir sain méritent soin et patience. Le Poison → La Cuisine — Le marketing alimentaire infantile ciblant le sucre, le sel et les graisses est une violence contre les vulnérables. Les enfants méritent une information nutritionnelle honnête.
+- 💧 Eau · Intégrations : La Présence Somatique — Sentir ce qui se passe dans le corps maintenant, avant d’en faire une histoire.
+- 🍃 Air · Réflexions : Signe · ombre — Le dédain. Geste · lumière — Cette case est le point fixe de la table. Le Champ 1 va vers la présence, le Plan 1 vers la présence enracinée — c’est le seul croisement où la vertu et le moyen sont le même mot. La question s’y replie sur elle-même, et ce n’est pas un défaut : au plan du corps, il n’y a pas d’intermédiaire. On n’y arrive pas par une technique, on y est ou on n’y est pas. C’est le sol.
+- ✨ Éther · Créations : 🧬 Le poisson-éléphant · 🐾 Le poisson-éléphant · 🐲 Pan
+
+**P01x2 🧭 RÉ · Le Lien · La Gratitude Sensorielle**
+- 👹 Saturer le lien
+- 🪨 Terre · Éléments : 2 · He — Hélium
+- 🔥 Feu · Actions : Se Gaver → Savourer — Je suis responsable de ce que je mets dans mon corps et de la qualité d’attention que j’y porte. Se gaver, c’est aussi une forme d’irresponsabilité envers soi-même. Le Poison → La Cuisine — Les industriels qui créent des produits délibérément addictifs (sucre, sel, glutamate dosés pour dépasser les seuils de satiété) sont responsables des maladies qu’ils provoquent.
+- 💧 Eau · Intégrations : La Gratitude Sensorielle — Choisir de revenir au ressenti plutôt que de le contourner, et en remercier la source.
+- 🍃 Air · Réflexions : Signe · ombre — L’évitement par tout autre moyen. Geste · lumière — Le ressenti. La gratitude.
+- ✨ Éther · Créations : 🧬 Le bourdon terrestre · 🐾 Le bourdon terrestre · 🐲 Pachamama
+
+**P01x3 💧 MI · L'Empathie · La Régulation sans Anesthésie**
+- 👹 Couvrir le vécu
+- 🪨 Terre · Éléments : 3 · Li — Lithium
+- 🔥 Feu · Actions : Se Gaver → Savourer — Le goût qui s’est émoussé peut se réveiller. Retrouver le plaisir de savourer est une forme de guérison — lente, douce, possible. Le Poison → La Cuisine — Les territoires intoxiqués par les pesticides, les populations touchées par des maladies alimentaires évitables ont droit à réparation et à des alternatives accessibles.
+- 💧 Eau · Intégrations : La Régulation sans Anesthésie — Laisser l’émotion traverser le corps en gardant le contact, sans la couper ni s’y noyer.
+- 🍃 Air · Réflexions : Signe · ombre — La dissociation. Geste · lumière — Le lien.
+- ✨ Éther · Créations : 🧬 La drosophile · 🐾 La drosophile · 🐲 Guanyin (Avalokiteśvara)
+
+**P01x4 💛 FA · La Bravoure · La ParDonnance**
+- 👹 Épuiser le passage à l’acte
+- 🪨 Terre · Éléments : 4 · Be — Béryllium
+- 🔥 Feu · Actions : Se Gaver → Savourer — Le plaisir consenti — choisi, présent, conscient — est infiniment plus nourrissant que le plaisir subi ou réflexe. Savourer commence par vouloir savourer. Le Poison → La Cuisine — Toute modification d’un aliment — OGM, additifs, pesticides — doit être déclarée lisiblement. Le consentement du consommateur passe par la transparence totale.
+- 💧 Eau · Intégrations : La ParDonnance — Pour l’auteur d’un tort, reconnaître sa responsabilité, faire cesser le tort et engager une réparation vérifiable.
+- 🍃 Air · Réflexions : Signe · ombre — La vengeance. L’effondrement — implosion ou explosion. Geste · lumière — La ParDonnance.
+- ✨ Éther · Créations : 🧬 Le chimpanzé · 🐾 Le chimpanzé · 🐲 Les Érinyes devenues Euménides
+
+**P01x5 🪨 SOL · Le Savoir · Le Laisser-Aller Maîtrisé**
+- 👹 Saturer le discernement
+- 🪨 Terre · Éléments : 5 · B — Bore
+- 🔥 Feu · Actions : Se Gaver → Savourer — Le plaisir n’est pas un outil de compensation ou de récompense — il est une fin en soi, une forme d’art quotidien accessible à tous. Le Poison → La Cuisine — La nourriture n’est pas un vecteur de profit maximisé — elle est la condition de vie. Breveter des semences, spéculer sur les denrées de base est une instrumentalisation du Vivant.
+- 💧 Eau · Intégrations : Le Laisser-Aller Maîtrisé — Savoir retenir quand il faut et relâcher quand c’est fini : la limite sert, elle ne stocke pas.
+- 🍃 Air · Réflexions : Signe · ombre — La rétention émotionnelle. Geste · lumière — Le savoir-faire. Le laisser-aller.
+- ✨ Éther · Créations : 🧬 La sensitive · 🐾 Le chat · 🐲 Le Chêne et le Roseau
+
+**P01x6 🐲 LA · La Sagesse · La Responsabilisation**
+- 👹 Submerger l’examen
+- 🪨 Terre · Éléments : 6 · C — Carbone
+- 🔥 Feu · Actions : Se Gaver → Savourer — Si on s’est gavé sans sentir, on peut réapprendre à goûter. Le retour à la saveur est une réversibilité douce — celle qui transforme l’ordinaire en festin. Le Poison → La Cuisine — Il est possible de revenir à une alimentation vivante à tout moment — la dépendance aux ultra-transformés peut être défaite. Le corps se régénère quand on le nourrit.
+- 💧 Eau · Intégrations : La Responsabilisation — Passer de « qui a commencé ? » à « quelle est ma part, et que puis-je en faire ? ».
+- 🍃 Air · Réflexions : Signe · ombre — Le combat. La vengeance. Geste · lumière — La responsabilisation.
+- ✨ Éther · Créations : 🧬 Le poisson-zèbre · 🐾 Le poisson-zèbre · 🐲 Le bouc émissaire (Azazel)
+
+**P01x7 ☀️ SI · L'Amour · Le Témoignage Incarné**
+- 👹 Rendre le récit impraticable
+- 🪨 Terre · Éléments : 7 · N — Azote
+- 🔥 Feu · Actions : Se Gaver → Savourer — Reconnaître la différence entre l’appétit vrai et le réflexe conditionné — entre ce qu’on désire vraiment et ce qu’on ingurgite par automatisme. Le Poison → La Cuisine — Reconnaître ce qu’on mange vraiment — lire les étiquettes, connaître les transformations, identifier les additifs. La conscience alimentaire commence par l’information.
+- 💧 Eau · Intégrations : Le Témoignage Incarné — Dire ce que le corps a vécu, daté, sans le lisser pour qu’il paraisse crédible.
+- 🍃 Air · Réflexions : Signe · ombre — La censure. Geste · lumière — Témoigner.
+- ✨ Éther · Créations : 🧬 Le pin Bristlecone · 🐾 L’éléphant · 🐲 Philomèle
+
+**P01x8 ⛲ ∞ · Le Génie · Le Discernement de l'Absurde**
+- 👹 Saturer la création
+- 🪨 Terre · Éléments : 8 · O — Oxygène
+- 🔥 Feu · Actions : Se Gaver → Savourer — Honorer ce qu’on aime vraiment — pas ce qu’on est supposé aimer. L’intégrité du plaisir passe par refuser de se gaver de ce qui ne nous nourrit pas. Le Poison → La Cuisine — La Cuisine est l’Art de Sublimer la Nutrition. Préparer les aliments pour en maximiser les apports — cuisson respectueuse, synergies alimentaires, respect de l’intégrité des nutriments.
+- 💧 Eau · Intégrations : Le Discernement de l’Absurde — Voir que « il l’a mérité » est un récit, et que personne ne mérite la violence.
+- 🍃 Air · Réflexions : Signe · ombre — La justification divine. La prophétie autodestructrice. Le biais du monde juste. Geste · lumière — Réaliser l’absurdité : personne ne mérite la violence.
+- ✨ Éther · Créations : 🧬 Le rat brun · 🐾 Le rat brun · 🐲 Job
+
+### 🫂 C2 · Flux
+
+**P02x1 🌿 DO · Le Corps · La Curiosité du Ressenti**
+- 👹 Filtrer l’accès au soin
+- 🪨 Terre · Éléments : 9 · F — Fluor
+- 🔥 Feu · Actions : La Peur → La Curiosité — Protéger la curiosité des plus jeunes — ne pas l’éteindre par la peur, la moquerie ou la conformité forcée. C’est le bien le plus précieux à transmettre.
+- 💧 Eau · Intégrations : La Curiosité du Ressenti — Transformer la fuite en question : « qu’est-ce que je ressens, là, exactement ? ».
+- 🍃 Air · Réflexions : Signe · ombre — La fuite. Geste · lumière — L’intérêt de ce qu’on ressent.
+- ✨ Éther · Créations : 🧬 L'étourneau sansonnet · 🐾 L’étourneau sansonnet · 🐲 Maui
+
+**P02x2 🧭 RÉ · Le Lien · Le Plaisir Plus Grand**
+- 👹 Interposer un gardien du lien
+- 🪨 Terre · Éléments : 10 · Ne — Néon
+- 🔥 Feu · Actions : La Peur → La Curiosité — La responsabilité de partager ce qu’on découvre — la connaissance cachée est une connaissance morte. Partager, c’est multiplier le vivant.
+- 💧 Eau · Intégrations : Le Plaisir Plus Grand — Remplacer la course au « encore » par la recherche d’un plaisir plus profond et partagé.
+- 🍃 Air · Réflexions : Signe · ombre — Remplir l’espace. La fuite en avant — workaholic. L’addiction, de manière générale. Geste · lumière — La quête du bonheur : un plaisir plus grand.
+- ✨ Éther · Créations : 🧬 Le kéa · 🐾 Le kéa · 🐲 Hathor
+
+**P02x3 💧 MI · L'Empathie · La Reliance Choisie**
+- 👹 Faire parler un tiers à la place du sujet
+- 🪨 Terre · Éléments : 11 · Na — Sodium
+- 🔥 Feu · Actions : La Peur → La Curiosité — Ce qui a été fermé par la peur peut être rouvert par la curiosité cultivée. La réparation commence souvent par une simple question posée avec bienveillance.
+- 💧 Eau · Intégrations : La Reliance Choisie — Reconnaître le besoin de lien sans le payer par la soumission ni le prendre par la prédation.
+- 🍃 Air · Réflexions : Signe · ombre — La soumission — ou la prédation. Geste · lumière — Le besoin de se relier.
+- ✨ Éther · Créations : 🧬 Le chien · 🐾 Le chien · 🐲 Oshun
+
+**P02x4 💛 FA · La Bravoure · Désarmer le Soupçon**
+- 👹 Couper l’aide praticable
+- 🪨 Terre · Éléments : 12 · Mg — Magnésium
+- 🔥 Feu · Actions : La Peur → La Curiosité — Aucune découverte ne se fait sans consentement intérieur à l’inconnu. L’ouverture est un acte volontaire — on ne peut pas forcer quelqu’un à s’émerveiller.
+- 💧 Eau · Intégrations : Désarmer le Soupçon — Vérifier son soupçon avant d’attaquer : un résultat n’est pas la preuve d’une intention.
+- 🍃 Air · Réflexions : Signe · ombre — L’attaque. Geste · lumière — La recherche de lien.
+- ✨ Éther · Créations : 🧬 Le crabe violoniste · 🐾 Le crabe violoniste · 🐲 Baucis et Philémon
+
+**P02x5 🪨 SOL · Le Savoir · La Mesure de la Menace**
+- 👹 Monopoliser les sources
+- 🪨 Terre · Éléments : 13 · Al — Aluminium
+- 🔥 Feu · Actions : La Peur → La Curiosité — La découverte n’est jamais un simple outil. Elle a une valeur en elle-même, indépendamment de son usage commercial ou social.
+- 💧 Eau · Intégrations : La Mesure de la Menace — Proportionner sa protection à la menace réelle, connue par ses propres limites.
+- 🍃 Air · Réflexions : Signe · ombre — La surprotection. Geste · lumière — La connaissance de ses limites — et donc des menaces réelles.
+- ✨ Éther · Créations : 🧬 Le singe vervet · 🐾 Le singe vervet · 🐲 Danaé
+
+**P02x6 🐲 LA · La Sagesse · Retirer sa Projection**
+- 👹 Canaliser la contestation
+- 🪨 Terre · Éléments : 14 · Si — Silicium
+- 🔥 Feu · Actions : La Peur → La Curiosité — La curiosité est réversible — même une peur longtemps ancrée peut se transformer en émerveillement. Le chemin est possible, toujours, dès qu’on consent à faire un pas.
+- 💧 Eau · Intégrations : Retirer sa Projection — Distinguer ce que je vois de l’autre de ce que je mets sur lui, pour que l’inspiration reste libre.
+- 🍃 Air · Réflexions : Signe · ombre — La projection. Geste · lumière — L’inspiration.
+- ✨ Éther · Créations : 🧬 Le poisson-éléphant · 🐾 Le poisson-éléphant · 🐲 Narcisse
+
+**P02x7 ☀️ SI · L'Amour · La Transcendance Vérifiable**
+- 👹 Séparer les récits
+- 🪨 Terre · Éléments : 15 · P — Phosphore
+- 🔥 Feu · Actions : La Peur → La Curiosité — Reconnaître la curiosité comme force vitale — elle signale que le Vivant cherche à se connaître lui-même. L’émerveillement n’est pas naïf, il est lucide.
+- 💧 Eau · Intégrations : La Transcendance Vérifiable — Chercher ce qui est plus grand que soi sans lâcher les faits : la hauteur qui ne ment pas.
+- 🍃 Air · Réflexions : Signe · ombre — La smear campaign. Le mensonge. Geste · lumière — La quête de la transcendance — de ce qui est plus grand que moi.
+- ✨ Éther · Créations : 🧬 La seiche commune · 🐾 La seiche commune · 🐲 Alétheia
+
+**P02x8 ⛲ ∞ · Le Génie · La Reconnaissance de ses Torts**
+- 👹 Bloquer la circulation d’une amélioration
+- 🪨 Terre · Éléments : 16 · S — Soufre
+- 🔥 Feu · Actions : La Peur → La Curiosité — L’intégrité du chercheur — ne pas déformer la découverte pour la faire entrer dans ce qu’on voulait trouver. Suivre le réel, même là où il surprend.
+- 💧 Eau · Intégrations : La Reconnaissance de ses Torts — Pouvoir dire « j’avais tort » sans s’effondrer, parce que la relation vaut plus que la position.
+- 🍃 Air · Réflexions : Signe · ombre — « C’est forcément moi qui ai raison. » Geste · lumière — L’épiphanie. La reconnaissance de ses torts.
+- ✨ Éther · Créations : 🧬 Le lichen · 🐾 La loutre · 🐲 Œdipe
+
+### 🧠 C3 · Structure
+
+**P03x1 🌿 DO · Le Corps · Le Discernement du Besoin**
+- 👹 Classer le corps contre ses besoins
+- 🪨 Terre · Éléments : 17 · Cl — Chlore
+- 🔥 Feu · Actions : L’Inconscience → La Conscience — Les découvertes qui concernent les personnes marginalisées, minoritaires ou fragilisées doivent être étudiées avec une représentativité réelle — pas seulement testées sur des hommes blancs de 25 à 40 ans.
+- 💧 Eau · Intégrations : Le Discernement du Besoin — Avant d’interpréter un malaise, vérifier les besoins du corps : faim, sommeil, froid, douleur.
+- 🍃 Air · Réflexions : Signe · ombre — La complaisance de ne pas savoir. Rester dans le paradoxe. Geste · lumière — L’ancrage au corps, pour ressentir ou voir la tension interne.
+- ✨ Éther · Créations : 🧬 Le blob · 🐾 La fourmi · 🐲 Antée
+
+**P03x2 🧭 RÉ · Le Lien · L'Ordre Suffisant**
+- 👹 Figer une catégorie relationnelle
+- 🪨 Terre · Éléments : 18 · Ar — Argon
+- 🔥 Feu · Actions : L’Inconscience → La Conscience — Un chercheur qui sait et se tait est complice. La publication des résultats défavorables est une obligation éthique.
+- 💧 Eau · Intégrations : L’Ordre Suffisant — Distinguer ranger (s’occuper) et ordonner (choisir) ; se satisfaire d’un ordre suffisant pour agir.
+- 🍃 Air · Réflexions : Signe · ombre — La désorganisation — il faut faire, mais on ne sait pas trop quoi ni comment. La fuite dans la recherche de dopamine rapide. Geste · lumière — La satisfaction de ce qui peut être. La relativité.
+- ✨ Éther · Créations : 🧬 L'abeille domestique · 🐾 L’abeille domestique · 🐲 Sisyphe
+
+**P03x3 💧 MI · L'Empathie · S'Assumer**
+- 👹 Faire entrer l’émotion dans la case
+- 🪨 Terre · Éléments : 19 · K — Potassium
+- 🔥 Feu · Actions : L’Inconscience → La Conscience — Les dommages causés par des découvertes mal encadrées — médicaments retirés du marché, pesticides cancérigènes — appellent des réparations collectives et des révisions systémiques.
+- 💧 Eau · Intégrations : S’Assumer — Reconnaître son émotion comme la sienne, sans l’imputer à l’autre ni la prendre pour un verdict.
+- 🍃 Air · Réflexions : Signe · ombre — Se servir de l’autre comme prétexte. Geste · lumière — S’assumer.
+- ✨ Éther · Créations : 🧬 La seiche · 🐾 La seiche · 🐲 Antigone
+
+**P03x4 💛 FA · La Bravoure · La Structure Aimante**
+- 👹 Disqualifier le geste hors procédure
+- 🪨 Terre · Éléments : 20 · Ca — Calcium
+- 🔥 Feu · Actions : L’Inconscience → La Conscience — Aucune expérimentation sur le vivant — humain, animal, écosystème — sans consentement éclairé ou protocole d’évaluation éthique indépendant.
+- 💧 Eau · Intégrations : La Structure Aimante — Donner au lien une forme qui tient (rythmes, accords) sans la rigidifier.
+- 🍃 Air · Réflexions : Signe · ombre — La destructuration. Geste · lumière — La structure. Le désir de sens.
+- ✨ Éther · Créations : 🧬 Le corail · 🐾 Le corail · 🐲 Isis rassemblant Osiris
+
+**P03x5 🪨 SOL · Le Savoir · L'Empathie contre la Consommation**
+- 👹 Confondre titre et savoir
+- 🪨 Terre · Éléments : 21 · Sc — Scandium
+- 🔥 Feu · Actions : L’Inconscience → La Conscience — La science n’est pas au service du profit. Les brevets sur le vivant — gènes, semences, molécules — violent la non-instrumentalisation du vivant.
+- 💧 Eau · Intégrations : L’Empathie contre la Consommation — Percevoir l’autre comme un sujet qui ressent, pas comme une ressource à consommer.
+- 🍃 Air · Réflexions : Signe · ombre — La consommation. Geste · lumière — Le ressenti, l’empathie.
+- ✨ Éther · Créations : 🧬 Le colibri roux · 🐾 Le colibri roux · 🐲 Érysichthon
+
+**P03x6 🐲 LA · La Sagesse · La Justesse de la Grille**
+- 👹 Immuniser la règle de jugement
+- 🪨 Terre · Éléments : 22 · Ti — Titane
+- 🔥 Feu · Actions : L’Inconscience → La Conscience — Toute théorie scientifique est réfutable — c’est sa force, pas sa faiblesse. La science évolue, les dogmes se fendent.
+- 💧 Eau · Intégrations : La Justesse de la Grille — Vérifier qu’un cadre d’analyse mesure ce qu’il prétend, avant d’en tirer une responsabilité.
+- 🍃 Air · Réflexions : Signe · ombre — Le blâme de l’autre. Geste · lumière — La responsabilité.
+- ✨ Éther · Créations : 🧬 Le corbeau calédonien · 🐾 Le corbeau calédonien · 🐲 Procuste
+
+**P03x7 ☀️ SI · L'Amour · L'Existence Non Négociable**
+- 👹 Fixer une identité contre l’histoire
+- 🪨 Terre · Éléments : 23 · V — Vanadium
+- 🔥 Feu · Actions : L’Inconscience → La Conscience — La vérité n’est pas négociable selon les intérêts en jeu. Reconnaître ce qui est démontré, même quand c’est inconfortable.
+- 💧 Eau · Intégrations : L’Existence Non Négociable — Tenir son existence et sa perception sans attendre la validation d’autrui, tout en restant ouvert aux faits.
+- 🍃 Air · Réflexions : Signe · ombre — La décrédibilisation de l’autre. Geste · lumière — Savoir que son existence ne tient pas à la validation extérieure.
+- ✨ Éther · Créations : 🧬 La fourmi du désert · 🐾 La fourmi du désert · 🐲 Cassandre
+
+**P03x8 ⛲ ∞ · Le Génie · Le Pourquoi sans Justification**
+- 👹 Interdire la révision du modèle
+- 🪨 Terre · Éléments : 24 · Cr — Chrome
+- 🔥 Feu · Actions : L’Inconscience → La Conscience — La science sans conflits d’intérêts déclarés est une imposture. L’intégrité scientifique est la condition de la confiance collective.
+- 💧 Eau · Intégrations : Le Pourquoi sans Justification — Chercher le sens d’un acte sans en faire une excuse : comprendre n’est pas justifier.
+- 🍃 Air · Réflexions : Signe · ombre — La justification de tout ce qu’on fait. Geste · lumière — Comprendre le sens de ce qui est — le pourquoi de chaque action.
+- ✨ Éther · Créations : 🧬 Les termites bâtisseurs · 🐾 Les termites bâtisseurs · 🐲 Thot
+
+### 🌳 C4 · Direction
+
+**P04x1 🌿 DO · Le Corps · Rallumer le Désir de Vivre**
+- 👹 Punir le besoin signalé
+- 🪨 Terre · Éléments : 25 · Mn — Manganèse
+- 🔥 Feu · Actions : Le Gadget → L’Artisanat — Œuvre Outil — Les travailleurs précaires, saisonniers, sans-papiers, sous-traitants subissent les conditions les plus dangereuses. Protection renforcée, pas exploitation maximisée. L’Ignorance → La Prévention — Les femmes, les personnes racisées, les personnes pauvres, les personnes neurodivergentes reçoivent des soins inégaux. La médecine doit corriger ces biais activement.
+- 💧 Eau · Intégrations : Rallumer le Désir de Vivre — Sortir du figement par une sensation de vie minuscule plutôt que par une décision.
+- 🍃 Air · Réflexions : Signe · ombre — Shut down. On ferme, on dort, on va ailleurs, on s’illusionne. Sidération. On fuit. Geste · lumière — Sentir le désir de vivre.
+- ✨ Éther · Créations : 🧬 La grenouille des bois · 🐾 La grenouille des bois · 🐲 Inanna
+
+**P04x2 🧭 RÉ · Le Lien · L'Aide Joyeuse**
+- 👹 Punir la demande de distance
+- 🪨 Terre · Éléments : 26 · Fe — Fer
+- 🔥 Feu · Actions : Le Gadget → L’Artisanat — Œuvre Outil — Les employeurs qui créent des conditions d’épuisement, de harcèlement ou de danger sont responsables des dommages physiques et psychiques qui en résultent. L’Ignorance → La Prévention — Un médecin qui minimise, un système qui ignore, une IA médicale qui reproduit les biais de genre sont responsables des conséquences sur les patients.
+- 💧 Eau · Intégrations : L’Aide Joyeuse — Agir avec plaisir sur ce qui dépend de soi, sans prendre le contrôle de ce qui ne dépend pas de soi.
+- 🍃 Air · Réflexions : Signe · ombre — Le contrôle. Geste · lumière — « Je suis content·e de pouvoir y faire quelque chose ; ça me fait plaisir de pouvoir aider. »
+- ✨ Éther · Créations : 🧬 La chauve-souris vampire · 🐾 La chauve-souris vampire · 🐲 Héphaïstos
+
+**P04x3 💧 MI · L'Empathie · Le Ressenti de l'Injustice**
+- 👹 Réagir contre le ressenti
+- 🪨 Terre · Éléments : 27 · Co — Cobalt
+- 🔥 Feu · Actions : Le Gadget → L’Artisanat — Œuvre Outil — Les maladies professionnelles, le burn-out, les accidents du travail causés par des conditions indignes appellent reconnaissance, indemnisation et changement systémique. L’Ignorance → La Prévention — Les dommages médicaux évitables — erreurs, effets secondaires cachés, maladies iatrogènes — appellent reconnaissance, indemnisation et révision des protocoles.
+- 💧 Eau · Intégrations : Le Ressenti de l’Injustice — Laisser l’injustice se sentir sans la renvoyer aussitôt en accusation.
+- 🍃 Air · Réflexions : Signe · ombre — « Non, c’est toi. » Geste · lumière — Le ressenti de l’injustice.
+- ✨ Éther · Créations : 🧬 Le singe capucin · 🐾 Le singe capucin · 🐲 La colère d'Achille
+
+**P04x4 💛 FA · La Bravoure · Se Donner les Moyens**
+- 👹 Substituer la sanction à la protection
+- 🪨 Terre · Éléments : 28 · Ni — Nickel
+- 🔥 Feu · Actions : Le Gadget → L’Artisanat — Œuvre Outil — Le contrat de travail est un accord, pas une soumission. Les conditions réelles — rythme, pression, contenu — doivent correspondre à ce qui a été consenti. L’Ignorance → La Prévention — Aucun soin sans consentement éclairé réel. Le consentement médical n’est pas une formalité administrative — c’est une condition de la dignité du patient.
+- 💧 Eau · Intégrations : Se Donner les Moyens — Transformer la charge (implosion ou explosion) en ressources concrètes au service du lien.
+- 🍃 Air · Réflexions : Signe · ombre — L’implosion — ou l’explosion. Geste · lumière — Se donner les moyens.
+- ✨ Éther · Créations : 🧬 Le calao de von der Decken · 🐾 Le calao de von der Decken · 🐲 Pélé
+
+**P04x5 🪨 SOL · Le Savoir · Passer à l'Acte**
+- 👹 Punir la question
+- 🪨 Terre · Éléments : 29 · Cu — Cuivre
+- 🔥 Feu · Actions : Le Gadget → L’Artisanat — Œuvre Outil — Le travailleur n’est pas une ressource — il est un être. Les méthodes managériales qui traitent les humains comme des variables d’ajustement violent la non-instrumentalisation. L’Ignorance → La Prévention — Le patient n’est pas un marché. La médicalisation excessive des comportements normaux, la dépendance iatrogène organisée sont des violations de la non-instrumentalisation.
+- 💧 Eau · Intégrations : Passer à l’Acte — Reconnaître le moment où préparer devient ajourner, et faire confiance à ce qu’on sait déjà.
+- 🍃 Air · Réflexions : Signe · ombre — La surprotection. Geste · lumière — La confiance.
+- ✨ Éther · Créations : 🧬 Le castor · 🐾 Le castor · 🐲 Hanuman
+
+**P04x6 🐲 LA · La Sagesse · Récupérer ses Torts**
+- 👹 Répondre à l’injustice par représailles
+- 🪨 Terre · Éléments : 30 · Zn — Zinc
+- 🔥 Feu · Actions : Le Gadget → L’Artisanat — Œuvre Outil — Une reconversion est toujours possible. Un métier qui détruit peut être quitté. Une organisation qui nuit peut changer. Le travail n’est pas une fatalité. L’Ignorance → La Prévention — La guérison n’est pas un état binaire — c’est un mouvement. Le corps peut récupérer, se réorganiser, trouver de nouveaux équilibres à tout âge.
+- 💧 Eau · Intégrations : Récupérer ses Torts — Reprendre ce qu’on avait projeté sur l’autre et le traiter comme sien, pour agir au lieu de râler.
+- 🍃 Air · Réflexions : Signe · ombre — La projection. Geste · lumière — Assumer. Récupérer ses torts.
+- ✨ Éther · Créations : 🧬 Le macaque japonais · 🐾 Le macaque japonais · 🐲 Ogoun
+
+**P04x7 ☀️ SI · L'Amour · L'Éducation contre le Mépris**
+- 👹 Punir la reconnaissance du tort
+- 🪨 Terre · Éléments : 31 · Ga — Gallium
+- 🔥 Feu · Actions : Le Gadget → L’Artisanat — Œuvre Outil — Reconnaître la valeur du travail réel — le soin, l’artisanat, la transmission. Un algorithme de trading ne crée pas plus de valeur qu’un soignant de nuit. L’Ignorance → La Prévention — Reconnaître les symptômes sans minimiser ni dramatiser — en soi et chez l’autre. La santé commence par l’écoute honnête du corps.
+- 💧 Eau · Intégrations : L’Éducation contre le Mépris — Répondre à l’ignorance par une transmission vérifiable plutôt que par le dédain.
+- 🍃 Air · Réflexions : Signe · ombre — Le mépris. Geste · lumière — L’éducation.
+- ✨ Éther · Créations : 🧬 Le suricate · 🐾 Le suricate · 🐲 Sarasvatī
+
+**P04x8 ⛲ ∞ · Le Génie · L’Inspiration Incarnée**
+- 👹 Casser l’essai plutôt que corriger
+- 🪨 Terre · Éléments : 32 · Ge — Germanium
+- 🔥 Feu · Actions : Le Gadget → L’Artisanat — Œuvre Outil — Faire une œuvre qui dure plutôt qu’un gadget qui se casse. L’intégrité artisanale est le refus de produire de la médiocrité sous pression de rentabilité. L’Ignorance → La Prévention — Distinguer trauma systémique et trouble individuel. Soin sans pathologisation — ne pas médicaliser la réaction normale à une situation anormale.
+- 💧 Eau · Intégrations : L’Inspiration Incarnée — Accueillir une intuition qui nous dépasse sans s’y perdre : la vérifier au réel et au temps avant d’en faire une mission.
+- 🍃 Air · Réflexions : Signe · ombre — Le délire mystique en réaction : se croire élu·e, missionné·e ou illuminé·e pour ne pas sentir ce qui fait mal. Geste · lumière — Le courage de redescendre : laisser l’intuition grandir en la confrontant au réel.
+- ✨ Éther · Créations : 🧬 Le phoque de Weddell · 🐾 Le phoque de Weddell · 🐲 Kāmadhenu
+
+### 👑 C5 · Souveraineté
+
+**P05x1 🌿 DO · Le Corps · Le Non sans Justification**
+- 👹 Conditionner le respect du corps
+- 🪨 Terre · Éléments : 33 · As — Arsenic
+- 🔥 Feu · Actions : V%ler → Consentir — Protéger ceux dont la vulnérabilité affaiblit leur capacité à dire non — état de choc, relation hiérarchique, isolement, intoxication, âge. La vulnérabilité n’est pas une opportunité.
+- 💧 Eau · Intégrations : Le Non sans Justification — Refuser d’abord, expliquer ensuite — ou jamais : le refus précède sa raison.
+- 🍃 Air · Réflexions : Signe · ombre — La soumission. Le « délaissement ». Le stockage — l’oubli, l’abandon. Geste · lumière — La mémoire. La légitime défense.
+- ✨ Éther · Créations : 🧬 Le hérisson · 🐾 Le hérisson · 🐲 Méduse
+
+**P05x2 🧭 RÉ · Le Lien · Évaluer le Coût du Départ**
+- 👹 Taxer la sortie du lien
+- 🪨 Terre · Éléments : 34 · Se — Sélénium
+- 🔥 Feu · Actions : V%ler → Consentir — Je suis responsable de vérifier activement le consentement — pas seulement d’attendre un "non" explicite. Le silence, la paralysie, l’inconfort ne sont pas des "oui".
+- 💧 Eau · Intégrations : Évaluer le Coût du Départ — Mesurer ce que coûterait partir : c’est la vraie mesure de sa liberté dans une situation.
+- 🍃 Air · Réflexions : Signe · ombre — L’utilisation. Le profit. Geste · lumière — L’intérêt. La valeur.
+- ✨ Éther · Créations : 🧬 Le labre nettoyeur · 🐾 Le labre nettoyeur · 🐲 Midas
+
+**P05x3 💧 MI · L'Empathie · La Responsabilité du Désir**
+- 👹 Exiger le bon ressenti
+- 🪨 Terre · Éléments : 35 · Br — Brome
+- 🔥 Feu · Actions : V%ler → Consentir — Ce qui a été pris sans consentement laisse une blessure réelle. La réparation — si elle est possible — demande reconnaissance, responsabilité et le respect du rythme de celui ou celle qui a été blessé·e.
+- 💧 Eau · Intégrations : La Responsabilité du Désir — Porter son désir comme le sien : il n’autorise rien et ne prouve rien sur l’autre.
+- 🍃 Air · Réflexions : Signe · ombre — Utiliser l’autre — ou soi — comme sa décharge, physique ou émotionnelle. Le viol. Geste · lumière — La responsabilisation.
+- ✨ Éther · Créations : 🧬 Le jardinier satiné · 🐾 Le jardinier satiné · 🐲 Pénélope
+
+**P05x4 💛 FA · La Bravoure · Vérifier l'Accord**
+- 👹 Faire agir sous menace
+- 🪨 Terre · Éléments : 36 · Kr — Krypton
+- 🔥 Feu · Actions : V%ler → Consentir — JE SUIS RESPONSABLE DE LA QUALITÉ DU CONSENTEMENT QUE JE REÇOIS D’AUTRUI. Le oui doit être libre, informé, réversible — et non obtenu par pression, surprise ou fatigue.
+- 💧 Eau · Intégrations : Vérifier l’Accord — Ne pas prendre le silence pour un oui : chercher l’accord exprimé, pas l’absence d’objection.
+- 🍃 Air · Réflexions : Signe · ombre — Le harcèlement — ou les pensées ressassantes. Geste · lumière — Le désir de faire plaisir.
+- ✨ Éther · Créations : 🧬 Le gibbon · 🐾 Le gibbon · 🐲 Apollon et Daphné
+
+**P05x5 🪨 SOL · Le Savoir · La Limite sans Plaidoirie**
+- 👹 Faire renoncer au Non
+- 🪨 Terre · Éléments : 37 · Rb — Rubidium
+- 🔥 Feu · Actions : V%ler → Consentir — L’autre n’est jamais un instrument du désir. Traiter l’autre comme une fin — une personne entière — est la condition du désir éthique et de la puissance véritable.
+- 💧 Eau · Intégrations : La Limite sans Plaidoirie — Poser une limite comme un fait, sans l’argumenter, pour qu’elle ne devienne pas un débat.
+- 🍃 Air · Réflexions : Signe · ombre — On considère l’autre comme un dû. L’exploitation, le profit. Geste · lumière — La reconnaissance de la valeur.
+- ✨ Éther · Créations : 🧬 Les champignons mycorhiziens · 🐾 L’huître · 🐲 Cendrillon (Rhodopis)
+
+**P05x6 🐲 LA · La Sagesse · L'Autonomie Contente**
+- 👹 Exiger l’approbation du jugement
+- 🪨 Terre · Éléments : 38 · Sr — Strontium
+- 🔥 Feu · Actions : V%ler → Consentir — Savoir c’est Pouvoir. Le désir qui sait attendre, qui écoute, qui honore le oui librement donné devient l’une des forces les plus puissantes et les plus belles du Vivant. 🔥
+- 💧 Eau · Intégrations : L’Autonomie Contente — Être assez soi pour ne pas prendre la place, les idées ou l’identité d’un autre.
+- 🍃 Air · Réflexions : Signe · ombre — Le remplacement. La récupération de l’identité de l’autre — le vol. Geste · lumière — L’autonomie. Le contentement.
+- ✨ Éther · Créations : 🧬 La rousserolle effarvatte · 🐾 La rousserolle effarvatte · 🐲 Jacob et Ésaü
+
+**P05x7 ☀️ SI · L'Amour · Voir l'Emprise que l'Accord Masque**
+- 👹 Exiger le pardon pour réparer
+- 🪨 Terre · Éléments : 39 · Y — Yttrium
+- 🔥 Feu · Actions : V%ler → Consentir — Reconnaître le désir de l’autre comme une réalité distincte du sien. Le désir n’autorise rien — il invite seulement. L’invitation peut être déclinée.
+- 💧 Eau · Intégrations : Voir l’Emprise que l’Accord Masque — Savoir qu’un « oui » donné sous emprise ne prouve pas le consentement : chercher les conditions, pas la réponse.
+- 🍃 Air · Réflexions : Signe · ombre — Première lecture : l’exploitation. Seconde lecture : on se sert de l’autre comme d’un trophée. Geste · lumière — La révélation. Et : comprendre que le trophée est la liberté — le respect.
+- ✨ Éther · Créations : 🧬 La souris · 🐾 La souris · 🐲 L'Oiseau de feu
+
+**P05x8 ⛲ ∞ · Le Génie · L'Humilité du Temps Long**
+- 👹 Imposer une transmission
+- 🪨 Terre · Éléments : 40 · Zr — Zirconium
+- 🔥 Feu · Actions : V%ler → Consentir — L’intégrité du désir — ne pas confondre ce qu’on veut et ce à quoi on a droit. La force du désir ne crée aucun droit sur l’autre. Jamais.
+- 💧 Eau · Intégrations : L’Humilité du Temps Long — Voir un dogme comme une construction datée — donc réversible — en le replaçant dans le temps long.
+- 🍃 Air · Réflexions : Signe · ombre — Une idéologie, un dogme : le patriarcat. Geste · lumière — L’épiphanie. La réalisation. L’humilité.
+- ✨ Éther · Créations : 🧬 L'orque · 🐾 L’orque · 🐲 Lilith
+
+### ⚖️ C6 · Juste Mesure
+
+**P06x1 🌿 DO · Le Corps · Le Soutien Immédiat**
+- 👹 Répartir le repos sans égard aux besoins
+- 🪨 Terre · Éléments : 41 · Nb — Niobium
+- 🔥 Feu · Actions : L’Amoral → L’Éthique — Les victimes, témoins et lanceurs d’alerte bénéficient d’une protection renforcée — leur parole ne peut être retournée contre eux.
+- 💧 Eau · Intégrations : Le Soutien Immédiat — Intervenir au premier signe, sans attendre que la gravité soit « suffisante » pour justifier d’agir.
+- 🍃 Air · Réflexions : Signe · ombre — La fuite. L’abandon. Non-assistance à personne en danger. Geste · lumière — Le soutien.
+- ✨ Éther · Créations : 🧬 La fourmi matabélé · 🐾 La fourmi matabélé · 🐲 Le Bon Samaritain
+
+**P06x2 🧭 RÉ · Le Lien · La Joie de l'Épanouissement d'Autrui**
+- 👹 Réserver la distance à soi
+- 🪨 Terre · Éléments : 42 · Mo — Molybdène
+- 🔥 Feu · Actions : L’Amoral → L’Éthique — L’anonymat institutionnel — « c’est pas moi, c’est les règles » — ne dissout pas la responsabilité individuelle. Chaque décision a un signataire.
+- 💧 Eau · Intégrations : La Joie de l’Épanouissement d’Autrui — Se réjouir sincèrement de la réussite de l’autre au lieu de la surveiller ou de la freiner.
+- 🍃 Air · Réflexions : Signe · ombre — Le harcèlement. Geste · lumière — Le plaisir de voir l’autre s’épanouir.
+- ✨ Éther · Créations : 🧬 Rhizobium · 🐾 L’abeille mellifère · 🐲 Les Charites (les Grâces)
+
+**P06x3 💧 MI · L'Empathie · Le Respect des Limites du Corps**
+- 👹 Hiérarchiser les vécus sans examen
+- 🪨 Terre · Éléments : 43 · Tc — Technétium
+- 🔥 Feu · Actions : L’Amoral → L’Éthique — Tout préjudice reconnu appelle une réparation proportionnée, concrète et centrée sur la restauration du vivant — pas uniquement punitive.
+- 💧 Eau · Intégrations : Le Respect des Limites du Corps — Tenir pour absolu le consentement de l’autre : ni insistance, ni surprise, ni interprétation à sa place.
+- 🍃 Air · Réflexions : Signe · ombre — Le viol. L’agression sexuelle. Geste · lumière — Le consentement. Le respect des limites.
+- ✨ Éther · Créations : 🧬 La cane colvert · 🐾 La cane colvert · 🐲 Durgā
+
+**P06x4 💛 FA · La Bravoure · Vouloir que l'Autre Prospère**
+- 👹 Reporter la charge du geste
+- 🪨 Terre · Éléments : 44 · Ru — Ruthénium
+- 🔥 Feu · Actions : L’Amoral → L’Éthique — Aucune procédure judiciaire ne peut être imposée sans que la partie lésée ait accès à une information claire sur ses droits et ses recours.
+- 💧 Eau · Intégrations : Vouloir que l’Autre Prospère — Souhaiter et soutenir la prospérité de l’autre, même quand elle ne passe pas par soi.
+- 🍃 Air · Réflexions : Signe · ombre — L’assassinat. La violence physique. Geste · lumière — Le désir de voir l’autre prospérer.
+- ✨ Éther · Créations : 🧬 Le paloverde, arbre-nourrice · 🐾 La poule · 🐲 Joseph et ses frères
+
+**P06x5 🪨 SOL · Le Savoir · Changer la Règle**
+- 👹 Exiger une preuve asymétrique
+- 🪨 Terre · Éléments : 45 · Rh — Rhodium
+- 🔥 Feu · Actions : L’Amoral → L’Éthique — La justice n’est pas une arme politique. Elle ne peut servir à écraser les faibles ou à protéger les puissants.
+- 💧 Eau · Intégrations : Changer la Règle — Viser la réparation du système plutôt que la victoire dans son propre cas.
+- 🍃 Air · Réflexions : Signe · ombre — Le vol. Geste · lumière — Le don. Le pardon.
+- ✨ Éther · Créations : 🧬 Les babouins de la Forest Troop · 🐾 Le babouin de la Forest Troop · 🐲 Le jugement de Salomon
+
+**P06x6 🐲 LA · La Sagesse · La Solidarité Structurelle**
+- 👹 Appliquer deux mesures
+- 🪨 Terre · Éléments : 46 · Pd — Palladium
+- 🔥 Feu · Actions : L’Amoral → L’Éthique — Toute condamnation est révisable si la vérité évolue. La justice n’est pas infaillible — elle doit rester humble et corrigible.
+- 💧 Eau · Intégrations : La Solidarité Structurelle — Répondre à une injustice en voyant la structure qui la produit, et s’allier à tous ceux qu’elle touche.
+- 🍃 Air · Réflexions : Signe · ombre — L’impunité quand ça tombe vers soi — on ne veut plus la justice, on veut la même impunité que l’autre. La vengeance quand ça tombe vers l’autre — on prend au lieu de réparer, en croyant réparer. Un seul mot les tient : le ressentiment, au sens exact — l’envie devenue morale. Geste · lumière — La solidarité. (Second tour : le même mot, à l’identique.)
+- ✨ Éther · Créations : 🧬 Le manchot empereur · 🐾 Le manchot empereur · 🐲 Hiawatha et le Grand Pacificateur
+
+**P06x7 ☀️ SI · L'Amour · L'Estime Réparatrice**
+- 👹 Faire payer la reconnaissance
+- 🪨 Terre · Éléments : 47 · Ag — Argent
+- 🔥 Feu · Actions : L’Amoral → L’Éthique — Nommer les actes par leur nom — un abus est un abus, une violence est une violence. La justice commence par refuser le langage qui euphémise.
+- 💧 Eau · Intégrations : L’Estime Réparatrice — Distinguer reconnaître un tort (dire) et réparer un dommage (faire), et exiger les deux.
+- 🍃 Air · Réflexions : Signe · ombre — Le mépris. Geste · lumière — L’estime.
+- ✨ Éther · Créations : 🧬 La corneille d'Amérique · 🐾 La corneille d’Amérique · 🐲 La pesée du cœur
+
+**P06x8 ⛲ ∞ · Le Génie · La Réciprocité Descendante**
+- 👹 Réserver le droit à l’essai
+- 🪨 Terre · Éléments : 48 · Cd — Cadmium
+- 🔥 Feu · Actions : L’Amoral → L’Éthique — La loi s’applique à tous sans exception de statut, de richesse ou de notoriété. L’immunité institutionnelle est une brèche d’intégrité.
+- 💧 Eau · Intégrations : La Réciprocité Descendante — Reconnaître que plus on a de pouvoir, plus on doit — et le rendre à ceux qui en portent les effets.
+- 🍃 Air · Réflexions : Signe · ombre — L’objetisation : traiter l’autre comme un pantin à son service, une soumise. L’enfantisation — l’adultisme. Geste · lumière — La réciprocité.
+- ✨ Éther · Créations : 🧬 Le figuier et sa guêpe · 🐾 La guêpe du figuier · 🐲 Les Dioscures
+
+### 📜 C7 · Trace
+
+**P07x1 🌿 DO · Le Corps · Noter à Chaud**
+- 👹 Effacer un signal corporel
+- 🪨 Terre · Éléments : 49 · In — Indium
+- 🔥 Feu · Actions : La Propagande → La Culture — Les cultures menacées, les langues minoritaires, les savoirs traditionnels méritent une protection active — pas seulement une tolérance passive.
+- 💧 Eau · Intégrations : Noter à Chaud — Écrire les faits au moment où ils arrivent, avant de les comprendre, pour que la mémoire ne réécrive pas.
+- 🍃 Air · Réflexions : Signe · ombre — L’oubli. Geste · lumière — La trace. La PsychaTrice.
+- ✨ Éther · Créations : 🧬 La tortue caouanne · 🐾 La tortue caouanne · 🐲 Léthé et Mnémosyne
+
+**P07x2 🧭 RÉ · Le Lien · Aimer l'Organique**
+- 👹 Réécrire l’accord de lien
+- 🪨 Terre · Éléments : 50 · Sn — Étain
+- 🔥 Feu · Actions : La Propagande → La Culture — Les États, institutions et médias qui ont produit ou diffusé de la propagande sont responsables de ses conséquences réelles sur les personnes.
+- 💧 Eau · Intégrations : Aimer l’Organique — Accepter le désordre vivant des cycles au lieu d’exiger une propreté parfaite — de la maison comme du récit.
+- 🍃 Air · Réflexions : Signe · ombre — La maniaquerie. Le TOC de ménage — ou l’anorexie. Geste · lumière — Apprendre à aimer l’organique : la vie est organisée et fouillis, en cycles ; donc apprendre le plaisir de chaque étape du cycle.
+- ✨ Éther · Créations : 🧬 Le bousier · 🐾 Le bousier · 🐲 Khépri
+
+**P07x3 💧 MI · L'Empathie · Honorer sa Différence**
+- 👹 Remplacer le vécu rapporté
+- 🪨 Terre · Éléments : 51 · Sb — Antimoine
+- 🔥 Feu · Actions : La Propagande → La Culture — La restitution des objets culturels pillés, la reconnaissance des esclavages et colonisations dans les programmes scolaires, le financement des langues menacées.
+- 💧 Eau · Intégrations : Honorer sa Différence — Reconnaître ce qui fait sa singularité et la garder, plutôt que de se conformer à la norme du moment.
+- 🍃 Air · Réflexions : Signe · ombre — La superficialité. La mode — être comme tout le monde, « être tendance ». Ou bien le culturisme. Geste · lumière — Reconnaître son ipséité. Honorer sa différence.
+- ✨ Éther · Créations : 🧬 Le zèbre · 🐾 Le zèbre · 🐲 Le Vilain Petit Canard
+
+**P07x4 💛 FA · La Bravoure · L'Ancrage par le Geste**
+- 👹 Effacer le geste accompli
+- 🪨 Terre · Éléments : 52 · Te — Tellure
+- 🔥 Feu · Actions : La Propagande → La Culture — Une culture ne s’impose pas — elle se partage. Le consentement culturel est le respect des frontières entre inspiration et appropriation.
+- 💧 Eau · Intégrations : L’Ancrage par le Geste — Inscrire ce qu’on veut retenir dans un geste répété du corps plutôt que dans une pensée.
+- 🍃 Air · Réflexions : Signe · ombre — L’automutilation. Geste · lumière — L’ancrage. Pour s’en souvenir il faut le faire, pas seulement y penser.
+- ✨ Éther · Créations : 🧬 L'oie cendrée · 🐾 L’oie cendrée · 🐲 Agdistis et Attis
+
+**P07x5 🪨 SOL · Le Savoir · Rendre la Vérité Disponible**
+- 👹 Retirer la pièce décisive
+- 🪨 Terre · Éléments : 53 · I — Iode
+- 🔥 Feu · Actions : La Propagande → La Culture — L’art et la culture ne sont pas des outils de propagande, de manipulation ou de soft power — ils appartiennent au Vivant.
+- 💧 Eau · Intégrations : Rendre la Vérité Disponible — Ne pas garder pour soi une vérité qui concerne les autres : la conserver, c’est la rendre accessible, pas l’enfermer.
+- 🍃 Air · Réflexions : Signe · ombre — La forme : un paradoxe — retenir la vérité, c’est l’effacer. Garder détruit. Le symptôme : la confusion désorganisationnelle — un système où plus personne ne retrouve rien. En archivistique c’est un fait établi : un document introuvable est fonctionnellement détruit. Geste · lumière — La trace.
+- ✨ Éther · Créations : 🧬 L'écureuil · 🐾 L’écureuil · 🐲 Fáfnir
+
+**P07x6 🐲 LA · La Sagesse · Reconnaître les Désirs de l'Autre**
+- 👹 Oublier la règle après coup
+- 🪨 Terre · Éléments : 54 · Xe — Xénon
+- 🔥 Feu · Actions : La Propagande → La Culture — Les récits historiques évoluent quand de nouvelles preuves émergent. Une nation mature révise ses mythes — elle ne s’y accroche pas pour survivre.
+- 💧 Eau · Intégrations : Reconnaître les Désirs de l’Autre — Voir ce que l’autre veut pour lui-même, distinct de ce qu’on voudrait pour lui.
+- 🍃 Air · Réflexions : Signe · ombre — Utiliser l’autre pour réaliser ses propres rêves — les mères qui inscrivent leurs enfants à des concours de mini-miss, et ce qui leur ressemble. Geste · lumière — Reconnaître les désirs de l’autre.
+- ✨ Éther · Créations : 🧬 Le geai des chênes · 🐾 Le geai des chênes · 🐲 Iphigénie
+
+**P07x7 ☀️ SI · L'Amour · Se Reconnaître Vulnérable comme Tous**
+- 👹 Effacer le tort de l’histoire
+- 🪨 Terre · Éléments : 55 · Cs — Césium
+- 🔥 Feu · Actions : La Propagande → La Culture — Reconnaître l’histoire entière — les crimes, les colonisations, les génocides — sans euphémisme ni relativisme. La mémoire honnête est la condition de la paix.
+- 💧 Eau · Intégrations : Se Reconnaître Vulnérable comme Tous — Sortir du « ça ne peut pas m’arriver » : se savoir exposé comme les autres, pour se protéger et protéger.
+- 🍃 Air · Réflexions : Signe · ombre — La justification. La négation du type « ça ne peut pas m’arriver à moi ». Geste · lumière — « Je suis comme les autres. »
+- ✨ Éther · Créations : 🧬 Le banc de sardines · 🐾 Le banc de sardines · 🐲 Crésus et Solon
+
+**P07x8 ⛲ ∞ · Le Génie · Vérifier Pièce par Pièce**
+- 👹 Effacer l’origine d’une amélioration
+- 🪨 Terre · Éléments : 56 · Ba — Baryum
+- 🔥 Feu · Actions : La Propagande → La Culture — L’archiviste, l’historien, le journaliste servent la vérité — pas le récit du pouvoir. La propagande est la corruption de la culture.
+- 💧 Eau · Intégrations : Vérifier Pièce par Pièce — Tester chaque élément d’un ensemble, parce qu’un tout cohérent peut être fait de pièces fausses.
+- 🍃 Air · Réflexions : Signe · ombre — La prétention. Geste · lumière — La reconnaissance. L’humilité.
+- ✨ Éther · Créations : 🧬 L’abeille mellifère hygiénique · 🐾 L’abeille mellifère · 🐲 La Tour de Babel
+
+### 🌈 C8 · Spectre
+
+**P08x1 🌿 DO · Le Corps · Le Regard Mobile**
+- 👹 Réduire le corps au rendement
+- 🪨 Terre · Éléments : 57 · La — Lanthane
+- 🔥 Feu · Actions : La Cacophonie → L’Esthétique — Les personnes sensibles à l’environnement sensoriel — autistes, hyperesthésiques, traumatisés — méritent des espaces accessibles à leur système nerveux. La Perte de Sens → L’Évidence — La perte de sens est une blessure réelle — dépression, trauma, deuil. Ceux qui ont perdu le fil méritent un espace de soin, pas de jugement.
+- 💧 Eau · Intégrations : Le Regard Mobile — Retrouver la vue par le mouvement du corps plutôt que par l’effort de regarder.
+- 🍃 Air · Réflexions : Signe · ombre — L’apathie. L’ignorance. Geste · lumière — Bouger. Un corps fixe a un regard fixe ; le balayage revient avec le mouvement. L’acte du Champ le fait déjà : nommer trois beautés force à rebalayer.
+- ✨ Éther · Créations : 🧬 Le caméléon · 🐾 Le caméléon · 🐲 Les Grées
+
+**P08x2 🧭 RÉ · Le Lien · Changer de Question**
+- 👹 Réduire le lien à sa fréquence
+- 🪨 Terre · Éléments : 58 · Ce — Cérium
+- 🔥 Feu · Actions : La Cacophonie → L’Esthétique — L’architecte, l’urbaniste, le designer qui crée des espaces dégradants, anxiogènes ou inhabités est responsable de leur impact sur le vivant. La Perte de Sens → L’Évidence — Je suis responsable du sens que je cultive — et des actes que cette signification produit dans ma vie et dans celle des autres.
+- 💧 Eau · Intégrations : Changer de Question — Quand la recherche tourne en rond, reformuler la question plutôt que chercher plus fort la même réponse.
+- 🍃 Air · Réflexions : Signe · ombre — La détermination à chercher, l’ouverture aux réponses, la prise en compte des réponses. — Autrement dit : il ressemble à quelqu’un qui fait tout bien. Geste · lumière — Changer de question, pas de réponse.
+- ✨ Éther · Créations : 🧬 La pipistrelle · 🐾 La pipistrelle · 🐲 Le nœud gordien
+
+**P08x3 💧 MI · L'Empathie · Nommer Avant d'Expliquer**
+- 👹 Réduire le vécu à une apparence
+- 🪨 Terre · Éléments : 59 · Pr — Praséodyme
+- 🔥 Feu · Actions : La Cacophonie → L’Esthétique — Les territoires défigurés — zones industrielles abandonnées, banlieues sans verdure ni beauté — méritent des projets de réparation esthétique et écologique. La Perte de Sens → L’Évidence — Le sens perdu peut se retrouver — par le soin, la création, la curiosité revenue, le retour à ce qui compte vraiment. La réparation du sens est le plus profond des soins.
+- 💧 Eau · Intégrations : Nommer Avant d’Expliquer — Mettre un mot précis sur la sensation avant d’en chercher la cause.
+- 🍃 Air · Réflexions : Signe · ombre — L’alexithymie — ne pas savoir nommer ce qu’il se passe. Le flou, la confusion. Geste · lumière — Nommer la sensation avant de nommer la cause.
+- ✨ Éther · Créations : 🧬 Le chien de prairie · 🐾 Le chien de prairie · 🐲 Adam nommant les vivants
+
+**P08x4 💛 FA · La Bravoure · La Circonstance avant le Caractère**
+- 👹 Réduire l’action au résultat visible
+- 🪨 Terre · Éléments : 60 · Nd — Néodyme
+- 🔥 Feu · Actions : La Cacophonie → L’Esthétique — L’espace public partagé — sonore, visuel, architectural — appartient à tous. Imposer une cacophonie visuelle ou sonore est une violation du consentement collectif. La Perte de Sens → L’Évidence — Choisir son sens. Une vie habitée est une vie consentie. Le refus du sens imposé est déjà un acte de souveraineté.
+- 💧 Eau · Intégrations : La Circonstance avant le Caractère — Expliquer un comportement par la situation avant de le mettre sur le compte de la personne.
+- 🍃 Air · Réflexions : Signe · ombre — On reconnaît l’autre par sa différence, ou par nos ressemblances. On ne le reconnaît pas en niant sa différence et nos ressemblances. Geste · lumière — Chercher la circonstance avant le caractère. Une question suffit : « qu’est-ce qui, dans sa situation, rendrait ça normal ? »
+- ✨ Éther · Créations : 🧬 La seiche commune · 🐾 La seiche commune · 🐲 Ulysse reconnu par son chien Argos
+
+**P08x5 🪨 SOL · Le Savoir · La Règle d'Arrêt**
+- 👹 Réduire le savoir à un score
+- 🪨 Terre · Éléments : 61 · Pm — Prométhium
+- 🔥 Feu · Actions : La Cacophonie → L’Esthétique — L’art n’est pas un outil de marketing ou de propagande. Quand la beauté est mise au service de la manipulation, elle devient une arme. La Perte de Sens → L’Évidence — La Vie n’est pas un moyen. Réduire tout à un calcul coût/bénéfice rate l’évidence : c’est le sens, pas la logique froide, qui fait tenir debout.
+- 💧 Eau · Intégrations : La Règle d’Arrêt — Décider avant de chercher ce qui suffira pour conclure, pour ne pas chercher sans fin.
+- 🍃 Air · Réflexions : Signe · ombre — Quand on a besoin de voir le système dans lequel ça évolue. 🌱 Geste · lumière — Fixer d’avance ce qui suffira. La règle d’arrêt se décide avant de regarder, jamais pendant.
+- ✨ Éther · Créations : 🧬 La mésange à tête noire · 🐾 La mésange à tête noire · 🐲 Prométhée
+
+**P08x6 🐲 LA · La Sagesse · Chercher le Cas Contraire**
+- 👹 Réduire la justice au seul centre
+- 🪨 Terre · Éléments : 62 · Sm — Samarium
+- 🔥 Feu · Actions : La Cacophonie → L’Esthétique — La beauté peut revenir là où elle a été détruite. Un espace, un visage, une relation peut retrouver son harmonie. L’harmonie est toujours un choix possible. La Perte de Sens → L’Évidence — Si le sens s’efface, alors il peut aussi revenir. L’évidence n’est jamais définitivement perdue — elle attend qu’on la regarde à nouveau avec des yeux disponibles.
+- 💧 Eau · Intégrations : Chercher le Cas Contraire — Tester sa théorie en cherchant ce qui la réfuterait — surtout les cas qu’on ne voit pas (le biais du survivant).
+- 🍃 Air · Réflexions : Signe · ombre — La xénophobie — qui monte des murs et bâtit des armées contre la différence. Geste · lumière — Chercher l’avion qui n’est pas revenu. Demander à quoi ressemblerait un cas qui donnerait tort — et si un tel cas pourrait seulement parvenir jusqu’ici.
+- ✨ Éther · Créations : 🧬 Le bourdon terrestre · 🐾 Le bourdon terrestre · 🐲 Ruth la Moabite
+
+**P08x7 ☀️ SI · L'Amour · La Case Hasard**
+- 👹 Réduire l’histoire à son embellie
+- 🪨 Terre · Éléments : 63 · Eu — Europium
+- 🔥 Feu · Actions : La Cacophonie → L’Esthétique — La beauté n’est pas superficielle — elle est un signe de cohérence. Reconnaître ce qui est harmonieux, ce qui est cacophonique, ce qui blesse ou répare l’espace commun. La Perte de Sens → L’Évidence — Reconnaître le sens là où il vit — dans le geste quotidien, la lumière fugace, la rencontre inattendue. Le sens ne se fabrique pas, il se reconnaît.
+- 💧 Eau · Intégrations : La Case Hasard — Accepter qu’une coïncidence puisse ne rien vouloir dire, pour que les vrais signes gardent leur poids.
+- 🍃 Air · Réflexions : Signe · ombre — La question n’était pas assez précise — aveugle à quoi ? Une fois l’objet posé, la réponse vient : si on regarde trop les autres, on s’oublie soi ; si on se regarde trop soi, on en oublie les autres. (Et l’obsession, si ça existe.) Geste · lumière — Rétablir le pôle éteint — et garder une case « hasard » ouverte, parce qu’accepter qu’une chose puisse ne rien vouloir dire est ce qui redonne du poids aux signes.
+- ✨ Éther · Créations : 🧬 Le pigeon de Skinner · 🐾 Le pigeon · 🐲 Tyché (Fortuna)
+
+**P08x8 ⛲ ∞ · Le Génie · Le Détail Irréductible**
+- 👹 Réduire la création à son prix
+- 🪨 Terre · Éléments : 64 · Gd — Gadolinium
+- 🔥 Feu · Actions : La Cacophonie → L’Esthétique — La forme et le fond doivent être cohérents. Un discours beau qui cache une réalité laide est une manipulation esthétique — une forme de mensonge. La Perte de Sens → L’Évidence — Vivre en accord avec ce qui fait sens pour soi — sans se trahir pour plaire à un récit extérieur ou à une injonction sociale.
+- 💧 Eau · Intégrations : Le Détail Irréductible — Garder en vue un fait que sa grande théorie n’explique pas, pour que l’unité ne devienne pas aveuglement.
+- 🍃 Air · Réflexions : Signe · ombre — Voir & Agir en fonction des Causes & des Conséquences, pour être Juste. Je Prie & J’Agis Pour La Vie. Geste · lumière — Nommer une différence que la théorie n’explique pas. Un seul détail irréductible suffit à tenir le niveau honnête.
+- ✨ Éther · Créations : 🧬 L'ornithorynque · 🐾 L’ornithorynque · 🐲 Heimdall et Bifröst
+
+### ꩜ C9 · Temps
+
+**P09x1 🌿 DO · Le Corps · Choisir avant de Comprendre**
+- 👹 Reconduire la surcharge
+- 🪨 Terre · Éléments : 65 · Tb — Terbium
+- 🔥 Feu · Actions : La Boucle → La Réversibilité — Ceux qui sont pris dans des boucles traumatiques méritent un espace sûr pour en sortir — pas des injonctions à "avancer" mais un soin véritable du rythme propre à chacun.
+- 💧 Eau · Intégrations : Choisir avant de Comprendre — Interrompre le comblement compulsif par un choix corporel simple, sans attendre d’avoir compris la cause.
+- 🍃 Air · Réflexions : Signe · ombre — Prendre n’importe quoi pour se combler — physiquement ; et psychiquement, prendre n’importe quel prétexte pour ne pas couper la boucle. On ne choisit pas, on prend n’importe quoi. Geste · lumière — La réalisation. Le libre arbitre. La ConScience de l’importance du choix.
+- ✨ Éther · Créations : 🧬 L’écrevisse de Louisiane · 🐾 L’écrevisse de Louisiane · 🐲 Héraclès à la croisée des chemins
+
+**P09x2 🧭 RÉ · Le Lien · La Dégustation**
+- 👹 Répéter l’accord non tenu
+- 🪨 Terre · Éléments : 66 · Dy — Dysprosium
+- 🔥 Feu · Actions : La Boucle → La Réversibilité — Je suis responsable de mes propres récidives — reconnaître la boucle est le premier pas vers sa sortie. L’acrasie est une information, pas une condamnation.
+- 💧 Eau · Intégrations : La Dégustation — Faire croître le plaisir par l’attention plutôt que par la quantité.
+- 🍃 Air · Réflexions : Signe · ombre — Le gavage, la boulimie — sur soi ou sur l’autre, sur le plan physique ou psychique. L’étouffement, le mal-être. Puis la culpabilité. Geste · lumière — Le désir de jouir encore et encore, toujours plus fort : la dégustation.
+- ✨ Éther · Créations : 🧬 Le condylure étoilé · 🐾 Le condylure étoilé · 🐲 Les Lotophages
+
+**P09x3 💧 MI · L'Empathie · Humaniser**
+- 👹 Répéter l’invalidation
+- 🪨 Terre · Éléments : 67 · Ho — Holmium
+- 🔥 Feu · Actions : La Boucle → La Réversibilité — Ce qui s’est figé peut se remettre en mouvement. La réparation passe souvent par accepter enfin de changer ce qu’on croyait immuable en soi.
+- 💧 Eau · Intégrations : Humaniser — Rendre à l’autre son statut de sujet sacré, en sortant de la logique de proie et de consommation.
+- 🍃 Air · Réflexions : Signe · ombre — La consommation. La capture de sa proie — l’objetisation. Geste · lumière — Le retour du sacré. La reconnaissance de l’être — l’humanisation.
+- ✨ Éther · Créations : 🧬 Le grand dauphin · 🐾 Le grand dauphin · 🐲 La Belle et la Bête
+
+**P09x4 💛 FA · La Bravoure · L'Attention Suivie**
+- 👹 Reconduire le travail perdu
+- 🪨 Terre · Éléments : 68 · Er — Erbium
+- 🔥 Feu · Actions : La Boucle → La Réversibilité — Évoluer exige de consentir à ne plus être qui on était. La croissance réelle demande un deuil — le consentement au changement est la condition de la métamorphose.
+- 💧 Eau · Intégrations : L’Attention Suivie — Passer de l’intention au soin concret et régulier du lien, sans attendre la crise ni la réconciliation.
+- 🍃 Air · Réflexions : Signe · ombre — La destruction. Geste · lumière — La mise en application : après l’intention, l’attention — le soin et la protection.
+- ✨ Éther · Créations : 🧬 Le crocodile du Nil · 🐾 Le crocodile du Nil · 🐲 Hestia
+
+**P09x5 🪨 SOL · Le Savoir · Passer à la Pratique**
+- 👹 Répéter la donnée réfutée
+- 🪨 Terre · Éléments : 69 · Tm — Thulium
+- 🔥 Feu · Actions : La Boucle → La Réversibilité — L’évolution n’est pas au service de la performance. Elle est la Vie qui se renouvelle pour le plaisir d’être plus elle-même — pas pour cocher des cases.
+- 💧 Eau · Intégrations : Passer à la Pratique — Transformer une connaissance en habitude réelle plutôt que d’accumuler de la théorie.
+- 🍃 Air · Réflexions : Signe · ombre — Le toujours plus — ne jamais rien perdre. Geste · lumière — La pratique, après la théorie.
+- ✨ Éther · Créations : 🧬 Le pika d'Amérique · 🐾 Le pika d’Amérique · 🐲 Les Danaïdes
+
+**P09x6 🐲 LA · La Sagesse · La Gratitude Horizontale**
+- 👹 Reconduire le double standard
+- 🪨 Terre · Éléments : 70 · Yb — Ytterbium
+- 🔥 Feu · Actions : La Boucle → La Réversibilité — La Réversibilité est L’Art de Faire des Miracles. Chaque erreur devient leçon, chaque boucle peut devenir spirale ascendante. Demain toujours plus fort. 🌱
+- 💧 Eau · Intégrations : La Gratitude Horizontale — Remplacer la comparaison verticale (monter, dépasser) par la reconnaissance de ce que chacun apporte.
+- 🍃 Air · Réflexions : Signe · ombre — Toujours plus pour moi et moins pour les autres, pour « monter les échelons pyramidaux ». Geste · lumière — L’humilité. La reconnaissance, la gratitude. « Choose wisely, empathy only — ainsi : je ne t’envie pas, je te remercie. » L’épiphanie.
+- ✨ Éther · Créations : 🧬 Le camphrier de Bornéo · 🐾 Le manchot empereur · 🐲 Icare
+
+**P09x7 ☀️ SI · L'Amour · Nourrir plutôt qu'Accumuler**
+- 👹 Prendre l’accalmie pour la réparation
+- 🪨 Terre · Éléments : 71 · Lu — Lutécium
+- 🔥 Feu · Actions : La Boucle → La Réversibilité — Reconnaître quand on tourne en rond — la boucle se détecte avant de pouvoir être sortie. Voir le schéma qui se répète est déjà un acte de conscience.
+- 💧 Eau · Intégrations : Nourrir plutôt qu’Accumuler — Faire circuler ce qu’on a — savoir, argent, temps — vers ceux qui grandissent, plutôt que de l’amasser.
+- 🍃 Air · Réflexions : Signe · ombre — Première lecture : le capitalisme. Seconde lecture : l’accumulation. Geste · lumière — Le nourrissement, l’éducation. Et : la générosité.
+- ✨ Éther · Créations : 🧬 La baleine (chute de baleine) · 🐾 La baleine · 🐲 La corne d'Amalthée
+
+**P09x8 ⛲ ∞ · Le Génie · Coopérer sans Fusionner**
+- 👹 Répéter sans transfert
+- 🪨 Terre · Éléments : 72 · Hf — Hafnium
+- 🔥 Feu · Actions : La Boucle → La Réversibilité — L’intégrité de l’évolution — changer en restant soi. Pas de métamorphose par capitulation, mais par approfondissement de ce qu’on est vraiment.
+- 💧 Eau · Intégrations : Coopérer sans Fusionner — Préférer la coopération à la compétition, en gardant les rôles distincts.
+- 🍃 Air · Réflexions : Signe · ombre — La compétition. Geste · lumière — La coopération.
+- ✨ Éther · Créations : 🧬 La mitochondrie · 🐾 Le poisson-clown · 🐲 Le barattage de l'océan de lait
+
+### 💍 C10 · Alliance
+
+**P10x1 🌿 DO · Le Corps · La Présence sans Tâche**
+- 👹 Gagner sa place par l’épuisement
+- 🪨 Terre · Éléments : 73 · Ta — Tantale
+- 🔥 Feu · Actions : L’Ignorance → La Reliance — Dans une relation inégale en termes d’âge, de santé ou de statut, la partie en position de force a une responsabilité de soin accru envers l’autre.
+- 💧 Eau · Intégrations : La Présence sans Tâche — Être ensemble sans rien avoir à faire, assez longtemps pour que le corps se rassure.
+- 🍃 Air · Réflexions : Signe · ombre — Le froid. Geste · lumière — La présence sans tâche. Être dans la même pièce sans rien avoir à faire ensemble, assez longtemps pour que le corps mette sa lecture à jour.
+- ✨ Éther · Créations : 🧬 Le gélada · 🐾 Le gélada · 🐲 Tantale
+
+**P10x2 🧭 RÉ · Le Lien · Le Critère Nommé**
+- 👹 Rester ensemble sous exclusion
+- 🪨 Terre · Éléments : 74 · W — Tungstène
+- 🔥 Feu · Actions : L’Ignorance → La Reliance — Nommer ce qu’on fait — ce qu’on donne, ce qu’on prend, ce qu’on promet, ce qu’on retire. L’ambiguïté entretenue dans une relation est une forme de violence douce.
+- 💧 Eau · Intégrations : Le Critère Nommé — Savoir pourquoi on a choisi un lien, et le dire : un lien qui a un critère reste un choix, pas une dette.
+- 🍃 Air · Réflexions : Signe · ombre — Une soumission — un fardeau. Geste · lumière — Nommer à voix haute le seul critère qui a fait choisir. Un lien qui a un critère devient révocable, et c’est précisément ce qui le rend choisi.
+- ✨ Éther · Créations : 🧬 Le bernard-l'ermite · 🐾 Le bernard-l’ermite · 🐲 Atlas
+
+**P10x3 💧 MI · L'Empathie · La Confidence Risquée**
+- 👹 Accorder l’écoute à la loyauté
+- 🪨 Terre · Éléments : 75 · Re — Rhénium
+- 🔥 Feu · Actions : L’Ignorance → La Reliance — Les blessures relationnelles méritent d’être nommées et réparées — pas refoulées. Demander pardon sincèrement et changer de comportement est le minimum.
+- 💧 Eau · Intégrations : La Confidence Risquée — Rompre la solitude par une vérité qui expose, adressée à une seule personne choisie.
+- 🍃 Air · Réflexions : Signe · ombre — L’infini, mais connoté négativement. Un vide spatial. Une solitude profonde. — Un vide existentiel. Geste · lumière — Une confidence qui coûte. Pas la plus intime — la plus risquée.
+- ✨ Éther · Créations : 🧬 La baleine « 52 hertz » · 🐾 La baleine à bosse · 🐲 Gilgamesh et Enkidu
+
+**P10x4 💛 FA · La Bravoure · Écrire le Pacte**
+- 👹 Faire de l’engagement un sacrifice
+- 🪨 Terre · Éléments : 76 · Os — Osmium
+- 🔥 Feu · Actions : L’Ignorance → La Reliance — Chaque étape d’une relation — amitié, amour, intimité, rupture — se fait par consentement mutuel, pas par pression ou habitude non questionnée.
+- 💧 Eau · Intégrations : Écrire le Pacte — Rendre visibles les loyautés implicites en les écrivant, pour les choisir ou les dissoudre.
+- 🍃 Air · Réflexions : Signe · ombre — Le manque de jouissance physique & d’élévation psychique. Geste · lumière — Écrire le Pacte. Rendre la loyauté visible la transforme en serment ou la dissout, et les deux issues libèrent.
+- ✨ Éther · Créations : 🧬 La grue du Japon · 🐾 La grue du Japon · 🐲 Tyr et Fenrir
+
+**P10x5 🪨 SOL · Le Savoir · Demander de l'Aide**
+- 👹 Lier le savoir à l’obéissance
+- 🪨 Terre · Éléments : 77 · Ir — Iridium
+- 🔥 Feu · Actions : L’Ignorance → La Reliance — L’autre n’est pas un miroir, un thérapeute gratuit, un souffre-douleur ou un marchepied. Il est une fin en soi.
+- 💧 Eau · Intégrations : Demander de l’Aide — Accepter de dépendre de l’autre pour ce qu’on pourrait faire seul, pour que la limite devienne une frontière et non un mur.
+- 🍃 Air · Réflexions : Signe · ombre — Quand la protection va au-delà de la menace réelle. Geste · lumière — Demander une chose qu’on aurait pu faire soi-même. C’est le seul geste qui prouve que la limite est une frontière.
+- ✨ Éther · Créations : 🧬 Le poisson-clown et l'anémone · 🐾 Le poisson-clown · 🐲 Le Roi Pêcheur
+
+**P10x6 🐲 LA · La Sagesse · L'Erreur Admise par le Haut**
+- 👹 Faire taire le témoin du groupe
+- 🪨 Terre · Éléments : 78 · Pt — Platine
+- 🔥 Feu · Actions : L’Ignorance → La Reliance — Toute relation peut évoluer — se transformer, s’approfondir, se distendre ou se clore avec dignité. La rupture est un droit, pas une trahison.
+- 💧 Eau · Intégrations : L’Erreur Admise par le Haut — Créer la sécurité d’un groupe en reconnaissant publiquement ses erreurs quand on a de l’autorité.
+- 🍃 Air · Réflexions : Signe · ombre — La fermeture — « l’entre-soi ». Geste · lumière — Que quelqu’un qui a du crédit admette une erreur en premier. La sécurité ne se décrète pas, elle se démontre, et toujours par le haut.
+- ✨ Éther · Créations : 🧬 Le loup · 🐾 Le loup · 🐲 David et Nathan
+
+**P10x7 ☀️ SI · L'Amour · Le Désaccord Vivant**
+- 👹 Appartenir à condition d’oublier
+- 🪨 Terre · Éléments : 79 · Au — Or
+- 🔥 Feu · Actions : L’Ignorance → La Reliance — Voir l’autre tel qu’il est — pas comme on voudrait qu’il soit. La rencontre réelle commence par la reconnaissance de l’altérité.
+- 💧 Eau · Intégrations : Le Désaccord Vivant — Garder au moins un désaccord assumé dans une alliance : la preuve que les deux existent.
+- 🍃 Air · Réflexions : Signe · ombre — La fusion à soi permet la complémentarité avec l’autre — Je Suis Moi Avec L’Autre. La fusion n’est pas le contraire de l’isolement, puisque être avec quelqu’un n’égale pas être cette personne. Elle en est l’opposé ; l’inverse, c’est la Complémentarité. Geste · lumière — Garder un désaccord vivant à l’intérieur de l’alliance. Un seul suffit, et il faut qu’il dure.
+- ✨ Éther · Créations : 🧬 Le coyote et le blaireau · 🐾 Le coyote et le blaireau · 🐲 Les Ases et les Vanes
+
+**P10x8 ⛲ ∞ · Le Génie · L'Engagement Daté**
+- 👹 Transmettre seulement la doctrine
+- 🪨 Terre · Éléments : 80 · Hg — Mercure
+- 🔥 Feu · Actions : L’Ignorance → La Reliance — Être qui on est dans la relation — ne pas jouer un rôle pour plaire ou être accepté. L’amour qui exige qu’on se trahisse n’est pas de l’amour.
+- 💧 Eau · Intégrations : L’Engagement Daté — Transformer un vœu vague en dette précise : à qui, quoi, pour quand.
+- 🍃 Air · Réflexions : Signe · ombre — La Relation de Confiance — la connexion, la réflexion, la reconnaissance. Geste · lumière — Nommer une personne, et une chose qu’on lui doit pour une date.
+- ✨ Éther · Créations : 🧬 Les fourmis légionnaires · 🐾 La fourmi légionnaire · 🐲 Hermès
+
+### 🥚 C11 · Offrande
+
+**P11x1 🌿 DO · Le Corps · Le Don de Soi Courageux**
+- 👹 Extraire le travail corporel
+- 🪨 Terre · Éléments : 81 · Tl — Thallium
+- 🔥 Feu · Actions : La ReProduction → La ProCréation — L’enfant à naître, l’enfant né, méritent les conditions de sécurité, d’amour et de stabilité les plus favorables à leur développement. La Langue de Bois · le Charabia → L’Éloquence — Le langage qui cible les peurs, les insécurités ou les vulnérabilités d’une personne pour la contrôler est une violence — même en douceur.
+- 💧 Eau · Intégrations : Le Don de Soi Courageux — Contribuer à ce qui fait vivre à la mesure de ses ressources, sans confondre générosité, sacrifice imposé et obligation de rendre immédiatement.
+- 🍃 Air · Réflexions : Signe · ombre — Être rentier, capitaliste : prendre le temps et l’énergie des autres pour continuer à ne rien faire. L’exploitation de l’énergie — laisser la charge mentale à l’autre. Geste · lumière — Le don de soi. Le courage.
+- ✨ Éther · Créations : 🧬 L'araignée Stegodyphus · 🐾 L’araignée Stegodyphus · 🐲 Le pélican
+
+**P11x2 🧭 RÉ · Le Lien · Créer avant d'Être Prêt**
+- 👹 Capter le réseau de confiance
+- 🪨 Terre · Éléments : 82 · Pb — Plomb
+- 🔥 Feu · Actions : La ReProduction → La ProCréation — Créer un enfant est un engagement de vie. L’abandon parental, le refus de responsabilité, le déni de paternité/maternité sont des violations de la loi V. La Langue de Bois · le Charabia → L’Éloquence — Les mots ont des conséquences réelles. Qui dit, signe. Qui diffuse, endosse. La liberté d’expression n’exclut pas la responsabilité de l’impact.
+- 💧 Eau · Intégrations : Créer avant d’Être Prêt — Commencer l’œuvre maintenant, imparfaite, plutôt que d’attendre des conditions idéales.
+- 🍃 Air · Réflexions : Signe · ombre — Le pillage. Le trou noir. Geste · lumière — Le plaisir de créer.
+- ✨ Éther · Créations : 🧬 Le poisson-globe architecte · 🐾 Le poisson-globe architecte · 🐲 Cronos (Saturne)
+
+**P11x3 💧 MI · L'Empathie · Honorer le Corps**
+- 👹 Capter une confidence
+- 🪨 Terre · Éléments : 83 · Bi — Bismuth
+- 🔥 Feu · Actions : La ReProduction → La ProCréation — Les enfants abandonnés, maltraités, niés dans leur identité ont droit à réparation — à la fois sociale, psychologique et juridique si nécessaire. La Langue de Bois · le Charabia → L’Éloquence — Les paroles qui ont blessé peuvent être retirées, clarifiées, réparées. Les canaux de communication qui ont propagé du mensonge doivent corriger publiquement.
+- 💧 Eau · Intégrations : Honorer le Corps — Traiter le corps — le sien, celui des autres — comme sacré, jamais comme une ressource à exploiter.
+- 🍃 Air · Réflexions : Signe · ombre — Le proxénétisme. Geste · lumière — La reconnaissance de la préciosité de la vie.
+- ✨ Éther · Créations : 🧬 Le nématode Caenorhabditis elegans · 🐾 Le nématode Caenorhabditis elegans · 🐲 Sedna
+
+**P11x4 💛 FA · La Bravoure · Prospérer plutôt que se Venger**
+- 👹 S’attribuer le geste
+- 🪨 Terre · Éléments : 84 · Po — Polonium
+- 🔥 Feu · Actions : La ReProduction → La ProCréation — La procréation exige le consentement des deux parties — y compris à devenir parent. Aucun enfant ne devrait naître d’un corps ou d’une vie qu’on lui impose. La Langue de Bois · le Charabia → L’Éloquence — La communication qui manipule — publicité, rhétorique démagogique, dark patterns — contourne le consentement cognitif. Informer vraiment, pas formater.
+- 💧 Eau · Intégrations : Prospérer plutôt que se Venger — Investir l’énergie de la blessure dans une prospérité partagée plutôt que dans la revanche.
+- 🍃 Air · Réflexions : Signe · ombre — La vengeance. Geste · lumière — Le désir de prospérer, de partager.
+- ✨ Éther · Créations : 🧬 Le rat-taupe nu · 🐾 Le rat-taupe nu · 🐲 Brigid
+
+**P11x5 🪨 SOL · Le Savoir · Voir l’Évidence**
+- 👹 S’approprier une méthode
+- 🪨 Terre · Éléments : 85 · At — Astate
+- 🔥 Feu · Actions : La ReProduction → La ProCréation — Un enfant n’est pas un outil pour garder un partenaire, réparer un manque, continuer un nom ou combler une solitude. Il vient au monde pour lui-même. La Langue de Bois · le Charabia → L’Éloquence — La parole n’est pas un outil de domination — elle est un pont. La langue de bois, le jargon exclusif, le charabia bureaucratique sont des instrumentalisations du langage.
+- 💧 Eau · Intégrations : Voir l’Évidence — Reconnaître quand un engagement n’obtient pas l’effet attendu et l’ajuster, en distinguant aide assumée, épuisement et extraction. L’absence de retour équivalent ne suffit pas à qualifier un lien.
+- 🍃 Air · Réflexions : Signe · ombre — Un puits sans fond. Le vampirisme. Geste · lumière — L’évidence.
+- ✨ Éther · Créations : 🧬 Le soja et ses nodules racinaires · 🐾 La palourde · 🐲 Le vampire
+
+**P11x6 🐲 LA · La Sagesse · L'Empathie Généreuse**
+- 👹 Prélever la réparation
+- 🪨 Terre · Éléments : 86 · Rn — Radon
+- 🔥 Feu · Actions : La ReProduction → La ProCréation — La création n’est jamais close — une relation peut être réparée, un enfant peut apprendre à se reconstruire, une œuvre peut être transformée. La Langue de Bois · le Charabia → L’Éloquence — Un malentendu peut se dissoudre. Un conflit verbal peut trouver une résolution. La Communication Non Violente est l’art de rouvrir ce qui semblait fermé.
+- 💧 Eau · Intégrations : L’Empathie Généreuse — Répondre au besoin de l’autre par le don plutôt que par la prise, même quand on a le pouvoir de prendre.
+- 🍃 Air · Réflexions : Signe · ombre — La prédation. Geste · lumière — La générosité, l’empathie.
+- ✨ Éther · Créations : 🧬 La baleine à bosse · 🐾 La baleine à bosse · 🐲 Le lion d'Androclès
+
+**P11x7 ☀️ SI · L'Amour · L'Humilité Signée**
+- 👹 Capter le récit de réconciliation
+- 🪨 Terre · Éléments : 87 · Fr — Francium
+- 🔥 Feu · Actions : La ReProduction → La ProCréation — Reconnaître que créer — une œuvre, un enfant, une vie — est un acte d’engagement total. La création n’est pas neutre, elle engage celui qui crée. La Langue de Bois · le Charabia → L’Éloquence — Dire les choses avec leur vrai nom. L’éloquence n’est pas la complexité — c’est la clarté. Ce qui ne peut pas s’expliquer simplement n’est peut-être pas compris.
+- 💧 Eau · Intégrations : L’Humilité Signée — Être humble sans s’effacer : donner en restant identifiable, pour que le don puisse être reconnu et rendu.
+- 🍃 Air · Réflexions : Signe · ombre — L’essentialisation. Prendre l’autre comme un dû — « c’est comme ça que ça doit être dans la nature ». Geste · lumière — L’humilité.
+- ✨ Éther · Créations : 🧬 Le grand dauphin · 🐾 Le grand dauphin · 🐲 Tirésias
+
+**P11x8 ⛲ ∞ · Le Génie · Le Dévouement non Colonial**
+- 👹 Capturer la transmission
+- 🪨 Terre · Éléments : 88 · Ra — Radium
+- 🔥 Feu · Actions : La ReProduction → La ProCréation — Créer avec intention, pas par impulsion ou obligation sociale. L’intégrité créatrice protège aussi bien l’œuvre que l’enfant né d’une relation cohérente. La Langue de Bois · le Charabia → L’Éloquence — Dire ce qu’on pense réellement — pas ce qui fait plaisir, pas ce qui protège. L’intégrité communicationnelle est la condition de la confiance.
+- 💧 Eau · Intégrations : Le Dévouement non Colonial — Se dévouer aux autres sans prendre leur place ni leurs ressources : servir leur autonomie.
+- 🍃 Air · Réflexions : Signe · ombre — Le colonialisme, le vampirisme. Geste · lumière — Le dévouement, l’altruisme.
+- ✨ Éther · Créations : 🧬 L'érable à sucre · 🐾 L’abeille domestique · 🐲 Quetzalcóatl
+
+### 🪞 C12 · Miroir
+
+**P12x1 🌿 DO · Le Corps · Nommer la Sensation avant la Scène**
+- 👹 Projeter son seuil corporel
+- 🪨 Terre · Éléments : 89 · Ac — Actinium
+- 🔥 Feu · Actions : La Dégénérescence → La Croissance — Les enfants à besoins particuliers — dys, HPE, trauma, précarité — ont droit à une pédagogie adaptée, pas à une médication de leur différence.
+- 💧 Eau · Intégrations : Nommer la Sensation avant la Scène — Identifier ce qu’on ressent en soi avant d’en attribuer la cause à quelqu’un dans la pièce.
+- 🍃 Air · Réflexions : Signe · ombre — Un dilemme. Une tension de peur. Une oppression. Geste · lumière — Nommer la sensation avant la scène.
+- ✨ Éther · Créations : 🧬 Le cheval · 🐾 Le cheval · 🐲 Le miroir de Tezcatlipoca
+
+**P12x2 🧭 RÉ · Le Lien · Chercher Accompagné**
+- 👹 Projeter son besoin de proximité
+- 🪨 Terre · Éléments : 90 · Th — Thorium
+- 🔥 Feu · Actions : La Dégénérescence → La Croissance — Un enseignant qui humilie, un système qui exclut sont responsables des dommages causés à long terme. La honte apprise est un préjudice.
+- 💧 Eau · Intégrations : Chercher Accompagné — Faire place à une lecture indépendante pendant la recherche, afin qu’une objection puisse encore modifier le cap. Le refus d’un outil particulier ne vaut pas refus d’examiner un fait.
+- 🍃 Air · Réflexions : Signe · ombre — On est fermé à ce qui pourrait remettre en question ce qu’on pensait. On est plus focalisé sur le but que sur le chemin, ses rencontres et ses liens. « Un dragon et un panda marchent ensemble. Le panda demande : c’est quoi le plus important, le but ou le chemin ? — La Compagnie, lui répondit le dragon. » Geste · lumière — La compagnie. Quelqu’un qui peut contredire, présent pendant qu’on cherche — pas après.
+- ✨ Éther · Créations : 🧬 La fourmi pharaon · 🐾 La fourmi pharaon · 🐲 Le Fou du roi
+
+**P12x3 💧 MI · L'Empathie · Le « Moi Aussi » Retrouvé**
+- 👹 Projeter son émotion
+- 🪨 Terre · Éléments : 91 · Pa — Protactinium
+- 🔥 Feu · Actions : La Dégénérescence → La Croissance — Les lacunes éducatives systémiques — zones rurales, quartiers défavorisés, enfants de l’ASE — appellent des rattrapages actifs, pas des reproches.
+- 💧 Eau · Intégrations : Le « Moi Aussi » Retrouvé — Comprendre l’autre en retrouvant en soi une expérience réellement comparable, plutôt qu’en supposant qu’on sait.
+- 🍃 Air · Réflexions : Signe · ombre — Se mettre à la place de l’autre pour comprendre toute l’importance de son propos : ce qu’il a traversé, comment il en est arrivé là. Voir les cartes qui lui ont été données à la naissance — privilèges, discriminations — et le chemin parcouru, pour voir l’évolution plutôt qu’un point sorti de son contexte. Rapprocher ce qui est rapprochable : notre essence, et comparer. Sur un plan symbolique, car on n’a pas vécu les mêmes expériences mais on peut avoir traversé les mêmes problématiques. Se souvenir de ce qu’on a vécu pour faire vibrer la corde correspondante — pour con-sonner, par humilité. Remonter et aller chercher à quel moment on peut dire « moi aussi ». Et s’il n’y a pas d’écho, alors c’est un trou à combler, à apprendre, pour développer sa gamme. Ça commence par l’écoute active. « L’acte de guérison le plus profond est de parler. L’acte d’aide le plus profond est d’écouter. » Geste · lumière — L’écoute active, puis le « moi aussi » — retrouvé, pas supposé.
+- ✨ Éther · Créations : 🧬 Le macaque · 🐾 Le macaque · 🐲 Ubuntu
+
+**P12x4 💛 FA · La Bravoure · Dater la Colère**
+- 👹 Projeter son impuissance ou sa facilité
+- 🪨 Terre · Éléments : 92 · U — Uranium
+- 🔥 Feu · Actions : La Dégénérescence → La Croissance — L’éducation qui impose sans expliquer crée de l’obéissance, pas de la conscience. L’élève doit comprendre le sens de ce qu’on lui demande.
+- 💧 Eau · Intégrations : Dater la Colère — Repérer si une colère présente est plus ancienne que la personne qui la déclenche, pour ne pas lui faire payer une vieille dette.
+- 🍃 Air · Réflexions : Signe · ombre — À l’envers, et c’est la bonne réponse : ça ne mine pas le moral, il n’y a pas de tension ni d’inquiétude, ça ne prend pas d’espace mental à déborder sur ce qu’on était en train de faire. Notre vie ne s’arrête pas à l’autre. On se sent en sécurité, on a les capacités de jouir de sa vie sans l’autre sans rompre le lien, jusqu’à ce qu’on puisse dénouer la tension ensemble. On reste fluide, parce qu’on a la sécurité que ça va bien se passer. Geste · lumière — Dater la colère. Depuis quand ? — si la réponse est antérieure à la personne, ce n’est pas d’elle qu’il s’agit.
+- ✨ Éther · Créations : 🧬 La souris · 🐾 La souris · 🐲 Les Atrides
+
+**P12x5 🪨 SOL · Le Savoir · L’Instrument Étalonné**
+- 👹 Projeter sa certitude
+- 🪨 Terre · Éléments : 93 · Np — Neptunium
+- 🔥 Feu · Actions : La Dégénérescence → La Croissance — L’école n’est pas une usine à main-d’œuvre. Elle ne peut pas être réduite à produire des employés — elle doit former des êtres libres.
+- 💧 Eau · Intégrations : L’Instrument Étalonné — Comparer son jugement à des lectures indépendantes et, lorsque cela est possible, à une référence externe vérifiée, afin de distinguer concordance, erreur et incertitude.
+- 🍃 Air · Réflexions : Signe · ombre — Quand il dit les justes mots et les justes actions pour rééquilibrer, et qu’il donne la possibilité de grandir ensemble — quand le lien reste présent, chaleureusement, assertivement. Quand on montre le chemin de reconnexion plutôt qu’une voie sans issue ; qu’on peut proposer des chemins de reconstruction pour tisser un pont. Geste · lumière — Faire coter par quelqu’un d’autre, à l’aveugle.
+- ✨ Éther · Créations : 🧬 Le pigeon voyageur · 🐾 Le pigeon voyageur · 🐲 Thémis aux yeux bandés
+
+**P12x6 🐲 LA · La Sagesse · L’Erreur avant le Coupable**
+- 👹 Projeter son intérêt dans le jugement
+- 🪨 Terre · Éléments : 94 · Pu — Plutonium
+- 🔥 Feu · Actions : La Dégénérescence → La Croissance — Rien n’est jamais perdu. Il n’est jamais trop tard pour apprendre, réapprendre, désapprendre. L’éducation tout au long de la vie est un droit.
+- 💧 Eau · Intégrations : L’Erreur avant le Coupable — Reconstituer l’incident et ses conditions avant de conclure sur les responsabilités, puis nommer les actes et leurs auteurs lorsque les faits les établissent.
+- 🍃 Air · Réflexions : Signe · ombre — Première lecture : la psychose de jalousie — c’est-à-dire que l’autre se prend pour nous. Seconde lecture : des prophètes montrés du doigt comme boucs émissaires — vus par beaucoup comme des parias à problèmes, des « fous ». Geste · lumière — La remise en question. Et : écrire l’erreur avant de chercher le responsable — dans cet ordre, jamais l’inverse.
+- ✨ Éther · Créations : 🧬 La souris domestique — adaptation du regard · 🐾 La souris domestique · 🐲 Saül jaloux de David
+
+**P12x7 ☀️ SI · L'Amour · Remettre le Je**
+- 👹 Projeter sa manière de réparer
+- 🪨 Terre · Éléments : 95 · Am — Américium
+- 🔥 Feu · Actions : La Dégénérescence → La Croissance — Chaque enfant arrive avec une intelligence, un rythme, une sensibilité propre. L’éduquer c’est reconnaître qui il est — pas le mouler en qui on voudrait qu’il soit.
+- 💧 Eau · Intégrations : Remettre le Je — Signaler d’où l’on parle par une phrase à la première personne, pour qu’un style neutre ne cache pas un point de vue.
+- 🍃 Air · Réflexions : Signe · ombre — Son filtre subjectif — sa connexion, sa propre compréhension du groupe. Donc mieux vaut avoir beaucoup d’empathie pour avoir compris. Ce qu’il se passe est un ajout dans la balance : soit on fait un vrai écho de la voix et on amplifie la puissance de l’entité, soit on la déforme et on la dégrade. — Et parler au nom d’une communauté n’est pas tout à fait la même chose que parler au nom de Dieu. Geste · lumière — Remettre le « je ». Une seule phrase à la première personne rétablit la position.
+- ✨ Éther · Créations : 🧬 Le petit perroquet Forpus passerinus · 🐾 Le perroquet gris · 🐲 Ulysse « Personne »
+
+**P12x8 ⛲ ∞ · Le Génie · Le Détail qui ne Me Concerne Pas**
+- 👹 Projeter son désir de création
+- 🪨 Terre · Éléments : 96 · Cm — Curium
+- 🔥 Feu · Actions : La Dégénérescence → La Croissance — Enseigner la pensée critique — y compris envers le savoir enseigné. L’intégrité intellectuelle est la première liberté.
+- 💧 Eau · Intégrations : Le Détail qui ne Me Concerne Pas — Chercher dans un signe ce qui ne parle pas de soi, pour que le sens reste lisible et non envahi par soi.
+- 🍃 Air · Réflexions : Signe · ombre — Sa perception du réel — l’équilibre entre la représentation du Toi et du Moi. Est-on contre l’un l’autre ? Ou pour nous ? Geste · lumière — Chercher, dans le signe, ce qui ne me concerne pas. Un seul détail qui ne parle pas de moi rend tout le reste lisible.
+- ✨ Éther · Créations : 🧬 La physalie · 🐾 La physalie · 🐲 Le voile de Maya
+
+### 🌟 C13 · Absolu
+
+**P13x1 🌿 DO · Le Corps · L'Action avant l'Envie**
+- 👹 — à établir
+- 🪨 Terre · Éléments : 97 · Bk — Berkélium
+- 🔥 Feu · Actions : La Rationalité → La Poésie — Protéger ce qui fait Vivre chez l’autre — sa poésie propre, sa façon singulière d’être au monde, ses émotions intimes. Ne pas les éteindre par indifférence ou mépris. La Perversion → La Sublimation — Les enfants, les personnes en deuil, les personnes en crise ne peuvent pas être cibles de recrutement spirituel ou sectaire. La vulnérabilité n’est pas une opportunité.
+- 💧 Eau · Intégrations : L’Action avant l’Envie — En panne de motivation, bouger d’abord, sans but : l’envie revient souvent après le mouvement, pas avant.
+- 🍃 Air · Réflexions : Signe · ombre — Une saturation cognitive et sensitive. Mais il y a deux effondrements, pas un. Celui-là est le meltdown / shutdown : un processeur qui n’est plus en capacité de calculer. L’effondrement d’un déni n’est pas le même : c’est un blocage, la peur de ce qu’on a à perdre — et donc son recalcul. Et finalement ça rejoint la première définition. Geste · lumière — Un mouvement sans but. Quand la motivation est en panne, l’action passe devant — dans cet ordre-là seulement.
+- ✨ Éther · Créations : 🧬 L'axolotl · 🐾 L’axolotl · 🐲 Shiva Nataraja
+
+**P13x2 🧭 RÉ · Le Lien · La Question du Zéro**
+- 👹 — à établir
+- 🪨 Terre · Éléments : 98 · Cf — Californium
+- 🔥 Feu · Actions : La Rationalité → La Poésie — Je suis responsable de la qualité de ma présence dans le monde — chaque geste porte une signature, chaque parole laisse une trace dans le tissu du Vivant. La Perversion → La Sublimation — Les institutions religieuses qui couvrent des abus sont responsables — la sacralité ne peut pas servir d’immunité. Le clergé répond de ses actes comme tout être.
+- 💧 Eau · Intégrations : La Question du Zéro — Réexaminer un engagement comme si on le découvrait aujourd’hui, pour distinguer un cap choisi d’un simple élan.
+- 🍃 Air · Réflexions : Signe · ombre — La fuite en avant. On pense à autre chose que ce qu’on est en train de vivre, on fuit le ressenti, on tente de remplacer ou de combler sans reconnaître ce qui se passe. La personne est désorganisée parce qu’elle n’agit pas sur la priorité sur laquelle tout le reste repose. Le stress, la panique. Geste · lumière — La question du zéro : si je découvrais ça aujourd’hui, est-ce que je commencerais ?
+- ✨ Éther · Créations : 🧬 Le papillon (métamorphose) · 🐾 Le papillon · 🐲 Le Mat (le Fou)
+
+**P13x3 💧 MI · L'Empathie · La Plus Petite Émotion**
+- 👹 — à établir
+- 🪨 Terre · Éléments : 99 · Es — Einsteinium
+- 🔥 Feu · Actions : La Rationalité → La Poésie — Ce qui a été abîmé dans la capacité à Vivre peut se réparer — par la beauté, l’art, la relation, le retour au corps, le retour à soi. La Poésie guérit ce que la raison ne peut atteindre. La Perversion → La Sublimation — Les traumatismes causés au nom de la religion — abus, excommunication, honte sexuelle, rejet d’orientation — méritent reconnaissance et réparation.
+- 💧 Eau · Intégrations : La Plus Petite Émotion — Dans le vide ou la surcharge, chercher l’émotion la plus petite qu’on peut nommer, pas la plus profonde.
+- 🍃 Air · Réflexions : Signe · ombre — Une surcharge : on ne peut plus traiter l’information. Un vide à combler, donc un vide — un mal psychique qu’on veut compenser à tout prix par une jouissance physique. C’est tenter de réparer par le corps un problème psychique ; une volonté de se réancrer dans le corps pour fuir sa tête. Comme un besoin de reboot, d’un shoot d’apaisement. Geste · lumière — Élargir la fenêtre par le bas : la plus petite émotion nommable, pas la plus vraie.
+- ✨ Éther · Créations : 🧬 Les rotifères bdelloïdes · 🐾 Le rotifère bdelloïde · 🐲 Déméter et Iambé
+
+**P13x4 💛 FA · La Bravoure · La Règle de l'Irréversible**
+- 👹 — à établir
+- 🪨 Terre · Éléments : 100 · Fm — Fermium
+- 🔥 Feu · Actions : La Rationalité → La Poésie — Vivre poétiquement, c’est consentir à la beauté du monde malgré tout ce qui voudrait l’effacer. C’est un acte de résistance et d’amour simultanés. La Perversion → La Sublimation — Aucune foi ne peut être imposée. La spiritualité choisie librement est une nourriture — la spiritualité imposée par la contrainte ou la peur est une arme.
+- 💧 Eau · Intégrations : La Règle de l’Irréversible — En période d’effondrement, s’interdire toute décision irréversible — même avec la certitude d’avoir raison. (Si c’est vécu maintenant : ne pas rester seul·e avec, le dire aujourd’hui à une personne de confiance ou à un·e soignant·e.)
+- 🍃 Air · Réflexions : Signe · ombre — Le lien à l’autre est coupé parce que le lien à soi est coupé. Il y a rejet des parties — internes et externes — qui ancrent au réel, pour se réfugier dans une illusion. Rejet et abandon. Geste · lumière — Ne rien décider d’irréversible. Ce n’est pas une sagesse, c’est une règle : elle doit tenir même quand on est certain d’avoir raison.
+- ✨ Éther · Créations : 🧬 Le palmier dattier de Judée · 🐾 La tortue terrestre · 🐲 Orphée
+
+**P13x5 🪨 SOL · Le Savoir · Tenir au Nom d'un Autre**
+- 👹 — à établir
+- 🪨 Terre · Éléments : 101 · Md — Mendélévium
+- 🔥 Feu · Actions : La Rationalité → La Poésie — La Vie n’est pas un instrument de production. Elle se vit pour elle-même, dans sa plénitude improbable et magnifique — au-delà de toute utilité. La Perversion → La Sublimation — Dieu — quel que soit son nom — ne peut pas être utilisé pour justifier la domination, la guerre, l’exclusion ou la honte. C’est la perversion de la transcendance.
+- 💧 Eau · Intégrations : Tenir au Nom d’un Autre — Quand la force manque, tenir sa limite au nom d’une personne ou d’une valeur qu’on aime, sans attendre la conviction.
+- 🍃 Air · Réflexions : Signe · ombre — Parce qu’on n’a plus de capacité pour tenir. C’est comme une prise d’assaut. Geste · lumière — Emprunter une valeur : tenir la limite au nom de quelqu’un d’autre quand on ne peut plus la tenir en son nom. Ça marche, et ça n’a pas besoin d’être sincère pour marcher.
+- ✨ Éther · Créations : 🧬 Le séquoia géant · 🐾 Le hérisson · 🐲 Horatius Coclès
+
+**P13x6 🐲 LA · La Sagesse · La Petite Réparation Réelle**
+- 👹 — à établir
+- 🪨 Terre · Éléments : 102 · No — Nobélium
+- 🔥 Feu · Actions : La Rationalité → La Poésie — C’est Mon Style de Vie, Ma Façon d’Être — Je Vis, Je Suis Ma Raison d’Être. La Réversibilité est L’Art de Faire des Miracles. Demain toujours plus fort, encore & encore. 🌱 La Perversion → La Sublimation — On peut quitter une foi, en embrasser une autre, en inventer une. La Vie Spirituelle évolue — aucune confession ne peut prétendre détenir définitivement la vérité.
+- 💧 Eau · Intégrations : La Petite Réparation Réelle — Démentir un récit d’échec par un acte réparateur concret, même minuscule, plutôt que par un contre-discours.
+- 🍃 Air · Réflexions : Signe · ombre — Réponse au cas qui tient : on le voit à la résilience. Il a appris de ses erreurs pour se mettre en sécurité dans la réalité, il a plus d’ancrage au réel, le lien et la solidarité sont toujours présents. Geste · lumière — Une seule réparation, petite et réelle. Un fait dément un récit mieux qu’un contre-récit.
+- ✨ Éther · Créations : 🧬 L'épeire diadème · 🐾 L’épeire diadème · 🐲 Nüwa
+
+**P13x7 ☀️ SI · L'Amour · Transmettre du Vérifiable**
+- 👹 — à établir
+- 🪨 Terre · Éléments : 103 · Lr — Lawrencium
+- 🔥 Feu · Actions : La Rationalité → La Poésie — Reconnaître la Poésie de la Vie — dans la lumière d’un matin banal, dans le sourire d’un inconnu, dans la juste formulation d’une vérité longtemps cherchée. La Perversion → La Sublimation — Le Divin est La Sublimation Culturelle de la Reconnaissance de L’Histoire Naturelle. Le Diable est La Perversion Culturelle de la Négation de L’Histoire Naturelle.
+- 💧 Eau · Intégrations : Transmettre du Vérifiable — Répondre à la tentation du « tout ou rien » en transmettant un fait petit, précis et daté.
+- 🍃 Air · Réflexions : Signe · ombre — Quand ça ne va pas, le discours devient « j’ai échoué » — ou « ça n’a pas existé ». Pas de place à l’erreur dans une idéologie de perfection. Geste · lumière — Transmettre quelque chose de vérifiable. Petit, précis, daté.
+- ✨ Éther · Créations : 🧬 Le diamant mandarin · 🐾 Le diamant mandarin · 🐲 Nisaba
+
+**P13x8 ⛲ ∞ · Le Génie · La Juste Place**
+- 👹 — à établir
+- 🪨 Terre · Éléments : 104 · Rf — Rutherfordium
+- 🔥 Feu · Actions : La Rationalité → La Poésie — L’intégrité de la Vie vécue — être entier dans chaque instant, sans se diviser entre ce qu’on ressent et ce qu’on montre. Vivre vrai, jusque dans le silence. La Perversion → La Sublimation — La cohérence entre le discours spirituel et les actes est la condition de la crédibilité. Prêcher la paix en faisant la guerre est une corruption de l’intégrité.
+- 💧 Eau · Intégrations : La Juste Place — Laisser l’auto-réalisation venir comme conséquence d’actes cohérents, en gardant sa juste place dans le tout.
+- 🍃 Air · Réflexions : Signe · ombre — Première lecture : l’effondrement qui se prend pour une révélation. Il tombe vers l’autre — et c’est la cruauté sacrée ; ou vers soi — et c’est l’automutilation. Même chute, deux directions. Seconde lecture : « c’est de la faute de l’autre », « l’autre me veut du mal » — la paranoïa de persécution. Geste · lumière — « L’Auto-Réalisation est une Destination & une Conséquence. Être la Cible de ce qu’on Vise. Maître du Gardiennage pour Trouver sa Juste Place. » — la clé du Champ 13, réécrite.
+- ✨ Éther · Créations : 🧬 La méduse immortelle · 🐾 La méduse Turritopsis dohrnii · 🐲 Le Simurgh
+
+Sources : Table d’Or V030 (104 Portes × 5 Épaisseurs, côté 👹 Ma’ob) · page Spirale d’Or · MétaMatrice V71 (🔱 La Sainte Trinité, 🪨 Les Cinq Éléments, 🏷️ Nomenclature). Rattachements validés par Agdistys le 08/12/2026, revue d’Isil intégrée. Les mots soulignés en pointillé s’expliquent au survol ou au toucher.
