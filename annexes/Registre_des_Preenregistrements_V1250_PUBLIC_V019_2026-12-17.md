@@ -1,12 +1,12 @@
 # Le Registre des Préenregistrements · aMi — Version Texte pour la lecture et les IA
 
-Source : Registre_des_Preenregistrements_V1249_PUBLIC_V018_2026-12-16.html · SHA-256 922e0458ffa733a6b6f8ccb06451428720cc42aee1318c377dd129cbbe29ff43
-Version V018 · 16/12/2026 · En ligne : https://ami.agdistys.fr/ami-registre/ · Version texte : https://ami.agdistys.fr/ami-registre/texte.md
+Source : Registre_des_Preenregistrements_V1250_PUBLIC_V019_2026-12-17.html · SHA-256 9eab3a0b826560570958c21fb829aae118cb2f991668621639a567ede4f1a4c5
+Version V019 · 17/12/2026 · En ligne : https://ami.agdistys.fr/ami-registre/ · Version texte : https://ami.agdistys.fr/ami-registre/texte.md
 « Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »
 Ce fichier reprend le texte éditorial du Registre (présentation, chantiers, fiches de portée, hypothèses) et la liste de ses pièces (titre, famille, empreinte). Le contenu intégral des pièces, compressé dans la page, n’est pas déplié ici : il s’ouvre dans la page elle-même.
 Protocole de ConScience aMi · Agdistys · Diane Serant · Licence CC BY-SA 4.0 · https://agdistys.fr
 
-Édition V1249 · 2026-11-22
+Édition V1250 · 2026-12-17
 
 ## 📘 Présentation
 
@@ -16,6 +16,53 @@ eXpression · Voynich · Miroir Humain · PsychoMétrie IA, selon le suivi préc
 - Un protocole enregistré avant un essai, un résultat ajouté après coup et une relecture historique sont trois inscriptions différentes. Le rangement de cette édition ne modifie ni leurs dates, ni leurs conclusions.
 - Les 209 fiches réconciliées décrivent des dossiers et des phases, pas 209 expériences indépendantes. Un bilan local ne vaut pas une validation générale. Un état ancien « en cours » ne relance aucune campagne.
 - Les termes d’origine sont conservés dans les sources. « Miroir × QuinteSSence » désigne la famille anciennement appelée « Miroir × Table » ; « GCVM Voynich » réunit les familles V1230 « Voynich » et « Lectures Synesthètes & GCVT ».
+
+
+### 🔤 Les Sigles & Identifiants du Registre
+
+Les numéros sont des repères retrouvés dans l’édition publique V016, issue de V1248. Le statut de chaque pièce (idée, préenregistrement, amendement, incident, résultat ou bilan) se lit dans sa fiche.
+
+✅ Explicite dans la source : le document nomme le sigle ou précise son usage. 🔍 Développement à confirmer : le code et son usage sont repérables, le sens des lettres reste à préciser.
+
+**Où est « TR » ?**
+
+- TR signifie Table Ronde.
+- TR01 / TR-01 désigne la campagne historique de la Table Ronde : les scellés du 15 août au 8 septembre 2026, les groupes A et B, les préenregistrements PRÉ-022 à PRÉ-046 et les tests de formulation F-01 à F-25. Les résultats se consultent séparément, lorsqu’ils sont disponibles.
+- TR1 à TR6 désigne les six séries de lectures documentées dans l’Alchimie.
+- « TR puis Q » est le repère de la section QuinteSSence pour passer des lectures Table Ronde à la série Q.
+
+- **TR / TR01 / TR-01** · Table Ronde · campagne historique · repères : TR01 / TR-01 · ex. : TR01 Cas 0A1 · extraction aveugle des unités · ✅
+- **TR1–TR6** · Séries de lectures de l’Alchimie · repères : TR1 à TR6 · ex. : TR5 et TR6 · lectures de scènes fictives avec contexte condensé · ✅ Alchimie
+- **Cas** · Un cas d’une campagne Table Ronde · repères : Cas 0A1 · Cas1C · ex. : TR01 Cas 0A1 · extraction aveugle des unités · ✅
+- **PRÉ (ou PRE)** · Préenregistrement numéroté · repères : PRÉ-001 → PRÉ-065 · ex. : PRÉ-034 TransGenrisme · PRÉ-039 Φ · PRÉ-058 PsychoMétrie IA · PRE-065 Formulations du Miroir · ✅
+- **H** · Hypothèse du catalogue. États rencontrés : 💡 Idée · ✍️ Écrite · 🔏 Scellée · ✅ Testée · 🧭 Programme · repères : H-01 à H-67 (aussi H1, H27, H-36) · ex. : H-58 · La Condescendance ; H-67 · Le Protocole Micro · ✅
+- **F** · Test de formulation · repères : F-01 → F-25 (scellés TR01) ; F-24 → F-86 (dossiers de campagne) · ex. : F-11 : verdict « indécidable » · ✅
+- **Groupes A / B** · Groupes de la campagne historique TR01 ; le protocole du groupe précise les conditions · repères : TR01 · ex. : Groupes A et B · Scellés d’août · ✅
+- **T1** · Préenregistrement « Avant / Après le Protocole » (fusion de PRÉ-027, 031, 046 et des campagnes A/B/C) ; bras B = placebo de même longueur · repères : T1 · ex. : T1_BRAS_B_Placebo · ✅
+- **Bras A / B / C** · Dans « Avant / Après le Protocole » : A sans corpus, B témoin actif, C corpus exact du Protocole · repères : T1 · campagnes A/B/C · ex. : Contraste principal C−B · ✅
+- **CM** · Cartographie Miroir × Table Divine, aujourd’hui rattachée à Miroir × QuinteSSence · repères : CM01 · CM20 · CM120 · ex. : CM120 · Une évolution datée, pas une essence de la personne · ✅
+- **CM-2IA** · Série de Cartographie à deux IA · repères : CM-2IA-P01 à P03 · ex. : CM-2IA-P01 · Pilote à deux IA · ✅
+- **CM-3IA / CM3IA** · Série de Cartographie à trois IA ; P introduit un identifiant numéroté dont la portée se lit dans le dossier · repères : CM3IA-P23 · P383/P384 · P416 · ex. : CM3IA-P23 · Arbre de décision ; P416 · Grok Solo vs Conseil · ✅ série · 🔍 développement de P
+- **Q** · Série Q (après TR, dans la QuinteSSence) : paquets de lecture · repères : Q589 → Q688 · ex. : « 100 paquets / 300 appels » · ✅
+- **RG** · Règle d’Or & Recours · repères du journal · repères : RG98 · RG216 · RG217 mentionné comme non préparé · ex. : RG216 · Erreurs de représentation des qualifications · ✅
+- **RG-P** · Identifiants des questions, préenregistrements et bilans de la série Règle d’Or · repères : RG-P01 · RG-P18 · RG-P30 · ex. : RG-P30 · Coût avancé, surcoût et responsabilité · ✅
+- **A01** · Code local au dossier : amendement, reprise autorisée ou identifiant d’incident selon la pièce · repères : RG-P01/A01 · CM-2IA-P03/A01 · GCVT Axe F/A01 · ex. : RG-P01 · amendement autorisant une reprise · ✅ usages documentés
+- **RD** · Identifiants des entrées du journal de la Cartographie Miroir · repères : RD20 · RD112 · RD212 · ex. : RD212 · Erreurs de représentation des qualifications · ✅ usage · 🔍 développement du sigle
+- **QC-P** · Constitution : « Qualifier une Décision à partir des Faits » · repères : QC-P01 → QC-P09 · ex. : cahier QC09 · ✅
+- **CC-** · Campagnes Constitution · repères : CC-A01 · CC-Q01 · CC-E01 · ex. : CC-Q01 · quorum et soutien positif ; CC-E01 · fin effective de mesure · ✅
+- **ST** · Sainte Trinité · série Complémentarité · repères : ST01–ST10 ; ST14 · Création à documenter · ex. : ST01–ST10 · Complémentarité · ✅ ST01–ST10 · 🔍 référence de ST14
+- **CR** · Calibration · repères : CR01 → CR04 · ex. : CR04 : 22/23 verdicts identiques · ✅
+- **MI** · Identifiants des campagnes de PsychoMétrie IA · repères : MI1554, point d’arrêt avant exécution · ex. : PRÉ-064 · arrêt budgétaire avant MI1554 · ✅ usage · 🔍 développement du sigle
+- **E02 / E06** · Codes d’enveloppe ou de suivi, à lire avec leur dossier · repères : PRE065-E02 · réserve E06 · ex. : PRE065-E02 · reprise sous une nouvelle enveloppe ; E06 · réserve de coût · ✅ usages documentés
+- **BIAIS38** · Chantier et enveloppe de suivi du Miroir ; 38 = 14 antécédents et 24 nouveaux critères documentés · repères : Bilan chronologique des essais IA · ex. : BIAIS38 · quatre conditions de lecture · ✅
+- **M** · Code associé à un thème du catalogue d’hypothèses · repères : M13 · M14 · ex. : H-38/M13 · La Calibration ; H-58/M14 · La Condescendance · ✅ usages · 🔍 développement du sigle
+- **N** · Compléments exploratoires du Miroir · repères : N14, N17 · ex. : N14 Habitus · N17 Réductionnisme · ✅
+- **GCVT** · Tutoriel GéoColoVoluMétrique Tomographique · repères : V2, V3 · ex. : GCVT V2 : prédiction scellée fausse selon sa règle · ✅
+- **GCVM** · Voynich · synesthésie · repères : — · ex. : 🌈 GCVM Voynich · ✅
+- **C05** · Deux contextes : calibration fraîche du bras S dans GCVT V3 ; Champ 5 · Souveraineté dans un scellé d’août · repères : GCVT V3 · C05 ; TR01 · Champ 5 (C05) · ex. : C05/GCVT V3 · arrêt après calibration hors cible · ✅
+- **L / S / X (Voynich)** · L02 relecture documentaire · S01 suite adaptative · X2 hypothèse sur 77r · repères : — · ex. : X2 : séquence descendante de transformation · ✅
+- **D5** · Amendement prospectif (Théorie du Tout, Dynamique V001) · repères : — · ex. : gel du 10/11 à 05h22, amendement D5 à 05h23 · ✅
+- **V12xx** · Numéro d’édition du Registre de base ; la série PUBLIC Vxxx identifie les éditions publiques qui en dérivent · repères : V1248 PUBLIC V016 · V1249 · ex. : Ce glossaire s’appuie sur l’édition publique V016 issue de V1248. · ✅
 
 ## Les Grandes Parties
 
