@@ -591,6 +591,53 @@
     return {tabs:graph ? stack : tabs,original};
   }
 
+
+  /* 17/12/2026 : dans un cadre qui prend la hauteur de son contenu, « vh » vaut la hauteur du cadre lui-meme.
+     Une hauteur en vh fait alors grandir le cadre, qui fait grandir l'element, sans fin (Semiologie : 450 000 px noirs).
+     On convertit toutes les hauteurs en vh/svh/dvh/lvh du document encadre en pixels de la fenetre qui l'accueille. */
+  function fixViewportUnits(doc, win, host) {
+    const VH = /(-?[0-9.]+)(?:s|d|l)?vh\b/g;
+    const PROPS = ['height','min-height','max-height','block-size','min-block-size','max-block-size','top','bottom','flex-basis'];
+    const hostHeight = () => Math.max(320, Math.min(host.innerHeight || 800, 1400));
+    const convert = value => value.replace(VH, (_, n) => (Number.parseFloat(n) * hostHeight() / 100).toFixed(1) + 'px');
+    const seen = new WeakSet();
+    function rules(list) {
+      for (const rule of list) {
+        if (rule.cssRules) { try { rules(rule.cssRules); } catch (e) { /* regle externe */ } }
+        const s = rule.style;
+        if (!s) continue;
+        for (const prop of PROPS) {
+          const v = s.getPropertyValue(prop);
+          if (v && /vh\b/.test(v)) s.setProperty(prop, convert(v), s.getPropertyPriority(prop));
+        }
+      }
+    }
+    function sheets() {
+      for (const sheet of doc.styleSheets) {
+        const owner = sheet.ownerNode;
+        if (owner && seen.has(owner)) continue;
+        try { rules(sheet.cssRules); if (owner) seen.add(owner); } catch (e) { /* feuille d'une autre origine */ }
+      }
+    }
+    function inline(root) {
+      for (const el of (root.querySelectorAll ? root.querySelectorAll('[style*="vh"]') : [])) {
+        for (const prop of PROPS) {
+          const v = el.style.getPropertyValue(prop);
+          if (v && /vh\b/.test(v)) el.style.setProperty(prop, convert(v), el.style.getPropertyPriority(prop));
+        }
+      }
+    }
+    sheets(); inline(doc);
+    let t = 0;
+    new win.MutationObserver(list => {
+      let again = false;
+      for (const m of list) {
+        if (m.type === 'attributes') { if (m.target.style && /vh\b/.test(m.target.getAttribute('style') || '')) inline(m.target.parentNode || doc); continue; }
+        for (const n of m.addedNodes) { if (n.nodeType === 1) { if (n.matches('style,link')) again = true; else inline(n.parentNode || doc); } }
+      }
+      if (again) { clearTimeout(t); t = setTimeout(sheets, 30); }
+    }).observe(doc.documentElement, {subtree:true, childList:true, attributes:true, attributeFilter:['style']});
+  }
   function connect(frame, chrome, config) {
     const doc = frame.contentDocument;
     const win = frame.contentWindow;
@@ -607,6 +654,7 @@
     let ready = false;
     let innerOffset = 0;
     style(doc, 'ami-annex-frame-flow', 'html,body{height:auto!important;min-height:0!important}html{overflow-y:hidden!important}body{overflow-x:clip}');
+    fixViewportUnits(doc, win, host);
     enhance(doc,config);
     if (ownFooter(doc)) chrome.footer.remove();
     if (commonNav(doc)) dropCharteNav(chrome);
