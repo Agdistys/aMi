@@ -1,6 +1,6 @@
 # Citer, contester, contribuer — Protocole de ConScience aMi (licence CC BY-SA 4.0, signaler une erreur, proposer une révision) — Version Texte pour la lecture et les IA
 
-Source : Citer_Contester_Contribuer_aMi_V008_2026-12-06.html · SHA-256 ab3fc47b205bc76fa5aeff8ea3d809550fef59b82fadc8755d5e13c26ab0b4ac
+Source : Citer_Contester_Contribuer_aMi_V008_2026-12-06.html · SHA-256 4af81f9adc26285fc08817e3c22846c1a3fd103b8beb78612771326d44501f56
 Version V008 · 06/12/2026 · En ligne : https://ami.agdistys.fr/ami-citer-contester-contribuer/ · Version texte : https://ami.agdistys.fr/ami-citer-contester-contribuer/texte.md
 « Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »
 Ce fichier contient le texte éditorial de la page (titres, paragraphes, tableaux, fiches, onglets et chapitres repliés compris), sans scripts, styles ni images. Les widgets interactifs n’y fonctionnent pas : leurs textes et données éditoriales sont repris quand ils existent dans la page.

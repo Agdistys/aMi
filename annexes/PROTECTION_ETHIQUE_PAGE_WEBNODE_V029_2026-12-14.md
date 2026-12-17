@@ -1,6 +1,6 @@
 # 🔥 Protection · Traité d’Éthique · aMi — Version Texte pour la lecture et les IA
 
-Source : PROTECTION_ETHIQUE_PAGE_WEBNODE_V029_2026-12-14.html · SHA-256 b4eba126e017405f71dbd2a7ba16450130972dd89b0c278523e34b8febf0db84
+Source : PROTECTION_ETHIQUE_PAGE_WEBNODE_V029_2026-12-14.html · SHA-256 0421e1dcc5413af075b16c6a68edfabe087e9e1bcc5d3fa358a076d3dbefeaa2
 Version V029 · 14/12/2026 · En ligne : https://ami.agdistys.fr/ami-protection-ethique/ · Version texte : https://ami.agdistys.fr/ami-protection-ethique/texte.md
 « Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »
 Ce fichier contient le texte éditorial de la page (titres, paragraphes, tableaux, fiches, onglets et chapitres repliés compris), sans scripts, styles ni images. Les widgets interactifs n’y fonctionnent pas : leurs textes et données éditoriales sont repris quand ils existent dans la page.
