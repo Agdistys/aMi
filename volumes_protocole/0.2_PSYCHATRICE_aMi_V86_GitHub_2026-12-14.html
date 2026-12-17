@@ -10885,12 +10885,24 @@ setTimeout(pose,0);
   var b=bouton('','tomo-centre teinte',function(){etat.centre=(etat.centre===i)?null:i;marquer($('tomo-centres'),etat.centre);rendre();});
   b.dataset.v=i;b.style.setProperty('--teinte',p.c);b.append(el('strong',null,c[0]+' '+c[1]),el('small',null,c[2]),el('small',null,'\u2192 '+p.e+' '+p.id+' '+p.n+' \u00B7 '+p.q+' ?'));$('tomo-centres').append(b);});
  var nsC=bouton('\uD83E\uDD37 Je ne sais pas','tomo-nsp',function(){etat.centre=(etat.centre===NSP)?null:NSP;marquer($('tomo-centres'),etat.centre);rendre();});nsC.dataset.v=NSP;$('tomo-centres').append(nsC);
- /* la carte des sensations : 8 familles x 3 intensites */
+ /* la carte des sensations : 4 spectres de polarites (V017, 17/12/2026) -- le plus intense aux bords, le plus doux au centre */
  var INTS=['faible','base','forte'];
- D.sens.forEach(function(f,fi){var ligne=el('div','tomo-emo-ligne');ligne.append(el('span',null,f[0]+' '+f[1]));
-  f[2].forEach(function(nom,ii){var cle=fi+','+ii;var b=bouton(nom,'teinte',function(){var k=etat.sens.indexOf(cle);if(k>=0)etat.sens.splice(k,1);else{etat.sens.push(cle);if(etat.sens.length>3)etat.sens.shift();}
+ var PAIRES=[[0,1,'La Temp\u00e9rature'],[3,2,'Le Toucher'],[4,5,'La Sensibilit\u00e9'],[6,7,'La Tonalit\u00e9']];
+ var boxS=$('tomo-sens');boxS.setAttribute('data-ami-sans-halo','');
+ function rgbS(h){return [1,3,5].map(function(i){return parseInt(h.slice(i,i+2),16);});}
+ function mixS(a,t){var N=[150,140,130];return a.map(function(v,i){return Math.round(v+(N[i]-v)*t);}).join(',');}
+ function bS(fi,ii,t){var f=D.sens[fi],nom=f[2][ii],cle=fi+','+ii;
+  var b=bouton(nom,'teinte tomo-sp',function(){var k=etat.sens.indexOf(cle);if(k>=0)etat.sens.splice(k,1);else{etat.sens.push(cle);if(etat.sens.length>3)etat.sens.shift();}
    [].forEach.call($('tomo-sens').querySelectorAll('button[data-s]'),function(x){x.setAttribute('aria-pressed',String(etat.sens.indexOf(x.dataset.s)>=0));});rendre();});
-   b.dataset.s=cle;b.style.setProperty('--teinte',f[3]);b.title=nom+' \u00B7 '+f[1]+' '+INTS[ii];ligne.append(b);});$('tomo-sens').append(ligne);});
+  b.dataset.s=cle;b.style.setProperty('--teinte',f[3]);b.style.setProperty('--c',mixS(rgbS(f[3]),t));b.title=nom+' \u00B7 '+f[1]+' '+INTS[ii];return b;}
+ PAIRES.forEach(function(p){var A=D.sens[p[0]],B=D.sens[p[1]];var bloc=el('div','tomo-spectre');
+  bloc.append(el('div','tomo-spectre-t',p[2]),el('div','tomo-spectre-s',A[0]+' '+A[1]+' \u2194 '+B[1]+' '+B[0]));
+  var r=el('div','tomo-spectre-r');r.setAttribute('role','group');r.setAttribute('aria-label',p[2]+' : '+A[1]+' \u2194 '+B[1]);
+  [2,1,0].forEach(function(ii,k){r.append(bS(p[0],ii,[0,.2,.42][k]));});
+  var z=el('span','tomo-spectre-z','\u00B7');z.setAttribute('aria-hidden','true');r.append(z);
+  [0,1,2].forEach(function(ii,k){r.append(bS(p[1],ii,[.42,.2,0][k]));});
+  bloc.append(r);var lg=el('div','tomo-spectre-l');lg.setAttribute('aria-hidden','true');
+  ['intense','','doux','','doux','','intense'].forEach(function(t){lg.append(el('span',null,t));});bloc.append(lg);boxS.append(bloc);});
 
  D.signal.concat(['\ud83e\udd37 Je ne sais pas']).forEach(function(nom,i){
   var code=i===D.signal.length?NSP:i;
@@ -11243,4 +11255,20 @@ window.amiInstallBottomFold=function(config){
   document.addEventListener('click',function(){setTimeout(etat,80)},true)}
  if(document.readyState==='complete')setTimeout(go,600);else window.addEventListener('load',function(){setTimeout(go,600)})})();
 </script>
+<style id="tomo-spectres-v017">
+#tomo-sens .tomo-spectre{margin:.35rem 0 1.1rem;padding:.7rem .7rem .55rem;border:1px solid rgba(255,197,69,.16);border-radius:12px;background:rgba(9,9,14,.35)}
+#tomo-sens .tomo-spectre-t{font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;font-size:1.55rem;line-height:1.15;color:#ffc545;text-align:center;letter-spacing:.02em}
+#tomo-sens .tomo-spectre-s{font-size:.8rem;color:#a59cb0;text-align:center;margin:.1rem 0 .55rem}
+#tomo-sens .tomo-spectre-r{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) 12px repeat(3,minmax(0,1fr));gap:6px;align-items:stretch}
+#tomo-sens .tomo-spectre-z{display:flex;align-items:center;justify-content:center;color:#6d6577}
+#tomo-sens .tomo-spectre-l{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) 12px repeat(3,minmax(0,1fr));gap:6px;text-align:center;font-size:.72rem;color:#8d8496;margin-top:.3rem}
+#tomo-sens button.tomo-sp{text-align:center;justify-content:center;min-width:0;min-height:44px;margin:0;border-radius:9px;border:1px solid rgba(var(--c),.85)!important;color:#f6ecd6!important;font-weight:600;line-height:1.2;padding:.35rem .3rem;overflow-wrap:break-word;hyphens:auto;-webkit-hyphens:auto;
+ background:radial-gradient(ellipse at 50% 46%,rgba(var(--c),.46) 0,rgba(var(--c),.22) 42%,rgba(var(--c),.07) 68%,transparent 82%),#0d0b10!important;box-shadow:none!important;transition:opacity .2s}
+#tomo-sens button.tomo-sp[aria-pressed="true"]{border-color:rgba(var(--c),1)!important;color:#fff!important;background:radial-gradient(ellipse at 50% 46%,rgba(var(--c),.62) 0,rgba(var(--c),.30) 44%,rgba(var(--c),.09) 70%,transparent 86%),#0d0b10!important}
+#tomo-sens .tomo-spectre-r:has(button.tomo-sp[aria-pressed="true"]) button.tomo-sp:not([aria-pressed="true"]){opacity:.42}
+#tomo-sens .tomo-spectre-r:has(button.tomo-sp[aria-pressed="true"]) button.tomo-sp:not([aria-pressed="true"]):is(:hover,:focus-visible){opacity:.85}
+@media (max-width:560px){#tomo-sens .tomo-spectre-r{grid-template-columns:repeat(3,minmax(0,1fr))}#tomo-sens .tomo-spectre-l{display:none}#tomo-sens button.tomo-sp{font-size:.8rem}
+ #tomo-sens .tomo-spectre-r::before{content:'intense \2192  doux';grid-column:1/-1;font-size:.7rem;color:#8d8496;text-align:center}
+ #tomo-sens .tomo-spectre-z{grid-column:1/-1;font-size:0;height:auto}#tomo-sens .tomo-spectre-z::before{content:'doux \2192  intense';font-size:.7rem;color:#8d8496}}
+</style>
 </body></html>
