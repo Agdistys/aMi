@@ -1,6 +1,6 @@
 # 🍃 TransMission · Traité d’Éducation · aMi — Version Texte pour la lecture et les IA
 
-Source : TRANSMISSION_EDUCATION_PAGE_WEBNODE_V025_2026-12-14.html · SHA-256 79345d74fbed2ff4e8c63124af0b54984ddee43259536e67980fc15e1f7a8cfe
+Source : TRANSMISSION_EDUCATION_PAGE_WEBNODE_V025_2026-12-14.html · SHA-256 9a33edafb1bffd4ee802a458c3c4c6de31bfd8b1bd37d04c299bbfcfcf76a35a
 Version V025 · 14/12/2026 · En ligne : https://ami.agdistys.fr/ami-transmission-education/ · Version texte : https://ami.agdistys.fr/ami-transmission-education/texte.md
 « Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »
 Ce fichier contient le texte éditorial de la page (titres, paragraphes, tableaux, fiches, onglets et chapitres repliés compris), sans scripts, styles ni images. Les widgets interactifs n’y fonctionnent pas : leurs textes et données éditoriales sont repris quand ils existent dans la page.

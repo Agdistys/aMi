@@ -2,7 +2,7 @@
 
 ☀️ 2.0 · La Table d’Or — Le Croisement Vivant 🕸️ · Vice & Vertu · Clé ou Entrave : chaque carte a son inverse (👹 Ma’ob - Démoniaque), à la même adresse — le recto-verso, dans la même fiche. Les pendants encore ouverts (les 8 Portes du 13, les cases 118 et 119) sont signalés « à établir ».
 
-Source : TABLE_D_OR_PAGE_WEBNODE_V031_2026-12-14.html · SHA-256 023513d4d14113df50d90e72114c472fa1e1fc54abb06ee27ae44f992c0ff064
+Source : TABLE_D_OR_PAGE_WEBNODE_V031_2026-12-14.html · SHA-256 ae56b45acfde127c7acdb6062c63c1252cf8e7a11abf787962a5827d743119bb
 Version V031 · 14/12/2026 · En ligne : https://ami.agdistys.fr/ami-table-d-or/ · Version texte : https://ami.agdistys.fr/ami-table-d-or/texte.md
 « Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »
 Ce fichier contient le texte éditorial de la page (titres, paragraphes, tableaux, fiches, onglets et chapitres repliés compris), sans scripts, styles ni images. Les widgets interactifs n’y fonctionnent pas : leurs textes et données éditoriales sont repris quand ils existent dans la page.

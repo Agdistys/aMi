@@ -1,6 +1,6 @@
 # 💠 Le Diamant · La QuinteSSence · aMi — Version Texte pour la lecture et les IA
 
-Source : LE_DIAMANT_PAGE_WEBNODE_V024_2026-12-14.html · SHA-256 d7f3d70d94ee70bde2de6123bf872888fc20b3f7b945e64b957f59cc5c8dae4f
+Source : LE_DIAMANT_PAGE_WEBNODE_V024_2026-12-14.html · SHA-256 2b79e8f860176b389c7674d8a9c4204ef1c8c66c639006406a6ab2e33c38bdd7
 Version V024 · 14/12/2026 · En ligne : https://ami.agdistys.fr/ami-diamant/ · Version texte : https://ami.agdistys.fr/ami-diamant/texte.md
 « Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »
 Ce fichier contient le texte éditorial de la page (titres, paragraphes, tableaux, fiches, onglets et chapitres repliés compris), sans scripts, styles ni images. Les widgets interactifs n’y fonctionnent pas : leurs textes et données éditoriales sont repris quand ils existent dans la page.

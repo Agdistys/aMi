@@ -8578,9 +8578,9 @@ setTimeout(pose,0);
  function tri(e){if(e.closest(HORS)||ONGLET.test(cls(e)))return 0;var t=texte(e);if(t.length<2)return 1;return LETTRE.test(t)?2:0}
  function choisi(e){return e.getAttribute('aria-pressed')==='true'||e.getAttribute('aria-checked')==='true'||e.getAttribute('aria-selected')==='true'||CHOIX.test(' '+cls(e)+' ')}
  function lit(s){var m=RGB.exec(s||'');if(!m)return null;var a=m[4]===undefined?1:+m[4];if(a<.3)return null;var r=+m[1],g=+m[2],b=+m[3];return{r:r,g:g,b:b,sat:Math.max(r,g,b)-Math.min(r,g,b),lum:(.2126*r+.7152*g+.0722*b)/255}}
- /* la couleur propre : la plus saturee du fond, du bord et du texte ; le texte reste le sien s'il est clair */
+ /* la couleur propre : la plus saturee du fond, du bord et du texte ; le texte garde sa couleur s'il se lit sur fond sombre (clair, ou colore) */
  function propre(cs){var c=[lit(cs.backgroundColor),lit(cs.borderTopColor),lit(cs.color)].filter(function(x){return x&&x.sat>=45});c.sort(function(a,b){return b.sat-a.sat});var t=lit(cs.color);
-  return{ah:c.length?c[0].r+','+c[0].g+','+c[0].b:'',ahc:t&&t.lum>.5?t.r+','+t.g+','+t.b:''}}
+  return{ah:c.length?c[0].r+','+c[0].g+','+c[0].b:'',ahc:t&&(t.lum>=.3||(t.sat>=60&&t.lum>=.2))?t.r+','+t.g+','+t.b:''}}
  function pose(e,p){if(p.ah)e.style.setProperty('--ami-ah',p.ah);else e.style.removeProperty('--ami-ah');if(p.ahc)e.style.setProperty('--ami-ahc',p.ahc);else e.style.removeProperty('--ami-ahc')}
  function poser(){var cand=[];document.querySelectorAll(SEL).forEach(function(e){if(vus.has(e))return;var k=tri(e);if(k===1)return;vus.add(e);if(k===2)cand.push(e)});
   if(!cand.length)return;var w=[],p=[],rond=[];cand.forEach(function(e){var r=e.getBoundingClientRect(),cs=getComputedStyle(e);w.push(r.width);p.push(propre(cs));
