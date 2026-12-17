@@ -1,6 +1,6 @@
 # La Frise du Sens de La Vie · Le Dodécaèdre — Version Texte pour la lecture et les IA
 
-Source : FRISE_DODECAEDRE_PAGE_WEBNODE_V030_2026-12-14.html · SHA-256 4f5b37ad4d73bd26f24bc3b0faf430902b61e8487b286771057400a0ad0a5d57
+Source : FRISE_DODECAEDRE_PAGE_WEBNODE_V030_2026-12-14.html · SHA-256 b48e9ca9c2abf9b1a8e1e7a2834016d802c7df44bb3025429fc4dde8bcf302a2
 Version V030 · 14/12/2026 · En ligne : https://ami.agdistys.fr/ami-dodecaedre/ · Version texte : https://ami.agdistys.fr/ami-dodecaedre/texte.md
 « Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »
 Ce fichier contient le texte éditorial de la page (titres, paragraphes, tableaux, fiches, onglets et chapitres repliés compris), sans scripts, styles ni images. Les widgets interactifs n’y fonctionnent pas : leurs textes et données éditoriales sont repris quand ils existent dans la page.

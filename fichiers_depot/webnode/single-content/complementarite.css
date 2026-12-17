@@ -3875,3 +3875,13 @@ body.ami-contraste :where(#ami-single-webnode) #ami-vol-complementarite #ami-can
 :where(#ami-single-webnode) #ami-vol-complementarite .ami-bottomfold:focus-visible{outline:3px solid var(--or,#ffc545);outline-offset:3px}
 :where(#ami-single-webnode) #ami-vol-complementarite .ami-bottomfold:hover{background:rgba(200,168,74,.14)}
 @media print{:where(#ami-single-webnode) #ami-vol-complementarite .ami-bottomfold-row{display:none!important}}
+
+:where(#ami-single-webnode) #ami-v2 .v2-haut button{border:0!important;background:transparent!important;box-shadow:none!important;color:#ffc545!important;font-size:1.05rem!important;line-height:1!important;min-width:44px;min-height:44px;padding:0 .5rem!important}
+/* aMi - Charte : un Halo, pas un Projecteur (V001, 17/12/2026) */
+
+:where(#ami-single-webnode) .ami-halo.ami-halo.ami-halo{border:1px solid rgba(255,197,69,.58)!important;background:radial-gradient(ellipse at 50% 46%,rgba(255,197,69,.20) 0,rgba(255,197,69,.10) 38%,rgba(255,197,69,.035) 64%,transparent 78%),#0d0b10!important;color:#f3dfa0!important;box-shadow:none!important;text-shadow:none!important;transition:opacity .2s,background .2s}
+:where(#ami-single-webnode) .ami-halo.ami-halo.ami-halo:is(:hover,:focus-visible){background:radial-gradient(ellipse at 50% 46%,rgba(255,197,69,.30) 0,rgba(255,197,69,.15) 40%,rgba(255,197,69,.05) 66%,transparent 80%),#0d0b10!important}
+:where(#ami-single-webnode) .ami-halo.ami-halo.ami-halo.ami-halo-choisi{border-color:rgba(255,197,69,.95)!important;background:radial-gradient(ellipse at 50% 46%,rgba(255,197,69,.36) 0,rgba(255,197,69,.18) 42%,rgba(255,197,69,.06) 68%,transparent 82%),#0d0b10!important;color:#ffe7ad!important}
+:where(#ami-single-webnode) .ami-halo.ami-halo.ami-halo.ami-halo-eteint{opacity:.42}
+:where(#ami-single-webnode) .ami-halo.ami-halo.ami-halo.ami-halo-eteint:is(:hover,:focus-visible){opacity:.8}
+@media print{:where(#ami-single-webnode) .ami-halo.ami-halo.ami-halo{background:none!important;color:inherit!important}}

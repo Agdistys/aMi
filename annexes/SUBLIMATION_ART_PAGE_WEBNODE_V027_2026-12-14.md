@@ -1,6 +1,6 @@
 # 💧 Sublimation · Traité d’Art · aMi — Version Texte pour la lecture et les IA
 
-Source : SUBLIMATION_ART_PAGE_WEBNODE_V027_2026-12-14.html · SHA-256 886d5a1b86bf8e891a4686bd08621687a91f8e79dbbf6d8c6a628168adb19bef
+Source : SUBLIMATION_ART_PAGE_WEBNODE_V027_2026-12-14.html · SHA-256 d5fcea45ff26eb424912afa4b33de6dbbae1440b42c341ef0e7cea8a756c6bf2
 Version V027 · 14/12/2026 · En ligne : https://ami.agdistys.fr/ami-sublimation-art/ · Version texte : https://ami.agdistys.fr/ami-sublimation-art/texte.md
 « Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »
 Ce fichier contient le texte éditorial de la page (titres, paragraphes, tableaux, fiches, onglets et chapitres repliés compris), sans scripts, styles ni images. Les widgets interactifs n’y fonctionnent pas : leurs textes et données éditoriales sont repris quand ils existent dans la page.

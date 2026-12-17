@@ -10533,7 +10533,7 @@ btn.addEventListener('click',()=>{userPaused=!userPaused;status.textContent=user
 <ul>
 <li>📖 <a href="https://www.agdistys.fr/la-rencontre-sacree/">Lire La Rencontre Sacrée</a></li>
 <li>🫦 <a href="https://www.agdistys.fr/totem-du-desir/">Jouer au Totem du Désir</a></li>
-</ul></div><div class="v2-haut"><button type="button" onclick="var d=this.closest('details');d.open=false;d.scrollIntoView({block:'nearest'})">▲ Replier</button></div></details>
+</ul></div><div class="v2-haut"><button type="button" title="Replier" aria-label="Replier" onclick="var d=this.closest('details');d.open=false;d.scrollIntoView({block:'nearest'})">▲</button></div></details>
 </section>
 <section class="ami-volume-response ami-response-folded" id="volume-reponse"><details><summary><h2>🔱 La Réponse de l’Évolution</h2></summary><div class="reponse-corps"><h3>Tu Sais Jouer entre ConScience &amp; ConSentement 🔱</h3><p>Les Règles du Je-u relient la compréhension d’une situation aux conditions de la rencontre : qui agit, avec qui, pour quoi, avec quels moyens, dans quel milieu et dans quel temps. La ConScience éclaire les choix ; le ConSentement demande que comprendre, refuser et changer d’avis restent réellement possibles.</p><p>Tu peux passer de cette attention à un engagement explicite, puis suivre ses effets. La Complémentarité articule les apports ; la Constitution précise les responsabilités, les protections, les recours et les possibilités de révision. La Maturation garde cette boucle ouverte, pour ajuster ensemble sans effacer les limites de chacun.</p></div></details></section><hr class="v040-sep" aria-hidden="true"><section id="evo-lecture-ia" aria-label="Partager le volume avec une IA" style="max-width:68rem;margin:1.5rem auto;text-align:center;padding:0 1rem;box-sizing:border-box">
 <div role="group" aria-label="Lien vers le texte intégral pour votre IA" style="display:inline-flex;align-items:stretch;max-width:100%;border:1px solid #a88b46;border-radius:999px;overflow:hidden"><a id="evo-ia-link" href="https://ami.agdistys.fr/ami-complementarite/texte.md" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:.6rem 1rem;border:0;border-radius:0;background:transparent;color:#ffd06a;font:600 .95rem Jost,system-ui,sans-serif;text-decoration:none;cursor:pointer;box-sizing:border-box;flex:1;min-width:0">📄 Version texte pour les IA (.md)</a><button id="evo-ia-copy" type="button" aria-label="Copier le lien léger pour votre IA" title="Copier le même lien" style="display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:.6rem 1rem;border:0;border-radius:0;background:transparent;color:#ffd06a;font:600 .95rem Jost,system-ui,sans-serif;text-decoration:none;cursor:pointer;box-sizing:border-box;border-left:1px solid #a88b46;flex-shrink:0;white-space:nowrap">📋 Copier</button></div>
@@ -12172,4 +12172,33 @@ window.amiInstallBottomFold=function(config){
 };
 })();
 (function(){var C={"root": "#ami-vol-complementarite", "stack": ["#amiBarre"], "minChars": 240, "details": "details.q49-pli,details.rr-sec,details.e12-block"};var n=0;function go(){var r=document.querySelector(C.root);if(r&&window.amiInstallBottomFold){window.amiInstallBottomFold(C)}else if(++n<80){setTimeout(go,250)}}function later(){setTimeout(go,900)}if(document.readyState==='complete'){later()}else{window.addEventListener('load',later)}})();</script>
+<style id="ami-v47-fold-seul-mo">#ami-v2 .v2-haut button{border:0!important;background:transparent!important;box-shadow:none!important;color:#ffc545!important;font-size:1.05rem!important;line-height:1!important;min-width:44px;min-height:44px;padding:0 .5rem!important}</style><style id="ami-halo-v001-css">/* aMi - Charte : un Halo, pas un Projecteur (V001, 17/12/2026) */
+
+.ami-halo.ami-halo.ami-halo{border:1px solid rgba(255,197,69,.58)!important;background:radial-gradient(ellipse at 50% 46%,rgba(255,197,69,.20) 0,rgba(255,197,69,.10) 38%,rgba(255,197,69,.035) 64%,transparent 78%),#0d0b10!important;color:#f3dfa0!important;box-shadow:none!important;text-shadow:none!important;transition:opacity .2s,background .2s}
+.ami-halo.ami-halo.ami-halo:is(:hover,:focus-visible){background:radial-gradient(ellipse at 50% 46%,rgba(255,197,69,.30) 0,rgba(255,197,69,.15) 40%,rgba(255,197,69,.05) 66%,transparent 80%),#0d0b10!important}
+.ami-halo.ami-halo.ami-halo.ami-halo-choisi{border-color:rgba(255,197,69,.95)!important;background:radial-gradient(ellipse at 50% 46%,rgba(255,197,69,.36) 0,rgba(255,197,69,.18) 42%,rgba(255,197,69,.06) 68%,transparent 82%),#0d0b10!important;color:#ffe7ad!important}
+.ami-halo.ami-halo.ami-halo.ami-halo-eteint{opacity:.42}
+.ami-halo.ami-halo.ami-halo.ami-halo-eteint:is(:hover,:focus-visible){opacity:.8}
+@media print{.ami-halo.ami-halo.ami-halo{background:none!important;color:inherit!important}}
+</style>
+<script id="ami-halo-v001-js">
+
+(function(){'use strict';if(window.__amiHalo)return;window.__amiHalo=1;
+ var SEL='button,[role=button],a.btn,a.button,input[type=button],input[type=submit]';
+ var HORS='nav,[role=tablist],[role=tab],summary,#amiBarre,#ami-nav-commune,#ami-bf,.ami-bf,.ami-barre,.ami-bande-pli,.ami-tuto-hote,[data-ami-sans-halo],.ami-bottomfold-row,.v2-haut,.close-chapter,.amim-close-fold,.ami-annex-close,.bottom-fold,[class*="sommaire"],[id*="sommaire"],[class*="som-"],[id*="som"],[class*="toc"],[id*="toc"],.ami-som,#ami-som';
+ var ONGLET=/(^|[\s_-])(tab|tabs|onglet|onglets|nav|menu|coin|picto|pager|toggle-tab)([\s_-]|$)/i;
+ var CHOIX=/(^|\s)(on|active|actif|sel|selected|choisi|is-active|is-selected|current|ici|pressed|checked)(\s|$)/;
+ function texte(e){return (e.value||e.textContent||'').replace(/\s+/g,' ').trim()}
+ function eligible(e){if(e.closest(HORS))return false;if(ONGLET.test(e.className&&e.className.baseVal!==undefined?e.className.baseVal:(e.className||'')))return false;
+  var t=texte(e);if(t.length<2||!/[A-Za-z\u00C0-\u00FF]/.test(t))return false;var r=e.getBoundingClientRect();if(r.width&&r.width<40)return false;return true}
+ function choisi(e){return e.getAttribute('aria-pressed')==='true'||e.getAttribute('aria-checked')==='true'||e.getAttribute('aria-selected')==='true'||CHOIX.test(' '+(e.className||'')+' ')}
+ function poser(root){(root.querySelectorAll?root:document).querySelectorAll(SEL).forEach(function(e){if(!e.classList.contains('ami-halo')&&eligible(e))e.classList.add('ami-halo')});etat()}
+ function etat(){var vus=new Set();document.querySelectorAll('.ami-halo').forEach(function(e){var p=e.parentElement;if(!p||vus.has(p))return;vus.add(p);
+   var g=[].filter.call(p.children,function(x){return x.classList&&x.classList.contains('ami-halo')});if(g.length<2)return;
+   var c=g.filter(choisi);g.forEach(function(x){var on=c.indexOf(x)>=0;x.classList.toggle('ami-halo-choisi',on);x.classList.toggle('ami-halo-eteint',c.length>0&&!on)})})}
+ var t=0;function plus_tard(){clearTimeout(t);t=setTimeout(function(){poser(document)},120)}
+ function go(){poser(document);new MutationObserver(function(m){for(var i=0;i<m.length;i++){if(m[i].type==='childList'&&m[i].addedNodes.length){plus_tard();return}if(m[i].type==='attributes'&&m[i].target.classList&&m[i].target.classList.contains('ami-halo')){clearTimeout(t);t=setTimeout(etat,60);return}}}).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['class','aria-pressed','aria-checked','aria-selected']});
+  document.addEventListener('click',function(){setTimeout(etat,80)},true)}
+ if(document.readyState==='complete')setTimeout(go,600);else window.addEventListener('load',function(){setTimeout(go,600)})})();
+</script>
 </body></html>

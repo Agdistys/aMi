@@ -12876,7 +12876,7 @@ window.addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.return
  $('contrast').onclick=()=>{const on=document.documentElement.classList.toggle('contrast');$('contrast').setAttribute('aria-pressed',on)};
  $('larger').onclick=()=>{const on=document.documentElement.classList.toggle('large');$('larger').setAttribute('aria-pressed',on)};
  function titleCaps(){document.querySelectorAll('.page h1,.page h2,.page h3,.page h4,.page summary').forEach(h=>{if(h.id||h.closest('.embedded-reader')||h.closest('.exr-source,.exr-section,.exr-intro,[data-user-content],#pap-cases')||h.classList.contains('expression-name'))return;for(const n of h.childNodes){if(n.nodeType!==3)continue;const v=n.textContent.replace(/\p{L}[\p{L}’'-]*/gu,w=>['de','du','des','la','le','les','et','en','dans','pour','sans','à','ou','son'].includes(w)?w:w[0].toLocaleUpperCase('fr')+w.slice(1));if(n.textContent!==v)n.textContent=v;}})}
- function folds(){titleCaps();document.querySelectorAll('details').forEach(d=>{if(d.querySelector(':scope > .bottom-fold')||d.textContent.length<650)return;const b=document.createElement('button');b.className='bottom-fold';b.textContent='Replier cette section ↑';b.type='button';b.onclick=()=>{d.open=false;const s=d.querySelector('summary');s.focus();s.scrollIntoView({block:'nearest'})};d.append(b)})}
+ function folds(){titleCaps();document.querySelectorAll('details').forEach(d=>{if(d.querySelector(':scope > .bottom-fold')||d.textContent.length<650)return;const b=document.createElement('button');b.className='bottom-fold';b.textContent='▲';b.title='Replier cette section';b.setAttribute('aria-label','Replier cette section');b.type='button';b.onclick=()=>{d.open=false;const s=d.querySelector('summary');s.focus();s.scrollIntoView({block:'nearest'})};d.append(b)})}
  new MutationObserver(folds).observe($('main'),{childList:true,subtree:true});
  function reveal(el){const section=el.closest('.page');if(section)go(section.id.slice(5),false);for(let p=el.parentElement;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;el.setAttribute('tabindex','-1');el.focus();el.scrollIntoView({block:'start',behavior:'smooth'})}
  $('toc-open').onclick=()=>{const list=$('toc-results');list.replaceChildren();const headings=$('page-'+page).querySelectorAll('h1,h2,h3,summary'),seen=new Set();headings.forEach(h=>{const label=h.textContent.trim();if(seen.has(label))return;seen.add(label);const b=document.createElement('button');b.textContent=h.textContent;b.onclick=()=>{$('toc-dialog').close();reveal(h)};list.append(b)});$('toc-dialog').showModal()};
@@ -14376,4 +14376,33 @@ window.amiInstallBottomFold=function(config){
 };
 })();
 (function(){var C={"root": "#ami-expression", "stack": ["#amiBarre", "nav.main-nav"], "minChars": 240, "details": "details.rr-sec,details.ami-pli-3010,details.embedded-reader"};var n=0;function go(){var r=document.querySelector(C.root);if(r&&window.amiInstallBottomFold){window.amiInstallBottomFold(C)}else if(++n<80){setTimeout(go,250)}}function later(){setTimeout(go,900)}if(document.readyState==='complete'){later()}else{window.addEventListener('load',later)}})();</script>
+<style id="ami-v47-fold-seul">#ami-expression .bottom-fold{border:0!important;background:transparent!important;box-shadow:none!important;color:#ffc545!important;font-size:1.05rem!important;line-height:1!important;min-width:44px;min-height:44px;padding:0 .5rem!important}</style><style id="ami-halo-v001-css">/* aMi - Charte : un Halo, pas un Projecteur (V001, 17/12/2026) */
+
+.ami-halo.ami-halo.ami-halo{border:1px solid rgba(255,197,69,.58)!important;background:radial-gradient(ellipse at 50% 46%,rgba(255,197,69,.20) 0,rgba(255,197,69,.10) 38%,rgba(255,197,69,.035) 64%,transparent 78%),#0d0b10!important;color:#f3dfa0!important;box-shadow:none!important;text-shadow:none!important;transition:opacity .2s,background .2s}
+.ami-halo.ami-halo.ami-halo:is(:hover,:focus-visible){background:radial-gradient(ellipse at 50% 46%,rgba(255,197,69,.30) 0,rgba(255,197,69,.15) 40%,rgba(255,197,69,.05) 66%,transparent 80%),#0d0b10!important}
+.ami-halo.ami-halo.ami-halo.ami-halo-choisi{border-color:rgba(255,197,69,.95)!important;background:radial-gradient(ellipse at 50% 46%,rgba(255,197,69,.36) 0,rgba(255,197,69,.18) 42%,rgba(255,197,69,.06) 68%,transparent 82%),#0d0b10!important;color:#ffe7ad!important}
+.ami-halo.ami-halo.ami-halo.ami-halo-eteint{opacity:.42}
+.ami-halo.ami-halo.ami-halo.ami-halo-eteint:is(:hover,:focus-visible){opacity:.8}
+@media print{.ami-halo.ami-halo.ami-halo{background:none!important;color:inherit!important}}
+</style>
+<script id="ami-halo-v001-js">
+
+(function(){'use strict';if(window.__amiHalo)return;window.__amiHalo=1;
+ var SEL='button,[role=button],a.btn,a.button,input[type=button],input[type=submit]';
+ var HORS='nav,[role=tablist],[role=tab],summary,#amiBarre,#ami-nav-commune,#ami-bf,.ami-bf,.ami-barre,.ami-bande-pli,.ami-tuto-hote,[data-ami-sans-halo],.ami-bottomfold-row,.v2-haut,.close-chapter,.amim-close-fold,.ami-annex-close,.bottom-fold,[class*="sommaire"],[id*="sommaire"],[class*="som-"],[id*="som"],[class*="toc"],[id*="toc"],.ami-som,#ami-som';
+ var ONGLET=/(^|[\s_-])(tab|tabs|onglet|onglets|nav|menu|coin|picto|pager|toggle-tab)([\s_-]|$)/i;
+ var CHOIX=/(^|\s)(on|active|actif|sel|selected|choisi|is-active|is-selected|current|ici|pressed|checked)(\s|$)/;
+ function texte(e){return (e.value||e.textContent||'').replace(/\s+/g,' ').trim()}
+ function eligible(e){if(e.closest(HORS))return false;if(ONGLET.test(e.className&&e.className.baseVal!==undefined?e.className.baseVal:(e.className||'')))return false;
+  var t=texte(e);if(t.length<2||!/[A-Za-z\u00C0-\u00FF]/.test(t))return false;var r=e.getBoundingClientRect();if(r.width&&r.width<40)return false;return true}
+ function choisi(e){return e.getAttribute('aria-pressed')==='true'||e.getAttribute('aria-checked')==='true'||e.getAttribute('aria-selected')==='true'||CHOIX.test(' '+(e.className||'')+' ')}
+ function poser(root){(root.querySelectorAll?root:document).querySelectorAll(SEL).forEach(function(e){if(!e.classList.contains('ami-halo')&&eligible(e))e.classList.add('ami-halo')});etat()}
+ function etat(){var vus=new Set();document.querySelectorAll('.ami-halo').forEach(function(e){var p=e.parentElement;if(!p||vus.has(p))return;vus.add(p);
+   var g=[].filter.call(p.children,function(x){return x.classList&&x.classList.contains('ami-halo')});if(g.length<2)return;
+   var c=g.filter(choisi);g.forEach(function(x){var on=c.indexOf(x)>=0;x.classList.toggle('ami-halo-choisi',on);x.classList.toggle('ami-halo-eteint',c.length>0&&!on)})})}
+ var t=0;function plus_tard(){clearTimeout(t);t=setTimeout(function(){poser(document)},120)}
+ function go(){poser(document);new MutationObserver(function(m){for(var i=0;i<m.length;i++){if(m[i].type==='childList'&&m[i].addedNodes.length){plus_tard();return}if(m[i].type==='attributes'&&m[i].target.classList&&m[i].target.classList.contains('ami-halo')){clearTimeout(t);t=setTimeout(etat,60);return}}}).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['class','aria-pressed','aria-checked','aria-selected']});
+  document.addEventListener('click',function(){setTimeout(etat,80)},true)}
+ if(document.readyState==='complete')setTimeout(go,600);else window.addEventListener('load',function(){setTimeout(go,600)})})();
+</script>
 </body></html>

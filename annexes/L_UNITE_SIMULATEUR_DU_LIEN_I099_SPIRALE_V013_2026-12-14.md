@@ -1,6 +1,6 @@
 # Simulateur du Lien · Vie & ConScience · ISIL I099 · moteur I099 — Version Texte pour la lecture et les IA
 
-Source : L_UNITE_SIMULATEUR_DU_LIEN_I099_SPIRALE_V013_2026-12-14.html · SHA-256 46031def6394810eff28f27cd8845cf39dbc1be4e5f5cf652968944d43c8d507
+Source : L_UNITE_SIMULATEUR_DU_LIEN_I099_SPIRALE_V013_2026-12-14.html · SHA-256 35fa1b62dc605d534f7f0b4642c2b2e46d8682e9b099bd9c61626520453a9a80
 Version V013 · 14/12/2026 · En ligne : https://ami.agdistys.fr/ami-simulateur-du-lien/ · Version texte : https://ami.agdistys.fr/ami-simulateur-du-lien/texte.md
 « Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »
 Ce fichier contient le texte éditorial de la page (titres, paragraphes, tableaux, fiches, onglets et chapitres repliés compris), sans scripts, styles ni images. Les widgets interactifs n’y fonctionnent pas : leurs textes et données éditoriales sont repris quand ils existent dans la page.

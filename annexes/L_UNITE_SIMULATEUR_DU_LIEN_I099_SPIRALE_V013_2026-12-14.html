@@ -58922,5 +58922,34 @@ body:has(#ami-pg-porte:not([hidden])) :is(#ami-bf,#ami-rp){visibility:hidden!imp
  function go(){if(document.getElementById('ami-rp'))return;var w=document.createElement('div');w.innerHTML=PANNEAU;document.body.appendChild(w.firstChild);MOTEUR();}
  if(document.body)go();else document.addEventListener('DOMContentLoaded',go);
 })();
-</script><!--/ami-pg:bloc--></body>
+</script><!--/ami-pg:bloc--><style id="ami-halo-v001-css">/* aMi - Charte : un Halo, pas un Projecteur (V001, 17/12/2026) */
+
+.ami-halo.ami-halo.ami-halo{border:1px solid rgba(255,197,69,.58)!important;background:radial-gradient(ellipse at 50% 46%,rgba(255,197,69,.20) 0,rgba(255,197,69,.10) 38%,rgba(255,197,69,.035) 64%,transparent 78%),#0d0b10!important;color:#f3dfa0!important;box-shadow:none!important;text-shadow:none!important;transition:opacity .2s,background .2s}
+.ami-halo.ami-halo.ami-halo:is(:hover,:focus-visible){background:radial-gradient(ellipse at 50% 46%,rgba(255,197,69,.30) 0,rgba(255,197,69,.15) 40%,rgba(255,197,69,.05) 66%,transparent 80%),#0d0b10!important}
+.ami-halo.ami-halo.ami-halo.ami-halo-choisi{border-color:rgba(255,197,69,.95)!important;background:radial-gradient(ellipse at 50% 46%,rgba(255,197,69,.36) 0,rgba(255,197,69,.18) 42%,rgba(255,197,69,.06) 68%,transparent 82%),#0d0b10!important;color:#ffe7ad!important}
+.ami-halo.ami-halo.ami-halo.ami-halo-eteint{opacity:.42}
+.ami-halo.ami-halo.ami-halo.ami-halo-eteint:is(:hover,:focus-visible){opacity:.8}
+@media print{.ami-halo.ami-halo.ami-halo{background:none!important;color:inherit!important}}
+</style>
+<script id="ami-halo-v001-js">
+
+(function(){'use strict';if(window.__amiHalo)return;window.__amiHalo=1;
+ var SEL='button,[role=button],a.btn,a.button,input[type=button],input[type=submit]';
+ var HORS='nav,[role=tablist],[role=tab],summary,#amiBarre,#ami-nav-commune,#ami-bf,.ami-bf,.ami-barre,.ami-bande-pli,.ami-tuto-hote,[data-ami-sans-halo],.ami-bottomfold-row,.v2-haut,.close-chapter,.amim-close-fold,.ami-annex-close,.bottom-fold,[class*="sommaire"],[id*="sommaire"],[class*="som-"],[id*="som"],[class*="toc"],[id*="toc"],.ami-som,#ami-som';
+ var ONGLET=/(^|[\s_-])(tab|tabs|onglet|onglets|nav|menu|coin|picto|pager|toggle-tab)([\s_-]|$)/i;
+ var CHOIX=/(^|\s)(on|active|actif|sel|selected|choisi|is-active|is-selected|current|ici|pressed|checked)(\s|$)/;
+ function texte(e){return (e.value||e.textContent||'').replace(/\s+/g,' ').trim()}
+ function eligible(e){if(e.closest(HORS))return false;if(ONGLET.test(e.className&&e.className.baseVal!==undefined?e.className.baseVal:(e.className||'')))return false;
+  var t=texte(e);if(t.length<2||!/[A-Za-z\u00C0-\u00FF]/.test(t))return false;var r=e.getBoundingClientRect();if(r.width&&r.width<40)return false;return true}
+ function choisi(e){return e.getAttribute('aria-pressed')==='true'||e.getAttribute('aria-checked')==='true'||e.getAttribute('aria-selected')==='true'||CHOIX.test(' '+(e.className||'')+' ')}
+ function poser(root){(root.querySelectorAll?root:document).querySelectorAll(SEL).forEach(function(e){if(!e.classList.contains('ami-halo')&&eligible(e))e.classList.add('ami-halo')});etat()}
+ function etat(){var vus=new Set();document.querySelectorAll('.ami-halo').forEach(function(e){var p=e.parentElement;if(!p||vus.has(p))return;vus.add(p);
+   var g=[].filter.call(p.children,function(x){return x.classList&&x.classList.contains('ami-halo')});if(g.length<2)return;
+   var c=g.filter(choisi);g.forEach(function(x){var on=c.indexOf(x)>=0;x.classList.toggle('ami-halo-choisi',on);x.classList.toggle('ami-halo-eteint',c.length>0&&!on)})})}
+ var t=0;function plus_tard(){clearTimeout(t);t=setTimeout(function(){poser(document)},120)}
+ function go(){poser(document);new MutationObserver(function(m){for(var i=0;i<m.length;i++){if(m[i].type==='childList'&&m[i].addedNodes.length){plus_tard();return}if(m[i].type==='attributes'&&m[i].target.classList&&m[i].target.classList.contains('ami-halo')){clearTimeout(t);t=setTimeout(etat,60);return}}}).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['class','aria-pressed','aria-checked','aria-selected']});
+  document.addEventListener('click',function(){setTimeout(etat,80)},true)}
+ if(document.readyState==='complete')setTimeout(go,600);else window.addEventListener('load',function(){setTimeout(go,600)})})();
+</script>
+</body>
 </html>

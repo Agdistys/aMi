@@ -1,6 +1,6 @@
 # La Théorie du Tout — Version Texte pour la lecture et les IA
 
-Source : THEORIE_DU_TOUT_PAGE_WEBNODE_V055_2026-12-14.html · SHA-256 301dc6dd014ebc68993f7c8a90faf1caea38a91b40b222d5ee85dca05a8e8b8e
+Source : THEORIE_DU_TOUT_PAGE_WEBNODE_V055_2026-12-14.html · SHA-256 132270eb19857992962034b69c290ac534f8c5c87d7c469209770a7693de9cc4
 Version V055 · 14/12/2026 · En ligne : https://ami.agdistys.fr/ami-conscience-theorie-du-tout/ · Version texte : https://ami.agdistys.fr/ami-conscience-theorie-du-tout/texte.md
 « Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »
 Ce fichier contient le texte éditorial de la page (titres, paragraphes, tableaux, fiches, onglets et chapitres repliés compris), sans scripts, styles ni images. Les widgets interactifs n’y fonctionnent pas : leurs textes et données éditoriales sont repris quand ils existent dans la page.

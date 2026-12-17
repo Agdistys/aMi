@@ -1,6 +1,6 @@
 # Le Registre des Préenregistrements · aMi — Version Texte pour la lecture et les IA
 
-Source : Registre_des_Preenregistrements_V1250_PUBLIC_V019_2026-12-17.html · SHA-256 9eab3a0b826560570958c21fb829aae118cb2f991668621639a567ede4f1a4c5
+Source : Registre_des_Preenregistrements_V1250_PUBLIC_V019_2026-12-17.html · SHA-256 fa20540692f0fa6e3bd8d77fd7b8e7d910d8843cf12e734ae5ab92721507dd04
 Version V019 · 17/12/2026 · En ligne : https://ami.agdistys.fr/ami-registre/ · Version texte : https://ami.agdistys.fr/ami-registre/texte.md
 « Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »
 Ce fichier reprend le texte éditorial du Registre (présentation, chantiers, fiches de portée, hypothèses) et la liste de ses pièces (titre, famille, empreinte). Le contenu intégral des pièces, compressé dans la page, n’est pas déplié ici : il s’ouvre dans la page elle-même.

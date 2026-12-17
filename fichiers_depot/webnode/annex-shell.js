@@ -76,10 +76,10 @@
     details.ami-annex-chapter[open] > summary::before {content:'▾'}
     details.ami-annex-chapter > summary h2 {color:inherit;margin:0;font:700 clamp(1.05rem,3.2vw,1.35rem) Georgia,serif}
     details.ami-annex-chapter > .ami-annex-chapter-content {box-sizing:border-box;padding:.2rem .85rem .55rem;min-width:0}
-    details > .ami-annex-close {display:block;box-sizing:border-box;margin:.2rem .4rem .3rem auto;padding:0 .6rem;min-width:44px;min-height:44px;border:0;border-radius:.35rem;background:transparent;color:transparent;font:700 .9rem system-ui,sans-serif;cursor:pointer}
+    details > .ami-annex-close {display:block;box-sizing:border-box;margin:.2rem .4rem .3rem auto;padding:0 .6rem;min-width:44px;min-height:44px;border:0;border-radius:.35rem;background:transparent;color:#ffc545;font:400 1.05rem/1 system-ui,sans-serif;cursor:pointer}
     details > .ami-annex-close:is(:hover,:focus-visible) {color:#ffd06a;outline:1px solid #ffd06a;outline-offset:-2px}
     details:not([open]) > .ami-annex-close {display:none}
-    @media (hover:none) {details > .ami-annex-close{color:#d4ac61}}
+    @media (hover:none) {details > .ami-annex-close{color:#ffc545}}
     @media print {details > .ami-annex-close{display:none!important}}
   `;
 
@@ -462,8 +462,10 @@
     for (const detail of [...accepted,...root.querySelectorAll('details')]) {
       const summary = detail.querySelector(':scope > summary');
       if (!summary || detail.querySelector(':scope > :is(.ami-annex-close,.br-fin,[data-ami-close],[data-ami-close-fold])')) continue;
-      const close = element(doc, 'button', 'ami-annex-close', '▴ Replier');
+      const close = element(doc, 'button', 'ami-annex-close', '▲');
       close.type = 'button';
+      close.title = 'Replier ce chapitre';
+      close.setAttribute('aria-label', 'Replier ce chapitre');
       close.addEventListener('click', () => {
         detail.open = false;
         summary.focus({preventScroll:true});

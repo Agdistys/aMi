@@ -1,6 +1,6 @@
 # 🧰 Le Guide des Outils — Version Texte pour la lecture et les IA
 
-Source : Guide_Outils_Applications_Annexes_V027_2026-12-14.html · SHA-256 0e671468df22b3281b9e67d06eed801f54d9f43e70b4c4eb25f60f350f726196
+Source : Guide_Outils_Applications_Annexes_V027_2026-12-14.html · SHA-256 3b37dc32185dbff7f9827a56fb452b18bc1ddda3ef0263096801d28e60f28130
 Version V027 · 14/12/2026 · En ligne : https://ami.agdistys.fr/ami-catalogue-des-outils/ · Version texte : https://ami.agdistys.fr/ami-catalogue-des-outils/texte.md
 « Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »
 Ce fichier contient le texte éditorial de la page (titres, paragraphes, tableaux, fiches, onglets et chapitres repliés compris), sans scripts, styles ni images. Les widgets interactifs n’y fonctionnent pas : leurs textes et données éditoriales sont repris quand ils existent dans la page.

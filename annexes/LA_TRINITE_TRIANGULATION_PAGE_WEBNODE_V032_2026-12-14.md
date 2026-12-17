@@ -1,6 +1,6 @@
 # 🔱 La Trinité · La Triangulation · aMi — Version Texte pour la lecture et les IA
 
-Source : LA_TRINITE_TRIANGULATION_PAGE_WEBNODE_V032_2026-12-14.html · SHA-256 26df684126988be28dda054837c98bee72c17475c8eedb194ede697963e53b07
+Source : LA_TRINITE_TRIANGULATION_PAGE_WEBNODE_V032_2026-12-14.html · SHA-256 cc03b254a1522ec20eba32cbd618a6864f91b771070d290ab07a9386b70bfa9a
 Version V032 · 14/12/2026 · En ligne : https://ami.agdistys.fr/ami-trinite/ · Version texte : https://ami.agdistys.fr/ami-trinite/texte.md
 « Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »
 Ce fichier contient le texte éditorial de la page (titres, paragraphes, tableaux, fiches, onglets et chapitres repliés compris), sans scripts, styles ni images. Les widgets interactifs n’y fonctionnent pas : leurs textes et données éditoriales sont repris quand ils existent dans la page.
