@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="907.936" height="411.538" viewBox="0 0 907.936 411.538">
+  <defs>
+    <linearGradient id="linear-gradient-1" x1="0" y1="-12.89" x2="132.049" y2="-12.89" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c69c6d"/>
+      <stop offset="0.4144" stop-color="#d8b97d"/>
+      <stop offset="0.5304" stop-color="#e3c894"/>
+      <stop offset="0.5651" stop-color="#f2deb3"/>
+      <stop offset="0.7472" stop-color="#fcecc8"/>
+      <stop offset="0.8345" stop-color="#f1dcb1"/>
+      <stop offset="1" stop-color="#d5b577"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="0" y1="-12.89" x2="206.871" y2="-12.89" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c69c6d"/>
+      <stop offset="0.0671" stop-color="#c19d5f"/>
+      <stop offset="0.3059" stop-color="#f2deb3"/>
+      <stop offset="0.51" stop-color="#fcecc8"/>
+      <stop offset="0.6055" stop-color="#f1dcb1"/>
+      <stop offset="1" stop-color="#c69c6d"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-3" x1="0" y1="-7.754" x2="148.359" y2="-7.754" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c69c6d"/>
+      <stop offset="0.4144" stop-color="#d8b97d"/>
+      <stop offset="0.5304" stop-color="#e3c894"/>
+      <stop offset="0.5651" stop-color="#f2deb3"/>
+      <stop offset="0.7472" stop-color="#fcecc8"/>
+      <stop offset="0.8345" stop-color="#f1dcb1"/>
+      <stop offset="1" stop-color="#d5b577"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-4" x1="0" y1="-34.85" x2="797.333" y2="-34.85" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c19d5e"/>
+      <stop offset="0.18" stop-color="#d1ae6b"/>
+      <stop offset="0.38" stop-color="#e3c994"/>
+      <stop offset="0.51" stop-color="#fcecc8"/>
+      <stop offset="0.64" stop-color="#f1dcb1"/>
+      <stop offset="0.82" stop-color="#d6b677"/>
+      <stop offset="1" stop-color="#c19d5e"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-5" x1="308.138" y1="1195.535" x2="528.138" y2="1195.535" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#653813"/>
+      <stop offset="0.08" stop-color="#7f5428"/>
+      <stop offset="0.25" stop-color="#c19d5f"/>
+      <stop offset="0.28" stop-color="#d0ad6b"/>
+      <stop offset="0.33" stop-color="#d2b06f"/>
+      <stop offset="0.38" stop-color="#d8b97d"/>
+      <stop offset="0.43" stop-color="#e3c894"/>
+      <stop offset="0.48" stop-color="#f2deb3"/>
+      <stop offset="0.51" stop-color="#fcecc8"/>
+      <stop offset="0.58" stop-color="#f1dcb1"/>
+      <stop offset="0.71" stop-color="#d5b577"/>
+      <stop offset="0.74" stop-color="#d0ad6b"/>
+      <stop offset="1" stop-color="#653813"/>
+    </linearGradient>
+  </defs>
+  <title>Pied_aMi_V2.svg</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <rect x="0" y="-2.462" width="907.936" height="414" fill="#09090e"/>
+    <text transform="matrix(1.071 0 0 1 371.046 261.233)" x="0" y="0" xml:space="preserve" font-family="Charter, serif" font-size="204" font-weight="bold" fill="#7f5429" opacity="0.95"><tspan x="0" y="0">&amp;</tspan></text>
+    <text transform="matrix(1 0 0 1 410.26 39.238)" x="0" y="0" xml:space="preserve" font-family="Charter, serif" font-size="24.65" font-weight="bold" fill="#c9a96e"><tspan x="0" y="0">Pour</tspan></text>
+    <text transform="matrix(1 0 0 1 347.06 79.038)" x="0" y="0" xml:space="preserve" font-family="Charter, serif" font-size="34.85" font-weight="900" fill="url(#linear-gradient-1)" stroke="#000000" stroke-miterlimit="10"><tspan x="0" y="0">Le Désir</tspan></text>
+    <text transform="matrix(1 0 0 1 506.16 78.038)" x="0" y="0" xml:space="preserve" font-family="Charter, serif" font-size="33" font-weight="bold" fill="#c9a96e"><tspan x="0" y="0">de</tspan></text>
+    <text transform="matrix(1 0 0 1 75.56 132.838)" x="0" y="0" xml:space="preserve" font-family="Charter, serif" font-size="34.85" font-weight="900" fill="url(#linear-gradient-2)" stroke="#000000" stroke-miterlimit="10"><tspan x="0" y="0">Se Découvrir</tspan></text>
+    <text transform="matrix(1 0 0 1 136.138 195.669)" x="0" y="0" xml:space="preserve" font-family="Charter, serif" font-size="34.85" font-weight="bold" fill="#e0629f"><tspan x="0" y="0">C =</tspan></text>
+    <text transform="matrix(1 0 0 1 212.06 175.138)" x="0" y="0" xml:space="preserve" font-family="Charter, serif" font-size="34.85" font-weight="bold" fill="#e0629f"><tspan x="0" y="0">ΔI</tspan></text>
+    <text transform="matrix(1 0 0 1 208.46 217.838)" x="0" y="0" xml:space="preserve" font-family="Charter, serif" font-size="34.85" font-weight="bold" fill="#e0629f"><tspan x="0" y="0">ΔE</tspan></text>
+    <text transform="matrix(1 0 0 1 75.56 260.638)" x="0" y="0" xml:space="preserve" font-family="Charter, serif" font-size="34.85" font-weight="bold" fill="#4fb5ad"><tspan x="0" y="0">Plaisir d’Offrir</tspan></text>
+    <text transform="matrix(1 0 0 1 335.867 196.834)" x="0" y="0" xml:space="preserve" font-family="Charter, serif" font-size="30" font-weight="bold" fill="#ffffff"><tspan x="0" y="0">·</tspan></text>
+    <text transform="matrix(1 0 0 1 554.321 196.834)" x="0" y="0" xml:space="preserve" font-family="Charter, serif" font-size="30" font-weight="bold" fill="#ffffff"><tspan x="0" y="0">·</tspan></text>
+    <text transform="matrix(1 0 0 1 426.96 124.738)" x="0" y="0" xml:space="preserve" font-family="&apos;Apple Color Emoji&apos;, sans-serif" font-size="21.25" font-weight="600" fill="#d1ae6b"><tspan x="0" y="0">🌟</tspan></text>
+    <text transform="matrix(1 0 0 1 426.96 158.738)" x="0" y="0" xml:space="preserve" font-family="&apos;Apple Color Emoji&apos;, sans-serif" font-size="21.25" font-weight="600" fill="#d1ae6b"><tspan x="0" y="0">💎</tspan></text>
+    <text transform="matrix(1 0 0 1 399.06 192.738)" x="0" y="0" xml:space="preserve" font-family="Georgia, serif" font-size="21.25" font-weight="bold" fill="#f2deb3"><tspan x="0" y="0">en</tspan></text>
+    <text transform="matrix(1 0 0 1 428.46 192.738)" x="0" y="0" xml:space="preserve" font-family="&apos;Apple Color Emoji&apos;, sans-serif" font-size="21.25" font-weight="bold" fill="#f2deb3"><tspan x="0" y="0">⚡️</tspan></text>
+    <text transform="matrix(1 0 0 1 448.26 192.738)" x="0" y="0" xml:space="preserve" font-family="Georgia, serif" font-size="21.25" font-weight="bold" fill="#f2deb3"><tspan x="0" y="0">re</tspan></text>
+    <text transform="matrix(1 0 0 1 426.96 226.738)" x="0" y="0" xml:space="preserve" font-family="&apos;Apple Color Emoji&apos;, sans-serif" font-size="21.25" font-weight="600" fill="#d1ae6b"><tspan x="0" y="0">🩸</tspan></text>
+    <text transform="matrix(1 0 0 1 426.96 260.738)" x="0" y="0" xml:space="preserve" font-family="&apos;Apple Color Emoji&apos;, sans-serif" font-size="21.25" font-weight="600" fill="#d1ae6b"><tspan x="0" y="0">🌱</tspan></text>
+    <text transform="matrix(1 0 0 1 638.16 132.838)" x="0" y="0" xml:space="preserve" font-family="Charter, serif" font-size="34.85" font-weight="900" fill="url(#linear-gradient-3)" stroke="#000000" stroke-miterlimit="10"><tspan x="0" y="0">Se</tspan><tspan x="42.031" y="0"> </tspan><tspan x="53.245" y="0">réUnir</tspan></text>
+    <text transform="matrix(1 0 0 1 607.433 198.628)" x="0" y="0" xml:space="preserve" font-family="Charter, serif" font-size="34.85" font-weight="bold" fill="#4fb5ad"><tspan x="0" y="0">Φ</tspan></text>
+    <text transform="matrix(1 0 0 1 648.46 196.166)" x="0" y="0" xml:space="preserve" font-family="Charter, serif" font-size="34.85" font-weight="bold" fill="#4fb5ad"><tspan x="0" y="0">=</tspan></text>
+    <text transform="matrix(1 0 0 1 691.16 175.138)" x="0" y="0" xml:space="preserve" font-family="Charter, serif" font-size="34.85" font-weight="bold" fill="#4fb5ad"><tspan x="0" y="0">(U × I)</tspan></text>
+    <text transform="matrix(1 0 0 1 687.76 217.838)" x="0" y="0" xml:space="preserve" font-family="Charter, serif" font-size="34.85" font-weight="bold" fill="#4fb5ad"><tspan x="0" y="0">(R × P)</tspan></text>
+    <text transform="matrix(1 0 0 1 585.06 260.638)" x="0" y="0" xml:space="preserve" font-family="Charter, serif" font-size="34.85" font-weight="bold" fill="#e0629f"><tspan x="0" y="0">Joie de Consentir</tspan></text>
+    <g>
+      <text transform="matrix(1 0 0 1 342.203 369.578)" x="0" y="0" xml:space="preserve" font-family="Charter, serif" font-size="34.85" font-weight="bold" fill="#62a802"><tspan x="0" y="0">Legs =</tspan></text>
+      <text transform="matrix(1 0 0 1 458.717 369.578)" x="0" y="0" xml:space="preserve" font-family="Baskerville, serif" font-size="34.85" font-weight="bold" fill="#62a802" stroke="#000000" stroke-miterlimit="10"><tspan x="0" y="0">Φ</tspan></text>
+      <text transform="matrix(1 0 0 1 492.675 369.578)" x="0" y="0" xml:space="preserve" font-family="Charter, serif" font-size="34.85" font-weight="bold" fill="#62a802"><tspan x="0" y="0">× t</tspan></text>
+    </g>
+    <text transform="matrix(1 0 0 1 48.574 319.944)" x="0" y="0" xml:space="preserve" font-family="Charter, serif" font-size="34" font-weight="bold" fill="url(#linear-gradient-4)"><tspan x="0" y="0">Tu es un Beau Cadeau fait à Moi-Même &amp; Je-u T’aime</tspan></text>
+    <rect x="204.36" y="184.738" width="49.2" height="2" fill="#e0629f"/>
+    <rect x="695.501" y="184.738" width="103" height="2" fill="#4fb5ad"/>
+    <rect x="308.138" y="1161.535" width="220" height="68" fill="url(#linear-gradient-5)" stroke="#000000" stroke-miterlimit="10"/>
+  </g>
+</svg>

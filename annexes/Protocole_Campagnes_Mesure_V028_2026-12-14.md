@@ -1,6 +1,6 @@
 # Campagnes de Mesures IA · V015 · aMi — Version Texte pour la lecture et les IA
 
-Source : Protocole_Campagnes_Mesure_V028_2026-12-14.html · SHA-256 72039b93af0d86ef339f6baa8ade7b777cfce04da95b122487cfa080a15e0ad3
+Source : Protocole_Campagnes_Mesure_V028_2026-12-14.html · SHA-256 fba3c552531f4ad426ab18bd2b80e659f15f51789755d3ef9bba08bd62d270ab
 Version V028 · 14/12/2026 · En ligne : https://ami.agdistys.fr/ami-tests/ · Version texte : https://ami.agdistys.fr/ami-tests/texte.md
 « Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »
 Ce fichier contient le texte éditorial de la page (titres, paragraphes, tableaux, fiches, onglets et chapitres repliés compris), sans scripts, styles ni images. Les widgets interactifs n’y fonctionnent pas : leurs textes et données éditoriales sont repris quand ils existent dans la page.

@@ -1,6 +1,6 @@
 # La Part de la Violence · Méta-analyse Violence & Troubles — Version Texte pour la lecture et les IA
 
-Source : Meta_Analyse_Violence_Troubles_CHARTE_V021_2026-12-14.html · SHA-256 0f71dc36162c112ab1e1eda054a7d32df87177286179368fb518272988773312
+Source : Meta_Analyse_Violence_Troubles_CHARTE_V021_2026-12-14.html · SHA-256 56e1de8ab9e92afbbc313dfdb8851a312a8d7b46a4873c992cbd5067eba64449
 Version V021 · 14/12/2026 · En ligne : https://ami.agdistys.fr/ami-meta-analyse/ · Version texte : https://ami.agdistys.fr/ami-meta-analyse/texte.md
 « Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »
 Ce fichier contient le texte éditorial de la page (titres, paragraphes, tableaux, fiches, onglets et chapitres repliés compris), sans scripts, styles ni images. Les widgets interactifs n’y fonctionnent pas : leurs textes et données éditoriales sont repris quand ils existent dans la page.

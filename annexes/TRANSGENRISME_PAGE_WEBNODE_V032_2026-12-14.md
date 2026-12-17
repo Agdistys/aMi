@@ -1,6 +1,6 @@
 # Le TransGenrisme — Version Texte pour la lecture et les IA
 
-Source : TRANSGENRISME_PAGE_WEBNODE_V032_2026-12-14.html · SHA-256 077e5ac6cd9190971e183b804c23f6642d0675ee0d11e5724f57a073e846355c
+Source : TRANSGENRISME_PAGE_WEBNODE_V032_2026-12-14.html · SHA-256 e27d7243e7f89b17dc85a2821f32e432dd8c861b06e8e5f344da78bcd2560592
 Version V032 · 14/12/2026 · En ligne : https://ami.agdistys.fr/ami-transgenrisme/ · Version texte : https://ami.agdistys.fr/ami-transgenrisme/texte.md
 « Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »
 Ce fichier contient le texte éditorial de la page (titres, paragraphes, tableaux, fiches, onglets et chapitres repliés compris), sans scripts, styles ni images. Les widgets interactifs n’y fonctionnent pas : leurs textes et données éditoriales sont repris quand ils existent dans la page.
