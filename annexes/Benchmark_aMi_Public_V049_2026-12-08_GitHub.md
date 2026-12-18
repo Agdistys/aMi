@@ -1,6 +1,6 @@
 # 📊 BenchMark · Étude Comparative — Version Texte pour la lecture et les IA
 
-Source : Benchmark_aMi_Public_V049_2026-12-08_GitHub.html · SHA-256 81358a7ef5be16a61cdcb70985514f2772e8bfd51bb2f1fd65efbf56372dc941
+Source : Benchmark_aMi_Public_V049_2026-12-08_GitHub.html · SHA-256 436d4a1a6e39cd3f5977e8dfbf9039d0dec5558cb17f2c193e042b3bb6da6362
 Version V049 · 14/12/2026 · En ligne : https://ami.agdistys.fr/ami-benchmark/ · Version texte : https://ami.agdistys.fr/ami-benchmark/texte.md
 « Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »
 Ce fichier contient le texte éditorial de la page (titres, paragraphes, tableaux, fiches, onglets et chapitres repliés compris), sans scripts, styles ni images. Les widgets interactifs n’y fonctionnent pas : leurs textes et données éditoriales sont repris quand ils existent dans la page.

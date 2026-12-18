@@ -188,9 +188,8 @@ function amiPhiPeindre(ROOT){
   function traiterTout(bases){
     var L=[], i;
     for(i=0;i<bases.length;i++)recolte(bases[i],L);
-    var C=new Array(L.length);
-    for(i=0;i<L.length;i++)C[i]=L[i].parentNode?clair(L[i].parentNode):false;
-    for(i=0;i<L.length;i++)envelopper(L[i],C[i]);
+    /* 18/12/2026 · allègement : par tranches de 25 ms (lire la tranche, puis l'écrire), le téléphone reste libre entre deux tranches ; même résultat */
+    var k=0;(function tranche(){var t0=Date.now();while(k<L.length&&Date.now()-t0<25){var j=Math.min(L.length,k+40),C=[];for(i=k;i<j;i++)C.push(L[i].parentNode?clair(L[i].parentNode):false);for(i=k;i<j;i++)envelopper(L[i],C[i-k]);k=j;}if(k<L.length)setTimeout(tranche,0);})();
   }
   function envelopper(t,cl){
     var parts=t.nodeValue.split(SP); if(parts.length<2)return;
@@ -217,7 +216,7 @@ function amiPhiPeindre(ROOT){
     });
     mo.observe(ROOT,{childList:true,subtree:true,characterData:true});
     /* le contraste (◐) change les fonds : on relit la teinte (toutes les lectures, puis toutes les écritures) */
-    var mo2=new W.MutationObserver(function(){ if(cache)cache=new WeakMap(); var a=ROOT.querySelectorAll('.ami-phi'), v=new Array(a.length), i; for(i=0;i<a.length;i++)v[i]=clair(a[i].parentNode); for(i=0;i<a.length;i++)poser(a[i],v[i]); });
+    var mo2t=0,mo2=new W.MutationObserver(function(){ /* 18/12/2026 · allègement : relu 300 ms après le dernier changement, par tranches */ clearTimeout(mo2t); mo2t=setTimeout(function(){ if(cache)cache=new WeakMap(); var a=ROOT.querySelectorAll('.ami-phi'), k=0; (function tranche(){var t0=Date.now();while(k<a.length&&Date.now()-t0<25){var j=Math.min(a.length,k+60),v=[],i;for(i=k;i<j;i++)v.push(clair(a[i].parentNode));for(i=k;i<j;i++)poser(a[i],v[i-k]);k=j;}if(k<a.length)setTimeout(tranche,0);})(); },300); });
     [D.documentElement,D.body,ROOT].forEach(function(x){ if(x&&x.nodeType===1)mo2.observe(x,{attributes:true,attributeFilter:['class','data-theme','data-contraste']}); });
   }catch(e){}
 }
@@ -237,7 +236,7 @@ function doc(B){
   try{ new (B.ownerDocument.defaultView.MutationObserver)(function(ms){ ms.forEach(function(m){ for(var i=0;i<m.addedNodes.length;i++){ var n=m.addedNodes[i]; if(n.nodeType!==1)continue; if(n.tagName==='IFRAME')cadre(n); else if(n.querySelectorAll){ var q=n.querySelectorAll('iframe'); for(var j=0;j<q.length;j++)cadre(q[j]); } } }); }).observe(B,{childList:true,subtree:true}); }catch(e){}
 }
 function lance(){ try{ doc(R); }catch(e){} }
-if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',lance); else lance();
+/* 18/12/2026 · allègement : les couleurs se posent une fois la porte passée (ou 5 s après le chargement, pour qui reste devant) */function quand(fn){var g=document.getElementById('ami-human-gate'),fait=false;function go(){if(fait)return;fait=true;setTimeout(fn,400)}if(!g||g.hidden){go();return}try{new MutationObserver(function(){if(g.hidden)go()}).observe(g,{attributes:true,attributeFilter:['hidden']})}catch(e){}if(document.readyState==='complete')setTimeout(go,5000);else window.addEventListener('load',function(){setTimeout(go,5000)})}function lanceTard(){quand(function(){ /* comme avant : les définitions d'abord, les couleurs ensuite */ if(!window.__passeDefsTard||window.__passeDefsFini){lance();return} var fait=false;function go(){if(fait)return;fait=true;lance()} document.addEventListener('ami:defs-fini',go); setTimeout(go,60000); })}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',lanceTard); else lanceTard();
 })();</script>
 <p class="ami-md-ia" style="max-width:68rem;margin:1.5rem auto;padding:0 1rem;text-align:center;box-sizing:border-box"><a href="https://ami.agdistys.fr/ami-metamatrice/texte.md" type="text/markdown" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:.6rem 1.1rem;border:1px solid #a88b46;border-radius:999px;background:transparent;color:#ffd06a;font:600 .95rem Jost,system-ui,sans-serif;text-decoration:none;box-sizing:border-box">📄 Version texte pour les IA (.md)</a></p>
 <!-- aMi · Ce qui est ne cette semaine, a sa place (vague 2, 14/12/2026) -->
