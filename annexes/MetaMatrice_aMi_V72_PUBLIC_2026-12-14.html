@@ -131,12 +131,17 @@ var RE=/(?:[\u{1F1E6}-\u{1F1FF}]{2}|[#*0-9]️⃣|[‼⁉ℹ↔-↙↩↪⌚⌛�
 var SKIP="script,style,svg,title,textarea,option,input,select,.emo,[contenteditable]";
 function pass(root){if(!root||(root.nodeType!==1&&root.nodeType!==11))return;var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),L=[],n;
  while((n=w.nextNode())){RE.lastIndex=0;if(!RE.test(n.nodeValue))continue;var p=n.parentElement;if(!p||p.closest(SKIP))continue;if(getComputedStyle(p).fontStyle==="normal")continue;L.push(n)}
+ ecr(L)}
+/* 18/12/2026 · allègement : on lit tout d'abord, on écrit ensuite (un seul recalcul de la page au lieu d'un par paragraphe) ; même résultat */
+function coll(root,L,V){if(!root||(root.nodeType!==1&&root.nodeType!==11))return;var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),n;
+ while((n=w.nextNode())){if(V.has(n))continue;V.add(n);RE.lastIndex=0;if(!RE.test(n.nodeValue))continue;var p=n.parentElement;if(!p||p.closest(SKIP))continue;if(getComputedStyle(p).fontStyle==="normal")continue;L.push(n)}}
+function ecr(L){
  L.forEach(function(t){var s=t.nodeValue,f=document.createDocumentFragment(),i=0,m;RE.lastIndex=0;
   while((m=RE.exec(s))){if(m.index>i)f.appendChild(document.createTextNode(s.slice(i,m.index)));var e=document.createElement("ami-e");e.className="emo";e.textContent=m[0];f.appendChild(e);i=m.index+m[0].length}
   if(i<s.length)f.appendChild(document.createTextNode(s.slice(i)));if(t.parentNode)t.parentNode.replaceChild(f,t)})}
-var q=[],tm=0;function flush(){tm=0;var a=q;q=[];a.forEach(function(x){if(x.isConnected)pass(x.nodeType===3?x.parentElement:x)})}
+var q=[],tm=0,t1=0;function flush(){tm=0;var a=q;q=[];var L=[],V=new Set();a.forEach(function(x){if(x.isConnected)coll(x.nodeType===3?x.parentElement:x,L,V)});ecr(L)}
 try{pass(document.body);
- new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(x){if(x.nodeType===1||x.nodeType===3)q.push(x)})});if(q.length&&!tm)tm=setTimeout(flush,80)}).observe(document.body,{childList:true,subtree:true});
+ new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(x){if(x.nodeType===1||x.nodeType===3)q.push(x)})});if(q.length){if(!t1)t1=Date.now();clearTimeout(tm);tm=setTimeout(function(){t1=0;flush()},Date.now()-t1>1500?0:300)}}).observe(document.body,{childList:true,subtree:true}); /* 18/12/2026 · allègement : on attend que les ajouts se calment (300 ms, 1,5 s au plus) avant de relire */
 }catch(e){}
 })();</script>
 <script id="ami-phi-couleurs-js">/* Couleurs de Φ, φ et du Legs (convention du 9 novembre 2026) */
