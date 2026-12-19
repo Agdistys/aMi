@@ -111,6 +111,11 @@
     "label": "💛 1 · L’Unité · La Simulation du Lien",
     "href": "https://ami.agdistys.fr/ami-simulateur-du-lien/"
   },
+  "/ami-unite/": {
+    "kind": "link",
+    "label": "💛 1 · L’Unité · La Simulation du Lien",
+    "href": "https://ami.agdistys.fr/ami-simulateur-du-lien/"
+  },
   "/ami-dualite/": {
     "kind": "link",
     "label": "2 · La Dualité · État & Action",
