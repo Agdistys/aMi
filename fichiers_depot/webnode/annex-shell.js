@@ -18,6 +18,8 @@
     'ami-metamatrice': '.mm-search',
     'ami-benchmark': '.reader-bar, #ami-benchmark .bar',
     'ami-registre': '#ami-registre .tab-bar, #ami-registre .sbar',
+    'ami-simulateur-du-lien': '#onglets.tab-bar',
+    'ami-diamant': '#ami-le-diamant .doors',
   };
   const fixedSelectors = {
     'ami-benchmark': '#ami-vol-benchmark .top, #ami-vol-benchmark .r36-coins .r36-c, .r36-rech, .glo-bulle',
@@ -660,7 +662,9 @@
     if (commonNav(doc)) dropCharteNav(chrome);
 
     function offset() {
-      return Math.max(0,chrome.nav.getBoundingClientRect().bottom - frame.getBoundingClientRect().top);
+      // When the volume brings its own navbar, the charte bar is gone: dock under the Webnode header.
+      const line = chrome.nav.isConnected ? chrome.nav.getBoundingClientRect().bottom : inset(frame.ownerDocument,chrome.nav);
+      return Math.max(0,line - frame.getBoundingClientRect().top);
     }
 
     function height() {

@@ -144,7 +144,7 @@
   "/ami-table-d-or/": {
     "kind": "link",
     "label": "La Table d’Or",
-    "href": "https://ami.agdistys.fr/ami-table-d-or/"
+    "href": "https://ami.agdistys.fr/ami-table-dor/"
   },
   "/ami-soin-semiologie/": {
     "kind": "link",
@@ -184,6 +184,6 @@
   "/ami-table-dor/": {
     "kind": "link",
     "label": "La Table d’Or",
-    "href": "https://ami.agdistys.fr/ami-table-d-or/"
+    "href": "https://ami.agdistys.fr/ami-table-dor/"
   }
 }
