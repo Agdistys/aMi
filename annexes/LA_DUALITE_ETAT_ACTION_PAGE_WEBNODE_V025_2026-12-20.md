@@ -1,6 +1,6 @@
 # La Dualité · État & Action — Le Phi ReLationnel — Version Texte pour la lecture et les IA
 
-Source : LA_DUALITE_ETAT_ACTION_PAGE_WEBNODE_V024_2026-12-14.html · SHA-256 eac59094d1169a720820e870bf83f460fdd2df251ef4efea7afdfd1e8a012aac
+Source : LA_DUALITE_ETAT_ACTION_PAGE_WEBNODE_V025_2026-12-20.html · SHA-256 3aa2258e4214b6e4db4001fd3807c5b34c45a730f57faae544248cbe6aaaea4d
 Version V024 · 14/12/2026 · En ligne : https://ami.agdistys.fr/ami-dualite/ · Version texte : https://ami.agdistys.fr/ami-dualite/texte.md
 « Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »
 Ce fichier contient le texte éditorial de la page (titres, paragraphes, tableaux, fiches, onglets et chapitres repliés compris), sans scripts, styles ni images. Les widgets interactifs n’y fonctionnent pas : leurs textes et données éditoriales sont repris quand ils existent dans la page.

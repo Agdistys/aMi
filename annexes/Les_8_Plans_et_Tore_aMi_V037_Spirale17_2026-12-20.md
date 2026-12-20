@@ -1,6 +1,6 @@
 # L’Octave · Le Tore des 8 Plans de ConScience · aMi — Version Texte pour la lecture et les IA
 
-Source : Les_8_Plans_et_Tore_aMi_V036_Spirale17_2026-12-14.html · SHA-256 adb370d941e657dd3c2ad0f5079266ce806305d62af5c778441fc0547a417a47
+Source : Les_8_Plans_et_Tore_aMi_V037_Spirale17_2026-12-20.html · SHA-256 333b17d73393795bab757b61f87563fa1006107ac6b1b07d0172d567c0f0b59a
 Version V036 · 14/12/2026 · En ligne : https://ami.agdistys.fr/ami-octave/ · Version texte : https://ami.agdistys.fr/ami-octave/texte.md
 « Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »
 Ce fichier contient le texte éditorial de la page (titres, paragraphes, tableaux, fiches, onglets et chapitres repliés compris), sans scripts, styles ni images. Les widgets interactifs n’y fonctionnent pas : leurs textes et données éditoriales sont repris quand ils existent dans la page.

@@ -20,6 +20,8 @@
     'ami-registre': '#ami-registre .tab-bar, #ami-registre .sbar',
     'ami-simulateur-du-lien': '#onglets.tab-bar',
     'ami-diamant': '#ami-le-diamant .doors',
+    'ami-dualite': '#ami-dualite .dl-onglets',
+    'ami-trinite': '#ami-trinite .doors',
   };
   const fixedSelectors = {
     'ami-benchmark': '#ami-vol-benchmark .top, #ami-vol-benchmark .r36-coins .r36-c, .r36-rech, .glo-bulle',
@@ -707,6 +709,26 @@
     },Boolean(graph));
     const sticky = !viewBar && stickySelectors[config.slug];
     const fixed = fixedSelectors[config.slug];
+    if (sticky) {
+      // Changer d'onglet sans saut : le nouveau panneau apparait en fondu, et si la barre etait collee,
+      // la page Webnode se recale pour que le panneau commence juste sous la barre.
+      style(doc, 'ami-annex-onglet-doux', '[role=tabpanel]:not([hidden]),.treatise-panel:not([hidden]),.dl-panneau:not([hidden]),main.onglet:not([hidden]){animation:amiOngletDoux .28s ease-out}@keyframes amiOngletDoux{from{opacity:0}to{opacity:1}}@media (prefers-reduced-motion:reduce){[role=tabpanel],.treatise-panel,.dl-panneau,main.onglet{animation:none!important}}');
+      doc.addEventListener('click', (event) => {
+        const bar = event.target.closest?.(sticky);
+        if (!bar || !event.target.closest('[role="tab"],a,button')) return;
+        const dock = headerHeight();
+        const stuck = frame.getBoundingClientRect().top + rawRect.call(bar).top <= dock + 2;
+        if (!stuck) return;
+        host.requestAnimationFrame(() => host.requestAnimationFrame(() => {
+          height(); place();
+          const mark = bar.previousElementSibling;
+          if (!mark) return;
+          const natural = frame.getBoundingClientRect().top + rawRect.call(mark).bottom;
+          const surface = scrollSurface(hostRoot);
+          (surface || host).scrollTo({top:Math.max(0,(surface?.scrollTop ?? host.scrollY) + natural - dock),behavior:'instant'});
+        }));
+      }, true);
+    }
     const rememberedFixed = new WeakMap();
     function place() {
       let top = offset();

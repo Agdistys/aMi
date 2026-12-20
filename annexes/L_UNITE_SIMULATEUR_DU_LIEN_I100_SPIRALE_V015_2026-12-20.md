@@ -1,6 +1,6 @@
 # De Maob à Agdistys · La Simulation du Lien · I100-T080b — Version Texte pour la lecture et les IA
 
-Source : L_UNITE_SIMULATEUR_DU_LIEN_I100_SPIRALE_V014_2026-12-19.html · SHA-256 e953694220b8b45e843bfa46fd0835ac94236bab11591420f2a95466192e4707
+Source : L_UNITE_SIMULATEUR_DU_LIEN_I100_SPIRALE_V015_2026-12-20.html · SHA-256 a73dd281ce18bb69a6c8412eb17cf35cd12c1e8f98e5b31e20e1247bf01b03ad
 Version V014 · 19/12/2026 · En ligne : https://ami.agdistys.fr/ami-simulateur-du-lien/ · Version texte : https://ami.agdistys.fr/ami-simulateur-du-lien/texte.md
 « Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »
 Ce fichier contient le texte éditorial de la page (titres, paragraphes, tableaux, fiches, onglets et chapitres repliés compris), sans scripts, styles ni images. Les widgets interactifs n’y fonctionnent pas : leurs textes et données éditoriales sont repris quand ils existent dans la page.
