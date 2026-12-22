@@ -1,7 +1,7 @@
 # 📊 BenchMark · Étude Comparative — Version Texte pour la lecture et les IA
 
-Source : Benchmark_aMi_Public_V050_2026-12-22_GitHub.html · SHA-256 408473a2c51d6abd1f9df40b4cd4f9f3e6a48be6fc7642a60127219b62ccaf8e
-Version V049 · 14/12/2026 · En ligne : https://ami.agdistys.fr/ami-benchmark/ · Version texte : https://ami.agdistys.fr/ami-benchmark/texte.md
+Source : Benchmark_aMi_Public_V051_2026-12-23_GitHub.html · SHA-256 4823e3df0dfad09e1aab31398617a33bbe43e03f0d33097f361401a02b18886c
+Version V051 · 23/12/2026 · En ligne : https://ami.agdistys.fr/ami-benchmark/ · Version texte : https://ami.agdistys.fr/ami-benchmark/texte.md
 « Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »
 Ce fichier contient le texte éditorial de la page (titres, paragraphes, tableaux, fiches, onglets et chapitres repliés compris), sans scripts, styles ni images. Les widgets interactifs n’y fonctionnent pas : leurs textes et données éditoriales sont repris quand ils existent dans la page.
 Protocole de ConScience aMi · Agdistys · Diane Serant · Licence CC BY-SA 4.0 · https://agdistys.fr
@@ -1236,7 +1236,7 @@ Chaque prédiction est scellée avant l’observation, au Registre des Préenreg
 ▲
 Chaque registre est défini dans la Charte de Communication
 — avec ce que son niveau n’autorise pas.
-Le Sommaire3 parties · 43 entrées
+Le Sommaire3 parties · 44 entrées
 Entrer dans l’Étude
 - ⚓️ La Règle d’Or – L’Esprit Critique 🔱
 - Ce que ce Modèle fait
@@ -1265,6 +1265,7 @@ II · Comparer les Domaines
 - II.11 · ꩜ La Cohérence Fractale
 - II.12 · 🩺 La Sémiologie face aux Classifications
 - II.13 · 📚 Les Synthèses Élémentaires
+- II.14 · 🔄 Le DARVO & aMi
 III · Pratiquer, Vérifier & Approfondir
 - III.1 · 🧭 Les Outils & Parcours Actuels
 - III.2 · Les Applications
@@ -1285,7 +1286,7 @@ III · Pratiquer, Vérifier & Approfondir
 - III.17 · 🕸️ La Science Formelle du Lien
 - III.18 · 🕸️ La Toile des Spiritualités
 −100%+
-• Le Sommaire de l’ÉtudeOuverture + 3 parties · 43 entrées
+• Le Sommaire de l’ÉtudeOuverture + 3 parties · 44 entrées
 OuvertureEntrer dans l’Étude4
 - ⚓️ La Règle d’Or – L’Esprit Critique 🔱
 - Ce que ce Modèle fait
@@ -1300,7 +1301,7 @@ IComprendre & Explorer8
 - I.6 · Lectures Approfondies
 - I.7 · Huit Arts, des Pratiques & des Productions
 - I.8 · Les Points d’Appui du Corpus
-IIComparer les Domaines13
+IIComparer les Domaines14
 - II.1 · Quinze Déplacements · Comparaison avec l’Existant
 - II.2 · ⚖️ Éthique & Relation
 - II.3 · Droit & Médecine, l’Attention Due
@@ -1314,6 +1315,7 @@ IIComparer les Domaines13
 - II.11 · ꩜ La Cohérence Fractale
 - II.12 · 🩺 La Sémiologie face aux Classifications
 - II.13 · 📚 Les Synthèses Élémentaires
+- II.14 · 🔄 Le DARVO & aMi
 IIIPratiquer, Vérifier & Approfondir18
 - III.1 · 🧭 Les Outils & Parcours Actuels
 - III.2 · Les Applications
@@ -2315,6 +2317,46 @@ Les Synthèses Élémentaires sont cinq, une par Élément. Chacune a, dans les 
 | 🍃 TransMission · Traité d’Éducation | Le Socle commun de connaissances, de compétences et de culture (décret n° 2015-372 du 31 mars 2015) ; la Convention internationale des droits de l’enfant, articles 28 et 29 ; l’objectif de développement durable n° 4 de l’ONU, une éducation de qualité. | Elle relie l’éducation à la peur et aux stéréotypes d’éducation genrés, qui se construisent sur elle. | Le cadre légal et l’évaluation à grande échelle. |
 | ✨ ConScience · Théorie du TouT | En physique, le Modèle standard et la relativité générale, toujours non unifiés. Pour la conscience : la théorie de l’information intégrée (IIT, Tononi, 2004) et l’Espace de travail global (Baars, 1988 ; Dehaene). | Une même grammaire pour la psyché, le corps et le cosmos, avec ses prédictions à sceller. | Aucune théorie du tout n’est établie, ici ni ailleurs : la question reste ouverte. |
 En une phrase (formulation de cette étude) : chaque Synthèse ajoute à son équivalent institutionnel la cause et la forme saine ; il lui reste à acquérir ce que l’institution a déjà — la validation, la force de la loi, les praticien·nes.
+
+## II.14 🔄 Le DARVO & aMi · la Preuve et l’Étendue
+
+Jennifer Freyd a nommé en 1997 le geste de l’auteur qui, confronté, nie, attaque et se pose en victime : le DARVO (Deny, Attack, Reverse Victim and Offender). Ses questionnaires sont validés. aMi décrit la même scène avec le Test du Miroir et l’Algorithme du Déni, et la lit plus large. Les items DARVO ne sont pas reproduits ici : les questionnaires DARVO (https://dynamic.uoregon.edu/jjf/DARVO.measures/index.html).
+| Critère | DARVO-LF · DARVO-SF | DARVO-USE | aMi · les Deux Grilles & le Profilage |
+| --- | --- | --- | --- |
+| Référence | Harsey, Zurbriggen & Freyd, 2017 · Durland, Harsey & Freyd, 2026 (Journal of Trauma & Dissociation, 27, 221-237) | Harsey, Adams-Clark & Freyd, 2024 (PLOS ONE) | PRÉ-033 (27/08/2026) pour les Deux Grilles ; le Profilage (22/12/2026) |
+| Ce qui est mesuré | Ce que l’auteur a répondu quand la victime l’a confronté | L’usage du DARVO par la personne elle-même | Les conduites qui réduisent la liberté d’autrui et leurs effets (Emprise) ; les écarts entre déclarations, faits et regards (Déni) ; des dynamiques du geste sur quatre couches : Verbe, Corps, Action, Durée (Profilage) |
+| Qui répond | La personne qui a confronté, de mémoire | L’auteur, par déclaration | Soi, un témoin de la sphère privée, un tiers formé |
+| Le temps | Une confrontation | Ses propres réactions | Deux fenêtres de 30 jours comparables, et la Durée |
+| Les items | 72, puis 18 (Nier 3 · Attaquer 8 · Renverser 7), cotés de 1 à 7 | Voir la page des mesures | 36, scellés jusqu’au test ; le Profilage pose des questions ouvertes |
+| La sortie | Un score | Un score | Un profil par famille, jamais une somme de familles ; quatre pastilles 🟢 🟠 🔴 ❔ ; le vide compté (0 · Ø · ?) |
+| La preuve | Publiée : analyse factorielle, haute fiabilité interne, lien avec les symptômes post-traumatiques | Publiée | Préenregistrée ; le test humain n’est pas encore lancé |
+| Les langues | Anglais ; le SF aussi en français | Anglais | Français |
+
+### Ce qui se rejoint
+
+- Les trois gestes du DARVO existent déjà chez aMi. Nier, c’est la Négation et la Minimisation de l’Algorithme du Déni ; Attaquer, ce sont les contre-attaques sur le ton et la légitimité, dans le Test du Miroir ; Renverser, c’est l’Inversion complète.
+- La même scène : la confrontation. Le Test du Miroir (« Que se passe-t-il quand je nomme un fait qui dérange ? ») est la situation que le DARVO-LF fait se remémorer.
+- Le même effet redouté. La recherche sur le DARVO mesure l’auto-culpabilisation de la victime et sa perte de crédibilité devant les témoins ; aMi nomme le même effet : la punition de la lucidité.
+
+### Ce que chacun a, et pas l’autre
+
+- Le DARVO apporte une validation publiée (des échantillons de plusieurs centaines de personnes, une analyse factorielle, une fiabilité interne, un lien avec les symptômes), des effets mesurés sur les témoins (crédibilité perçue, responsabilité attribuée, et la sensibilisation qui en atténue une partie), et une version française du DARVO-SF.
+- aMi apporte plusieurs regards (soi, un témoin, un tiers formé) là où le DARVO repose sur la mémoire d’une seule personne ; le vide compté, qui distingue « rien ne s’est passé » de « personne n’était en position de voir » ; la Durée ; le Corps et le ressenti comme indices situés ; deux gestes de plus, la Rationalisation (« c’était pour ton bien ») et la Projection ; et un chemin de protection après le constat.
+
+### Ce qui diverge
+
+- Un score ou un profil. Le DARVO additionne des accords d’une même famille de réponse, et la somme a un sens. aMi n’additionne pas des rangs de familles différentes.
+- La personne ou le geste. Le DARVO mesure ce qu’on a entendu de l’autre, ou ce qu’on fait soi-même. aMi lit une dynamique du geste, sans enfermer la personne.
+- Le statut de la preuve. Le DARVO est validé sur sa tranche. aMi est plus large, et pas encore éprouvé.
+
+### Trois épreuves préenregistrables
+
+- La validité convergente : le DARVO-SF en français avec la Grille Emprise (côté victime), le DARVO-USE avec la Grille Déni (côté auteur). Les corrélations attendues portent sur les items qui touchent la confrontation, et sur eux seulement.
+- Un apport au champ : la Rationalisation comme quatrième geste, à côté de Nier, Attaquer, Renverser. Hypothèse : elle explique une part de l’auto-culpabilisation que les trois autres n’expliquent pas.
+- Le vide appliqué au DARVO : quand le témoin ne peut rien coter (Ø), le score DARVO de la victime reste-t-il prédictif ? Le DARVO ne peut pas poser cette question seul.
+
+En une phrase (formulation de cette étude) : le DARVO a la preuve ; aMi a l’étendue. Leur convergence est préenregistrée (PRÉ-033) ; le Profilage applique déjà les deux lectures.
+
 ↑ Revenir au sommaire
 PARTIE IIIPratiquer, Vérifier & ApprofondirLes outils, leurs résultats, les épreuves et les références.
 
