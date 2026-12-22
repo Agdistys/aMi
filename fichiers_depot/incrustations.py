@@ -287,9 +287,9 @@ def fiche_html(data, generated):
         'd’ami.agdistys.fr (à la publication) ; le préfixe d’hôte sépare les deux sites dans les statistiques, et les pages incrustées '
         'en cadre ne sont pas comptées deux fois.</p>',
     ]))
-    barre = Path(__file__).with_name('liens') / 'navbar-commune-V042.html'
+    barre = Path(__file__).with_name('liens') / 'navbar-commune-V043.html'
     if barre.is_file():
-        out.append(card('🧭 Barre commune V042 (⚖️ La Mesure de ConScience dans Les Recherches, bascule ☀️ Outils / 👹 Armes de Désintégration dans les Instruments, emoji au-dessus des noms sur grand écran, 🧭 Plan 2, 🎯 Manuel Anti-Biais, sous-titres des onglets, Catalogue des 130 outils, tomes et Synthèses en couleurs, 🃏 Instruments en table croisée Plan × Réel · Soi · Social, sous-titres des onglets)', 'page d’Accueil Webnode, une seule fois', [
+        out.append(card('🧭 Barre commune V043 (Clés sans numéros, 🫀 Le Ressenti au MI ; V042 : ⚖️ La Mesure de ConScience dans Les Recherches, bascule ☀️ Outils / 👹 Armes de Désintégration dans les Instruments, emoji au-dessus des noms sur grand écran, 🧭 Plan 2, 🎯 Manuel Anti-Biais, sous-titres des onglets, Catalogue des 130 outils, tomes et Synthèses en couleurs, 🃏 Instruments en table croisée Plan × Réel · Soi · Social, sous-titres des onglets)', 'page d’Accueil Webnode, une seule fois', [
             _copy_field('Page d’Accueil agdistys.fr → le bloc Code HTML qui porte la barre (toutes les pages la recopient)', barre.read_text(encoding='utf-8'), 'code'),
             '<p class="note">Même barre que sur ami.agdistys.fr/ami-liens/. Remplace la version précédente dans le bloc de la barre de l’Accueil.</p>',
         ]))
