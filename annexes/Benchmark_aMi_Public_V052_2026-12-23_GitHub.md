@@ -1,7 +1,7 @@
 # 📊 BenchMark · Étude Comparative — Version Texte pour la lecture et les IA
 
-Source : Benchmark_aMi_Public_V051_2026-12-23_GitHub.html · SHA-256 4823e3df0dfad09e1aab31398617a33bbe43e03f0d33097f361401a02b18886c
-Version V051 · 23/12/2026 · En ligne : https://ami.agdistys.fr/ami-benchmark/ · Version texte : https://ami.agdistys.fr/ami-benchmark/texte.md
+Source : Benchmark_aMi_Public_V052_2026-12-23_GitHub.html · SHA-256 7dae728713536f14db0e6d203fb39c4b692e3e399f2e1412bf9125269ead6c88
+Version V052 · 23/12/2026 · En ligne : https://ami.agdistys.fr/ami-benchmark/ · Version texte : https://ami.agdistys.fr/ami-benchmark/texte.md
 « Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »
 Ce fichier contient le texte éditorial de la page (titres, paragraphes, tableaux, fiches, onglets et chapitres repliés compris), sans scripts, styles ni images. Les widgets interactifs n’y fonctionnent pas : leurs textes et données éditoriales sont repris quand ils existent dans la page.
 Protocole de ConScience aMi · Agdistys · Diane Serant · Licence CC BY-SA 4.0 · https://agdistys.fr
@@ -1254,13 +1254,13 @@ I · Comprendre & Explorer
 II · Comparer les Domaines
 - II.1 · Quinze Déplacements · Comparaison avec l’Existant
 - II.2 · ⚖️ Éthique & Relation
-- II.3 · Droit & Médecine, l’Attention Due
+- II.3 · 🪬 Droit & Médecine, l’Attention Due
 - II.4 · 🧠 Psychologie
 - II.5 · 🧬 Biologie
 - II.6 · ⚛️ Physique
 - II.7 · ⟁ Philosophie
 - II.8 · 🎭 Culture & Langages
-- II.9 · Reconnaissance · Juste Mesure · Alignement · Sublimation
+- II.9 · 📖 Reconnaissance · Juste Mesure · Alignement · Sublimation
 - II.10 · 🧮 Les Trois Instruments
 - II.11 · ꩜ La Cohérence Fractale
 - II.12 · 🩺 La Sémiologie face aux Classifications
@@ -1304,13 +1304,13 @@ IComprendre & Explorer8
 IIComparer les Domaines14
 - II.1 · Quinze Déplacements · Comparaison avec l’Existant
 - II.2 · ⚖️ Éthique & Relation
-- II.3 · Droit & Médecine, l’Attention Due
+- II.3 · 🪬 Droit & Médecine, l’Attention Due
 - II.4 · 🧠 Psychologie
 - II.5 · 🧬 Biologie
 - II.6 · ⚛️ Physique
 - II.7 · ⟁ Philosophie
 - II.8 · 🎭 Culture & Langages
-- II.9 · Reconnaissance · Juste Mesure · Alignement · Sublimation
+- II.9 · 📖 Reconnaissance · Juste Mesure · Alignement · Sublimation
 - II.10 · 🧮 Les Trois Instruments
 - II.11 · ꩜ La Cohérence Fractale
 - II.12 · 🩺 La Sémiologie face aux Classifications
@@ -1571,7 +1571,7 @@ Lire la notice des quatre planches
 ## I.5 Ce qu’Apporte Chaque Volume
 
 L’entrée par domaines montre avec quoi aMi dialogue. L’entrée par volumes montre où ses propositions deviennent des outils, des gestes, des fiches ou des parcours.
-Les vingt volumes proposent des entrées complémentaires dans l’architecture aMi. Leur apport est décrit par les relations, les outils et les productions qu’ils organisent. Les intitulés numérotés servent de repères dans le parcours.
+Les vingt-trois volumes proposent des entrées complémentaires dans l’architecture aMi. Leur apport est décrit par les relations, les outils et les productions qu’ils organisent. Les intitulés numérotés servent de repères dans le parcours.
 | Volume | Ce qu’il ajoute à l’ensemble | Outils / protocoles repérés | Ce qu’il permet de produire |
 | --- | --- | --- | --- |
 | 0.1 · Apokalypse · Révélation | Relie acrasie, emprise, consentement et responsabilité de l’attention ; le dommage est replacé dans une séquence plutôt que réduit au caractère d’une personne. | Procès d’Attention ; ouverture à la révision ; STOP-R ; Plan d’Attention Solidaire ; factualisation ; Témoignage Guidé ; audits des preuves, des effets et des angles morts. | Une situation décrite, ses alertes et alternatives, une trace datée et une prochaine action de protection ou de réparation.📚 RéférencesApokalypse |
@@ -1594,6 +1594,9 @@ Les vingt volumes proposent des entrées complémentaires dans l’architecture 
 | 5.3 · Astro · Espace-Temps du vivant | Déploie la Matrice Primordiale, les quatorze Règnes, la BioMatrice et les calendriers ; prolonge ces lectures vers la complémentarité et la gouvernance. | Frises ; matrice à vingt-huit colonnes ; bifurcations ; cartes du ciel calculé ; calendriers ; complémentarité ; Démocratie Vivante PolyCentrique ; Village aMi. | Une carte temporelle et multiscalaire, une fiche de lecture ou un choix collectif explicité.📚 RéférencesAstro |
 | 6.0 · Karma · MapMonde | Fait du Karma une lecture de responsabilité et de réparation dans le temps ; distingue dommage infligé, dommage subi, réparation et conditions structurelles. | MapMonde à axes distincts ; balance et livre en partie double ; calculette ; ParDonnance ; témoignage et excuses ; nettoyage local d’arbre généalogique. | Un bilan situé des torts et réparations, une trace des engagements et une représentation de conditions territoriales ou intergénérationnelles.📚 RéférencesKarma · La Pesée |
 | 7.0 · QuinteSSence | Compose une situation à travers Espace, Énergie, Ressenti, Temps et CoCréation. | Cinq regards ; branches de questionnement ; limites, ressources et relecture. | Une question située, un geste possible et un moment de retour. |
+| ⚕️ 8.1 · Complémentarité · Comprendre le Réel | Relie les Lois Naturelles – Essentielles, dont la Maturation, et les Lois Culturelles – Éthiques ; lit le consentement Plan par Plan. | Table des 8 × 8 Plans et son volet « Faire ressortir » ; les 8 Dépossessions de Soi ; les Définitions d’Ancrage Essentielles. | Une lecture du consentement Plan par Plan, et des définitions partagées. |
+| 🪬 8.2 · eXpression · eXprimer & eXaminer Notre Relation | Traduit l’émotion en faits datés, cités, vérifiables, pour qu’une parole soit recevable et difficile à retourner. | Comprendre, Papotage, Vérifier, Empreinte ; Émotion → Faits. | Un message reformulé, examiné et documenté. |
+| 📜 8.3 · Constitution · Formuler Mon Engagement | Porte une rédaction de référence finalisée du Contrat du Vivant ; son adoption, ses rôles et ses moyens réels restent à établir. | Le Contrat du Vivant ; les deux familles de Lois. | Un engagement formulé, et révisable. |
 Lire les 19 fiches : question, apport, outils, production et raccord
 0.1 Apokalypse · Révélation
 Comment reconnaître une boucle de non-reconnaissance et rouvrir une issue ?
@@ -1749,7 +1752,7 @@ Apport au parcours. QuinteSSence fait coopérer Espace, Énergie, Ressenti, Temp
 
 ## I.6 Lectures Approfondies
 
-Chaque fiche relie une construction, son usage possible, ses résonances dans le corpus et une question à examiner. Les vingt volumes donnent la carte d’ensemble ; les onze lectures ci-dessous approfondissent les articulations entre plusieurs formes.
+Chaque fiche relie une construction, son usage possible, ses résonances dans le corpus et une question à examiner. Les vingt-trois volumes donnent la carte d’ensemble ; les onze lectures ci-dessous approfondissent les articulations entre plusieurs formes.
 DécryptageKarmaQuinteSSencetable de Croisement de QuinteSSenceMon CycleL’AccordageLa Table RondeCharte et LexiqueLa Loi & l’Instrument🌱 ConfluencePoésie et fiches pratiques
 Décryptage · observer et faire revenir l’hypothèse au matériau
 Référence du Corpus
@@ -2029,7 +2032,7 @@ Portée instrumentale. Un score situé peut contribuer à examiner des pratiques
 L’Initiation relie désormais Nature, Éthique et Culture dans un parcours explicite : contrat, conditions du Non, lecture des actes, responsabilité et réparation. L’enjeu est la constance du respect entre les situations. L’engagement écrit ne remplace jamais le consentement présent ; une limite peut être respectée sans adhésion à la conclusion de l’autre.
 Lire l’articulation du volet Éthique · Lire le cube de l’emprise et ses conditions d’examen.
 
-## II.3 Droit & Médecine, l’Attention Due
+## II.3 🪬 Droit & Médecine, l’Attention Due
 
 Le changement de paradigme revendiqué par aMi consiste à relier la responsabilité à ce qui était accessible, à ce qui devait être vérifié, aux conditions du consentement, aux effets de l’acte et à la révision après l’alerte — puis à articuler protection, soin et réparation.
 Le cadre ne retire pas l’intention de l’analyse : il refuse qu’une bonne intention déclarée suffise à effacer l’attention due. Le conditionnement et la capacité présente sont examinés pour comprendre la conduite et ses possibilités de transformation, sans devenir automatiquement une excuse, une faute ou une identité. Apokalypse Justice CosmoGonie
@@ -2134,7 +2137,7 @@ Ce domaine ne se réduit pas à quelques symboles repris dans les autres chapitr
 Le langage du concept. Le corpus travaille les mots par leur étymologie, les récits par leurs transformations et les formes par leurs relations. La GéoColoVoluMétrie propose une grammaire universelle reliant couleur, géométrie, volume et fonction ; sa construction et ses comparateurs sont exposés dans Étymologie, Symbolique & GéoColoVoluMétrie. L’enquête suit les attestations lexicales, les filiations culturelles et les correspondances proposées avec des preuves adaptées à chacune. La thèse universelle est ainsi examinée dans son contenu, sans être confondue avec son degré actuel de confirmation.
 De la culture à l’action. L’EncycloPédie ne se limite pas à la classification des langages : ses huit Arts Libéraux et ses fiches d’application produisent des sorties vérifiables. Voir les huit arts et les 25 fiches →
 
-## II.9 Reconnaissance · Juste Mesure · Alignement · Sublimation
+## II.9 📖 Reconnaissance · Juste Mesure · Alignement · Sublimation
 
 Le motif commun n’est pas une équivalence automatique entre tous les substrats. Il est la recherche d’opérations et de relations comparables, puis l’examen de ce qu’il faut changer pour les appliquer ailleurs. Une même géométrie peut soutenir une lecture ; une même règle peut guider plusieurs pratiques ; une loi physique exige encore son objet et ses conditions propres.
 L’ajout le plus net du système est la mise en continuité d’une lecture, d’un contrôle et d’un parcours d’action. L’architecture ne remplace pas les méthodes particulières de la biologie ou de la physique. Elle propose une manière de les rapprocher de l’expérience, du sens et de l’éthique, en donnant des noms et des outils aux passages.
@@ -3051,7 +3054,7 @@ Les lectures extérieures versées ici sont celles des 12 et 13 octobre 2026, de
 
 ## III.11 Portée de la Lecture
 
-La comparaison examine 49 objets dans six domaines, complétés par quinze déplacements transversaux, les fonctions de vingt volumes, les huit Arts et vingt-cinq fiches pratiques de l’EncycloPédie, ainsi que les instruments, les applications et quatorze planches reproduites. Une passe transversale sur les vingt volumes et une lecture ciblée des sections sur diagnostic, soin, évolution, langage, couleur et prédiction fondent les rapprochements présentés ici.
+La comparaison examine 49 objets dans six domaines, complétés par quinze déplacements transversaux, les fonctions de vingt-trois volumes, les huit Arts et vingt-cinq fiches pratiques de l’EncycloPédie, ainsi que les instruments, les applications et quatorze planches reproduites. Une passe transversale sur les vingt-trois volumes (le Volume 8 au chapitre III.14) et une lecture ciblée des sections sur diagnostic, soin, évolution, langage, couleur et prédiction fondent les rapprochements présentés ici.
 Les états documentaires sont datés dans les passages qui les mobilisent. Décrire une proposition, vérifier un calcul, observer une réponse de modèle et établir un effet en situation sont des opérations différentes. Les comparaisons sont ciblées ; elles ne constituent ni une recension exhaustive des antériorités ni une validation générale du corpus.
 Cette lecture a été élaborée avec l’aide d’assistants IA connaissant le corpus et ayant participé à certaines formulations. Elle n’est donc ni indépendante ni aveugle. Les propositions de l’autrice, les interprétations de l’étude et les résultats rapportés gardent chacun leur attribution. Les données privées du volume Souvenir ne sont pas reproduites.
 La portée universelle, la phylogénie de la conscience et la loi évolutive psychique sont les propositions de l’autrice. Les comparateurs servent à en examiner le contenu et les relations avec les travaux existants. Cette lecture documentaire ne prétend pas avoir testé chaque exercice, vérifié chaque cellule des matrices ou établi une efficacité clinique. Les résultats et les questions ouvertes sont rattachés à leur objet.
