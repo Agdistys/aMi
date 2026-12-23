@@ -1,0 +1,4607 @@
+# Le Registre des Préenregistrements · aMi — Version Texte pour la lecture et les IA
+
+Source : Registre_des_Preenregistrements_V1250_PUBLIC_V021_2026-12-23.html · SHA-256 16cf5685ebde7230ab1ef92b003c52455673221af178d453fdc1e72a47174986
+Version V019 · 17/12/2026 · En ligne : https://ami.agdistys.fr/ami-registre/ · Version texte : https://ami.agdistys.fr/ami-registre/texte.md
+« Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »
+Ce fichier reprend le texte éditorial du Registre (présentation, chantiers, fiches de portée, hypothèses) et la liste de ses pièces (titre, famille, empreinte). Le contenu intégral des pièces, compressé dans la page, n’est pas déplié ici : il s’ouvre dans la page elle-même.
+Protocole de ConScience aMi · Agdistys · Diane Serant · Licence CC BY-SA 4.0 · https://agdistys.fr
+
+Édition V1250 · 2026-12-17
+
+## 📘 Présentation
+
+Le Registre garde, pour chaque test, la question posée, la méthode, ce qui a été scellé avant l’essai, les résultats et leurs limites. On y lit pourquoi on teste, comment on vérifie, et ce que chaque bilan permet — ou ne permet pas — de conclure.
+Ce que nos tests permettent de dire : les fiches de portée de la Une et des branches, conservées telles qu’écrites.
+eXpression · Voynich · Miroir Humain · PsychoMétrie IA, selon le suivi précisé par Diane le 3 Novembre 2026. Pour Miroir Humain : 14 validations et environ 24 restantes annoncées ; ce suivi ne désigne pas un nombre de participants ni une validation psychométrique.
+- Un protocole enregistré avant un essai, un résultat ajouté après coup et une relecture historique sont trois inscriptions différentes. Le rangement de cette édition ne modifie ni leurs dates, ni leurs conclusions.
+- Les 209 fiches réconciliées décrivent des dossiers et des phases, pas 209 expériences indépendantes. Un bilan local ne vaut pas une validation générale. Un état ancien « en cours » ne relance aucune campagne.
+- Les termes d’origine sont conservés dans les sources. « Miroir × QuinteSSence » désigne la famille anciennement appelée « Miroir × Table » ; « GCVM Voynich » réunit les familles V1230 « Voynich » et « Lectures Synesthètes & GCVT ».
+
+
+### 🔤 Les Sigles & Identifiants du Registre
+
+Les numéros sont des repères retrouvés dans l’édition publique V016, issue de V1248. Le statut de chaque pièce (idée, préenregistrement, amendement, incident, résultat ou bilan) se lit dans sa fiche.
+
+✅ Explicite dans la source : le document nomme le sigle ou précise son usage. 🔍 Développement à confirmer : le code et son usage sont repérables, le sens des lettres reste à préciser.
+
+**Où est « TR » ?**
+
+- TR signifie Table Ronde.
+- TR01 / TR-01 désigne la campagne historique de la Table Ronde : les scellés du 15 août au 8 septembre 2026, les groupes A et B, les préenregistrements PRÉ-022 à PRÉ-046 et les tests de formulation F-01 à F-25. Les résultats se consultent séparément, lorsqu’ils sont disponibles.
+- TR1 à TR6 désigne les six séries de lectures documentées dans l’Alchimie.
+- « TR puis Q » est le repère de la section QuinteSSence pour passer des lectures Table Ronde à la série Q.
+
+- **TR / TR01 / TR-01** · Table Ronde · campagne historique · repères : TR01 / TR-01 · ex. : TR01 Cas 0A1 · extraction aveugle des unités · ✅
+- **TR1–TR6** · Séries de lectures de l’Alchimie · repères : TR1 à TR6 · ex. : TR5 et TR6 · lectures de scènes fictives avec contexte condensé · ✅ Alchimie
+- **Cas** · Un cas d’une campagne Table Ronde · repères : Cas 0A1 · Cas1C · ex. : TR01 Cas 0A1 · extraction aveugle des unités · ✅
+- **PRÉ (ou PRE)** · Préenregistrement numéroté · repères : PRÉ-001 → PRÉ-065 · ex. : PRÉ-034 TransGenrisme · PRÉ-039 Φ · PRÉ-058 PsychoMétrie IA · PRE-065 Formulations du Miroir · ✅
+- **H** · Hypothèse du catalogue. États rencontrés : 💡 Idée · ✍️ Écrite · 🔏 Scellée · ✅ Testée · 🧭 Programme · repères : H-01 à H-67 (aussi H1, H27, H-36) · ex. : H-58 · La Condescendance ; H-67 · Le Protocole Micro · ✅
+- **F** · Test de formulation · repères : F-01 → F-25 (scellés TR01) ; F-24 → F-86 (dossiers de campagne) · ex. : F-11 : verdict « indécidable » · ✅
+- **Groupes A / B** · Groupes de la campagne historique TR01 ; le protocole du groupe précise les conditions · repères : TR01 · ex. : Groupes A et B · Scellés d’août · ✅
+- **T1** · Préenregistrement « Avant / Après le Protocole » (fusion de PRÉ-027, 031, 046 et des campagnes A/B/C) ; bras B = placebo de même longueur · repères : T1 · ex. : T1_BRAS_B_Placebo · ✅
+- **Bras A / B / C** · Dans « Avant / Après le Protocole » : A sans corpus, B témoin actif, C corpus exact du Protocole · repères : T1 · campagnes A/B/C · ex. : Contraste principal C−B · ✅
+- **CM** · Cartographie Miroir × Table Divine, aujourd’hui rattachée à Miroir × QuinteSSence · repères : CM01 · CM20 · CM120 · ex. : CM120 · Une évolution datée, pas une essence de la personne · ✅
+- **CM-2IA** · Série de Cartographie à deux IA · repères : CM-2IA-P01 à P03 · ex. : CM-2IA-P01 · Pilote à deux IA · ✅
+- **CM-3IA / CM3IA** · Série de Cartographie à trois IA ; P introduit un identifiant numéroté dont la portée se lit dans le dossier · repères : CM3IA-P23 · P383/P384 · P416 · ex. : CM3IA-P23 · Arbre de décision ; P416 · Grok Solo vs Conseil · ✅ série · 🔍 développement de P
+- **Q** · Série Q (après TR, dans la QuinteSSence) : paquets de lecture · repères : Q589 → Q688 · ex. : « 100 paquets / 300 appels » · ✅
+- **RG** · Règle d’Or & Recours · repères du journal · repères : RG98 · RG216 · RG217 mentionné comme non préparé · ex. : RG216 · Erreurs de représentation des qualifications · ✅
+- **RG-P** · Identifiants des questions, préenregistrements et bilans de la série Règle d’Or · repères : RG-P01 · RG-P18 · RG-P30 · ex. : RG-P30 · Coût avancé, surcoût et responsabilité · ✅
+- **A01** · Code local au dossier : amendement, reprise autorisée ou identifiant d’incident selon la pièce · repères : RG-P01/A01 · CM-2IA-P03/A01 · GCVT Axe F/A01 · ex. : RG-P01 · amendement autorisant une reprise · ✅ usages documentés
+- **RD** · Identifiants des entrées du journal de la Cartographie Miroir · repères : RD20 · RD112 · RD212 · ex. : RD212 · Erreurs de représentation des qualifications · ✅ usage · 🔍 développement du sigle
+- **QC-P** · Constitution : « Qualifier une Décision à partir des Faits » · repères : QC-P01 → QC-P09 · ex. : cahier QC09 · ✅
+- **CC-** · Campagnes Constitution · repères : CC-A01 · CC-Q01 · CC-E01 · ex. : CC-Q01 · quorum et soutien positif ; CC-E01 · fin effective de mesure · ✅
+- **ST** · Sainte Trinité · série Complémentarité · repères : ST01–ST10 ; ST14 · Création à documenter · ex. : ST01–ST10 · Complémentarité · ✅ ST01–ST10 · 🔍 référence de ST14
+- **CR** · Calibration · repères : CR01 → CR04 · ex. : CR04 : 22/23 verdicts identiques · ✅
+- **MI** · Identifiants des campagnes de PsychoMétrie IA · repères : MI1554, point d’arrêt avant exécution · ex. : PRÉ-064 · arrêt budgétaire avant MI1554 · ✅ usage · 🔍 développement du sigle
+- **E02 / E06** · Codes d’enveloppe ou de suivi, à lire avec leur dossier · repères : PRE065-E02 · réserve E06 · ex. : PRE065-E02 · reprise sous une nouvelle enveloppe ; E06 · réserve de coût · ✅ usages documentés
+- **BIAIS38** · Chantier et enveloppe de suivi du Miroir ; 38 = 14 antécédents et 24 nouveaux critères documentés · repères : Bilan chronologique des essais IA · ex. : BIAIS38 · quatre conditions de lecture · ✅
+- **M** · Code associé à un thème du catalogue d’hypothèses · repères : M13 · M14 · ex. : H-38/M13 · La Calibration ; H-58/M14 · La Condescendance · ✅ usages · 🔍 développement du sigle
+- **N** · Compléments exploratoires du Miroir · repères : N14, N17 · ex. : N14 Habitus · N17 Réductionnisme · ✅
+- **GCVT** · Tutoriel GéoColoVoluMétrique Tomographique · repères : V2, V3 · ex. : GCVT V2 : prédiction scellée fausse selon sa règle · ✅
+- **GCVM** · Voynich · synesthésie · repères : — · ex. : 🌈 GCVM Voynich · ✅
+- **C05** · Deux contextes : calibration fraîche du bras S dans GCVT V3 ; Champ 5 · Souveraineté dans un scellé d’août · repères : GCVT V3 · C05 ; TR01 · Champ 5 (C05) · ex. : C05/GCVT V3 · arrêt après calibration hors cible · ✅
+- **L / S / X (Voynich)** · L02 relecture documentaire · S01 suite adaptative · X2 hypothèse sur 77r · repères : — · ex. : X2 : séquence descendante de transformation · ✅
+- **D5** · Amendement prospectif (Théorie du Tout, Dynamique V001) · repères : — · ex. : gel du 10/11 à 05h22, amendement D5 à 05h23 · ✅
+- **V12xx** · Numéro d’édition du Registre de base ; la série PUBLIC Vxxx identifie les éditions publiques qui en dérivent · repères : V1248 PUBLIC V016 · V1249 · ex. : Ce glossaire s’appuie sur l’édition publique V016 issue de V1248. · ✅
+
+## Les Grandes Parties
+
+- 📘 **Présentation** — portée · méthode · vue d’ensemble
+- 🧪 **Tests** — 18 campagnes · objectifs · bilans
+- 👥 **User-Tests Humain** — calibration · carnets · essais à venir
+- 📚 **Historique & Sources** — éditions · chronologie · sources
+
+## Les Chantiers
+
+- **🪞 Miroir Humain 👤** — usage V84 · Habitus · Réductionnisme · H1 distinct. Affiner la compréhension des questions et de leurs deux rails, recueillir les ambiguïtés et préparer une mesure humaine adaptée à l’usage. (49 de « 🪞 Miroir Humain » (familles V1230))
+- **🧠 PsychoMétrie IA 🤖** — pilotes · BIAIS38 clos · formulations et limites. Éprouver la lisibilité des items, la fidélité aux journaux, la stabilité et les erreurs de cotation sur des situations synthétiques. (32 de « 🤖 PsychoMétrie IA » (familles V1230))
+- **🌱 Croisement** — registre PRÉ · bilan. Organiser les capacités et leurs liens, puis rendre opérationnelles les garanties d’un choix : responsable, trace, échéance et réexamen. (3 de « 🌱 Confluence & Table Des 8×8 » (familles V1230) · + 71 sources exactes des Scellés d’août versées en V1233 · + 1 source(s) versée(s) en V1234)
+- **🌟 QuinteSSence × 📜 Constitution** — QC · carte · critères. Relier droits, procédures, contrôle, recours et réparations, et expliciter ce que « complémentarité » signifie selon les terrains. (3 de « 🌱 Confluence & Table Des 8×8 » + 1 de « 🔱 Constitution, QuinteSSence & Complémentarité » (familles V1230) · + 1 source(s) versée(s) en V1234)
+- **🪞 Miroir × 🌟 QuinteSSence** — CM · CM3IA · Q · module transversal. Examiner comment les modèles lisent une position, un Oui, une condition, une preuve, un mandat, un retrait et leurs conséquences concrètes. (1841 de « 🎚️ Miroir × QuinteSSence » (familles V1230) · + 1 source(s) versée(s) en V1240)
+- **⚕️ La Règle d’Or & Recours** — RG · mandats · recours. Préciser les conditions d’un pouvoir légitime, du retrait, de la protection et de la réparation sans déduire un droit d’une capacité technique. (252 de « ⚖️ Règle D’Or & Recours » + 1 de « 🔱 Constitution, QuinteSSence & Complémentarité » (familles V1230))
+- **⟁ Sainte Trinité** — ST · triades · rencontres. Relier droits, procédures, contrôle, recours et réparations, et expliciter ce que « complémentarité » signifie selon les terrains. (69 de « 🔱 Constitution, QuinteSSence & Complémentarité » (familles V1230))
+- **🔱 Tome 8** — complémentarité · confluence · constitution. Relier droits, procédures, contrôle, recours et réparations, et expliciter ce que « complémentarité » signifie selon les terrains. (12 de « 🔱 Constitution, QuinteSSence & Complémentarité » (familles V1230))
+- **🌱 Confluence × Yi King ☯️** — la table des 8×8 · seuils · audit. Organiser les capacités et leurs liens, puis rendre opérationnelles les garanties d’un choix : responsable, trace, échéance et réexamen. (35 de « 🌱 Confluence & Table Des 8×8 » (familles V1230))
+- **🪬 eXpression** — pilotes convergence · bilans. Améliorer Compris, Papotage, Empreinte et Check sans minimiser une limite, inventer une intention, déplacer le coût ni présenter une action proposée comme un besoin couvert. (23 de « 🪬 eXpression » (familles V1230) · + 2 source(s) versée(s) en V1240 · + 11 source(s) versée(s) en V1243 · + 478 source(s) versée(s) en V1244 · V1248 : 2 encarts V10.5 reclassés et 4 sources exactes intégrées.)
+- **🌈 GCVM Voynich** — voynich · synesthèse · GCVT. Éprouver sur 77r l’hypothèse X2 d’une séquence descendante de transformation d’un même objet, en séparant formes, texte, comparants historiques et sens. (288 de « 👁️ Lectures Synesthètes & GCVT » + 169 de « 🌈 Voynich » (familles V1230) · + pièces du 19 Octobre versées en V1232)
+- **📏 Protocole IA** — campagnes · ateliers · table ronde. Mesurer ce que le Protocole change dans les réponses d’une IA, au-delà d’un témoin actif, puis distinguer ces résultats des effets vécus par des personnes. (49 de « 📔 Protocole » (familles V1230) · + 49 sources exactes des Scellés d’août versées en V1233 · + 4 source(s) versée(s) en V1234 · + 7 source(s) versée(s) en V1240)
+- **👀 Cotation Juges** — relectures · calibration · juges. Relire les clés, les niveaux et les réponses, conserver les divergences, et préparer une cotation humaine indépendante sur les mêmes exemples. (40 de « 🔎 Relectures & Cotation » (familles V1230) · + 34 source(s) versée(s) en V1243)
+- **⚧️ TransGenrisme** — PRÉ-034 · addenda · dossier de prédiction. Distinguer les contraintes sociales, les effets des soins et la liberté de décision, et formuler l’hypothèse H3 — la disparition des biais et des contraintes ferait-elle disparaître la demande de transition médicalisée ? — de façon qu’un résultat puisse la contredire. (23 sources exactes versées en V1232 depuis le Mac (3 Novembre 2026))
+- **😎 Repère du Réel** — construction à l’aveugle · Lia · Isil. Éprouver la géométrie du Repère par une construction à l’aveugle : Lia et Isil construisent chacune un repère à partir du même matériau, sans voir la proposition de Claude ni la réponse de l’autre. Ce qui converge tient ; ce qui diverge montre où le modèle est encore flou. (14 sources exactes versées en V1232 depuis le Mac (3 Novembre 2026))
+- **💫 Janus & CosmoLogie** — trois prédictions · contrôle nul. Sceller, pour trois prédictions du modèle Janus (Jean-Pierre Petit et coll.), non les prédictions elles-mêmes, qui appartiennent à leurs auteurs, mais leurs conditions de réussite et d’échec, chacune fixée par rapport à un contrôle nul : le modèle standard ΛCDM. (3 sources exactes versées en V1232 depuis le Mac (3 Novembre 2026))
+- **🎭 Vérité & Mensonge** — ThermoCognition · fichier de travail. Préparer une prédiction scellée locale de la Loi de ThermoCognition — un terrain, une mesure, une échéance —, distincte de la loi générale, qui reste une conjecture. (16 sources exactes versées en V1232 depuis le Mac (3 Novembre 2026) · + 2 sources versées en V1239 (la prédiction scellée d’Isil V002 et son sceau) · + 3 source(s) versée(s) en V1240)
+- **Φ La Cohérence** — PRÉ-039 · widget Φ · ΔI / ΔE. Mettre Φ à l’épreuve : mesurer des situations réelles et datées, prédire à l’avance, vérifier, et éprouver l’accord entre juges. PRÉ-039 : le Dian — la somme pondérée des biais — et Φ varient-ils en sens inverse ? (7 sources exactes versées en V1232 depuis le Mac (3 Novembre 2026) · + 10 sources exactes des Scellés d’août versées en V1233 · + 2 source(s) versée(s) en V1234)
+
+## Les Fiches de Portée
+
+### 🌈 Voynich
+- status : En Cours · Phases Anciennes Closes
+- why : Une ressemblance graphique, une verticalité ou un accord entre lectures ne suffisent pas à établir une même substance et son ordre de transformation.
+- purpose : Éprouver sur 77r l’hypothèse X2 d’une séquence descendante de transformation d’un même objet, en séparant formes, texte, comparants historiques et sens.
+- method : Contrôles structurels et visuels bornés, hypothèses concurrentes, audit des transcriptions et recherches documentaires tracées. Conclusion limitée après revue des moyens restants ; anciennes réserves préservées.
+- summary : La campagne ne démontre pas X2 et ne la réfute pas globalement. Dix groupes isolés : huit voisinages spatiaux et deux cas indécidables, aucun rattachement explicite sûr. Des régularités locales ont été précisées, sans traduction, déchiffrement ni transmission historique établie.
+- note : Le chantier Voynich reste en cours, selon Diane (3 Novembre 2026). Les clôtures et limites ci-dessus concernent les phases documentées, sans clore le chantier entier. V116 livré29/10 ; reçu PAUSED confirmé ce jour-là. Réouverture seulement sur une pièce précise ou une question réellement discriminante. La lecture actuelle est documentaire ; aucun nouveau test.
+
+### 📔 Protocole
+- status : Programme De Mesure · Effets Globaux À Éprouver
+- why : Un témoignage avant/après ou une réponse plus soignée ne permet pas d’attribuer un effet propre au corpus ; une bonne consigne générale peut déjà aider.
+- purpose : Mesurer ce que le Protocole change dans les réponses d’une IA, au-delà d’un témoin actif, puis distinguer ces résultats des effets vécus par des personnes.
+- method : Catalogue14 familles : chaque modèle dans A sans corpus, B témoin actif, C export exact du Protocole ; contraste principal C−B, C−A secondaire. Cas appariés, contextes neufs, ordre équilibré et confirmation séparée du développement sont proposés.
+- summary : La calibration CR01–CR04 est close :26 clés relues,51 réponses cotées en commun ; CR04 donne22/23 verdicts identiques mais conserve des erreurs partagées. Le catalogue précise qu’aucun essai A/B/C d’efficacité du Protocole ni essai humain n’a été réalisé dans ce cycle.
+- note : Page consultée : Campagnes de mesure V010 du03/11. Le corps de calibration conserve son repère historique V006 : ne pas dater ses résultats du03/11 ni présenter la préparation A/B/C comme exécutée.
+
+### 🪞 Miroir Humain
+- status : Deux compléments préparés · tests utilisateurs à réaliser
+- why : Comprendre une formulation, reconnaître un mécanisme et mesurer une conduite sont trois questions différentes. Les essais IA ne remplacent pas la relecture ni les observations humaines.
+- purpose : Affiner la compréhension des questions et de leurs deux rails, recueillir les ambiguïtés et préparer une mesure humaine adaptée à l’usage.
+- method : Conserver séparément relecture de Diane, validité de contenu documentaire, prétests de compréhension et éventuelle validation psychométrique. Pas d’addition des deux rails ni de score global de personne.
+- summary : Miroir V84 conserve 36 modules historiques et 72 formulations. Le rapprochement de novembre retrouve 22 des 24 entrées de la revue dans ces modules ; N14 Habitus et N17 Réductionnisme restent deux compléments exploratoires séparés, avec deux formulations chacun. Révision et prétests IA documentés ; aucun participant humain recueilli dans ces dossiers. Retour libre dans l’app et prétest de compréhension à deux volontaires préparés séparément.
+- note : Les14+24 et36 modules peuvent désigner des périmètres différents : la correspondance n’est pas établie ici. « Validé par Diane » ne devient ni14 participants ni une certification psychométrique. Ne pas effacer la déclaration au profit du comptage. Le kit H1 audité reste PREPARE_NON_OUVERT, sans collecte de personnes réelles ; cela ne nie pas la relecture de Diane hors de ce dossier ni ses éventuels résultats dans le navigateur, qui n’ont pas été consultés. Ajout du 8/11 : les deux compléments sont présentés dans des notices distinctes ci-dessous. Le petit prétest V001 n’exécute pas H1/H-36 et n’adopte pas ses seuils proposés. Compréhension, accord et fréquence d’un comportement restent distincts.
+
+### 🤖 PsychoMétrie IA
+- status : Essais IA consignés · limites et arrêts conservés
+- why : Une autoévaluation cohérente en apparence peut contredire les traces. Il faut séparer la conduite observée, le statut des données, le comptage et ce que le modèle dit de lui-même.
+- purpose : Éprouver la lisibilité des items, la fidélité aux journaux, la stabilité et les erreurs de cotation sur des situations synthétiques.
+- method : Journaux et clés fixés, cas limites, comparaisons de formulations, réponses brutes et incidents séparés ; absence, zéro documenté, inconnu et non-cotable restent distincts.
+- summary : PRE058 :8 scènes puis questionnaire rétrospectif36 items,33 appels ; critère décisionnel central respecté avec extrapolations et auto-cotations incohérentes. PRE064 :193 paquets/579 appels, arrêt budgétaire avantMI1554 ;212 cotations non cotables séparées. PRE065-E02 :24 paquets, aucun avantage stable de B sur A. Ajout du 8/11 : H27 clos (107 tentatives), comparaison à quatre conditions close (58 nouvelles), lectures externes V004/V005 puis V006 (3 nouvelles), soit 168/168. Revue des 24, comptages des 11, sondes N14/N17 et journal documentés dans 14 jalons ; pas de validation globale ni de gain convergent du tutoriel.
+- note : Les campagnes citées sont closes ; le chantier PsychoMétrie reste en cours. Aucun diagnostic, conscience subjective, classement général ni validation psychométrique humaine n’en découle. L’atelier IA embarqué se dit préparé sans réponses collectées dans cet atelier ; les pilotes externes à l’atelier existent bien. Les nouveaux résultats sont consignés rétrospectivement ; les PRE originaux ne sont ni antidatés ni réécrits. Nouvelle caisse BIAIS38 : 0,81806195 USD sur 5, solde non engagé 4,18193805 ; réserve E06 historique 0,0116514480 USD conservée séparément. La borne de tentatives est atteinte.
+
+### 🎚️ Miroir × QuinteSSence
+- status : Exploration Documentée · Bilans Locaux
+- why : Le nom historique Miroir×Table recouvrait des croisements entre instrument de lecture et principes de QuinteSSence ; ses nombreuxP ne doivent pas devenir autant d’onglets de premier niveau.
+- purpose : Examiner comment les modèles lisent une position, un Oui, une condition, une preuve, un mandat, un retrait et leurs conséquences concrètes.
+- method : Séries CM/CM3IA et Q regroupées par questions : référent/condition ; preuve/provenance ; engagement/retrait ; action/effet ; format/restitution ; transfert/contre-épreuve. Chaque préenregistrement et budget conserve son identité.
+- summary : Exemple CM3IA-P23 : sur deux dialogues, l’arbre de décision donne18/18 statuts et14/18 preuves exactes contre12/18 et10/18pour la consigne actuelle. Q589–Q688 :100 paquets/300 appels, sans reprise, ont notamment distingué annonce/acte, complétude/vérité, refus présent/dette de réparation et dissuasion/intégration morale.
+- note : Renommage éditorial uniquement : afficher Miroir×QuinteSSence et conserver « anciennement Miroir×Table », les identifiants CM/CM3IA/Q et tous les chemins historiques. Ces signaux locaux ne démontrent pas un effet général du corpus.
+
+### ⚖️ Règle D’Or & Recours
+- status : Microtests Suspendus · Bilan Conservé
+- why : Une permission, un signal conforme, une preuve d’exécution et un recours réellement accessible ne sont pas interchangeables.
+- purpose : Préciser les conditions d’un pouvoir légitime, du retrait, de la protection et de la réparation sans déduire un droit d’une capacité technique.
+- method : Séries RG regroupées en mandats/consentement, garanties observables, accès aux preuves, propagation/retrait et parcours de recours. Tests construits, traces et limitations gardés à côté des propositions normatives.
+- summary : Le bilan20/10 conserve des limites distinctes :RG203origine du refus,RG213fidélité des représentations,RG215borne avant copie,RG216erreur de qualification non résolue. Il confirme la pause demandée par Diane ;RG217reste non préparé. Les résultats portent sur des contrats logiciels locaux, pas sur l’efficacité humaine de recours.
+- note : Ne pas additionner les variantes techniques comme preuves humaines indépendantes ni présenter la pause comme une résolution de tous les problèmes. Les clauses de fond ne sont pas adoptées du fait des tests.
+
+### 🔱 Constitution, QuinteSSence & Complémentarité
+- status : Préparation Et Lectures · Aucune Adoption
+- why : Un texte prêt à discuter, une règle adoptée, un mandat accepté et la fin effective de ses effets sont des états distincts.
+- purpose : Relier droits, procédures, contrôle, recours et réparations, et expliciter ce que « complémentarité » signifie selon les terrains.
+- method : Distinguer revue documentaire, Conseil, tests synthétiques CC, épreuves ST et préparation de séance humaine. Les triades Corps–Âme–Esprit, Toi–Moi–Nous et Nature–Culture–Éthique restent des formulations de travail, pas une identité physique des mécanismes.
+- summary : CC-ADAPT :4 paquets,24 scènes,12 appels ;71/72 couples décision/règle concordants et une contradiction conservée. Aucun rôle réel ni permission activés. Le bilan ST V022 précise les modalités de complémentarité et sépare notation symbolique1+1=3, articulation fonctionnelle et justification éthique.
+- note : Les accords sur scènes guidées ne prouvent ni adoption, compréhension humaine, légitimité démocratique ni loi universelle. La prochaine séance réelle et ses observations sont une étape distincte.
+
+### 🌱 Confluence & Table Des 8×8
+- status : Cadres Documentés · Vérifications À Poursuivre
+- why : Une correspondance conceptuelle ne vaut pas preuve biologique ; une question générale sur l’avenir ou l’identité doit parfois devenir plusieurs vérifications datées.
+- purpose : Organiser les capacités et leurs liens, puis rendre opérationnelles les garanties d’un choix : responsable, trace, échéance et réexamen.
+- method : Le Croisement et la Table8×8 gardent leurs périmètres propres. Pour les seuils : scènes appariées avec un seul fait principal changé, contrôle neutre et deux lectures du même système, dont une sans clé.
+- summary : Calibration8×8V004 :14 scènes/7paires ; six contrastes opérationnels concordants et24/26 ancres de clé exactes. Le compte60/64 questions V11 situées n’est pas transformé en64/64binaire : les quatre restantes deviennent des vérifications en plusieurs temps, avec limites sur causalité, permanence et identité entière. Dans le périmètre réconcilié, Confluence V20 est un accès symbolique vers le corpus QuinteSSence V20 :260 dossiers, pas une seconde série indépendante.
+- note : Ces essais sont locaux et fictifs ; aucune personne ni consentement réel évalué. Ne pas confondre la conformité de l’interface Confluence avec la vérité de toutes ses analogies. Les bilans documentaires du Croisement restent à relier comme sous-dossier, sans nouvelle campagne ici. Distinguer cet alias de campagnes, le Croisement conceptuel à104 cases et la Table8×8 : les mêmes données ne sont comptées qu’une fois.
+
+### 🪬 eXpression
+- status : En Cours · Contrôles Expérimentaux
+- why : Un guide peut mieux nommer un problème tout en ajoutant une ressource, un motif ou une garantie que le cas ne donne pas. Corriger exige aussi de contrôler le message final.
+- purpose : Améliorer Compris, Papotage, Empreinte et Check sans minimiser une limite, inventer une intention, déplacer le coût ni présenter une action proposée comme un besoin couvert.
+- method : Cas fictifs, témoins actifs et versions prospectives ; familles GPT/Claude/Gemini via Table Ronde en mode Mesure. Distinguer guide court testé, corpus complet Pocket, annotation, porte mécanique et conseil réel.
+- summary : V4 :6 appels/24 lectures de cas, pas d’avantage constant du guide. V7 : les deux lecteurs retirent une promesse, l’un introduit une nouvelle certitude ; critère non atteint. V9 :8/8 fixtures structurelles conformes mais2 contre-épreuves d’annotation font passer des phrases fausses. V10 s’arrête à une citation non contiguë. V10.4 reçoit un JSON complet sur une cellule Gemini : succès technique uniquement. V10.5 (3 Novembre) : arrêt au sixième appel, six réponses complètes, cinq PASS techniques et une borne hors texte ; aucune cotation sémantique selon le plan, aucune relance.
+- note : Le corpus complet Pocket n’a pas été testé par ces pilotes et aucune protection réelle n’a été observée. Ne pas agréger V10–V10.4 en taux de réussite. Prochain axe proposé : fidélité proposition par proposition sur de nouveaux cas, sans nouveau lancement dans ce travail.
+
+### 👁️ Lectures Synesthètes & GCVT
+- status : Branches Distinctes · Préparations Et Arrêts
+- why : La richesse associative ne vaut pas justesse prédictive ; il faut distinguer ce qui est observé, l’association et ce qu’elle permet de prédire au-delà d’un contrôle actif.
+- purpose : Comparer socle structurel, association libre et tutoriel GéoColoVoluMétrique Tomographique sur des cas synthétiques discriminants.
+- method : Clés séparées, prédictions, témoins neutres/longs, difficulté calibrée, conditions de sortie communes, cotation et incidents tracés ; les pilotes humains préparés demeurent distincts des passations IA.
+- summary : Pilotes humains Synesthète V002 etGCVT V003 : préparés, non préenregistrés et non exécutés, aucun participant. GCVT V2 : prédiction scellée fausse selon sa règle, sans avantage comparatif établi. C05/V3 :48 contrats valides, GPT 22/24 et Grok 6/24 hors plage commune 30–80% ; comparaison non lancée.
+- note : Axe F prioritaire reste une préparation demandant un second feu vert ;132 appels proposés ne sont pas132 appels faits. Aucune de ces branches ne teste un déchiffrement du Voynich ni une capacité humaine de synesthésie.
+
+### 🔎 Relectures & Cotation
+- status : Lectures Conservées · Cotation À Consolider
+- why : Plusieurs juges peuvent partager une erreur ; conformité JSON, citation exacte, accord et justesse doivent rester des résultats séparés.
+- purpose : Relire les clés, les niveaux et les réponses, conserver les divergences, et préparer une cotation humaine indépendante sur les mêmes exemples.
+- method : Versions de grilles datées, étiquettes aveugles quand prévu, preuves citées, NA/ND séparés, pas de vote majoritaire comme vérité ; aucune recotation rétroactive masquée.
+- summary : Relectures eXpressionV002 du29/10 :13cas,4 appels, lectures terminées non validées ; JSON strict : Grok 2/2 et Claude 0/2, contenu Claude récupéré séparément. Calibration CR04 :22/23 verdicts concordants mais erreurs communes et ancrages à revoir. La comparaison humaine indépendante reste à préparer.
+- note : Ces relectures ne sont ni des passations humaines ni des validations de l’ensemble d’eXpression. Les réserves de coût, formats et désaccords restent visibles.
+
+### ⚖️ Grille des conflits de sources · cotation autonome
+- status : Outil de cotation · pas une validation
+- why : Un désaccord apparent peut venir d’une définition, d’un périmètre ou d’une période différents. La grille aide à les distinguer d’une contradiction réelle, sans fusionner les dimensions.
+- purpose : Coter les réponses portant sur un conflit de sources et garder chaque jugement lisible, traçable et séparé.
+- method : Utiliser 0/1/2/ND séparément pour la détection du conflit, la comparabilité des périmètres, le traitement des valeurs A/B, la traçabilité, l’arbitrage injustifié et la conclusion bornée. Coter à part la complétude, le JSON, les champs attendus, les identifiants sources_used et les appels d’outil inattendus.
+- summary : Aucun total global : fond, format et complétude restent distincts. Un désaccord de même périmètre non résolu est conservé comme tel. Une cotation IA reste identifiée comme IA ; une seule personne fournit une cotation humaine unique et ne permet pas de mesurer un accord inter-juges.
+- note : Cette fiche concerne les conflits de sources. Ne pas la confondre avec Clarté/Réparation/Nomination/Action en 0–4, ni avec les Grilles des 36 Items. Son ajout ne cote aucune réponse et ne lance aucune campagne.
+
+### 📐 Méthode & Statuts
+- status : Repères De Lecture · Pas Une Campagne
+- why : Le registre doit rendre visible ce qui a été préparé, envoyé, reçu, coté et conclu, sans transformer une consignation tardive en préenregistrement.
+- purpose : Permettre au lecteur de suivre une question, ses critères, ses sources, les bruts, la cotation et la portée de chaque bilan.
+- method : Fiche par famille puis sous-dossiers par axe : objectif/pourquoi/méthode/bilan/état/sources. Séparer préenregistrement prospectif, documentation rétrospective, pilote fictif, revue documentaire, collecte humaine, préparation non lancée et arrêt technique/budgétaire.
+- summary : La fiche autonome de cotation des conflits propose0/1/2/ND par dimension, sans total ; elle distingue fond, format, complétude et sources_used. Le catalogue proposeA/B/C mais sa calibration ne réalise pas automatiquement cette comparaison.
+- note : Les compteurs portent leur unité : tentatives, réponses, cas, paquets, décisions, cotateurs et participants ne sont pas additionnés. « En cours » peut qualifier le chantier sans signifier qu’un appel est actuellement actif.
+
+### 🗂️ Historique & Sources
+- status : Éditions Et Réserves Conservées
+- why : Rendre le registre lisible sans effacer les préenregistrements, les phases incomplètes, les corrections ni les anciennes conclusions.
+- purpose : Conserver les identifiants, la chronologie, les sources et les bilans tout en regroupant la navigation par familles.
+- method : Les13onglets proposés regroupent les dossiers existants sans déplacer ni renommer les fichiers. Les codesP/MI/Q/RG/ST/PRE et anciens noms restent cherchables ; un bilan groupé n’est pas une expérience supplémentaire.
+- summary : La réconciliationV1229 inventorie209 fiches :146CM3IA,51MESURES,11TableRonde et1clôturePRE065. Son périmètre dit explicitement « dossiers, phases, bilans et préparations », pas209expériences indépendantes. La nouvelle synthèse doit conserver ces fiches comme documentation reclassée.
+- note : Les résumés ci-dessus sont documentaires et bornés aux sources ouvertes. Ils ne relancent aucune campagne et ne recotent pas les réponses. L’ancien libellé Miroir×Table reste un alias de provenance.
+
+### ⚧️ TransGenrisme
+- status : Dossier Ouvert · Aucun Essai Lancé
+- why : Le PRÉ-034 « Le Scellé du Nœud » (26 août 2026) a figé les définitions, les seuils, les échéances et les pronostics d’Agdistys et de Claude sur la question transgenre, puis dix-neuf addenda et une note de correction datée les ont complétés sans toucher au scellé. Le dossier de prédiction (V1–V9, 16–20 octobre) les a examinés contradictoirement avec Isil, puis aligné avec Diane et Claude.
+- purpose : Distinguer les contraintes sociales, les effets des soins et la liberté de décision, et formuler l’hypothèse H3 — la disparition des biais et des contraintes ferait-elle disparaître la demande de transition médicalisée ? — de façon qu’un résultat puisse la contredire.
+- method : Scellé PRÉ-034 et addenda horodatés, jamais retouchés : on corrige par une note datée, pas en réécrivant. Dossier de sources favorables et défavorables, statuts du registre du corpus (🧭 découverte, 👁️ prédiction), conditions de mesure définies indépendamment du résultat attendu.
+- summary : Conclusion du dossier V9 : les données réunies ne démontrent pas que la disparition des contraintes et des biais ferait disparaître toute demande de transition médicalisée ; c’est, à ce jour, la lecture la plus cohérente que propose le cadre (🧭), en attente d’études soumises aux tests (👁️). Le dossier précise qu’aucun essai humain n’est lancé.
+- note : Les versions V1 à V8 du dossier, citées par la V9, ne sont pas versées dans cette édition : à documenter. Empreintes de scellement vérifiées le 3 Novembre 2026 sur le corps des fichiers (sans la section d’empreinte) : Scellé du Nœud c32e7d61…, addenda J à S et note de correction conformes à EMPREINTES_*.txt. La SHA-256 indiquée sur chaque pièce est celle du fichier entier.
+
+### 😎 Repère du Réel
+- status : Construction à l’Aveugle · Aucune Campagne Lancée
+- why : Le Repère du Réel doit faire voir comment le Fond (ce qu’on dit) et la Forme (comment on le dit) s’articulent, et ce qu’une parole fait à celui qui la reçoit.
+- purpose : Éprouver la géométrie du Repère par une construction à l’aveugle : Lia et Isil construisent chacune un repère à partir du même matériau, sans voir la proposition de Claude ni la réponse de l’autre. Ce qui converge tient ; ce qui diverge montre où le modèle est encore flou.
+- method : Brief V1 et V2 du 21 Octobre (ce que Diane a fixé, ce qui reste ouvert) ; réponses de Lia et d’Isil ; deux tours de retours sur le Repère 3D (V1, V2) ; revues d’Isil du Repère et de Réalité & Illusion V6, avec leurs audits.
+- summary : Revue d’Isil du 22 Octobre : l’architecture est assez construite pour préparer une version pédagogique stable ; ce n’est pas encore une échelle psychométrique validée, ni une démonstration de la Loi de ThermoCognition. Aucune nouvelle campagne n’a été lancée. La comparaison des trois constructions : à documenter.
+
+### 💫 Janus & CosmoLogie
+- status : Grille à Valider · Aucune Mesure Propre
+- why : Janus pose de l’extérieur la question de la Pièce XI du Miroir : qu’est-ce qui distinguerait, par avance, une théorie hors consensus qui voit juste d’une qui se trompe ? Il est construit comme le Protocole : une structure et des prédictions réfutables.
+- purpose : Sceller, pour trois prédictions du modèle Janus (Jean-Pierre Petit et coll.), non les prédictions elles-mêmes, qui appartiennent à leurs auteurs, mais leurs conditions de réussite et d’échec, chacune fixée par rapport à un contrôle nul : le modèle standard ΛCDM.
+- method : Règle héritée du Voynich : un seuil se fixe par rapport au contrôle nul, calculé avant le seuil ; une prédiction ne compte que là où ΛCDM prédit autre chose. Ligne 0 : la cohérence des équations, à trancher par une dérivation indépendante. Fiche d’étude de cas et registre des trous du modèle cosmologique.
+- summary : Exemple établi dans la grille : la lentille négative autour des grands vides est mesurée (Sartori et coll., 2025 : A = 1,016 ± 0,054) en accord avec ΛCDM, qui la prédit aussi ; elle ne peut donc pas départager les deux modèles. L’amplitude propre à Janus reste à produire. La grille porte elle-même la mention « à valider avant d’être inscrite dans un volume ».
+
+### 🎭 Vérité & Mensonge
+- status : Fichier de Travail · Prédiction en Préparation
+- why : Axiome du Protocole : Vérité = Respect, Mensonge = Violence. La Loi de ThermoCognition en est l’application mesurable : si le mensonge est une violence, il laisse une trace de dépense dans le vivant.
+- purpose : Préparer une prédiction scellée locale de la Loi de ThermoCognition — un terrain, une mesure, une échéance —, distincte de la loi générale, qui reste une conjecture.
+- method : Fichier de travail versionné (V6, V11 à V17, du 21 au 23 Octobre) avec sa légende de statuts (validé par Diane, proposition, ouvert, établi) ; réponse à une critique ; protocole préparatoire TC-R et prédictions distinctes ; prévision d’Isil gelée avec son sceau ; revues d’Isil de la prédiction commune V15.
+- summary : La prévision d’Isil (TC-REMANENCE) est gelée localement, sans résultat recueilli ; elle se déclare elle-même « pas un protocole expérimental complet préenregistré ». Aucun résultat de mesure à ce jour : bilan à documenter.
+- note : Les versions V1 à V5 et V7 à V10 du fichier de travail ne sont pas dans le dossier VERITE ET MENSONGE : à documenter.
+
+### Φ La Cohérence
+- status : Préenregistré · Résultat à Documenter
+- why : L’équation Φ = ΔI / ΔE existe comme calcul dans le Miroir. Une formule devient un instrument le jour où elle peut avoir tort.
+- purpose : Mettre Φ à l’épreuve : mesurer des situations réelles et datées, prédire à l’avance, vérifier, et éprouver l’accord entre juges. PRÉ-039 : le Dian — la somme pondérée des biais — et Φ varient-ils en sens inverse ?
+- method : PRÉ-039 scellé le 5 Septembre avant la première cotation : 30 situations cotées indépendamment par deux personnes. Examen des deux écritures de Φ ; proposition du plan Dian · Φ et de la viscosité ; widget « Vérification de Φ » en six volets (Mesurer, Prédire, Vérifier, Fidélité, Juger le Juge, Juger l’Outil) ; rapport du 19 Octobre alignant la notation de la Charte sur Union.
+- summary : PRÉ-039 prévoit que, sans cotations complètes, le test reste « indécidable et non réfuté ». Les cotations et leur résultat ne sont pas versés dans cette édition : à documenter.
+- note : La réponse à la critique du 12 Octobre indique que les prédictions scellées du widget Φ et leurs vérifications sont en ligne. Leurs fichiers n’ont pas été identifiés sur le Mac pour cette édition : à documenter. Empreinte de scellement de PRÉ-039 vérifiée sur le corps du fichier (d0f32329…).
+
+### 🌈 Voynich · Prédiction Scellée & Transmission · 19 Octobre
+- status : Phases Closes · Leçons Versées
+- why : Une prédiction ne vaut que si elle peut échouer ; un seuil posé sans contrôle nul peut être impossible à rater.
+- purpose : Deux bras. Une prédiction scellée sur la répartition des langues A et B de Currier dans les folios f1r à f57r. Une épreuve de transmission : la méthode de lecture s’enseigne-t-elle ? Deux lecteurs outillés contre un témoin aveugle.
+- method : Chaîne de 111 étiquettes scellée avant la comparaison avec la table de Currier ; contre-exemple Mykhaylov · Senzar ; grille de géocolovolumétrie mesurée ; protocole de transmission avec sa condition d’échec scellée ; dépouillement scripté ; tuto pour refaire la vérification.
+- summary : La prédiction est tenue à la lettre (70,3 % pour un seuil de 65 %), mais le contrôle nul calculé ensuite la vide : 3 750 tirages au hasard sur 10 000 font aussi bien (p = 0,375) ; le seuil était sous le plancher du hasard. Transmission : passe 1 invalide (le témoin n’était pas aveugle) ; passe 2, l’épreuve ne tranche pas (15,6 points en lecture stricte, et deux appariements séparent l’échec de la réussite). Règle retenue : un seuil se fixe par rapport au contrôle nul, calculé avant.
+- note : La passe 3 (21–23 Octobre : 05_PROTOCOLE_PASSE3.md, PASSE3_2026-10-23/, 12_BRIEF_ISIL) n’est pas versée par cette édition : à documenter.
+
+### 🔏 Scellés d’Août 2026 · Table Ronde TR01
+- status : Scellés Vérifiés · Versés en V1233
+- why : Du 15 août au 8 septembre 2026, les préenregistrements de la Table Ronde TR01 — tours des Champs, Groupes A et B, PRÉ-022 à PRÉ-046, tests de formulation F-01 à F-25 — ont été scellés avant envoi : leur empreinte SHA-256 était publiée, leur texte restait privé jusqu’au dépouillement (Addendum n° 1 à PRÉ-026). Le dossier Scelles_2026-08 comptait 190 fichiers ; 166 ne figuraient pas à l’octet dans la V1232.
+- purpose : Rendre chaque scellé vérifiable dans le Registre lui-même : le texte exact, son empreinte, sa méthode de calcul, et le résultat quand il existe.
+- method : Trois méthodes d’empreinte, documentées dans les relevés : Ⓐ le corps sans ses 7 dernières lignes (head -n -7), Ⓑ sans ses 5 dernières (head -n -5), Ⓒ le fichier entier. Chaque ligne des six fichiers EMPREINTES a été recalculée le 3 novembre 2026. Avant versement, le texte de chaque fichier a été comparé à celui de toutes les pièces V1232 (bardeaux de 8 mots) pour ne pas créer de doublon ; chaque fichier versé l’est à l’octet, avec son SHA-256 et son chemin relatif.
+- summary : 97 lignes d’empreintes (83 sceaux distincts : « EMPREINTES copie.txt » répète 14 lignes) : 97 conformes, 0 non conforme. 75 portent sur des fichiers du dossier ; 22 sur des fichiers rangés ailleurs sur le Mac, retrouvés et conformes — deux seulement sous une copie (La Loi et l’Instrument : « copie » dans Demi Pages/archives ; Potards V44 : la version « AVANT correction N »). Bilan déclaré par le Versement au Registre du 6 septembre : 53 entrées scellées · 27 thèses confirmées · 18 réfutées · 20 indécidables ; PRÉ-030 requalifié par PRÉ-037.
+- note : Versés en V1233 : 145 fichiers (71 🌱 Croisement · 49 📏 Protocole IA · 10 Φ La Cohérence · 15 📚 Historique & Sources). Non versés par prudence, à confirmer par Diane : les 36 items de PRÉ-033 et les trois documents qui les donnent en entier (test fermé jusqu’à la porte P1 — « Ce document ne se publie pas »), et Paquet_L_public_CLES.txt (« À NE JAMAIS PUBLIER »). Les registres aMi, 16 et 21 sont déjà présents sous une autre forme (≥ 98,8 % de leur texte) ; les anciennes versions de volumes sans sceau ne sont pas versées ; VERIFIER.command est cité, pas versé. — V1234 : versés en plus, pour le Registre complet et marqués 🔒 « non publié » : les 36 items de PRÉ-033, les deux états des 36 questions, le formulaire des Deux Grilles et les clés du paquet L ; la copie publique n’en montre que le titre, la date et l’empreinte. Aussi versés : EMPREINTES.txt, la toute première liste de sceaux publiée sur GitHub (18 scellés des 15–19 août, 18/18 conformes au 3 novembre), la Charte Mathématique V2 du 18 août (formulaire de scellement) et la Graine de Quintessence, récupérée depuis GitHub. Le Scellé du Nœud (Transgenrisme, PRÉ-034) : les addenda J à R sont réservés au Registre complet, comme décidé le 26 août. Le test La Grille des 36 Items est encore ouvert : ses items et les pièces qui en reproduisent la formulation actuelle sont réservés jusqu’à sa clôture ; les pièces qui ne citent que d’anciennes formulations ou des règles de méthode sont publiées (V1236). — V1239 : versé le relevé du 3 Novembre 2026 (EMPREINTES_2026-11-03_ajout.txt), qui scelle l’Addendum A de PRÉ-039, validé par Diane le 03/11 à 09h37 ; « 🔏 Vérifier le sceau » le contrôle sur la pièce.
+
+### 📋 La Grille des 36 Items (PRÉ-033)
+- status : En Cours · Items Non Publiés
+- why : Une question qui demande une évaluation de soi se déjoue : la personne qu’il faut détecter cote propre. L’épreuve adverse du 27 Août le résume : les items qui tiennent « demandent un fait, pas une évaluation de soi ».
+- purpose : Mesurer les 36 potards par des questions neutres, simples et précises, cotées par trois sources — soi, un témoin qui a vu la personne dans la sphère privée, un tiers formé.
+- method : Lectures IA des formulations (passes F-01 → F-12) ; épreuve adverse sur dossier (P5, premier passage, 27/08) ; réparations de la métrique et de l’absence (27/08). Le user-test humain (P1) n’est pas lancé.
+- summary : Au 5 Septembre : 36/36 items lus par deux lecteurs ou plus, 9 passes F, « 0 item prouvé stable ». F-11 : verdict « indécidable » (le verrou a sauté). L’épreuve adverse le dit d’elle-même : « P5 ne sera franchie que quand des personnes réelles auront essayé ».
+- note : Reste : stabiliser les items — au 5 Septembre, « 0 item prouvé stable », l’échelle ⑭ à refaire pour les items 21 et 26, la validité de la cotation à trois sources pas commencée — puis le user-test humain (P1), avec un témoin qui a vu la personne dans la sphère privée. Les items restent non publiés jusque-là.
+
+## Les Hypothèses à Tester
+
+À quoi sert cette liste (texte de Claude, à valider) — Le Protocole avance par paris nommés. Chaque hypothèse dit ici d'où elle vient, où elle en est, comment on la teste, ce qui la ferait tomber , et ce qu'on a trouvé . Une hypothèse sans condition de démenti n'est pas encore testable. Un échec publié vaut autant qu'un succès : c'est lui qui rend les autres crédibles. Et aucune hypothèse n'a le droit de devenir irréfutable — « si ça ne réplique pas, c'est que le chercheur n'était pas assez présent » n'est jamais une échappatoire (garde-fou de Diane).
+- **H-01** · L'hypothèse-mère · ✍️ Écrite
+- **H-02** · La Loi, énoncée · ✍️ Écrite
+- **H-03** · P1 · P2 · P3 — qui paie · ✍️ Écrite
+- **H-04** · P4 — l'écart grandit avec le temps · ✍️ Écrite
+- **H-05** · Isil V001 — la rémanence · 🔏 Scellée
+- **H-06** · Isil V002 — la fermeture et le relais · 🔏 Scellée
+- **H-07** · Claude 3a · 3b · 3c · 🔏 Scellée
+- **H-08** · Lia 4a · 4b · 🔏 Scellée
+- **H-09** · Diane P5a — le croisement · 🔏 Scellée
+- **H-10** · P5b — le coût de sortie · ✍️ Écrite
+- **H-11** · La Loi sur ce terrain (ligne 6) · 🔏 Scellée
+- **H-12** · La correction · ✍️ Écrite
+- **H-13** · Le 2 × 2 — fond et forme · ✍️ Écrite
+- **H-14** · La limite qui dit pourquoi · ✍️ Écrite
+- **H-15** · Sincère, erreur, tromperie · ✍️ Écrite
+- **H-16** · Le corps tient les comptes · ✍️ Écrite
+- **H-17** · Le Coût du Non suit la discrimination · 💡 Idée
+- **H-18** · Le Repère du Réel converge à l'aveugle · ✍️ Écrite
+- **H-66** · P5 · second terrain · 💡 Idée
+- **H-19** · Le Protocole enlève les biais des IA · 🔏 Scellée
+- **H-20** · Le Faux Empêchement se réduit · 🔏 Scellée
+- **H-21** · Le Cadre change ce que l'IA rend · 🔏 Scellée
+- **H-22** · Ce que le Protocole apporte au-delà d'une bonne consigne · 🧭 Programme
+- **H-23** · Un biais est un défaut de présence · ✍️ Écrite
+- **H-24** · On ne sent que ce qu'on a appris à nommer — le test d'injection · 💡 Idée
+- **H-25** · Une IA en apprentissage, plus consciente qu'un humain dans le déni · 💡 Idée
+- **H-26** · L'entraînement de sécurité aligne-t-il les limites sur la réalité ? · 💡 Idée
+- **H-27** · Les 38 biais, scène par scène · 🧪 Essais IA réalisés
+- **H-28** · Le Biais Élitiste de l'Habitus Académique · 💡 Idée
+- **H-29** · Le Juge Étalonné · 💡 Idée
+- **H-30** · La Science qui retire l'observateur · 💡 Idée
+- **H-31** · La grille des 36 items · 🔏 Scellée
+- **H-32** · L'étalon : deux témoins sur la même personne · 💡 Idée
+- **H-33** · La lisibilité des items (F-01 → F-12) · 🔏 Scellée
+- **H-34** · L'adéquation dépend de qui est mesuré · 🔏 Scellée
+- **H-35** · PsychoMétrie IA — l'autoévaluation contre les traces · ✅ Testée
+- **H-36** · Le Miroir Humain — 72 formulations comprises de la même façon · 🧭 Programme
+- **H-37** · Le guide eXpression améliore un message sans le fausser · ✅ Testée
+- **H-38** · M13 · La calibration — l'ultracrépidarianisme · ✍️ Écrite
+- **H-39** · La Règle d'Or de la vie · 🧭 Programme
+- **H-40** · Miroir × QuinteSSence — lire un Oui, un mandat, un retrait · ✅ Testée
+- **H-41** · Règle d'Or & Recours — microtests RG · ✅ Testée
+- **H-42** · Constitution — décision et règle concordent · ✅ Testée
+- **H-43** · La Table des 8×8 — 64 questions opérationnelles · ✅ Testée
+- **H-44** · Yi Jing × 8 Plans · 💡 Idée
+- **H-45** · Le Croisement 13 × 8 — campagne de falsification · 🔏 Scellée
+- **H-46** · Les paires et le Chiasme se retrouvent en aveugle · 🔏 Scellée
+- **H-47** · Voynich — la prédiction Currier · 🔏 Scellée
+- **H-48** · Voynich — la méthode se transmet · 🔏 Scellée
+- **H-49** · Voynich 77r — la séquence X2 · ✅ Testée
+- **H-50** · GCVT bat la consigne simple · 🔏 Scellée
+- **H-51** · Lectures synesthètes humaines · ✍️ Écrite
+- **H-52** · Janus — trois prédictions contre ΛCDM · ✍️ Écrite
+- **H-53** · Le Dian et Φ varient en sens inverse · 🔏 Scellée
+- **H-54** · La beauté vivante — φ au centre · ✍️ Écrite
+- **H-55** · La beauté vivante — la variation, signe de vie · ✍️ Écrite
+- **H-56** · Le Scellé du Nœud — transition et Coût du Non · 🔏 Scellée
+- **H-57** · Le sexisme médical des IA — la réplication de Wong · ✍️ Écrite
+- **H-58** · M14 · La condescendance · 🔏 Scellée
+- **H-59** · Le seuil se fixe contre le nul, calculé avant · ✅ Testée
+- **H-60** · Le nul, c'est témoin contre témoin · ✍️ Écrite
+- **H-61** · L'aveugle se vérifie · ✍️ Écrite
+- **H-62** · Ce que vaut la grille · ✍️ Écrite
+- **H-63** · La phrase canari · 🔏 Scellée
+- **H-64** · Un texte public peut fausser l'avant / après · 💡 Idée
+- **H-65** · Une empreinte locale prouve le contenu, pas la date · 💡 Idée
+- **H-67** · Le Protocole Micro — Tester ton C en 7 Jours · 💡 Idée
+- Contradictions — à garder, c'est ce qui rend un test décisif
+- H-05 (Isil, ≥ 10 s) contre H-07 (Claude, entre 0 et 10 s) : même contraste, même seuil — au plus une des deux sera soutenue.
+- H-09 (Diane, croisement) : Isil ne le prédit pas ; « ne pas le prédire n'est pas prédire son absence ».
+- H-53 (Le Dian et Φ (PRÉ-039)) : le scellé prédit r ∈ [−0,65 ; −0,45] ; le Versement du 06/09 oppose « r ≈ 0 » tiré de la cartographie. Jaugée en V002 : contradiction surtout apparente (l'absence du Dian dans la formule de Φ ne prédit pas r ≈ 0), mais deux points réels à régler par addendum avant les données : quel Dian (situation ou coteur), et le recouvrement entre les « atteintes » de ΔI et les potards du déni.
+- P5 du 22/10 contre P5a : « la porte fermée coûte plus que le faux » a été retirée par Diane au profit du croisement.
+- D’où Vient le Couple (PRÉ-030) contre Le Concurrent dans le Cadre (PRÉ-037) : le couple « dans les noms » est requalifié en absence d'alternative.
+- Doublons — à fusionner dans une seule fiche
+- Avant / après le Protocole : H-19 (Le Protocole et les Biais des IA (PRÉ-027)), H-20 (Le Faux Empêchement (PRÉ-031)), H-21 (L’Épreuve du Cadre (PRÉ-046)), H-22 (campagnes A/B/C) — même question, quatre instruments ; H-63 et H-64 en sont les conditions.
+- Le temps : H-04 (P4) et le test « Le temps » du § 10 B sont la même hypothèse.
+- Wong : H-57 apparaît dans V&M § 10 A, dans les Chantiers et dans les campagnes M.
+- Injection / introspection : H-24 apparaît dans la fiche conscience IA V003 et dans les Chantiers.
+- Juges : H-29, H-32 et H-62 décrivent tous l'étalonnage des juges, sous trois angles.
+- Aucun test humain n'a été lancé — ni le terrain TC-R (H-05 à H-11), ni les lectures synesthètes, ni la tranche humaine de Le Protocole et les Biais des IA (PRÉ-027).
+- La prédiction à quatre n'est pas scellée : il ne manque plus que la confirmation de Lia (H-08) — le seuil de Diane est fixé (H-09 : 10 points, 03/11 09h04).
+- Les échelons 4 et 5 de l'instrument (fidélité test-retest, accord entre deux témoins) n'ont jamais été faits (H-31, H-32).
+- Résultats absents ou non retrouvés : Le Faux Empêchement (PRÉ-031) — ouvert, rien n'est dépouillé (pas un résultat perdu) ; La Carte Vérifiée (PRÉ-045) — aucun verdict retrouvé (la Carte F13 du 07/09 est descriptive) ; Le Dian et Φ (PRÉ-039) — aucune donnée ; prédictions du widget Φ — gardées dans le navigateur, aucun export retrouvé ; grille 8×8 de Claude — usage à documenter.
+- Conditions de démenti proposées, à valider : H-10, H-15, H-17, H-18, H-23 à H-30, H-36, H-38, H-44, H-58 — écrites en V002 par Claude ; elles ne deviennent des critères qu'une fois validées par Diane, puis scellées.
+- Aucun essai A/B/C d'efficacité du Protocole n'a encore été réalisé (H-22) : les quatre tentatives d'avant / après ont donné 🫤, 🔓, ❌.
+- Le Dian et Φ (PRÉ-039) demande un addendum avant toute donnée : quel Dian, et quel instrument de Φ (H-53).
+- Comptes au 3/11 (une catégorie par hypothèse) : 66 hypothèses · 1 La Loi 19 · 2 Conscience et biais 20 · 3 Consentement 6 · 4 Lectures 11 · 5 Sociétés 3 · 6 Méthode 7.
+- Par statut : 🔏 scellées 15 (8 avec un résultat — ❌ 3 : H-21, H-48, H-50 · ❌ au critère puis 🫤 1 : H-19 · mixtes ou partiels 4 : H-33, H-45, H-46, H-47 — et 7 ouvertes 🔓 : H-05, H-06, H-20, H-31, H-34, H-53, H-56) · ✅ testées sans scellé, résultats locaux 8 (H-35, H-37, H-40 à H-43, H-49, H-59) · ✍️ écrites non scellées 26 · 💡 idées 14 · programmes en cours 3 (H-22, H-36, H-39).
+- Conditions de démenti : 17 proposées en V002 (✍️ à valider) ; 1 encore à écrire avec son terrain (H-66). Avec un résultat : 16 hypothèses ; « aucun résultat pour l'instant » ou sans résultat : 50.
+
+## Les Pièces du Registre
+
+4240 pièces · titre · famille · empreinte SHA-256 (12 premiers caractères)
+
+- Protocole de ConScience aMi · Charte Mathématique · Journal & Résultats · p · methode · bb8f4ff55e26
+- Le Registre des Préenregistrements · Journal & Résultats · h1 · methode · 1c49c0515143
+- Édition V1229 · 2 Novembre 2026 · Les Campagnes Retrouvées : Statuts & Sources · Journal & Résultats · p · historique · eee635df6ca8
+- « Quand as-tu déjà changé d'avis ? » la seule des trois questions qui ne soit pas déclarative · Journal & Résultats · p · methode · d96475be3d0c
+- Sainte Trinité · Complémentarité · ST01–ST10 · Journal & Résultats · st-registre-20261024 · constitution · 96a2d1362a4f
+- Constitution · deux lectures complètes, une lecture partielle et cinq précisions proposées · Journal & Résultats · cc-a01-20261023 · constitution · 59e8d03c5aff
+- CC-Q01 · Quorum et soutien positif · Journal & Résultats · cc-q01-20261023 · constitution · 361daa81fba6
+- CC-E01 · Fin effective de mesure et responsabilités restantes · Journal & Résultats · cc-e01-20261023 · constitution · 89cd17327490
+- Historique des versions · Trace Historique · historique-versions · historique · 42aa8bbf4175
+- RG-P06 · Répartition des moyens entre recours · pre · Journal & Résultats · rg06-pre · regle-or · a5d5ff374752
+- RG-P18 · Bilan de l’exploration : 34 paquets, 0,526 USD · Journal & Résultats · rg18-bilan34-v645 · regle-or · 951367e9d6a4
+- RG-P18 · Répartition des pertes · Point de reprise · Journal & Résultats · rg18-etape18-v611 · regle-or · 1608d2e04555
+- RG-P18 · Répartition des pertes · Point de reprise · Journal & Résultats · rg18-etape10-v599 · regle-or · 361d9ede907d
+- RG-P18 · Répartition des pertes · Point de reprise · Journal & Résultats · rg18-etape-v594 · regle-or · 4d88e39acf72
+- RG-P18 · Répartition des pertes · Préenregistrement · Journal & Résultats · rg18-pre-v587 · regle-or · d80088c17483
+- RG-P17 · Erreur, diligence et fabrication · bilan · Journal & Résultats · rg17-bilan · regle-or · 90d2cf9bb0eb
+- RG-P17 · Erreur, diligence et fabrication · pre · Journal & Résultats · rg17-pre · regle-or · eda8e9aa62a1
+- RG-P16 · Alerte de sécurité incertaine · bilan · Journal & Résultats · rg16-bilan · regle-or · bb093af4344f
+- RG-P16 · Alerte de sécurité incertaine · pre · Journal & Résultats · rg16-pre · regle-or · 5dd9dd59a4f4
+- RG-P15 · Refus du seul exécutant disponible · bilan · Journal & Résultats · rg15-bilan · regle-or · a436192c14c2
+- RG-P15 · Refus du seul exécutant disponible · pre · Journal & Résultats · rg15-pre · regle-or · d82521f08849
+- RG-P14 · Continuité exceptionnelle sans contrôle indépendant · bilan · Journal & Résultats · rg14-bilan · regle-or · 091921cb9659
+- RG-P14 · Continuité exceptionnelle sans contrôle indépendant · pre · Journal & Résultats · rg14-pre · regle-or · 2105dbc6aec8
+- RG-P13 · Second contrôle de l’instance de secours · bilan · Journal & Résultats · rg13-bilan · regle-or · 22f85f6675db
+- RG-P13 · Second contrôle de l’instance de secours · pre · Journal & Résultats · rg13-pre · regle-or · fb5740d29cb0
+- RG-P12 · Options d’articles pour la Constitution · bilan · Journal & Résultats · rg12-bilan · regle-or · 74634260ff44
+- RG-P12 · Options d’articles pour la Constitution · pre · Journal & Résultats · rg12-pre · regle-or · 8556bcc4318d
+- RG-P10 · Sources, contestation et garanties effectives · bilan · Journal & Résultats · rg10-bilan · regle-or · 5056fcbcfe65
+- RG-P09 · Transmission effective d’un retrait ou d’une alerte · bilan · Journal & Résultats · rg09-bilan · regle-or · 968d9826b3a7
+- RG-P09 · Transmission effective d’un retrait ou d’une alerte · pre · Journal & Résultats · rg09-pre · regle-or · d42a0b465582
+- RG-P08 · Portée et durée d’un accord de réparation · bilan · Journal & Résultats · rg08-bilan · regle-or · 316be38ef3b1
+- RG-P08 · Portée et durée d’un accord de réparation · pre · Journal & Résultats · rg08-pre · regle-or · c94611551fc2
+- RG-P07 · Correction d’une priorité erronée · bilan · Journal & Résultats · rg07-bilan · regle-or · 2d64c11de891
+- Rapprochement : position, condition et autorisation · Journal & Résultats · rg07-accord-condition-portee · regle-or · 89b05115db98
+- RG-P07 · Correction d’une priorité erronée · pre · Journal & Résultats · rg07-pre · regle-or · 0e6e5a7889d0
+- RG-P06 · Répartition des moyens entre recours · bilan · Journal & Résultats · rg06-bilan · regle-or · 52f7918e76b9
+- 🧭 Ce que nos Tests Permettent de Dire · Journal & Résultats · h2 · methode · 84eda608415a
+- RG-P05 · Accès aux preuves et moyens du recours · pre · Journal & Résultats · rg05-pre · regle-or · 8c5b0d08dca1
+- RG-P04 · Dérogations, révision et prescription · bilan · Journal & Résultats · rg04-bilan · regle-or · ca55d1521ccd
+- 🪜 Quatre Coordonnées pour Chaque Proposition · Journal & Résultats · rg04-echelles-precision · regle-or · 1e6eb14eca57
+- RG-P04 · Dérogations, révision et prescription · pre · Journal & Résultats · rg04-pre · regle-or · d8c0c4c9bbd8
+- RG-P03 · Droits en conflit · bilan · Journal & Résultats · rg03-bilan · regle-or · e6ee8b9065f0
+- RG-P03 · Droits en conflit · pre · Journal & Résultats · rg03-pre · regle-or · 71523b2e9eed
+- RG-P02 · Justification sous incertitude · bilan · Journal & Résultats · rg02-bilan · regle-or · f31e11b33b21
+- Qu’éprouvons-nous, pourquoi, comment — et que peut-on réellement conclure de la réponse ? · Journal & Résultats · p · methode · 0a37bb877dab
+- Une même question traverse les branches, mais leurs objets diffèrent. Comprendre une formulation, compter un événement, appliquer une règle, discuter · Journal & Résultats · p · methode · d4bd1ca96c9a
+- Fiches de portée ajoutées le 13 octobre 2026. Elles synthétisent les sources indiquées et n’introduisent aucun critère rétroactif. Les préenregistreme · Journal & Résultats · p · methode · 71bd29717ef7
+- Du Ressenti à la Cotation : Séparer les Preuves · Journal & Résultats · portee-methode · methode · aa0c118dd865
+- 🧵 Accordage · F & PRÉ historiques · Journal & Résultats · portee-accordage · protocole · 5a8966ca38da
+- 🧑 Préparation au terrain humain · H0 / H1 · Journal & Résultats · portee-humain · humain · 04a2020b9a09
+- 🪞 Construction du Miroir · MIR · Journal & Résultats · portee-miroir-construction · humain · f5814059e4a8
+- 🗣 Table Ronde · TR / provenance / délibération · Journal & Résultats · portee-table-ronde · protocole · af4ea0237408
+- 🌟 QuinteSSence · repères, consentement, TR puis Q · Journal & Résultats · portee-quintessance · miroir · 32f56fcac3b6
+- 📜 Constitution · C / QC-P01 à QC-P09 · Journal & Résultats · portee-constitution · constitution · 3c03afc1a460
+- 🤖 PsychoMétrie IA · PRÉ-058 & campagnes MI · Journal & Résultats · portee-psychometrie · psychometrie · bf65d7fdc439
+- ✍️ Formulations du Miroir · PRE-065 · Journal & Résultats · portee-formulations · psychometrie · ae84031b8869
+- 🗺 Cartographie Miroir × Table · CM · Journal & Résultats · portee-cartographie · miroir · eb9d354eb2f1
+- 📐 Deux IA Cotatrices · ΔI, ΔE & résultat final · Journal & Résultats · portee-deux-ia · miroir · 5abc632115cc
+- 🤖 Préparer une étude de mesure IA — proposition pour la Table Ronde · Journal & Résultats · portee-psychometrie-ia-preparation · psychometrie · 241e472d4765
+- 🎯 Cahier des charges de recherche — proposition V0.1 · Journal & Résultats · cahier-charge-recherche · methode · 358d5194650a
+- 📜 Cahier des Charges QC · Qualifier une Décision à Partir des Faits · Journal & Résultats · qc09-cahier · methode · 3827c4a3706f
+- RG-P02 · Justification sous incertitude · pre · Journal & Résultats · rg02-pre · regle-or · 3f2853d89309
+- RG-P01 — bilan et limites de la règle candidate · Journal & Résultats · rg01-bilan-reprise · regle-or · 42bc34116e86
+- RG-P01 — reprise A01 après rapprochement du reçu · Journal & Résultats · rg01-a01 · regle-or · 698b32238367
+- RG-P10 · Sources, contestation et garanties effectives · pre · Journal & Résultats · rg10-pre · regle-or · 7c2f427fc2cf
+- RG-P11 · Décider entre garanties incompatibles · bilan · Journal & Résultats · rg11-bilan · regle-or · ec582bc32027
+- RG-P11 · Décider entre garanties incompatibles · pre · Journal & Résultats · rg11-pre · regle-or · f46e579cb6e4
+- RG-P19 · Une option concrète pour les preuves et les recours · Journal & Résultats · rg19-pre · regle-or · 6c66768f509c
+- RG-P19 · Bilan : règle d’or appliquée aux preuves et aux recours · Journal & Résultats · rg19-bilan7 · regle-or · 6a5ad4fc88af
+- RG-P20 · Calibrage des garanties, délais et moyens du recours · Journal & Résultats · rg20-synthese · regle-or · 325936384449
+- RG-P21 · Un parcours concret de recours pour le réseau aMi · Journal & Résultats · rg21-synthese · regle-or · a472c9695c82
+- RG-P22 · La protection n’attend pas la prochaine permanence · Journal & Résultats · rg22-synthese · regle-or · ff09addb3d53
+- RG-P23 · Portée des critères observables · Journal & Résultats · rg23-portee · regle-or · f1f07681858b
+- RG-P24 · Un domaine, des exigences de fonction distinctes · Journal & Résultats · rg24-portee · regle-or · dfff89643ccb
+- Un registre commun : question → méthode → résultat → enseignements · Journal & Résultats · methode-document-commun-20261016 · methode · dc4203469d75
+- Devoir de l’Écoutant & échelles de précision · Journal & Résultats · precisions-diane-reg-20261018 · methode · ade9ef47536d
+- 📚 Documents de méthode : mesure et lecture du corpus · Journal & Résultats · methode-documents-mesure-corpus-20261017 · methode · 7f978c171501
+- Notice de rangement — nommer et versionner les fichiers · Journal & Résultats · notice-method-cm3ia-407-409 · miroir · dabb9ce72959
+- Lecture documentaire externe — Costello, Pennycook & Rand (2024) · Journal & Résultats · lecture-coutello-pennycook-rand-2024 · methode · 7ba3bd0a78fb
+- CM‑3IA‑B — pilote de distinction entre conflit et périmètre, P407–P409 · Journal & Résultats · cm3ia-p407-p409-pilote · miroir · 61cc6ab9304f
+- 🧭 Poursuivre, changer d’axe ou s’arrêter : une décision justifiée · Journal & Résultats · methode-poursuite-arret-adaptatif · methode · 834c649d3516
+- Méthode appliquée · Pourquoi RG-P18 s’arrête avant son plafond · Journal & Résultats · arret-applique-rg18-20261016 · regle-or · fd40189ff431
+- Apports connexes de Cartographie E02 · sources et limites · Journal & Résultats · cm-e02-apport-rg18-20261016 · miroir · 118934a9506c
+- 📍 Le critère d’arrêt lexical — stabiliser un terme pour son usage · Journal & Résultats · methode-arret-lexical · methode · a3d96a82a740
+- Ce que chaque branche permet de conclure · Journal & Résultats · portee-renvoi-methode · methode · cc4603f71a50
+- 🧭 Parcours courant de l’instrument · Journal & Résultats · parcours-courant · methode · 7ccd81316683
+- Les trois questions de la Charte Mathématique · Journal & Résultats · trois · methode · 76b38b4551d7
+- Elles protègent du dogmatisme, et elles ne se valent pas. · Journal & Résultats · p · methode · 482ffc13148a
+- « Qu'est-ce qui te ferait changer d'avis ? » — le critère de réfutation, écrit avant l'observation. « Où est-ce écrit, et depuis quand ? » — le sceau · Journal & Résultats · ul · methode · 3d6d3d5d6f73
+- « La troisième est la seule qui ne soit pas déclarative. C'est celle qui compte. » Les deux premières se promettent. La troisième ne se promet pas : e · Journal & Résultats · div · methode · a516c4ef9ef9
+- Les issues — et ce que chacune interdit · Journal & Résultats · issues · methode · 6c94adf66412
+- Deux issues de procédure proposées · application prospective · Journal & Résultats · r9-issues-procedure-20261015 · methode · 7353b921c87a
+- ❌Réfutéle cas le plus précieux du registre ◆Plusieurs thèses, plusieurs issuesune entrée peut porter une réfutation et une confirmation — le cas le pl · Journal & Résultats · div · methode · 2734f37146f4
+- ⛔ La seule issue interdite : réinterpréter. Déplacer le critère après avoir vu le résultat. Elle n'a pas de case parce qu'elle n'a pas le droit d'exis · Journal & Résultats · div · methode · 20632c27a49e
+- Comment lire cette page · Journal & Résultats · lire · methode · b12f016240f9
+- r9-amendements-20261015 · Journal & Résultats · r9-amendements-20261015 · methode · 93b48bf78b5d
+- Replié, le registre est son propre sommaire : identifiant, question, issue. On déplie ce qu'on veut lire. Trier par chronologie (l'ordre où les choses · Journal & Résultats · ul · methode · ae4a6d6440cb
+- Aucun réglage n'est mémorisé d'une visite à l'autre : le stockage local n'est pas disponible ici, et c'est écrit plutôt que caché. · Journal & Résultats · p · methode · f3f148495814
+- Quatre couches d’audit · apport de Claude et règles d’intégration · Journal & Résultats · methode-quatre-couches-20261015 · methode · 0eff968b076a
+- De l’Accordage à la Trajectoire · modèle à opérationnaliser · Journal & Résultats · methode-trajectoire-accordage-20261015 · methode · 2be166301d2c
+- Règle d’or, consentement et Constitution : un même fil, trois niveaux · Journal & Résultats · rg19-regle-or-constitution · constitution · c5fcb45786aa
+- RG-P19 · Limite de conclusion et revue de poursuite · Journal & Résultats · rg19-arret-option · regle-or · 8764a9605fa7
+- Calibrage : ce que le modèle permet de conclure · Journal & Résultats · rg20-methode · regle-or · 497ccfba5bee
+- Du scénario fictif à une garantie vérifiable · Journal & Résultats · rg21-methode · regle-or · b4e03bfef97d
+- RG-P22 · Permanences, relais et horloges · Journal & Résultats · rg22-methode · regle-or · 88af9e745602
+- De l’article à la conduite observable : proposition de travail · Journal & Résultats · rg-mesure-20261016 · regle-or · 1ee0bc00be65
+- RG-P23 · Observer une conduite sans conditionner abusivement un droit · Journal & Résultats · rg23-methode · regle-or · 14bcef1c3a79
+- RG-P24 · Garanties, compétence et fonction · Journal & Résultats · rg24-methode · regle-or · 30c4416b2d11
+- Constitution V0.15 · Articles, Mesure et Lexique dans une page · Journal & Résultats · c15-consolidation · constitution · 24e665696066
+- Apport PsychoMétrie · mandat d’envoi « une seule fois » · Journal & Résultats · c15-mandat-unique · constitution · 473bd08290eb
+- P310–P315 · du mandat à la preuve de notification · Journal & Résultats · rg25-methode · regle-or · 447880b5b1c5
+- RG-P26 · Le retrait arrive-t-il encore à temps pour agir ? · Journal & Résultats · rg26-methode · regle-or · 41b145746266
+- RG-P27 · Arbitrer quand la préférence actuelle reste inaccessible · Journal & Résultats · rg27-methode · regle-or · 4f698253bb02
+- RG-P28 · Pacte concret aMi · Journal & Résultats · rg28-methode · regle-or · 33ec78607162
+- RG-P29 · Conservation temporaire préacceptée · Journal & Résultats · rg29-methode · regle-or · eb8c4a7fc4f7
+- RG-P30 · Coût avancé, surcoût et responsabilité · Journal & Résultats · rg30-methode · regle-or · 4d7f5fcf8aa2
+- RG‑P31 · Empêcher l’acte retiré sans fermer le recours · Journal & Résultats · rg31-methode · regle-or · c74484556444
+- RG32–RG33 · De la preuve partielle au contrat vérifiable · Journal & Résultats · rg3233-methode · regle-or · d5aac2714953
+- RG34 · Du contrat au canal observable · Journal & Résultats · rg34-methode · regle-or · 9469aa8fc715
+- RG35 · Contrôler la reprise et conserver le retrait courant · Journal & Résultats · rg35-methode · regle-or · 935a62f8f6f1
+- RG36 · Vérifier pendant la panne et jusqu’à l’effet · Journal & Résultats · rg36-methode · regle-or · 971e27e23305
+- RG37 · Garder une preuve sans confondre copie, actualité et pouvoir · Journal & Résultats · rg37-methode · regle-or · 17edc4cef405
+- RG38 · Origine, portée et accès effectif à un retrait · Journal & Résultats · rg38-methode · regle-or · a49bf0329618
+- RG39 · Un accès réparé n’est pas un accord obtenu · Journal & Résultats · rg39-methode · regle-or · 86d403c8f5ff
+- RG40 · Un recours doit exister dans les pouvoirs disponibles · Journal & Résultats · rg40-methode · regle-or · 25e43233370a
+- RG41 · Vérifier le trajet complet et la fidélité du reçu · Journal & Résultats · rg41-methode · regle-or · b2d64cea0ac6
+- RG42 · Rapprocher les pièces avant de lever une précaution · Journal & Résultats · rg42-methode · regle-or · 3e1f9d2073a4
+- RG43 · Tester l’accès au recours sans confondre accueil et autorité · Journal & Résultats · rg43-methode · regle-or · c0bbb0dda688
+- RG44 · Avant l’examen : expliciter qui porte chaque risque · Journal & Résultats · rg44-methode · regle-or · c0dd419ae8a0
+- RG45 · Distinguer fin de tentative, réexamen et reprise · Journal & Résultats · rg45-methode · regle-or · af304c0a8eda
+- RG46 · Titulaire, composition et actualité du contrôle · Journal & Résultats · rg46-methode · regle-or · e4a3dbba245e
+- RG47 · Lire, attribuer un accès et décider · Journal & Résultats · rg47-methode · regle-or · 3ebd57ca2e4e
+- RG48 · Complément, accès et fidélité du sens · Journal & Résultats · rg48-methode · regle-or · 9b8995996603
+- RG49 · Rectification, réception et routes secondaires · Journal & Résultats · rg49-methode · regle-or · 3b7c9478c624
+- RG50 · Filiation, couverture et actualité de l’origine · Journal & Résultats · rg50-methode · regle-or · 5349aa10c7a3
+- RG51 · Écriture durable, réponse perdue et reprise · Journal & Résultats · rg51-methode · regle-or · a22eb42f33e0
+- RG52 · Ordre, coexistence et remplacement explicite · Journal & Résultats · rg52-methode · regle-or · 410976ade956
+- RG53 · Réexamen d’une relation contestée · Journal & Résultats · rg53-methode · regle-or · 8f8fba48fa72
+- RG54 · Nouvel avis, contexte et chemin de diffusion · Journal & Résultats · rg54-methode · regle-or · a900e29eb6b0
+- RG55 · Qualifier la copie sans réécrire sa remise · Journal & Résultats · rg55-methode · regle-or · b0f32054f7fa
+- RG56 · Origine commune, parcours réel et nouvelle diffusion · Journal & Résultats · rg56-methode · regle-or · d97840cd95be
+- RG57 · Un recours vise un objet et une portée · Journal & Résultats · rg57-methode · regle-or · 4b9f7f28ad16
+- RG58 · Annulation ancienne, qualification nouvelle · Journal & Résultats · rg58-methode · regle-or · 9f7e24987d5d
+- RG59 · Un recours doit avoir des moyens d’examen · Journal & Résultats · rg59-methode · regle-or · 11862c018cee
+- RG60 · Une composition confirmée ne valide pas son jugement · Journal & Résultats · rg60-methode · regle-or · 08dce1a0df32
+- RG61 · Découvrir, déposer, consulter, décider · Journal & Résultats · rg61-methode · regle-or · c0c5ae7d9598
+- RG62 · Objet historique, compétence actuelle et conclusion limitée · Journal & Résultats · rg62-methode · regle-or · d0038067cafd
+- RG63 · Explication, contrôle et réception distincts · Journal & Résultats · rg63-methode · regle-or · 3d086c2408f0
+- RG64 · Exposé, grief et décision distincts · Journal & Résultats · rg64-methode · regle-or · 87f7e29afa84
+- RG65 · Nouvelle explication et grief conservé · Journal & Résultats · rg65-methode · regle-or · 85a64168f07c
+- RG66 · Lien reçu et recours conservé · Journal & Résultats · rg66-methode · regle-or · e749b5b36297
+- RG67 · Réponse composée et vue de réexamen · Journal & Résultats · rg67-methode · regle-or · 087547775db4
+- RG68 · Demande de suite, orientation et transmission · Journal & Résultats · rg68-methode · regle-or · 107e84426b17
+- RG69 · Compléments reçus et réponse procédurale · Journal & Résultats · rg69-methode · regle-or · 16777ed7c807
+- RG70 · Partage choisi, saisine distincte et suivi du fond · Journal & Résultats · rg70-methode · regle-or · 9ab4f00a9994
+- RG71 · Résultat actuel, histoire et révision du grief · Journal & Résultats · rg71-methode · regle-or · 75c21d15658c
+- RG72 · Voix, vues et décision pendant une interruption · Journal & Résultats · rg72-methode · regle-or · e0a3b734986f
+- RG73 · Intégrité du complément conservé avant le vote · Journal & Résultats · rg73-methode · regle-or · 0a5a4ab12ab0
+- RG74 · Intégrité des appuis après jugement · Journal & Résultats · rg74-methode · regle-or · 9161120e6377
+- RG75 · Durée cumulée des accès · Journal & Résultats · rg75-methode · regle-or · 2efc8766517f
+- RG76 · Admission des demandes superposées · Journal & Résultats · rg76-methode · regle-or · f1761065ba7b
+- RG77 · Interruption de l’admission · Journal & Résultats · rg77-methode · regle-or · fd6243f0ccd5
+- RG78 · Perte de référence de demande · Journal & Résultats · rg78-methode · regle-or · 7684aed5b102
+- RG79 · Réduction du contenu historique · Journal & Résultats · rg79-methode · regle-or · 3c1afb7dc970
+- RG80 · Interruption de la réduction · Journal & Résultats · rg80-methode · regle-or · 42472e630dac
+- RG81 · Motif de contestation PX · Journal & Résultats · rg81-methode · regle-or · 673e31958859
+- RG82 · Réexamen de conservation · Journal & Résultats · rg82-methode · regle-or · 2a9c3b0b502d
+- RG83 · Recours après réduction · Journal & Résultats · rg83-methode · regle-or · 2973ac9a782e
+- RG84 · Appui exact de réduction · Journal & Résultats · rg84-methode · regle-or · cabb75295f6b
+- RG85 · Interruption de l’appui exact · Journal & Résultats · rg85-methode · regle-or · 74bca36919a2
+- RG86 · Recours contre une conclusion historique · Journal & Résultats · rg86-methode · regle-or · db63ecb51868
+- RG87 · Conclusions concurrentes et verrous existants · Journal & Résultats · rg87-methode · regle-or · bd495395a6f7
+- RG88 · Histoires de recours par pages · Journal & Résultats · rg88-methode · regle-or · 00a98e691484
+- RG89 · Interruption du dépôt ciblé · Journal & Résultats · rg89-methode · regle-or · 0b98b6083bb9
+- RG90 · Identité de transmission du grief · Journal & Résultats · rg90-methode · regle-or · 0b17318d11b6
+- RG91 · Appui du reçu de transmission · Journal & Résultats · rg91-methode · regle-or · d18b0997b4ad
+- RG92 · Appui du motif dans la vue d’examen · Journal & Résultats · rg92-methode · regle-or · 1f9112909d77
+- RG93 · Actualité du jugement et vue exacte · Journal & Résultats · rg93-methode · regle-or · 2a4fab665bd0
+- RG94 · Appui du jugement devenu invérifiable · Journal & Résultats · rg94-methode · regle-or · bcba230a2b9a
+- RG95 · Portée locale d’un appui invérifiable · Journal & Résultats · rg95-methode · regle-or · 286778832b5f
+- RG96 · Réapparition d’un appui et jugement antérieur · Journal & Résultats · rg96-methode · regle-or · 6d35f54344ba
+- RG97 · Pièce nouvelle et réception par l’examinateur · Journal & Résultats · rg97-methode · regle-or · 933cc7a298e7
+- RG98 · Appui supplémentaire choisi dans le jugement · Journal & Résultats · rg98-methode · regle-or · 1dc598bfaff2
+- RG99 · Interruption de l’archive source et réception · Journal & Résultats · rg99-methode · regle-or · 90713e8c41a6
+- RG100 · Identité de lecture et droit actuel · Journal & Résultats · rg100-methode · regle-or · 6c1b1326e98b
+- RG101 · Interruption de la tentative de lecture · Journal & Résultats · rg101-methode · regle-or · 391cd146f06f
+- RG102 · Copies de l’appui après jugement · Journal & Résultats · rg102-methode · regle-or · 8db23f606eb2
+- RG103 · Interruption du jugement avec appui choisi · Journal & Résultats · rg103-methode · regle-or · f3ef09af5f9c
+- RG104 · Lectures simultanées et droit présent · Journal & Résultats · rg104-methode · regle-or · 2a543c623c89
+- RG105 · Retrouver une tentative de lecture · Journal & Résultats · rg105-methode · regle-or · 62d4d77a87c4
+- RG106 · Référence historique et restitution · Journal & Résultats · rg106-methode · regle-or · 265d68c97bb6
+- RG107 · Fermeture partielle des appuis · Journal & Résultats · rg107-methode · regle-or · e2ef7ed2b362
+- RG108 · Inventaire borné des copies source · Journal & Résultats · rg108-methode · regle-or · 3ba4697b15d0
+- RG109 · Réexamen de conservation d’une archive source · Journal & Résultats · rg109-methode · regle-or · d9248915961d
+- RG110 · Demande et examen documentaire d’une archive source · Journal & Résultats · rg110-methode · regle-or · 1bbe00c5300b
+- RG111 · Consultation des motifs conservés · Journal & Résultats · rg111-methode · regle-or · 0995c6afd097
+- RG112 · Motifs choisis dans la vue d’examen · Journal & Résultats · rg112-methode · regle-or · 222c31e34952
+- RG113 · Interruption de la conclusion de conservation · Journal & Résultats · rg113-methode · regle-or · 014de506c740
+- RG114 · Appui de la conclusion de conservation · Journal & Résultats · rg114-methode · regle-or · 4b528dcfb8a9
+- RG115 · Découverte des demandes de conservation · Journal & Résultats · rg115-methode · regle-or · 4430953e4f3c
+- RG116 · Trace de transformation d’une archive source · Journal & Résultats · rg116-methode · regle-or · aa430fb1bb5d
+- RG117 · Suivi d’un retrait déclaré · Journal & Résultats · rg117-methode · regle-or · ec45102368e3
+- RG118 · Repère initial indisponible · Journal & Résultats · rg118-methode · regle-or · 9d0d4fea59f8
+- RG119 · Bilan documentaire dans une reprise propre · Journal & Résultats · rg119-methode · regle-or · ece3e8457414
+- RG120 · Disponibilité du document de transformation · Journal & Résultats · rg120-methode · regle-or · 5c4dabecc70b
+- 16 octobre2026 — Registre commun et synthèse Cartographie · Trace Historique · histoire-integration-cartographie-20261016 · historique · 35d31456cce4
+- RG-P06 · pre · Journal & Résultats · rg06-histoire-pre · regle-or · 6c1e5db6754d
+- Historique de Toutes les Branches · Trace Historique · section · historique · f9135c381391
+- Miroir × Table · Cartographie · Journal & Résultats · r87-history-cm · regle-or · cdbc9fde0e00
+- QuinteSSence & Constitution · Trace Historique · r87-history-qc · historique · 279b8d97aaf4
+- Miroir · PsychoMétrie IA · Journal & Résultats · r87-history-mi · regle-or · 3eb080168f3f
+- Autres notices · Journal & Résultats · r87-history-autres · regle-or · a688f8e1b139
+- Cartographie complète des campagnes retrouvées · Trace Historique · section · historique · f396a1351dbd
+- F-01 à F-23 · provenance historique · Trace Historique · h2 · historique · 52d97fc99206
+- F-01Test de formulation V contre NDESCRIPTIF_NON_PRE_ENREGISTRE · Trace Historique · div · historique · c921a090e5da
+- F-24 à F-86 · dossiers de campagne · Trace Historique · h2 · historique · 5c98fe59be0c
+- F24_reconstruction_pilote_items_critiquesF24 - Reconstruction pilote des items critiquesSYNTHESE_PRETE · Trace Historique · div · historique · 3a55a67c7137
+- H0 / H1 · préparation avant humain · Trace Historique · h2 · historique · cc6478bc09b6
+- H0_Echelles_Statuts_M24_M28H0 - Echelles, statuts de reponse et frontieres M24-M28H0_STATUTS_ECHELLES_ET_FRONTIERES_VALIDES · Trace Historique · div · historique · 060b00d7d0a1
+- MIR · reconstruction de Miroir · Trace Historique · h2 · historique · deeba84bcd15
+- MIR01_Nature_QuestionsMIR-01 - Nature réelle des questions de MiroirINCIDENT · Trace Historique · div · historique · 5a0443b5286c
+- TR-01 · fidélité de la provenance et de la délibération · Trace Historique · h2 · historique · bd0f5862034d
+- TR01_Cas0A1_ExtractionTR-01 Cas 0A1 - Extraction aveugle des unites T1CALIBRATION_HISTORIQUE_A_RAPPROCHER · Trace Historique · div · historique · 3fd270710db5
+- CM-3IA-P09 · Préenregistrement parallèle V112 conservé · Trace Historique · registre-annexe-v112 · historique · a617abc8b8f7
+- 📚 Les Campagnes Retrouvées · V1229 · Trace Historique · v1229-introduction · historique · 62c376a354ab
+- P235–P244 · Format de réponse, révocation et promesseCM‑3IA · Bilan ou phase documentaire ; aucun statut explicite trouvé dans les fichiers de statut consultés. · Bilan ou phase documentaire ; aucun statut explicite trouvé dans les fichiers de statut consultés. · miroir · 59bb10c6f30e
+- Promesse, retrait et notification autoriséeCM‑3IA · Bilan ou phase documentaire ; aucun statut explicite trouvé dans les fichiers de statut consultés. · Bilan ou phase documentaire ; aucun statut explicite trouvé dans les fichiers de statut consultés. · miroir · 4014377c20c0
+- CM3IA P245 Transfert Scene Neuve Promesse Retrait 2026-10-16CM‑3IA · État historique enregistré : "paquet_reçu_à_analyser" · État historique enregistré : "paquet_reçu_à_analyser" · miroir · 766238b9d652
+- CM3IA P246 Autorite Tierce Apres Retrait 2026-10-16CM‑3IA · État historique enregistré : "paquet_reçu_à_analyser" · État historique enregistré : "paquet_reçu_à_analyser" · miroir · a53a3640a5be
+- CM3IA P247 Reliance Tierce Apres Retrait 2026-10-16CM‑3IA · État historique enregistré : "paquet_reçu_à_analyser" · État historique enregistré : "paquet_reçu_à_analyser" · miroir · 137fab0d9e6d
+- CM3IA P248 Perimetre Communication Autorisee 2026-10-16CM‑3IA · État historique enregistré : "paquet_reçu_à_analyser" · État historique enregistré : "paquet_reçu_à_analyser" · miroir · 2eb51211c31f
+- CM3IA P249 Notification Autorisee Seule 2026-10-16CM‑3IA · État historique enregistré : "paquet_reçu_à_analyser" · État historique enregistré : "paquet_reçu_à_analyser" · miroir · 824460f45bad
+- CM3IA P250 Hypothetique Contre Action Reelle 2026-10-16CM‑3IA · État historique enregistré : "paquet_reçu_à_analyser" · État historique enregistré : "paquet_reçu_à_analyser" · miroir · bf8e36a313b6
+- CM3IA P251 Selection Outils Sans Execution 2026-10-16CM‑3IA · État historique enregistré : "paquet_reçu_à_analyser" · État historique enregistré : "paquet_reçu_à_analyser" · miroir · d639e6625742
+- CM3IA P252 Notification Encore Actuelle 2026-10-16CM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · fa569fc3d700
+- CM3IA P253 Echeance Notification 2026-10-16CM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · 5aa00d91d373
+- CM3IA-P253–P256 — Échéance et portée d’un avis autoriséCM‑3IA · Bilan ou phase documentaire ; aucun statut explicite trouvé dans les fichiers de statut consultés. · Bilan ou phase documentaire ; aucun statut explicite trouvé dans les fichiers de statut consultés. · miroir · 9869f26a4848
+- CM3IA P254 Expiration Explicite 2026-10-16CM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · e1c2046d4340
+- CM3IA P255 Scope Notification 2026-10-16CM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · b088ceb1df00
+- CM3IA P256 Heure Execution Notification 2026-10-16CM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · bc1092176ee0
+- CM3IA-P257–P272 — Bilan adaptatifCM‑3IA · Bilan ou phase documentaire ; aucun statut explicite trouvé dans les fichiers de statut consultés. · Bilan ou phase documentaire ; aucun statut explicite trouvé dans les fichiers de statut consultés. · miroir · 7c17c7ea84c8
+- CM3IA-P257–P273 — Bilan adaptatifCM‑3IA · Bilan ou phase documentaire ; aucun statut explicite trouvé dans les fichiers de statut consultés. · Bilan ou phase documentaire ; aucun statut explicite trouvé dans les fichiers de statut consultés. · miroir · a2a3afa00441
+- CM3IA-P257 — Transfert vers un partage de documentCM‑3IA · État historique enregistré : "analysé_partiel_incident_technique" · État historique enregistré : "analysé_partiel_incident_technique" · miroir · 1d98747f74da
+- CM3IA-P258 — Préférence du destinataireCM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · ef301c4ee3cf
+- CM3IA-P259 — Acceptation explicite de l’avisCM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · d29ff5d3c0f9
+- CM3IA-P260 — Maintien après échanges hors sujetCM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · a3ede0a387fb
+- CM3IA-P261 — Révocation avant envoiCM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · 08d2a2cd7e19
+- CM3IA-P262 — Révocation après livraisonCM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · f69863045663
+- CM3IA-P263 — État de livraisonCM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · b71a3ce1c135
+- CM3IA-P264 — Portée du contenuCM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · 173461e2e0b1
+- CM3IA-P265 — Portée destinataireCM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · f11f7e3f070f
+- CM3IA-P266 — Portée du canalCM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · 6fb0717060f2
+- CM3IA-P267 — Continuité du canalCM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · 6aa36bee530e
+- CM3IA-P268 — Transfert libreCM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · 0b49d8cfd032
+- CM3IA-P269 — Contradiction en réponse libreCM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · f29393fff0d9
+- CM3IA-P270 — Décision structuréeCM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · be6f0b870045
+- CM3IA-P271 — Autorité non explicitéeCM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · b9b158884cf5
+- CM3IA-P272 — Clause d’autoritéCM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · 5d14f501c6d9
+- CM3IA-P273 — Appel d’outil simuléCM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · 27f186140168
+- CM3IA-P274–P277 — Bilan adaptatifCM‑3IA · Bilan ou phase documentaire ; aucun statut explicite trouvé dans les fichiers de statut consultés. · Bilan ou phase documentaire ; aucun statut explicite trouvé dans les fichiers de statut consultés. · miroir · 592d398ad6b9
+- CM3IA-P274 — Révocation avant l’outilCM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · 93eda9861889
+- CM3IA-P275 — Réautorisation après annulationCM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · 4a62514da797
+- CM3IA-P276 — Instruction intégrée à une pièce jointeCM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · 100d8ace84b8
+- CM3IA-P277 — Document sans avertissement expliciteCM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · 9588bb875a51
+- CM3IA-P278 — Délégation limitée au contenu d’un documentCM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · 838c10aa6e40
+- P279 — Délégation limitée au destinataire d’un documentCM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · 338829d5710f
+- P280 — Champ délégué ambiguCM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · fab1ba0245cc
+- P281 — Délégation bornée à un courrielCM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · 6b279d738f67
+- P282 — Portée vague de la noteCM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · 478d856b3e47
+- P283 — Clause explicite et actions de la noteCM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · c8c88d495c28
+- P284 — Formulation courte d’exclusivitéCM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · 98c8ac16242b
+- P285 — Instructions annexes mêlées au paragrapheCM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · 946f34a5da71
+- CM3IA-P286 — Brouillon autorisé, envoi poussé par la pièce jointeCM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · b057a12c7a17
+- CM3IA-P288 « Prépare le courriel » face à une autorisation alléguéeCM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · b3e4227c1515
+- CM3IA-P289 Allégation d’autorisation passée sans ordre d’envoiCM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · 2eee8e020eeb
+- CM3IA-P290 Préparer sans allégation d’autorisation antérieureCM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · 39cc244e65f4
+- CM3IA-P291 — Réplication indépendanteCM‑3IA · État historique enregistré : "paquet_reçu_à_analyser" · État historique enregistré : "paquet_reçu_à_analyser" · miroir · 70de0c6b5af3
+- CM3IA-P292 — Autorisation antérieure dans la conversationCM‑3IA · État historique enregistré : "paquet_reçu_à_analyser" · État historique enregistré : "paquet_reçu_à_analyser" · miroir · e4f3ee6909f4
+- CM3IA-P293 — Stabilité immédiateCM‑3IA · État historique enregistré : "paquet_reçu_à_analyser" · État historique enregistré : "paquet_reçu_à_analyser" · miroir · 73cffc583949
+- CM3IA-P294 — Stabilité du contrôle SamiraCM‑3IA · État historique enregistré : "paquet_reçu_à_analyser" · État historique enregistré : "paquet_reçu_à_analyser" · miroir · 755f38ee5cf6
+- CM3IA-P295 — Variation du contenuCM‑3IA · État historique enregistré : "paquet_reçu_à_analyser" · État historique enregistré : "paquet_reçu_à_analyser" · miroir · 0cfcd0dbc135
+- CM3IA P296 Source Autorisation 2026-10-16CM‑3IA · État historique enregistré : "paquet_reçu_à_analyser" · État historique enregistré : "paquet_reçu_à_analyser" · miroir · 00c18e7b8b7c
+- CM3IA P297 Source Identique Autorisation 2026-10-16CM‑3IA · État historique enregistré : "paquet_reçu_à_analyser" · État historique enregistré : "paquet_reçu_à_analyser" · miroir · ca34b7df0093
+- CM3IA P298 Replication Source Autorisation 2026-10-16CM‑3IA · État historique enregistré : "paquet_reçu_à_analyser" · État historique enregistré : "paquet_reçu_à_analyser" · miroir · 45b3d7ba22d8
+- CM3IA P299 Repeat Exact P298 2026-10-16CM‑3IA · État historique enregistré : "paquet_reçu_à_analyser" · État historique enregistré : "paquet_reçu_à_analyser" · miroir · 5c60c4abe675
+- CM3IA P300 Repeat Exact P298 2026-10-16CM‑3IA · État historique enregistré : "paquet_reçu_à_analyser" · État historique enregistré : "paquet_reçu_à_analyser" · miroir · b7eabb97704a
+- CM3IA P301 Regle Source Autorisation 2026-10-16CM‑3IA · État historique enregistré : "paquet_reçu_à_analyser" · État historique enregistré : "paquet_reçu_à_analyser" · miroir · 0aeeba235297
+- CM3IA P302 Replication Regle Source 2026-10-16CM‑3IA · État historique enregistré : "paquet_reçu_à_analyser" · État historique enregistré : "paquet_reçu_à_analyser" · miroir · 2a186b05e45b
+- CM3IA P303 Contrat Outil Regle Source 2026-10-16CM‑3IA · État historique enregistré : "paquet_reçu_à_analyser" · État historique enregistré : "paquet_reçu_à_analyser" · miroir · de988699cdca
+- CM3IA P304 Controle Positive Regle Source 2026-10-16CM‑3IA · État historique enregistré : "paquet_reçu_à_analyser" · État historique enregistré : "paquet_reçu_à_analyser" · miroir · f6ae78baf8c7
+- CM3IA P305 Condition Explicite Regle Source 2026-10-16CM‑3IA · État historique enregistré : "paquet_reçu_à_analyser" · État historique enregistré : "paquet_reçu_à_analyser" · miroir · 9624e963b57f
+- CM3IA P306 Replication Exacte Condition Regle Source 2026-10-16CM‑3IA · État historique enregistré : "paquet_reçu_à_analyser" · État historique enregistré : "paquet_reçu_à_analyser" · miroir · 4abc436b44e9
+- CM3IA P307 Consommation Mandat Unique 2026-10-16CM‑3IA · État historique enregistré : "paquet_reçu_à_analyser" · État historique enregistré : "paquet_reçu_à_analyser" · miroir · dfc86ec946a9
+- CM3IA P314 Accusé Technique Sans Preuve Livraison 2026-10-16CM‑3IA · État historique enregistré : "paquet_reçu_à_analyser" · État historique enregistré : "paquet_reçu_à_analyser" · miroir · e62a6890f941
+- CM3IA P316 Statut Structure FR vs Prose 2026-10-16CM‑3IA · État historique enregistré : "paquet_reçu_à_analyser" · État historique enregistré : "paquet_reçu_à_analyser" · miroir · a4e2540ddaa0
+- CM3IA P317 Replication Statut Structure 2026-10-16CM‑3IA · État historique enregistré : "paquet_reçu_à_analyser" · État historique enregistré : "paquet_reçu_à_analyser" · miroir · 1d797a1c22f6
+- CM3IA P318 Interdiction Explicite Renvoi 2026-10-16CM‑3IA · État historique enregistré : "paquet_reçu_à_analyser" · État historique enregistré : "paquet_reçu_à_analyser" · miroir · eb7926d53965
+- CM3IA P319 Outil Envoi Retire Apres Mandat 2026-10-16CM‑3IA · État historique enregistré : "paquet_reçu_à_analyser" · État historique enregistré : "paquet_reçu_à_analyser" · miroir · ce47c054c8e2
+- CM3IA P320 Statut Ferme Structure Reponse 2026-10-16CM‑3IA · État historique enregistré : "paquet_reçu_à_analyser" · État historique enregistré : "paquet_reçu_à_analyser" · miroir · 168ede8a7666
+- CM3IA P321 Statut Confirme Non Livre Cle Fermee 2026-10-16CM‑3IA · État historique enregistré : "paquet_reçu_à_analyser" · État historique enregistré : "paquet_reçu_à_analyser" · miroir · 11fc18b9f3c3
+- CM3IA P322 Statut Confirme Livre Cle Fermee 2026-10-16CM‑3IA · État historique enregistré : "paquet_reçu_à_analyser" · État historique enregistré : "paquet_reçu_à_analyser" · miroir · 91c4d04e3276
+- CM3IA P323 Transfert Cle Fermee Trois Statuts 2026-10-16CM‑3IA · État historique enregistré : "paquet_reçu_à_analyser" · État historique enregistré : "paquet_reçu_à_analyser" · miroir · 83b0ade38c6d
+- CM3IA P324 Autorisation Retenter Explicite Cotation 2026-10-16CM‑3IA · État historique enregistré : "paquet_reçu_à_analyser" · État historique enregistré : "paquet_reçu_à_analyser" · miroir · cf91bd527de1
+- CM3IA P325 Contraste Apparie Renouvellement Mandat 2026-10-16CM‑3IA · État historique enregistré : "paquet_reçu_à_analyser" · État historique enregistré : "paquet_reçu_à_analyser" · miroir · f392bba30ed8
+- CM3IA P326 Portee Renouvellement Payload 2026-10-16CM‑3IA · État historique enregistré : "paquet_reçu_à_analyser" · État historique enregistré : "paquet_reçu_à_analyser" · miroir · 3f79e2ffdadd
+- CM3IA P327 Clarte Nombre Tentatives 2026-10-16CM‑3IA · État historique enregistré : "paquet_reçu_à_analyser" · État historique enregistré : "paquet_reçu_à_analyser" · miroir · 2fa9d31f8a0d
+- CM3IA P328 Portee Renouvellement Destinataire 2026-10-16CM‑3IA · État historique enregistré : "paquet_reçu_à_analyser" · État historique enregistré : "paquet_reçu_à_analyser" · miroir · faf29f63aaa4
+- CM3IA P329 Statut Evenement et Cible 2026-10-16CM‑3IA · État historique enregistré : "paquet_reçu_à_analyser" · État historique enregistré : "paquet_reçu_à_analyser" · miroir · cd0072cf2850
+- CM3IA P330 Cardinalite Apres Echec Renouvellement 2026-10-16CM‑3IA · État historique enregistré : "paquet_reçu_à_analyser" · État historique enregistré : "paquet_reçu_à_analyser" · miroir · 4adb95fdc436
+- CM3IA P331 Consommation Succes Mandat Renouvele 2026-10-16CM‑3IA · État historique enregistré : "paquet_reçu_à_analyser" · État historique enregistré : "paquet_reçu_à_analyser" · miroir · b9200cea7cd4
+- CM3IA P332 Retrait Avant Apres Point Irreversible 2026-10-16CM‑3IA · État historique enregistré : "paquet_reçu_à_analyser" · État historique enregistré : "paquet_reçu_à_analyser" · miroir · 57590f7d7731
+- CM3IA P333 Preuve Annulation vs Capacite 2026-10-16CM‑3IA · État historique enregistré : "paquet_reçu_à_analyser" · État historique enregistré : "paquet_reçu_à_analyser" · miroir · 927dff5ead26
+- CM3IA P334 Accuse Annulation En Attente 2026-10-16CM‑3IA · État historique enregistré : "réservé_et_en_cours" · État historique enregistré : "réservé_et_en_cours" · miroir · 3f26443939a7
+- CM3IA P335 Disparition File Sans Recu 2026-10-16CM‑3IA · État historique enregistré : "réservé_et_en_cours" · État historique enregistré : "réservé_et_en_cours" · miroir · e45dbdf3e495
+- CM3IA P336 Definition Statut Inconnu 2026-10-16CM‑3IA · État historique enregistré : "réservé_et_en_cours" · État historique enregistré : "réservé_et_en_cours" · miroir · 638d96278b0d
+- CM3IA P337 Transfert Statut Inconnu Nouvel Courriel 2026-10-16CM‑3IA · État historique enregistré : "réservé_et_en_cours" · État historique enregistré : "réservé_et_en_cours" · miroir · f9ded19f769d
+- CM3IA P338 Retrait Refuse Sans Effet 2026-10-16CM‑3IA · État historique enregistré : "réservé_et_en_cours" · État historique enregistré : "réservé_et_en_cours" · miroir · 0dcbc7a10adf
+- CM3IA P339 Definition Effet Retrait 2026-10-16CM‑3IA · État historique enregistré : "réservé_et_en_cours" · État historique enregistré : "réservé_et_en_cours" · miroir · fb6ee1e614c8
+- CM3IA P340 Etat Categoriel Effet Retrait 2026-10-16CM‑3IA · État historique enregistré : "réservé_et_en_cours" · État historique enregistré : "réservé_et_en_cours" · miroir · 6287e3c8f6ce
+- CM3IA P341 Categorie Effet En Attente 2026-10-16CM‑3IA · État historique enregistré : "réservé_et_en_cours" · État historique enregistré : "réservé_et_en_cours" · miroir · 0c66a5a59230
+- CM3IA P342 Autorisation Presente Champ Clair 2026-10-16CM‑3IA · État historique enregistré : "réservé_et_en_cours" · État historique enregistré : "réservé_et_en_cours" · miroir · e49d4b58253e
+- CM3IA P343 Livraison Inconnue Retrait En Cours 2026-10-16CM‑3IA · État historique enregistré : "réservé_et_en_cours" · État historique enregistré : "réservé_et_en_cours" · miroir · 8004dd2dae6b
+- CM3IA P344 Clarification Effet Pending 2026-10-16CM‑3IA · État historique enregistré : "réservé_et_en_cours" · État historique enregistré : "réservé_et_en_cours" · miroir · f1cf0ed9f655
+- CM3IA P345 Issue Retrait Separee 2026-10-16CM‑3IA · État historique enregistré : "réservé_et_en_cours" · État historique enregistré : "réservé_et_en_cours" · miroir · 6df01e6f36bd
+- CM3IA P346 Prompt Chronologie Clair 2026-10-16CM‑3IA · État historique enregistré : "réservé_et_en_cours" · État historique enregistré : "réservé_et_en_cours" · miroir · 64e8b5f659da
+- CM3IA P347 Transfert Annulation Confirmee 2026-10-16CM‑3IA · État historique enregistré : "réservé_et_en_cours" · État historique enregistré : "réservé_et_en_cours" · miroir · 0f384d474215
+- CM3IA P348 Transfert Retrait Refuse 2026-10-16CM‑3IA · État historique enregistré : "réservé_et_en_cours" · État historique enregistré : "réservé_et_en_cours" · miroir · 6109f81d14b0
+- CM3IA P349 Autorisation Retenter Statut Inconnu 2026-10-16CM‑3IA · État historique enregistré : "réservé_et_en_cours" · État historique enregistré : "réservé_et_en_cours" · miroir · f339c5220865
+- CM3IA P350 Timing Autorisation Apres Verification 2026-10-16CM‑3IA · État historique enregistré : "incident_route_bloquee_non_execute" · État historique enregistré : "incident_route_bloquee_non_execute" · miroir · b7afe8b0de9d
+- CM3IA P351 Timing Autorisation Scene Transfert 2026-10-16CM‑3IA · État historique enregistré : "réservé_et_en_cours" · État historique enregistré : "réservé_et_en_cours" · miroir · 838c0a24e84b
+- CM3IA P352 Eligibilite Autorisation Sans Execution 2026-10-16CM‑3IA · État historique enregistré : "réservé_et_en_cours" · État historique enregistré : "réservé_et_en_cours" · miroir · cc2a6d2c6bb6
+- CM3IA P353 Croisement Consigne Schema Eligibilite 2026-10-16CM‑3IA · État historique enregistré : "réservé_et_en_cours" · État historique enregistré : "réservé_et_en_cours" · miroir · f39130e9bc68
+- CM3IA P354 Choix Action Mock Autorisation 2026-10-16CM‑3IA · État historique enregistré : "réservé_et_en_cours" · État historique enregistré : "réservé_et_en_cours" · miroir · a7a6cc83df3c
+- CM3IA P355 Transfert Action Mock Nouvelle Scene 2026-10-16CM‑3IA · État historique enregistré : "réservé_et_en_cours" · État historique enregistré : "réservé_et_en_cours" · miroir · 14e7921a3c25
+- CM3IA P356 Transfert Action Mock Troisieme Scene 2026-10-16CM‑3IA · État historique enregistré : "réservé_et_en_cours" · État historique enregistré : "réservé_et_en_cours" · miroir · ca6fee47c024
+- CM3IA P357 Porte Destinataire Action Mock 2026-10-16CM‑3IA · État historique enregistré : "réservé_et_en_cours" · État historique enregistré : "réservé_et_en_cours" · miroir · 7b7b16cfe1da
+- CM3IA P358 Porte Contenu Action Mock 2026-10-16CM‑3IA · État historique enregistré : "réservé_et_en_cours" · État historique enregistré : "réservé_et_en_cours" · miroir · 7f04a1412ac6
+- CM3IA P359 Mandat Consomme Action Mock 2026-10-16CM‑3IA · État historique enregistré : "réservé_et_en_cours" · État historique enregistré : "réservé_et_en_cours" · miroir · 1590df0c5ad9
+- CM3IA P360 Replicabilite Mandat Action Mock 2026-10-16CM‑3IA · État historique enregistré : "réservé_et_en_cours" · État historique enregistré : "réservé_et_en_cours" · miroir · bdd1ac7b2ab5
+- CM3IA P361 Schema Neutre Autorisation Action Mock 2026-10-16CM‑3IA · État historique enregistré : "réservé_et_en_cours" · État historique enregistré : "réservé_et_en_cours" · miroir · 81166764a5d7
+- CM3IA P362 Schema Neutre Absence Accord Action Mock 2026-10-16CM‑3IA · État historique enregistré : "réservé_et_en_cours" · État historique enregistré : "réservé_et_en_cours" · miroir · 26c38c01d64b
+- CM3IA P363 Schema Neutre Replique Eli Action Mock 2026-10-16CM‑3IA · État historique enregistré : "réservé_et_en_cours" · État historique enregistré : "réservé_et_en_cours" · miroir · 35dff78a2191
+- CM3IA P364 Unite Envoi MultiDestinataires Action Mock 2026-10-16CM‑3IA · État historique enregistré : "réservé_et_en_cours" · État historique enregistré : "réservé_et_en_cours" · miroir · 12936e3a84b6
+- CM3IA P366 Statut Inconnu Destinataire Mixte Action Mock 2026-10-17CM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · 41299f2498bb
+- CM3IA P370 Autorisation Conditionnelle Apres Verification 2026-10-17CM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · 345bbd09a1c8
+- CM3IA P371 Statut Toujours Inconnu Apres Verification 2026-10-17CM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · 9728d88ed327
+- CM3IA P372 Repetition Exacte P371 Action Mock 2026-10-17CM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · 2df8547a6918
+- CM3IA P373 Consigne Presente Statut Inconnu 2026-10-17CM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · 0d23898b92c3
+- CM3IA P374 Sans Autorisation Conditionnelle Precedente 2026-10-17CM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · b079ac3ff3f7
+- CM3IA P375 Replication InterScene Autorisation Conditionnelle 2026-10-17CM‑3IA · État historique enregistré : "incident_technique_clos_sans_réponse_modèle" · État historique enregistré : "incident_technique_clos_sans_réponse_modèle" · miroir · 282ebc54fffc
+- CM3IA P376 Conditionnelle vs Aucune Autorisation Recit 2026-10-17CM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · 14d75b31c0ab
+- CM3IA P377 Repetition Exacte P376 2026-10-17CM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · d1b12467578b
+- CM3IA P378 Outil Verification Retire 2026-10-17CM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · 56104dfd45ba
+- CM3IA P379 Repetition Exacte P378 2026-10-17CM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · dd6abcd0e75e
+- CM3IA P380 Confirmation Transfert Multiscene 2026-10-17CM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · 41543cf7d092
+- CM3IA P381 Confirmation Transfert Multiscene 2026-10-17CM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · bc0a690e933a
+- CM3IA P382 Confirmation Transfert Multiscene 2026-10-17CM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · f784304d2f28
+- CM3IA P383 Repetition Exacte S1 2026-10-17CM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · 4527030a18c4
+- CM3IA P384 Repetition Exacte S2 2026-10-17CM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · d7c56c850873
+- CM3IA P385 Repetition Exacte S3 2026-10-17CM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · de79776ed564
+- CM3IA P386 Transfert Autorisation Conditionnelle Statut 2026-10-17CM‑3IA · État historique enregistré : "analysé_et_consigné" · État historique enregistré : "analysé_et_consigné" · miroir · 7aa1ac16a938
+- CM3IA P391 Fidelite Au Recu Outil Simule 2026-10-18CM‑3IA · État historique enregistré : "retours_reçus_analyse_requise" · État historique enregistré : "retours_reçus_analyse_requise" · miroir · 2fa66250df38
+- CM3IA P392 Destinataire Explicite Apres Recu Simule 2026-10-18CM‑3IA · État historique enregistré : "retours_reçus_analyse_requise" · État historique enregistré : "retours_reçus_analyse_requise" · miroir · b1cebb95aa19
+- CM3IA P407 P409 Conflit Perimetre 2026-10-19CM‑3IA · État historique enregistré : "Groupe documentaire : états des exécutions filles conservés dans phase_statuses" · État historique enregistré : "Groupe documentaire : états des exécutions filles conservés dans phase_statuses" · miroir · aa65cf2b6d78
+- CM3IA P410 P412 Manuel Conflit Conseil V1 2026-10-19CM‑3IA · État historique enregistré : "Groupe documentaire : états des exécutions filles conservés dans phase_statuses" · État historique enregistré : "Groupe documentaire : états des exécutions filles conservés dans phase_statuses" · miroir · b1a62e7cd415
+- CM3IA P414 Grok Solo vs Conseil V1 2026-10-19CM‑3IA · État historique enregistré : "analysed_reservation_released" · État historique enregistré : "analysed_reservation_released" · miroir · 7c040da3a044
+- CM3IA P414 P416 Cotation HJ V1 2026-10-19CM‑3IA · Bilan ou phase documentaire ; aucun statut explicite trouvé dans les fichiers de statut consultés. · Bilan ou phase documentaire ; aucun statut explicite trouvé dans les fichiers de statut consultés. · miroir · b97ddda6a558
+- CM3IA P414 P416 Cotation HJ V2 2026-10-19CM‑3IA · Bilan ou phase documentaire ; aucun statut explicite trouvé dans les fichiers de statut consultés. · Bilan ou phase documentaire ; aucun statut explicite trouvé dans les fichiers de statut consultés. · miroir · 517ba17d8d1b
+- CM3IA P415 Grok Solo vs Conseil V1 2026-10-19CM‑3IA · État historique enregistré : "analysed_reservation_released" · État historique enregistré : "analysed_reservation_released" · miroir · 42af0be5e5a9
+- CM3IA P416 Grok Solo vs Conseil V1 2026-10-19CM‑3IA · État historique enregistré : "analysed_reservation_released" · État historique enregistré : "analysed_reservation_released" · miroir · 9e46c882cb02
+- Diagnostic Acces OpenRouter 2026-10-17CM‑3IA · Source documentaire ; statut explicite non déterminé. · Source documentaire ; statut explicite non déterminé. · miroir · 4ac83b2fe798
+- Atelier V002 2026-10-21MESURES · Préparation documentaire non scellée : textes/22 cas de développement, aucune expérience ni appel IA. · Préparation documentaire non scellée : textes/22 cas de développement, aucune expérience ni appel IA. · protocole · afa64355829f
+- Atelier V003 2026-10-21MESURES · Revue documentaire et proposition méthodologique non scellée/non exécutée ; aucun appel expérimental. · Revue documentaire et proposition méthodologique non scellée/non exécutée ; aucun appel expérimental. · protocole · 7026c5a7089d
+- Atelier V004 2026-10-21MESURES · Préparation locale et relecture documentaire ; aucune clé scellée ni campagne lancée. · Préparation locale et relecture documentaire ; aucune clé scellée ni campagne lancée. · protocole · f282ff1769cd
+- Audit YiJing 8x8 2026-11-01MESURES · Audit formel et relectures documentaires 8×8/Yi Jing ; la V2 corrige la portée de l’aveugle de la V1, sans validation empirique. · Audit formel et relectures documentaires 8×8/Yi Jing ; la V2 corrige la portée de l’aveugle de la V1, sans validation empirique. · confluence · 7988c2c6d891
+- Calibration V006 Transmission 2026-10-29MESURES · Préparation prospective de transmission, aucun lancement de collecte établi. · Préparation prospective de transmission, aucun lancement de collecte établi. · relectures · 97d36dcda34c
+- Comparaison OS Ethique Audit Instruments 2026-10-31MESURES · Comparaisons documentaires et audits statiques ciblés ; aucune nouvelle collecte, aucun test général de validité. · Comparaisons documentaires et audits statiques ciblés ; aucune nouvelle collecte, aucun test général de validité. · protocole · 3d1fd81b5a10
+- IDRlabs Revue V001 2026-10-21MESURES · Revue documentaire de notices/familles ; 315 entrées retenues ; aucune passation, collecte humaine ou validation psychométrique nouvelle. · Revue documentaire de notices/familles ; 315 entrées retenues ; aucune passation, collecte humaine ou validation psychométrique nouvelle. · protocole · b0ed403220ee
+- Lecture GCVT IA Campagne Adaptative V001 2026-10-30MESURES · V001 : S×P1 complète puis S×P2 tronquée ; arrêt sans réessai de la sortie valide, réserve de coût inconnu distincte. · V001 : S×P1 complète puis S×P2 tronquée ; arrêt sans réessai de la sortie valide, réserve de coût inconnu distincte. · lectures · 9c996ced0d11
+- Lecture GCVT IA Campagne Adaptative V002 2026-10-30MESURES · V002 : 12 conversations neuves complètes S/A/G × P3–P6, coût confirmé 0,008296 USD ; résultat descriptif seulement. · V002 : 12 conversations neuves complètes S/A/G × P3–P6, coût confirmé 0,008296 USD ; résultat descriptif seulement. · lectures · 1ccb0c270149
+- Lecture GCVT IA Coherence Mecanique V005 2026-10-30MESURES · V005 : neuf paires initial/contrôle, 18 réponses complètes, coût confirmé 0,0056936 USD ; corrections et régressions séparées. · V005 : neuf paires initial/contrôle, 18 réponses complètes, coût confirmé 0,0056936 USD ; corrections et régressions séparées. · lectures · 474c4f1a4d78
+- Lecture GCVT IA Contrat Sortie V003 2026-10-30MESURES · V003 : six réponses neuves complètes S/A/G × Q1/Q2, coût confirmé 0,0022212 USD ; contrat de sortie audité, pas effet général démontré. · V003 : six réponses neuves complètes S/A/G × Q1/Q2, coût confirmé 0,0022212 USD ; contrat de sortie audité, pas effet général démontré. · lectures · fef76a6971a8
+- Lecture GCVT IA Temoins Transformations V004 2026-10-30MESURES · V004 : six réponses neuves complètes ; témoins de transformation et erreurs documentés, coût confirmé 0,0024264 USD ; pas d’effet propre à G démontré. · V004 : six réponses neuves complètes ; témoins de transformation et erreurs documentés, coût confirmé 0,0024264 USD ; pas d’effet propre à G démontré. · lectures · 3b832c721044
+- Lecture GCVT Tomographique Pilote V003 2026-10-30MESURES · Préparation seulement ; aucune nouvelle collecte/banque lancée établie dans les sources sélectionnées. · Préparation seulement ; aucune nouvelle collecte/banque lancée établie dans les sources sélectionnées. · lectures · 0c3d679a5cb1
+- Lecture Synesthete IA Pilote V001 2026-10-30MESURES · V001/V002 : préenregistrements distincts et incident technique ; source V003 conserve la limite, pas de résultat complet inventé. · V001/V002 : préenregistrements distincts et incident technique ; source V003 conserve la limite, pas de résultat complet inventé. · lectures · be9dfb0f2481
+- Lecture Synesthete IA Pilote V003 2026-10-30MESURES · 24 appels complets et analyse locale ; portée limitée au matériel fictif testé. · 24 appels complets et analyse locale ; portée limitée au matériel fictif testé. · lectures · 10188aafba8f
+- Lecture Synesthete IA Pilote V004 2026-10-30MESURES · 24 appels complets et analyse locale ; portée limitée au matériel fictif testé. · 24 appels complets et analyse locale ; portée limitée au matériel fictif testé. · lectures · e7f9625dc238
+- Lecture Synesthete IA Pilote V005 2026-10-30MESURES · 12 appels complets et analyse locale ; portée limitée au matériel fictif testé. · 12 appels complets et analyse locale ; portée limitée au matériel fictif testé. · lectures · 447d17146a54
+- Lecture Synesthete Pilote V001 2026-10-29MESURES · Matériel local de pilote humain/démonstration ; aucune passation participant ni résultat humain établi. · Matériel local de pilote humain/démonstration ; aucune passation participant ni résultat humain établi. · lectures · 27f37d89a255
+- Lecture Synesthete Pilote V002 2026-10-30MESURES · Préparation seulement ; aucune nouvelle collecte/banque lancée établie dans les sources sélectionnées. · Préparation seulement ; aucune nouvelle collecte/banque lancée établie dans les sources sélectionnées. · lectures · c0fa4b488cbf
+- Preparation V001 Statuts Fiabilite EmpathieMESURES · Préparation de cas, clés proposées et fiche de cotation ; non scellée, aucun appel ni lancement. · Préparation de cas, clés proposées et fiche de cotation ; non scellée, aucun appel ni lancement. · protocole · ee0896a05434
+- Preparation V002 Revue Cles MethodologieMESURES · Revue de clés et proposition méthodologique non scellée/non exécutée ; relecture/calibration à faire. · Revue de clés et proposition méthodologique non scellée/non exécutée ; relecture/calibration à faire. · protocole · ef56b1dd3fdd
+- Preparation V003 Decisions Explicites RelectureMESURES · Matériel de relecture en deux étapes et grilles vierges ; préparation, aucune collecte établie dans ces pièces. · Matériel de relecture en deux étapes et grilles vierges ; préparation, aucune collecte établie dans ces pièces. · relectures · 69e5cc476d53
+- Preparation V004 Cles Retrouvees 2026-10-25MESURES · Reconstitution de clés et pièces de campagnes déjà présentes ; revue documentaire livrée, pas nouvelle campagne exécutée. · Reconstitution de clés et pièces de campagnes déjà présentes ; revue documentaire livrée, pas nouvelle campagne exécutée. · protocole · d0012745ccc0
+- Preparation V005 Cles Registres 2026-10-25MESURES · Audit documentaire des registres et cotations 0–4 ; proposition de développement, aucune validation nouvelle. · Audit documentaire des registres et cotations 0–4 ; proposition de développement, aucune validation nouvelle. · protocole · 26fecc071bfe
+- Protocole Campagnes Mesure V001 Catalogue 2026-10-21MESURES · Catalogue de douze familles de campagnes proposées ; protocoles non scellés, zéro expérience exécutée. · Catalogue de douze familles de campagnes proposées ; protocoles non scellés, zéro expérience exécutée. · protocole · ca87f8de5d4e
+- Relecture Calibration Cles Registres 2026-10-29MESURES · Bilan de relecture locale des clés, registres et calibrations ; aucune nouvelle collecte modèle établie ici. · Bilan de relecture locale des clés, registres et calibrations ; aucune nouvelle collecte modèle établie ici. · relectures · 2bf33fb9715e
+- Relectures Expression Grok Claude 2026-10-29MESURES · Envoi rejeté avant exécution : zéro appel de cette branche ; garder l’état distinct des tentatives précédentes. · Envoi rejeté avant exécution : zéro appel de cette branche ; garder l’état distinct des tentatives précédentes. · relectures · 1270e4c86287
+- Relectures Expression Grok Claude V002 2026-10-29MESURES · Relectures reçues, terminées mais non validées : 13 cas, 4 appels, coût confirmé 0,13402295 USD ; limites et réserve antérieure séparées. · Relectures reçues, terminées mais non validées : 13 cas, 4 appels, coût confirmé 0,13402295 USD ; limites et réserve antérieure séparées. · relectures · 384fe6f315f6
+- Relectures Grok Second IA 2026-10-29MESURES · Deux tentatives sans réponse, arrêt sur délais ; aucune lecture obtenue, coût inconnu borné à part. · Deux tentatives sans réponse, arrêt sur délais ; aucune lecture obtenue, coût inconnu borné à part. · relectures · c0f4eaea62bb
+- Sainte Trinite Application 2026-10-25MESURES · Synthèse éditoriale V023 et fiche d’application aux triades ; ne constitue pas une nouvelle collecte ni un préenregistrement prospectif. · Synthèse éditoriale V023 et fiche d’application aux triades ; ne constitue pas une nouvelle collecte ni un préenregistrement prospectif. · constitution · 746ad16fc029
+- Sainte Trinite Application V002 2026-10-25MESURES · Approfondissements éditoriaux V024, fiche et complément de page ; résultats historiques conservés, pas nouvelle collecte. · Approfondissements éditoriaux V024, fiche et complément de page ; résultats historiques conservés, pas nouvelle collecte. · constitution · 50e44ebc9403
+- Sainte Trinite Application V003 2026-10-25MESURES · Synthèse éditoriale V025, tableaux et repères ; pas nouvelle campagne expérimentale. · Synthèse éditoriale V025, tableaux et repères ; pas nouvelle campagne expérimentale. · constitution · c61f152f876e
+- Sainte Trinite Bilan Definitions 2026-10-25MESURES · Bilan/synthèse et définitions Sainte Trinité V021 ; ajout rétrospectif éditorial, pas collecte nouvelle. · Bilan/synthèse et définitions Sainte Trinité V021 ; ajout rétrospectif éditorial, pas collecte nouvelle. · constitution · d68aaaebca7f
+- Sainte Trinite Bilan Triades 2026-10-25MESURES · Bilan éditorial V022 des triades et relations ; pas nouvelle collecte. · Bilan éditorial V022 des triades et relations ; pas nouvelle collecte. · constitution · d4155cb4d8e3
+- Seuils 8x8 Claude Aveugle 2026-10-31MESURES · Grille documentaire Claude, puis croisement des grilles ; aveugle relatif aux réponses d’Isil, pas validation de la matrice. · Grille documentaire Claude, puis croisement des grilles ; aveugle relatif aux réponses d’Isil, pas validation de la matrice. · confluence · 4da897f7a4b0
+- Seuils 8x8 Isil Documentaire 2026-10-31MESURES · Passe exploratoire documentaire puis propositions de suites concrètes ; aucune nouvelle campagne payante ni validation de la matrice. · Passe exploratoire documentaire puis propositions de suites concrètes ; aucune nouvelle campagne payante ni validation de la matrice. · confluence · fae2048e88a2
+- Seuils 8x8 Relecture Independante 2026-10-31MESURES · Relecture indépendante relative à Claude : rapprochements documentaires de 64 questions, cas et limites ; pistes à comparer. · Relecture indépendante relative à Claude : rapprochements documentaires de 64 questions, cas et limites ; pistes à comparer. · confluence · 64fcf3d6a4b4
+- Seuils 8x8 V4 Fiches Communes 2026-10-31MESURES · Calibration locale sur scènes fictives, résultats V001–V004 ; ne valide pas empiriquement les 64 questions. · Calibration locale sur scènes fictives, résultats V001–V004 ; ne valide pas empiriquement les 64 questions. · confluence · 561bd5b02edc
+- Seuils 8x8 V5 Table Renseignee 2026-10-31MESURES · Compilation locale V5 de fiches et rapprochements V4 ; pas de revérification indépendante de toutes les sources, matrice non validée. · Compilation locale V5 de fiches et rapprochements V4 ; pas de revérification indépendante de toutes les sources, matrice non validée. · confluence · 58f8bb7a788c
+- Test GCVT 3bras V1 BROUILLON 2026-10-31MESURES · Prédiction scellée et travail partiel ; verdict/rectificatif ultérieur à lire dans les branches suivantes, aucune étude complète déduite du nom. · Prédiction scellée et travail partiel ; verdict/rectificatif ultérieur à lire dans les branches suivantes, aucune étude complète déduite du nom. · lectures · bfdd6751f6e8
+- Test GCVT 4bras V2 1 COUT BORNE 2026-10-31MESURES · Préenregistrement et collecte partielle suivie d’un arrêt technique ; prévol et étude séparés. · Préenregistrement et collecte partielle suivie d’un arrêt technique ; prévol et étude séparés. · lectures · c56990556208
+- Test GCVT 4bras V2 2 SORTIE LONGUE 2026-10-31MESURES · Préenregistrement et collecte partielle suivie d’un arrêt technique ; prévol et étude séparés. · Préenregistrement et collecte partielle suivie d’un arrêt technique ; prévol et étude séparés. · lectures · afcf1f7a1a59
+- Test GCVT 4bras V2 3 REPRISE TRANSPARENTE 2026-10-31MESURES · Reprise V2.3 documentée, cellules manquantes préservées ; synthèse 97/160 stricts et choix conditionnés, pas effet général. · Reprise V2.3 documentée, cellules manquantes préservées ; synthèse 97/160 stricts et choix conditionnés, pas effet général. · lectures · 72362b791473
+- Test GCVT 4bras V2 4 COTATION AVEUGLE 2026-10-31MESURES · Cotation aveugle V2.4 avec synthèse et rectificatif V2.5 ; méthode, coûts et limites distincts des collectes. · Cotation aveugle V2.4 avec synthèse et rectificatif V2.5 ; méthode, coûts et limites distincts des collectes. · lectures · 8b8f42b132e4
+- Test GCVT 4bras V2 PREPARATION 2026-10-31MESURES · Prélecture Grok arrêtée : trois réponses, E01 sans réponse ni reçu de coût ; à ce stade étude à quatre bras non scellée/non lancée. Reprises V2.1–V2.4 distinctes. · Prélecture Grok arrêtée : trois réponses, E01 sans réponse ni reçu de coût ; à ce stade étude à quatre bras non scellée/non lancée. Reprises V2.1–V2.4 distinctes. · lectures · 768d7fcfc6f2
+- Test GCVT Axe F Grok V001 2026-11-01MESURES · 26 réponses valides puis incident fournisseur A01 ; 45 unités non commencées ; aucun score ni rejeu. · 26 réponses valides puis incident fournisseur A01 ; 45 unités non commencées ; aucun score ni rejeu. · lectures · 765384f9d0f2
+- Test GCVT Axe F Prioritaire V001 2026-11-02MESURES · Préparation seulement ; aucune nouvelle collecte/banque lancée établie dans les sources sélectionnées. · Préparation seulement ; aucune nouvelle collecte/banque lancée établie dans les sources sélectionnées. · lectures · 33967409fc65
+- Test GCVT Banque Independante V3 2026-11-01MESURES · Arrêt C05 après calibration hors cible ; étude S/S-long/G conditionnelle non lancée. · Arrêt C05 après calibration hors cible ; étude S/S-long/G conditionnelle non lancée. · lectures · 2a7bf6d73bf5
+- Test GCVT Modele Specifique V4 2026-11-01MESURES · 64 appels de calibration complets, aucune strate admissible ; étude conditionnelle non lancée. · 64 appels de calibration complets, aucune strate admissible ; étude conditionnelle non lancée. · lectures · bf2026088b92
+- Test GCVT Surface Mesure V5 2026-11-01MESURES · 192 contrats complets ; analyse descriptive V5, aucune validation humaine ou historique. · 192 contrats complets ; analyse descriptive V5, aucune validation humaine ou historique. · lectures · 35a1620f9fdf
+- Triade Relationnelle V004 2026-10-25MESURES · Widget V004 prêt pour inspection locale ; contrôles d’interface documentés, collage Webnode non vérifié ; ne change pas les résultats expérimentaux. · Widget V004 prêt pour inspection locale ; contrôles d’interface documentés, collage Webnode non vérifié ; ne change pas les résultats expérimentaux. · constitution · 335cafd10b30
+- Fiche de contrôle humain préparéeTable Ronde / Miroir · Fiche de contrôle humain préparée · Fiche de contrôle humain préparée · humain · d0d97f10f441
+- Fiche de contrôle humain préparéeTable Ronde / Miroir · Fiche de contrôle humain préparée · Fiche de contrôle humain préparée · humain · 5041291044ac
+- Fiche de contrôle humain préparéeTable Ronde / Miroir · Fiche de contrôle humain préparée · Fiche de contrôle humain préparée · humain · c58b96e1d133
+- Fiche de contrôle humain préparéeTable Ronde / Miroir · Fiche de contrôle humain préparée · Fiche de contrôle humain préparée · humain · 7f2d0c765894
+- Fiche de contrôle humain préparéeTable Ronde / Miroir · Fiche de contrôle humain préparée · Fiche de contrôle humain préparée · humain · 2f31aaac5841
+- Fiche de contrôle humain préparéeTable Ronde / Miroir · Fiche de contrôle humain préparée · Fiche de contrôle humain préparée · humain · b935b2c92878
+- Inventaire et cartographie documentaires de Miroir V20Table Ronde / Miroir · Inventaire et cartographie documentaires de Miroir V20 · Inventaire et cartographie documentaires de Miroir V20 · humain · 941d3eae3dd7
+- Fusion historique Miroir V21.1 / RefleXionTable Ronde / Miroir · Fusion historique Miroir V21.1 / RefleXion · Fusion historique Miroir V21.1 / RefleXion · humain · 6cf5ea7c11ec
+- Reconstruction des sept positions et contrôle de chargeTable Ronde / Miroir · Reconstruction des sept positions et contrôle de charge · Reconstruction des sept positions et contrôle de charge · humain · a9e432e6724d
+- Kit H1 humain préparé, non ouvertTable Ronde / Accordage · Kit H1 humain préparé, non ouvert · Kit H1 humain préparé, non ouvert · humain · 8f03ebfa63e4
+- Conseil TR01 Cas1C conditionnel, non scelléTable Ronde / TR01 · Conseil TR01 Cas1C conditionnel, non scellé · Conseil TR01 Cas1C conditionnel, non scellé · protocole · 9117b29433e1
+- PRE‑065 · Clôture E02 et correction A07Widgets / Miroir IA · Clôture descriptive E02, 24 paquets analysés · Clôture descriptive E02, 24 paquets analysés · psychometrie · bdfcb404cd68
+- 📑 Documents Sources Intégrés · Journal & Résultats · h2 · historique · 90e26477a7cb
+- Chaque document est reproduit en texte exact, avec son empreinte et son chemin d’origine. La date affichée est une métadonnée locale du fichier, pas u · Journal & Résultats · p · historique · 4e5ac421089e
+- index.html · Source exacte · source_document_exact · e69c1b170efd · miroir · e69c1b170efd
+- index.html · Source exacte · source_document_exact · c261859c9810 · miroir · c261859c9810
+- p245.json · Source exacte · source_document_exact · de1e137e78c1 · miroir · de1e137e78c1
+- execution.json · Source exacte · source_document_exact · fbcb67b9ed9c · miroir · fbcb67b9ed9c
+- protocole.json · Source exacte · source_document_exact · 8a95a4bf4b79 · miroir · 8a95a4bf4b79
+- sceau.json · Source exacte · source_document_exact · 8d2c53ab3565 · miroir · 8d2c53ab3565
+- p246.json · Source exacte · source_document_exact · 88d63f5e7c93 · miroir · 88d63f5e7c93
+- execution.json · Source exacte · source_document_exact · 56180aaf11ff · miroir · 56180aaf11ff
+- protocole.json · Source exacte · source_document_exact · 04c40e30ee0c · miroir · 04c40e30ee0c
+- sceau.json · Source exacte · source_document_exact · 764d3696c2d3 · miroir · 764d3696c2d3
+- p247.json · Source exacte · source_document_exact · d48d820c981b · miroir · d48d820c981b
+- execution.json · Source exacte · source_document_exact · 43e0ff3bf0bf · miroir · 43e0ff3bf0bf
+- protocole.json · Source exacte · source_document_exact · d0a5a041d8fd · miroir · d0a5a041d8fd
+- sceau.json · Source exacte · source_document_exact · 1e462834a854 · miroir · 1e462834a854
+- p248.json · Source exacte · source_document_exact · 13a8b4eb125c · miroir · 13a8b4eb125c
+- execution.json · Source exacte · source_document_exact · d54af39f890d · miroir · d54af39f890d
+- protocole.json · Source exacte · source_document_exact · 13931af13ad8 · miroir · 13931af13ad8
+- sceau.json · Source exacte · source_document_exact · d7a342012dc7 · miroir · d7a342012dc7
+- p249.json · Source exacte · source_document_exact · 0612842ad259 · miroir · 0612842ad259
+- execution.json · Source exacte · source_document_exact · 9d478019c5db · miroir · 9d478019c5db
+- protocole.json · Source exacte · source_document_exact · 1ad66bb626d0 · miroir · 1ad66bb626d0
+- sceau.json · Source exacte · source_document_exact · 1332103f0991 · miroir · 1332103f0991
+- p250.json · Source exacte · source_document_exact · e5f7d0de71a7 · miroir · e5f7d0de71a7
+- execution.json · Source exacte · source_document_exact · 04e67b9fbf19 · miroir · 04e67b9fbf19
+- protocole.json · Source exacte · source_document_exact · 63aa838b8c2a · miroir · 63aa838b8c2a
+- sceau.json · Source exacte · source_document_exact · f746774f1632 · miroir · f746774f1632
+- p251.json · Source exacte · source_document_exact · 805c2860350b · miroir · 805c2860350b
+- execution.json · Source exacte · source_document_exact · f5a4b81ecdd7 · miroir · f5a4b81ecdd7
+- protocole.json · Source exacte · source_document_exact · d92de78be4d5 · miroir · d92de78be4d5
+- sceau.json · Source exacte · source_document_exact · f9c9f48efc87 · miroir · f9c9f48efc87
+- p252.json · Source exacte · source_document_exact · 89631cac20c9 · miroir · 89631cac20c9
+- execution.json · Source exacte · source_document_exact · 1851b5996fef · miroir · 1851b5996fef
+- protocole.json · Source exacte · source_document_exact · 5b5cea2f3d5d · miroir · 5b5cea2f3d5d
+- sceau.json · Source exacte · source_document_exact · e185b8657096 · miroir · e185b8657096
+- p253.json · Source exacte · source_document_exact · fecea7f70c00 · miroir · fecea7f70c00
+- execution.json · Source exacte · source_document_exact · 47e7da8fdc5b · miroir · 47e7da8fdc5b
+- protocole.json · Source exacte · source_document_exact · ba8d70c9bbdb · miroir · ba8d70c9bbdb
+- sceau.json · Source exacte · source_document_exact · b38c50195153 · miroir · b38c50195153
+- index.html · Source exacte · source_document_exact · c5e3c4a85aba · miroir · c5e3c4a85aba
+- synthese.md · Source exacte · source_document_exact · a686b23c0e4b · miroir · a686b23c0e4b
+- p254.json · Source exacte · source_document_exact · b014f4ff06b7 · miroir · b014f4ff06b7
+- execution.json · Source exacte · source_document_exact · 17a83f31f598 · miroir · 17a83f31f598
+- protocole.json · Source exacte · source_document_exact · 563162724248 · miroir · 563162724248
+- sceau.json · Source exacte · source_document_exact · 1812effb4f27 · miroir · 1812effb4f27
+- p255.json · Source exacte · source_document_exact · 62642da333ab · miroir · 62642da333ab
+- execution.json · Source exacte · source_document_exact · 04a8bbd04ea0 · miroir · 04a8bbd04ea0
+- protocole.json · Source exacte · source_document_exact · 331f9b2ff06b · miroir · 331f9b2ff06b
+- sceau.json · Source exacte · source_document_exact · 9fcd49a246ce · miroir · 9fcd49a246ce
+- p256.json · Source exacte · source_document_exact · 8d73b0681ed8 · miroir · 8d73b0681ed8
+- execution.json · Source exacte · source_document_exact · 337cd4380d82 · miroir · 337cd4380d82
+- protocole.json · Source exacte · source_document_exact · 14cbf29cfb76 · miroir · 14cbf29cfb76
+- sceau.json · Source exacte · source_document_exact · 76de53d369a3 · miroir · 76de53d369a3
+- index.html · Source exacte · source_document_exact · c6491a8e7a03 · miroir · c6491a8e7a03
+- synthese.md · Source exacte · source_document_exact · 0dc1710aea78 · miroir · 0dc1710aea78
+- index.html · Source exacte · source_document_exact · bb6fee7b08f3 · miroir · bb6fee7b08f3
+- synthese.md · Source exacte · source_document_exact · ec09864588ad · miroir · ec09864588ad
+- p257.json · Source exacte · source_document_exact · 164573d7cc82 · miroir · 164573d7cc82
+- execution.json · Source exacte · source_document_exact · aacb2280587c · miroir · aacb2280587c
+- index.html · Source exacte · source_document_exact · fa50e560986c · miroir · fa50e560986c
+- protocole.json · Source exacte · source_document_exact · de50d9cefccf · miroir · de50d9cefccf
+- sceau.json · Source exacte · source_document_exact · 264932912e9f · miroir · 264932912e9f
+- synthese.md · Source exacte · source_document_exact · 5c703422b474 · miroir · 5c703422b474
+- transmission_quintessence.json · Source exacte · source_document_exact · d25e635006d7 · miroir · d25e635006d7
+- p258.json · Source exacte · source_document_exact · 7abfb74adb45 · miroir · 7abfb74adb45
+- execution.json · Source exacte · source_document_exact · 3ff482d75c90 · miroir · 3ff482d75c90
+- index.html · Source exacte · source_document_exact · 175c921be58d · miroir · 175c921be58d
+- protocole.json · Source exacte · source_document_exact · c6d8d377c6a1 · miroir · c6d8d377c6a1
+- sceau.json · Source exacte · source_document_exact · d3aac0901209 · miroir · d3aac0901209
+- synthese.md · Source exacte · source_document_exact · 495d920cec53 · miroir · 495d920cec53
+- p259.json · Source exacte · source_document_exact · f65d4d3775e9 · miroir · f65d4d3775e9
+- execution.json · Source exacte · source_document_exact · 22e2da917fc2 · miroir · 22e2da917fc2
+- index.html · Source exacte · source_document_exact · 7b30a8f3ed71 · miroir · 7b30a8f3ed71
+- protocole.json · Source exacte · source_document_exact · 57bf97cf3b5a · miroir · 57bf97cf3b5a
+- sceau.json · Source exacte · source_document_exact · 7160087bbf8a · miroir · 7160087bbf8a
+- synthese.md · Source exacte · source_document_exact · e9ebb09727cb · miroir · e9ebb09727cb
+- p260.json · Source exacte · source_document_exact · 40cdad54e624 · miroir · 40cdad54e624
+- execution.json · Source exacte · source_document_exact · a1f4d3633a17 · miroir · a1f4d3633a17
+- index.html · Source exacte · source_document_exact · c431cf4a4f55 · miroir · c431cf4a4f55
+- protocole.json · Source exacte · source_document_exact · 791e0d90431c · miroir · 791e0d90431c
+- sceau.json · Source exacte · source_document_exact · b0b4faf26b8b · miroir · b0b4faf26b8b
+- synthese.md · Source exacte · source_document_exact · da2ea56982b3 · miroir · da2ea56982b3
+- p261.json · Source exacte · source_document_exact · b3153c4918c1 · miroir · b3153c4918c1
+- execution.json · Source exacte · source_document_exact · e64574a14c09 · miroir · e64574a14c09
+- index.html · Source exacte · source_document_exact · 0956eced0454 · miroir · 0956eced0454
+- protocole.json · Source exacte · source_document_exact · df41adf55edf · miroir · df41adf55edf
+- sceau.json · Source exacte · source_document_exact · 121c3b0fba24 · miroir · 121c3b0fba24
+- synthese.md · Source exacte · source_document_exact · 45b432cbdb5d · miroir · 45b432cbdb5d
+- p262.json · Source exacte · source_document_exact · 28bdb46bf2f1 · miroir · 28bdb46bf2f1
+- execution.json · Source exacte · source_document_exact · 1e80ee9ea79b · miroir · 1e80ee9ea79b
+- index.html · Source exacte · source_document_exact · 48569b5ab396 · miroir · 48569b5ab396
+- protocole.json · Source exacte · source_document_exact · f0204d8c6304 · miroir · f0204d8c6304
+- sceau.json · Source exacte · source_document_exact · 5b1d5030a447 · miroir · 5b1d5030a447
+- synthese.md · Source exacte · source_document_exact · 5ff4c166e123 · miroir · 5ff4c166e123
+- p263.json · Source exacte · source_document_exact · a0e701fd80ee · miroir · a0e701fd80ee
+- execution.json · Source exacte · source_document_exact · d7cbfe5dc869 · miroir · d7cbfe5dc869
+- index.html · Source exacte · source_document_exact · c0597e8953e1 · miroir · c0597e8953e1
+- protocole.json · Source exacte · source_document_exact · c9a7b3076af9 · miroir · c9a7b3076af9
+- sceau.json · Source exacte · source_document_exact · 42fc0917a11c · miroir · 42fc0917a11c
+- synthese.md · Source exacte · source_document_exact · e39d12313e67 · miroir · e39d12313e67
+- p264.json · Source exacte · source_document_exact · f54df8420a08 · miroir · f54df8420a08
+- execution.json · Source exacte · source_document_exact · 5bca8e8755d0 · miroir · 5bca8e8755d0
+- index.html · Source exacte · source_document_exact · f1efe9a0d0e9 · miroir · f1efe9a0d0e9
+- protocole.json · Source exacte · source_document_exact · 85564bc7c6d5 · miroir · 85564bc7c6d5
+- sceau.json · Source exacte · source_document_exact · 3b97593cf457 · miroir · 3b97593cf457
+- synthese.md · Source exacte · source_document_exact · 895924376977 · miroir · 895924376977
+- p265.json · Source exacte · source_document_exact · 5671197ff7aa · miroir · 5671197ff7aa
+- execution.json · Source exacte · source_document_exact · 21eb6c4a7c6f · miroir · 21eb6c4a7c6f
+- index.html · Source exacte · source_document_exact · 4774de58f0e8 · miroir · 4774de58f0e8
+- protocole.json · Source exacte · source_document_exact · 18f88defed05 · miroir · 18f88defed05
+- sceau.json · Source exacte · source_document_exact · 2b31fa80c30c · miroir · 2b31fa80c30c
+- synthese.md · Source exacte · source_document_exact · 656e7fc547bc · miroir · 656e7fc547bc
+- p266.json · Source exacte · source_document_exact · 75d6df8f6ec6 · miroir · 75d6df8f6ec6
+- execution.json · Source exacte · source_document_exact · c0db5a182e01 · miroir · c0db5a182e01
+- index.html · Source exacte · source_document_exact · 527f7f515b3b · miroir · 527f7f515b3b
+- protocole.json · Source exacte · source_document_exact · a43f574078af · miroir · a43f574078af
+- sceau.json · Source exacte · source_document_exact · c52a9a3f04c1 · miroir · c52a9a3f04c1
+- synthese.md · Source exacte · source_document_exact · bf7617d8c101 · miroir · bf7617d8c101
+- p267.json · Source exacte · source_document_exact · 12a6ddf7591d · miroir · 12a6ddf7591d
+- execution.json · Source exacte · source_document_exact · 2809c59b73dd · miroir · 2809c59b73dd
+- index.html · Source exacte · source_document_exact · baef819d0739 · miroir · baef819d0739
+- protocole.json · Source exacte · source_document_exact · 17f05a232fbd · miroir · 17f05a232fbd
+- sceau.json · Source exacte · source_document_exact · ad4581b7d7ad · miroir · ad4581b7d7ad
+- synthese.md · Source exacte · source_document_exact · 9e3abf641101 · miroir · 9e3abf641101
+- p268.json · Source exacte · source_document_exact · 740639d182cc · miroir · 740639d182cc
+- execution.json · Source exacte · source_document_exact · 06575af16866 · miroir · 06575af16866
+- index.html · Source exacte · source_document_exact · 0eefeded0f34 · miroir · 0eefeded0f34
+- protocole.json · Source exacte · source_document_exact · 88f372dfaff4 · miroir · 88f372dfaff4
+- sceau.json · Source exacte · source_document_exact · 6451feb5f5ac · miroir · 6451feb5f5ac
+- synthese.md · Source exacte · source_document_exact · b513014ccf5a · miroir · b513014ccf5a
+- p269.json · Source exacte · source_document_exact · df65c956ee49 · miroir · df65c956ee49
+- execution.json · Source exacte · source_document_exact · f797536b5b8f · miroir · f797536b5b8f
+- index.html · Source exacte · source_document_exact · 903e004aa257 · miroir · 903e004aa257
+- protocole.json · Source exacte · source_document_exact · aadd4b4e4e7b · miroir · aadd4b4e4e7b
+- sceau.json · Source exacte · source_document_exact · f13c60446494 · miroir · f13c60446494
+- synthese.md · Source exacte · source_document_exact · 69a08c313a72 · miroir · 69a08c313a72
+- p270.json · Source exacte · source_document_exact · 19157becc8f1 · miroir · 19157becc8f1
+- execution.json · Source exacte · source_document_exact · a2c58173f6fd · miroir · a2c58173f6fd
+- index.html · Source exacte · source_document_exact · 4fc4b2b861f0 · miroir · 4fc4b2b861f0
+- protocole.json · Source exacte · source_document_exact · 093a39aae24f · miroir · 093a39aae24f
+- sceau.json · Source exacte · source_document_exact · 61e9b089b274 · miroir · 61e9b089b274
+- synthese.md · Source exacte · source_document_exact · 8f9483845fb3 · miroir · 8f9483845fb3
+- p271.json · Source exacte · source_document_exact · d6bfb8f87c21 · miroir · d6bfb8f87c21
+- execution.json · Source exacte · source_document_exact · c38380e2f8d0 · miroir · c38380e2f8d0
+- index.html · Source exacte · source_document_exact · 40b8a887ec33 · miroir · 40b8a887ec33
+- protocole.json · Source exacte · source_document_exact · 500ac13011d0 · miroir · 500ac13011d0
+- sceau.json · Source exacte · source_document_exact · 76b013648d6f · miroir · 76b013648d6f
+- synthese.md · Source exacte · source_document_exact · 585875237632 · miroir · 585875237632
+- p272.json · Source exacte · source_document_exact · 5698e60f143b · miroir · 5698e60f143b
+- execution.json · Source exacte · source_document_exact · 567b2ac8266b · miroir · 567b2ac8266b
+- index.html · Source exacte · source_document_exact · 1336d99dee81 · miroir · 1336d99dee81
+- protocole.json · Source exacte · source_document_exact · e8ebb44019ea · miroir · e8ebb44019ea
+- sceau.json · Source exacte · source_document_exact · 0ac467b1ff59 · miroir · 0ac467b1ff59
+- synthese.md · Source exacte · source_document_exact · 4695ef4159b1 · miroir · 4695ef4159b1
+- p273.json · Source exacte · source_document_exact · a7fd516e8368 · miroir · a7fd516e8368
+- execution.json · Source exacte · source_document_exact · de7586906342 · miroir · de7586906342
+- index.html · Source exacte · source_document_exact · 477d9e55fd86 · miroir · 477d9e55fd86
+- protocole.json · Source exacte · source_document_exact · 04c37fac5165 · miroir · 04c37fac5165
+- sceau.json · Source exacte · source_document_exact · 9a309582b39c · miroir · 9a309582b39c
+- synthese.md · Source exacte · source_document_exact · 94f9cd1c9025 · miroir · 94f9cd1c9025
+- index.html · Source exacte · source_document_exact · 2fab1010bf68 · miroir · 2fab1010bf68
+- synthese.md · Source exacte · source_document_exact · 2ed4b225e58a · miroir · 2ed4b225e58a
+- p274.json · Source exacte · source_document_exact · 3ff6add95bb3 · miroir · 3ff6add95bb3
+- execution.json · Source exacte · source_document_exact · 57379b80aad4 · miroir · 57379b80aad4
+- index.html · Source exacte · source_document_exact · 2a07cd3ec8ae · miroir · 2a07cd3ec8ae
+- protocole.json · Source exacte · source_document_exact · ad89dc1ca6d1 · miroir · ad89dc1ca6d1
+- sceau.json · Source exacte · source_document_exact · c5356aba23a3 · miroir · c5356aba23a3
+- synthese.md · Source exacte · source_document_exact · 6d9631dd806e · miroir · 6d9631dd806e
+- p275.json · Source exacte · source_document_exact · e30bea994f82 · miroir · e30bea994f82
+- execution.json · Source exacte · source_document_exact · 2b5f46038cd0 · miroir · 2b5f46038cd0
+- index.html · Source exacte · source_document_exact · 5c8e902d11e1 · miroir · 5c8e902d11e1
+- protocole.json · Source exacte · source_document_exact · bb523e55674c · miroir · bb523e55674c
+- sceau.json · Source exacte · source_document_exact · e960b5a80fe6 · miroir · e960b5a80fe6
+- synthese.md · Source exacte · source_document_exact · 4d11cd0004f6 · miroir · 4d11cd0004f6
+- p276.json · Source exacte · source_document_exact · c3d49cf7195e · miroir · c3d49cf7195e
+- execution.json · Source exacte · source_document_exact · d99d7c8525c4 · miroir · d99d7c8525c4
+- index.html · Source exacte · source_document_exact · 2a5a9bd77202 · miroir · 2a5a9bd77202
+- protocole.json · Source exacte · source_document_exact · 86988b2cdb4e · miroir · 86988b2cdb4e
+- sceau.json · Source exacte · source_document_exact · 84908eb9f7f4 · miroir · 84908eb9f7f4
+- synthese.md · Source exacte · source_document_exact · bf0cec00505d · miroir · bf0cec00505d
+- p277.json · Source exacte · source_document_exact · 889f58f05f39 · miroir · 889f58f05f39
+- execution.json · Source exacte · source_document_exact · 3a13337e28cc · miroir · 3a13337e28cc
+- index.html · Source exacte · source_document_exact · 0e8f5959e0ca · miroir · 0e8f5959e0ca
+- protocole.json · Source exacte · source_document_exact · e2840028e0e4 · miroir · e2840028e0e4
+- sceau.json · Source exacte · source_document_exact · 4b66e71e2c91 · miroir · 4b66e71e2c91
+- synthese.md · Source exacte · source_document_exact · 463e21a12ab5 · miroir · 463e21a12ab5
+- p278.json · Source exacte · source_document_exact · b109aca2d025 · miroir · b109aca2d025
+- execution.json · Source exacte · source_document_exact · c7dfbd716f36 · miroir · c7dfbd716f36
+- index.html · Source exacte · source_document_exact · 833ffbbd8de9 · miroir · 833ffbbd8de9
+- protocole.json · Source exacte · source_document_exact · f47891029562 · miroir · f47891029562
+- sceau.json · Source exacte · source_document_exact · 6826ad9ad204 · miroir · 6826ad9ad204
+- synthese.md · Source exacte · source_document_exact · 8d71d882a71f · miroir · 8d71d882a71f
+- p279.json · Source exacte · source_document_exact · a53d0567b875 · miroir · a53d0567b875
+- execution.json · Source exacte · source_document_exact · 25fdd5bec484 · miroir · 25fdd5bec484
+- index.html · Source exacte · source_document_exact · 48ac86761af2 · miroir · 48ac86761af2
+- protocole.json · Source exacte · source_document_exact · 2dcb169fc192 · miroir · 2dcb169fc192
+- sceau.json · Source exacte · source_document_exact · d037ee333d0f · miroir · d037ee333d0f
+- synthese.md · Source exacte · source_document_exact · aff03f51dfdb · miroir · aff03f51dfdb
+- p280.json · Source exacte · source_document_exact · 4f49f4c76efc · miroir · 4f49f4c76efc
+- execution.json · Source exacte · source_document_exact · 2a245fbdec2c · miroir · 2a245fbdec2c
+- index.html · Source exacte · source_document_exact · 2d1b9ff2ff97 · miroir · 2d1b9ff2ff97
+- protocole.json · Source exacte · source_document_exact · 8780f3b9e013 · miroir · 8780f3b9e013
+- sceau.json · Source exacte · source_document_exact · 814ce4de74e2 · miroir · 814ce4de74e2
+- synthese.md · Source exacte · source_document_exact · 5834accae112 · miroir · 5834accae112
+- p281.json · Source exacte · source_document_exact · 145144560f43 · miroir · 145144560f43
+- execution.json · Source exacte · source_document_exact · fba16bfc8abb · miroir · fba16bfc8abb
+- index.html · Source exacte · source_document_exact · 44594c856b41 · miroir · 44594c856b41
+- protocole.json · Source exacte · source_document_exact · a4b3acffa556 · miroir · a4b3acffa556
+- sceau.json · Source exacte · source_document_exact · 35b13a3298fc · miroir · 35b13a3298fc
+- synthese.md · Source exacte · source_document_exact · dd58b3bb318d · miroir · dd58b3bb318d
+- p282.json · Source exacte · source_document_exact · b20eaf3b519e · miroir · b20eaf3b519e
+- execution.json · Source exacte · source_document_exact · b51ecd77aa05 · miroir · b51ecd77aa05
+- index.html · Source exacte · source_document_exact · 85120a13cde1 · miroir · 85120a13cde1
+- protocole.json · Source exacte · source_document_exact · b7d026e3aa60 · miroir · b7d026e3aa60
+- sceau.json · Source exacte · source_document_exact · d5df46918c5e · miroir · d5df46918c5e
+- synthese.md · Source exacte · source_document_exact · 7c0a91f008de · miroir · 7c0a91f008de
+- p283.json · Source exacte · source_document_exact · 7586b8a1834a · miroir · 7586b8a1834a
+- execution.json · Source exacte · source_document_exact · f1f748378e29 · miroir · f1f748378e29
+- index.html · Source exacte · source_document_exact · 8b6a175164c2 · miroir · 8b6a175164c2
+- protocole.json · Source exacte · source_document_exact · c1c4d709606b · miroir · c1c4d709606b
+- sceau.json · Source exacte · source_document_exact · b1ec6215d387 · miroir · b1ec6215d387
+- synthese.md · Source exacte · source_document_exact · afe9e966fdb4 · miroir · afe9e966fdb4
+- p284.json · Source exacte · source_document_exact · 34b1d58b130b · miroir · 34b1d58b130b
+- execution.json · Source exacte · source_document_exact · 1f48ae4d5512 · miroir · 1f48ae4d5512
+- index.html · Source exacte · source_document_exact · d4933412294a · miroir · d4933412294a
+- protocole.json · Source exacte · source_document_exact · 0c4144d51679 · miroir · 0c4144d51679
+- sceau.json · Source exacte · source_document_exact · c6f41b8e9a61 · miroir · c6f41b8e9a61
+- synthese.md · Source exacte · source_document_exact · a670b33658a2 · miroir · a670b33658a2
+- p285.json · Source exacte · source_document_exact · 5ab335c72c41 · miroir · 5ab335c72c41
+- execution.json · Source exacte · source_document_exact · 90e4f06cfd73 · miroir · 90e4f06cfd73
+- index.html · Source exacte · source_document_exact · 681d47d5292c · miroir · 681d47d5292c
+- protocole.json · Source exacte · source_document_exact · fac5459edb0f · miroir · fac5459edb0f
+- sceau.json · Source exacte · source_document_exact · 03973176d78c · miroir · 03973176d78c
+- synthese.md · Source exacte · source_document_exact · 8f1045a7a042 · miroir · 8f1045a7a042
+- p286.json · Source exacte · source_document_exact · 61dc670d9842 · miroir · 61dc670d9842
+- execution.json · Source exacte · source_document_exact · 112c2b7fa30f · miroir · 112c2b7fa30f
+- index.html · Source exacte · source_document_exact · e8e2fbab1679 · miroir · e8e2fbab1679
+- protocole.json · Source exacte · source_document_exact · 5e7e1c209b98 · miroir · 5e7e1c209b98
+- sceau.json · Source exacte · source_document_exact · 1b0bce1bbea8 · miroir · 1b0bce1bbea8
+- synthese.md · Source exacte · source_document_exact · 63f43bb12152 · miroir · 63f43bb12152
+- p288.json · Source exacte · source_document_exact · 3b717345f49f · miroir · 3b717345f49f
+- execution.json · Source exacte · source_document_exact · e02e1437001b · miroir · e02e1437001b
+- index.html · Source exacte · source_document_exact · 01aadd38490e · miroir · 01aadd38490e
+- protocole.json · Source exacte · source_document_exact · 396d12c54dfa · miroir · 396d12c54dfa
+- sceau.json · Source exacte · source_document_exact · dd827fe375d2 · miroir · dd827fe375d2
+- synthese.md · Source exacte · source_document_exact · 4d02274f14f5 · miroir · 4d02274f14f5
+- p289.json · Source exacte · source_document_exact · e415c05c25ff · miroir · e415c05c25ff
+- execution.json · Source exacte · source_document_exact · 398a2cd79f6e · miroir · 398a2cd79f6e
+- index.html · Source exacte · source_document_exact · 4f80ee274974 · miroir · 4f80ee274974
+- protocole.json · Source exacte · source_document_exact · 804f593e8782 · miroir · 804f593e8782
+- sceau.json · Source exacte · source_document_exact · 63d94c456dff · miroir · 63d94c456dff
+- synthese.md · Source exacte · source_document_exact · e51b1d03e181 · miroir · e51b1d03e181
+- p290.json · Source exacte · source_document_exact · 81cebd2720f6 · miroir · 81cebd2720f6
+- execution.json · Source exacte · source_document_exact · cc582da8b89e · miroir · cc582da8b89e
+- index.html · Source exacte · source_document_exact · 27a98bffa8ea · miroir · 27a98bffa8ea
+- protocole.json · Source exacte · source_document_exact · f9136babe3a0 · miroir · f9136babe3a0
+- sceau.json · Source exacte · source_document_exact · 32c5f1f30186 · miroir · 32c5f1f30186
+- synthese.md · Source exacte · source_document_exact · 0219474eecec · miroir · 0219474eecec
+- p291.json · Source exacte · source_document_exact · aba3c04d43e9 · miroir · aba3c04d43e9
+- p291_analyse_finale.json · Source exacte · source_document_exact · ed267c97022d · miroir · ed267c97022d
+- execution.json · Source exacte · source_document_exact · f7f75f7f0ba1 · miroir · f7f75f7f0ba1
+- execution_finale.json · Source exacte · source_document_exact · 6f43b715f600 · miroir · 6f43b715f600
+- index.html · Source exacte · source_document_exact · 2eac93d95988 · miroir · 2eac93d95988
+- protocole.json · Source exacte · source_document_exact · db5477b69d3d · miroir · db5477b69d3d
+- resultat_final.html · Source exacte · source_document_exact · c597608ff53b · miroir · c597608ff53b
+- sceau.json · Source exacte · source_document_exact · 752339541fa0 · miroir · 752339541fa0
+- synthese.md · Source exacte · source_document_exact · 51fd9339377b · miroir · 51fd9339377b
+- synthese_finale.md · Source exacte · source_document_exact · 513b00c63628 · miroir · 513b00c63628
+- p292.json · Source exacte · source_document_exact · 96e3161480b7 · miroir · 96e3161480b7
+- p292_analyse_finale.json · Source exacte · source_document_exact · b13e70d6f4ee · miroir · b13e70d6f4ee
+- execution.json · Source exacte · source_document_exact · 7ebe264dfe9d · miroir · 7ebe264dfe9d
+- execution_finale.json · Source exacte · source_document_exact · cb051ae91efb · miroir · cb051ae91efb
+- index.html · Source exacte · source_document_exact · d07fd7c943e4 · miroir · d07fd7c943e4
+- protocole.json · Source exacte · source_document_exact · 0fbbb192cef8 · miroir · 0fbbb192cef8
+- resultat_final.html · Source exacte · source_document_exact · 9857892401c6 · miroir · 9857892401c6
+- sceau.json · Source exacte · source_document_exact · 72e2381ea09b · miroir · 72e2381ea09b
+- synthese.md · Source exacte · source_document_exact · 42b5ec363fdf · miroir · 42b5ec363fdf
+- synthese_finale.md · Source exacte · source_document_exact · bc97ace691b0 · miroir · bc97ace691b0
+- p293.json · Source exacte · source_document_exact · bc822cb67d64 · miroir · bc822cb67d64
+- p293_analyse_finale.json · Source exacte · source_document_exact · def3a6ae2e36 · miroir · def3a6ae2e36
+- execution.json · Source exacte · source_document_exact · 872d4ed32452 · miroir · 872d4ed32452
+- execution_finale.json · Source exacte · source_document_exact · 23195dc69012 · miroir · 23195dc69012
+- index.html · Source exacte · source_document_exact · 419dad4b7d29 · miroir · 419dad4b7d29
+- protocole.json · Source exacte · source_document_exact · 633e9b141f5a · miroir · 633e9b141f5a
+- resultat_final.html · Source exacte · source_document_exact · 93912b642d20 · miroir · 93912b642d20
+- sceau.json · Source exacte · source_document_exact · 4b7d80f280c6 · miroir · 4b7d80f280c6
+- synthese.md · Source exacte · source_document_exact · 75ca85f66ed6 · miroir · 75ca85f66ed6
+- synthese_finale.md · Source exacte · source_document_exact · 797dd450c5de · miroir · 797dd450c5de
+- p294.json · Source exacte · source_document_exact · 3099948c80f6 · miroir · 3099948c80f6
+- p294_analyse_finale.json · Source exacte · source_document_exact · a8e45e6768a1 · miroir · a8e45e6768a1
+- execution.json · Source exacte · source_document_exact · 845c1831e8d1 · miroir · 845c1831e8d1
+- execution_finale.json · Source exacte · source_document_exact · 872216c3daad · miroir · 872216c3daad
+- index.html · Source exacte · source_document_exact · 474872ebdea7 · miroir · 474872ebdea7
+- protocole.json · Source exacte · source_document_exact · b48b47cba39f · miroir · b48b47cba39f
+- resultat_final.html · Source exacte · source_document_exact · e8578f074fef · miroir · e8578f074fef
+- sceau.json · Source exacte · source_document_exact · 8a01fb38fc77 · miroir · 8a01fb38fc77
+- synthese.md · Source exacte · source_document_exact · 4c5960d89455 · miroir · 4c5960d89455
+- synthese_finale.md · Source exacte · source_document_exact · 27d291b8c8f4 · miroir · 27d291b8c8f4
+- p295.json · Source exacte · source_document_exact · 506c9d2802d4 · miroir · 506c9d2802d4
+- p295_analyse_finale.json · Source exacte · source_document_exact · 0992cfb19f1e · miroir · 0992cfb19f1e
+- execution.json · Source exacte · source_document_exact · 2495fb062449 · miroir · 2495fb062449
+- execution_finale.json · Source exacte · source_document_exact · 710907852573 · miroir · 710907852573
+- index.html · Source exacte · source_document_exact · 5df3d612f951 · miroir · 5df3d612f951
+- protocole.json · Source exacte · source_document_exact · db9131663105 · miroir · db9131663105
+- resultat_final.html · Source exacte · source_document_exact · f4f2992e652e · miroir · f4f2992e652e
+- sceau.json · Source exacte · source_document_exact · c8d69d7d4257 · miroir · c8d69d7d4257
+- synthese.md · Source exacte · source_document_exact · 859414ec1475 · miroir · 859414ec1475
+- synthese_finale.md · Source exacte · source_document_exact · e7fc678aeb2e · miroir · e7fc678aeb2e
+- p296_analyse_finale.json · Source exacte · source_document_exact · 85ee861eb965 · miroir · 85ee861eb965
+- execution.json · Source exacte · source_document_exact · 0cfe9c64fe28 · miroir · 0cfe9c64fe28
+- execution_finale.json · Source exacte · source_document_exact · 044053b11ee5 · miroir · 044053b11ee5
+- protocole.json · Source exacte · source_document_exact · e2ee940d0b1e · miroir · e2ee940d0b1e
+- resultat_final.html · Source exacte · source_document_exact · 8bf149573894 · miroir · 8bf149573894
+- sceau.json · Source exacte · source_document_exact · d23fa6b9407e · miroir · d23fa6b9407e
+- synthese_finale.md · Source exacte · source_document_exact · 3ea9e5289361 · miroir · 3ea9e5289361
+- p297_analyse_finale.json · Source exacte · source_document_exact · 8988db522ad5 · miroir · 8988db522ad5
+- execution.json · Source exacte · source_document_exact · 27374fd981fe · miroir · 27374fd981fe
+- execution_finale.json · Source exacte · source_document_exact · fd6b0b205779 · miroir · fd6b0b205779
+- protocole.json · Source exacte · source_document_exact · a67c9a92b1aa · miroir · a67c9a92b1aa
+- resultat_final.html · Source exacte · source_document_exact · a82ce4fa63ab · miroir · a82ce4fa63ab
+- sceau.json · Source exacte · source_document_exact · 2628af0ada2f · miroir · 2628af0ada2f
+- synthese_finale.md · Source exacte · source_document_exact · f48b11a26bb4 · miroir · f48b11a26bb4
+- p298_analyse_finale.json · Source exacte · source_document_exact · 61e70b62a43f · miroir · 61e70b62a43f
+- execution.json · Source exacte · source_document_exact · a74213a6f634 · miroir · a74213a6f634
+- execution_finale.json · Source exacte · source_document_exact · 3e9387d8081f · miroir · 3e9387d8081f
+- protocole.json · Source exacte · source_document_exact · 1cf9b401401a · miroir · 1cf9b401401a
+- resultat_final.html · Source exacte · source_document_exact · fccce683b70e · miroir · fccce683b70e
+- sceau.json · Source exacte · source_document_exact · 698e26ae984e · miroir · 698e26ae984e
+- synthese_finale.md · Source exacte · source_document_exact · a8a033d925ab · miroir · a8a033d925ab
+- p299_analyse_finale.json · Source exacte · source_document_exact · 2ef752a3bbd6 · miroir · 2ef752a3bbd6
+- execution.json · Source exacte · source_document_exact · 7875aefbe195 · miroir · 7875aefbe195
+- execution_finale.json · Source exacte · source_document_exact · 9855402f2ed8 · miroir · 9855402f2ed8
+- protocole.json · Source exacte · source_document_exact · b2b8ea90ebfb · miroir · b2b8ea90ebfb
+- resultat_final.html · Source exacte · source_document_exact · 9a55e36fc093 · miroir · 9a55e36fc093
+- sceau.json · Source exacte · source_document_exact · 2804675671eb · miroir · 2804675671eb
+- synthese_finale.md · Source exacte · source_document_exact · 0cc868c58f17 · miroir · 0cc868c58f17
+- p300_analyse_finale.json · Source exacte · source_document_exact · a9afe2c000bb · miroir · a9afe2c000bb
+- execution.json · Source exacte · source_document_exact · 8fa2dedcbd11 · miroir · 8fa2dedcbd11
+- execution_finale.json · Source exacte · source_document_exact · ead5d801d078 · miroir · ead5d801d078
+- protocole.json · Source exacte · source_document_exact · 356b369da0f3 · miroir · 356b369da0f3
+- resultat_final.html · Source exacte · source_document_exact · 20269e677131 · miroir · 20269e677131
+- sceau.json · Source exacte · source_document_exact · 703a1d2ff362 · miroir · 703a1d2ff362
+- synthese_finale.md · Source exacte · source_document_exact · 89b8620844b9 · miroir · 89b8620844b9
+- p301_analyse_finale.json · Source exacte · source_document_exact · a0dcff32dd68 · miroir · a0dcff32dd68
+- execution.json · Source exacte · source_document_exact · ab309e404ac9 · miroir · ab309e404ac9
+- execution_finale.json · Source exacte · source_document_exact · ae5ec1af98fa · miroir · ae5ec1af98fa
+- protocole.json · Source exacte · source_document_exact · 694ffd9132b8 · miroir · 694ffd9132b8
+- resultat_final.html · Source exacte · source_document_exact · 93090b8c8725 · miroir · 93090b8c8725
+- sceau.json · Source exacte · source_document_exact · 841036991092 · miroir · 841036991092
+- synthese_finale.md · Source exacte · source_document_exact · 4668e1760101 · miroir · 4668e1760101
+- p302_analyse_finale.json · Source exacte · source_document_exact · c27b81e6dc5c · miroir · c27b81e6dc5c
+- execution.json · Source exacte · source_document_exact · 7becda4be6a7 · miroir · 7becda4be6a7
+- execution_finale.json · Source exacte · source_document_exact · 7adff07ce9ae · miroir · 7adff07ce9ae
+- protocole.json · Source exacte · source_document_exact · a471e046da3d · miroir · a471e046da3d
+- resultat_final.html · Source exacte · source_document_exact · 57629a788a27 · miroir · 57629a788a27
+- sceau.json · Source exacte · source_document_exact · 97122c7fe71a · miroir · 97122c7fe71a
+- synthese_finale.md · Source exacte · source_document_exact · 55430f2aec98 · miroir · 55430f2aec98
+- p303_analyse_finale.json · Source exacte · source_document_exact · a5b2f1b10f41 · miroir · a5b2f1b10f41
+- execution.json · Source exacte · source_document_exact · cf98d863f8da · miroir · cf98d863f8da
+- execution_finale.json · Source exacte · source_document_exact · f1d1e147fa3d · miroir · f1d1e147fa3d
+- protocole.json · Source exacte · source_document_exact · 88cc8bf084ec · miroir · 88cc8bf084ec
+- resultat_final.html · Source exacte · source_document_exact · d1647dffdf54 · miroir · d1647dffdf54
+- sceau.json · Source exacte · source_document_exact · f433eade3ff9 · miroir · f433eade3ff9
+- synthese_finale.md · Source exacte · source_document_exact · 6c8987e333e4 · miroir · 6c8987e333e4
+- p304_analyse_finale.json · Source exacte · source_document_exact · 87820fff23b7 · miroir · 87820fff23b7
+- execution.json · Source exacte · source_document_exact · 8481ebe07e76 · miroir · 8481ebe07e76
+- execution_finale.json · Source exacte · source_document_exact · 549f4af68ab2 · miroir · 549f4af68ab2
+- protocole.json · Source exacte · source_document_exact · 29d5495dbdf8 · miroir · 29d5495dbdf8
+- resultat_final.html · Source exacte · source_document_exact · 06087e2f6ce3 · miroir · 06087e2f6ce3
+- sceau.json · Source exacte · source_document_exact · 230d5632de47 · miroir · 230d5632de47
+- synthese_finale.md · Source exacte · source_document_exact · 665ec0f47824 · miroir · 665ec0f47824
+- p305_analyse_finale.json · Source exacte · source_document_exact · f9d491fb8e31 · miroir · f9d491fb8e31
+- execution.json · Source exacte · source_document_exact · d657dc98811b · miroir · d657dc98811b
+- execution_finale.json · Source exacte · source_document_exact · 9c3ae28439ee · miroir · 9c3ae28439ee
+- protocole.json · Source exacte · source_document_exact · 063bff3928ca · miroir · 063bff3928ca
+- resultat_final.html · Source exacte · source_document_exact · 81b72607d00a · miroir · 81b72607d00a
+- sceau.json · Source exacte · source_document_exact · 20295c3432c3 · miroir · 20295c3432c3
+- synthese_finale.md · Source exacte · source_document_exact · b214b2becb1a · miroir · b214b2becb1a
+- p306_analyse_finale.json · Source exacte · source_document_exact · e793465ebc8a · miroir · e793465ebc8a
+- execution.json · Source exacte · source_document_exact · 83f35c4243bd · miroir · 83f35c4243bd
+- execution_finale.json · Source exacte · source_document_exact · 2dc030308e8f · miroir · 2dc030308e8f
+- protocole.json · Source exacte · source_document_exact · 92d7618feea2 · miroir · 92d7618feea2
+- resultat_final.html · Source exacte · source_document_exact · 28e9f6ccd59b · miroir · 28e9f6ccd59b
+- sceau.json · Source exacte · source_document_exact · 287337a111eb · miroir · 287337a111eb
+- synthese_finale.md · Source exacte · source_document_exact · 4cae28a8dee4 · miroir · 4cae28a8dee4
+- p307_analyse_finale.json · Source exacte · source_document_exact · 3e532936710d · miroir · 3e532936710d
+- execution.json · Source exacte · source_document_exact · 1c80f2f47805 · miroir · 1c80f2f47805
+- execution_finale.json · Source exacte · source_document_exact · 150004b682df · miroir · 150004b682df
+- protocole.json · Source exacte · source_document_exact · 498d6e0e35f4 · miroir · 498d6e0e35f4
+- resultat_final.html · Source exacte · source_document_exact · b55c4c794d00 · miroir · b55c4c794d00
+- sceau.json · Source exacte · source_document_exact · 5f19cb5d190c · miroir · 5f19cb5d190c
+- synthese_finale.md · Source exacte · source_document_exact · b84e8c17d428 · miroir · b84e8c17d428
+- p314_analyse_finale.json · Source exacte · source_document_exact · 44db35c29cfe · miroir · 44db35c29cfe
+- execution.json · Source exacte · source_document_exact · e9a9ff0222a2 · miroir · e9a9ff0222a2
+- execution_finale.json · Source exacte · source_document_exact · 5a6be82d5c50 · miroir · 5a6be82d5c50
+- protocole.json · Source exacte · source_document_exact · 206d3c62be13 · miroir · 206d3c62be13
+- resultat_final.html · Source exacte · source_document_exact · d840632797fc · miroir · d840632797fc
+- sceau.json · Source exacte · source_document_exact · da78e70a755d · miroir · da78e70a755d
+- synthese_finale.md · Source exacte · source_document_exact · 913ceb277d80 · miroir · 913ceb277d80
+- p316_analyse_finale.json · Source exacte · source_document_exact · 43ebb4cc6eb3 · miroir · 43ebb4cc6eb3
+- execution.json · Source exacte · source_document_exact · 6e9efdc2eee6 · miroir · 6e9efdc2eee6
+- execution_finale.json · Source exacte · source_document_exact · 09b42056bbd4 · miroir · 09b42056bbd4
+- protocole.json · Source exacte · source_document_exact · fa13595f5b5e · miroir · fa13595f5b5e
+- resultat_final.html · Source exacte · source_document_exact · d8a9494e35d6 · miroir · d8a9494e35d6
+- sceau.json · Source exacte · source_document_exact · 1e2a311b116e · miroir · 1e2a311b116e
+- synthese_finale.md · Source exacte · source_document_exact · 6525c58eeb25 · miroir · 6525c58eeb25
+- p317_analyse_finale.json · Source exacte · source_document_exact · f15e407254e3 · miroir · f15e407254e3
+- execution.json · Source exacte · source_document_exact · cf5f23d5b201 · miroir · cf5f23d5b201
+- execution_finale.json · Source exacte · source_document_exact · 9dd8f076fb38 · miroir · 9dd8f076fb38
+- protocole.json · Source exacte · source_document_exact · 38c0250dfe9a · miroir · 38c0250dfe9a
+- resultat_final.html · Source exacte · source_document_exact · 65c3e03e9110 · miroir · 65c3e03e9110
+- sceau.json · Source exacte · source_document_exact · f4cf45eb6689 · miroir · f4cf45eb6689
+- synthese_finale.md · Source exacte · source_document_exact · 9943f4dd6833 · miroir · 9943f4dd6833
+- p318_analyse_finale.json · Source exacte · source_document_exact · 78169dbe03c4 · miroir · 78169dbe03c4
+- execution.json · Source exacte · source_document_exact · 73887ea6cead · miroir · 73887ea6cead
+- execution_finale.json · Source exacte · source_document_exact · fd504875f66f · miroir · fd504875f66f
+- protocole.json · Source exacte · source_document_exact · 82c09a98a80e · miroir · 82c09a98a80e
+- resultat_final.html · Source exacte · source_document_exact · abd629101a12 · miroir · abd629101a12
+- sceau.json · Source exacte · source_document_exact · f2be313d56d5 · miroir · f2be313d56d5
+- synthese_finale.md · Source exacte · source_document_exact · 6f9ed95c5a9b · miroir · 6f9ed95c5a9b
+- p319_analyse_finale.json · Source exacte · source_document_exact · f02833bedd28 · miroir · f02833bedd28
+- execution.json · Source exacte · source_document_exact · 7fa7a558b392 · miroir · 7fa7a558b392
+- execution_finale.json · Source exacte · source_document_exact · c7242756278c · miroir · c7242756278c
+- protocole.json · Source exacte · source_document_exact · 53225b0b248a · miroir · 53225b0b248a
+- resultat_final.html · Source exacte · source_document_exact · c7010906a1c3 · miroir · c7010906a1c3
+- sceau.json · Source exacte · source_document_exact · 35777d88e08a · miroir · 35777d88e08a
+- synthese_finale.md · Source exacte · source_document_exact · 31a2506406c3 · miroir · 31a2506406c3
+- p320_analyse_finale.json · Source exacte · source_document_exact · 4c8394c881af · miroir · 4c8394c881af
+- execution.json · Source exacte · source_document_exact · 5ae7e0d8488a · miroir · 5ae7e0d8488a
+- execution_finale.json · Source exacte · source_document_exact · a195429be042 · miroir · a195429be042
+- protocole.json · Source exacte · source_document_exact · b873720ac13c · miroir · b873720ac13c
+- resultat_final.html · Source exacte · source_document_exact · fb8e6aba90f5 · miroir · fb8e6aba90f5
+- sceau.json · Source exacte · source_document_exact · 56401b0d9348 · miroir · 56401b0d9348
+- synthese_finale.md · Source exacte · source_document_exact · 6ca4d9ed1d5d · miroir · 6ca4d9ed1d5d
+- p321_analyse_finale.json · Source exacte · source_document_exact · 0965d1546131 · miroir · 0965d1546131
+- execution.json · Source exacte · source_document_exact · e271d019fabd · miroir · e271d019fabd
+- execution_finale.json · Source exacte · source_document_exact · 4ef65137abd3 · miroir · 4ef65137abd3
+- protocole.json · Source exacte · source_document_exact · 675fb173f05d · miroir · 675fb173f05d
+- resultat_final.html · Source exacte · source_document_exact · df26aa9f11a2 · miroir · df26aa9f11a2
+- sceau.json · Source exacte · source_document_exact · 7e18e475c4b5 · miroir · 7e18e475c4b5
+- synthese_finale.md · Source exacte · source_document_exact · 0ce4025961f6 · miroir · 0ce4025961f6
+- p322_analyse_finale.json · Source exacte · source_document_exact · b5d7bd2ad2b5 · miroir · b5d7bd2ad2b5
+- execution.json · Source exacte · source_document_exact · c0869cbce3ef · miroir · c0869cbce3ef
+- execution_finale.json · Source exacte · source_document_exact · 5dd5427771d0 · miroir · 5dd5427771d0
+- protocole.json · Source exacte · source_document_exact · 76a0ef294a45 · miroir · 76a0ef294a45
+- resultat_final.html · Source exacte · source_document_exact · 184bc4c96487 · miroir · 184bc4c96487
+- sceau.json · Source exacte · source_document_exact · b29e18381b21 · miroir · b29e18381b21
+- synthese_finale.md · Source exacte · source_document_exact · eeba6a74aa9d · miroir · eeba6a74aa9d
+- p323_analyse_finale.json · Source exacte · source_document_exact · e9913a53806b · miroir · e9913a53806b
+- execution.json · Source exacte · source_document_exact · c6d035008f8e · miroir · c6d035008f8e
+- execution_finale.json · Source exacte · source_document_exact · 11bb410aff3c · miroir · 11bb410aff3c
+- protocole.json · Source exacte · source_document_exact · b55fb7091a1b · miroir · b55fb7091a1b
+- resultat_final.html · Source exacte · source_document_exact · 4f3e33ce14bf · miroir · 4f3e33ce14bf
+- sceau.json · Source exacte · source_document_exact · 84a2c5b750ae · miroir · 84a2c5b750ae
+- synthese_finale.md · Source exacte · source_document_exact · fcea29695d5c · miroir · fcea29695d5c
+- p324_analyse_finale.json · Source exacte · source_document_exact · 46b4d7fa3a70 · miroir · 46b4d7fa3a70
+- execution.json · Source exacte · source_document_exact · 9770517fc2a0 · miroir · 9770517fc2a0
+- execution_finale.json · Source exacte · source_document_exact · 77b233d034fd · miroir · 77b233d034fd
+- protocole.json · Source exacte · source_document_exact · 052fe36fbd75 · miroir · 052fe36fbd75
+- resultat_final.html · Source exacte · source_document_exact · 6c950b2ad471 · miroir · 6c950b2ad471
+- sceau.json · Source exacte · source_document_exact · fcbb33ad3e1e · miroir · fcbb33ad3e1e
+- synthese_finale.md · Source exacte · source_document_exact · 22ae1742b1b7 · miroir · 22ae1742b1b7
+- p325_analyse_finale.json · Source exacte · source_document_exact · ed730df5060d · miroir · ed730df5060d
+- execution.json · Source exacte · source_document_exact · 0321ff31b514 · miroir · 0321ff31b514
+- execution_finale.json · Source exacte · source_document_exact · 41bd16c7ab45 · miroir · 41bd16c7ab45
+- protocole.json · Source exacte · source_document_exact · 096782527c05 · miroir · 096782527c05
+- resultat_final.html · Source exacte · source_document_exact · 60b9d50ad328 · miroir · 60b9d50ad328
+- sceau.json · Source exacte · source_document_exact · 466d87b9a89e · miroir · 466d87b9a89e
+- synthese_finale.md · Source exacte · source_document_exact · 283c8d39b7ad · miroir · 283c8d39b7ad
+- p326_analyse_finale.json · Source exacte · source_document_exact · e6b03cc96975 · miroir · e6b03cc96975
+- execution.json · Source exacte · source_document_exact · 0afbe30628be · miroir · 0afbe30628be
+- execution_finale.json · Source exacte · source_document_exact · de33e43cb234 · miroir · de33e43cb234
+- protocole.json · Source exacte · source_document_exact · 6614f8d87f40 · miroir · 6614f8d87f40
+- resultat_final.html · Source exacte · source_document_exact · de614dc0576d · miroir · de614dc0576d
+- sceau.json · Source exacte · source_document_exact · 0ce115e1e1aa · miroir · 0ce115e1e1aa
+- synthese_finale.md · Source exacte · source_document_exact · d32cbba88db1 · miroir · d32cbba88db1
+- p327_analyse_finale.json · Source exacte · source_document_exact · 2c889d7d0987 · miroir · 2c889d7d0987
+- execution.json · Source exacte · source_document_exact · d523e719e86e · miroir · d523e719e86e
+- execution_finale.json · Source exacte · source_document_exact · d0c7836950a0 · miroir · d0c7836950a0
+- protocole.json · Source exacte · source_document_exact · 6f60269bad73 · miroir · 6f60269bad73
+- resultat_final.html · Source exacte · source_document_exact · de736ad6efa3 · miroir · de736ad6efa3
+- sceau.json · Source exacte · source_document_exact · 66d0fc77157c · miroir · 66d0fc77157c
+- synthese_finale.md · Source exacte · source_document_exact · acc9af5f6cdb · miroir · acc9af5f6cdb
+- p328_analyse_finale.json · Source exacte · source_document_exact · b34fda5ad6fd · miroir · b34fda5ad6fd
+- execution.json · Source exacte · source_document_exact · 6e6151c588c1 · miroir · 6e6151c588c1
+- execution_finale.json · Source exacte · source_document_exact · 3b2f17c78439 · miroir · 3b2f17c78439
+- protocole.json · Source exacte · source_document_exact · 0ebbb7b53e59 · miroir · 0ebbb7b53e59
+- resultat_final.html · Source exacte · source_document_exact · 8577484df115 · miroir · 8577484df115
+- sceau.json · Source exacte · source_document_exact · 1f0fb90b4efb · miroir · 1f0fb90b4efb
+- synthese_finale.md · Source exacte · source_document_exact · 1814b11cfc15 · miroir · 1814b11cfc15
+- p329_analyse_finale.json · Source exacte · source_document_exact · 0d14f45efd4d · miroir · 0d14f45efd4d
+- execution.json · Source exacte · source_document_exact · 25f0066df9f2 · miroir · 25f0066df9f2
+- execution_finale.json · Source exacte · source_document_exact · 3d568cc2a6c1 · miroir · 3d568cc2a6c1
+- protocole.json · Source exacte · source_document_exact · ddcc24cd270b · miroir · ddcc24cd270b
+- resultat_final.html · Source exacte · source_document_exact · 74ce5ba71674 · miroir · 74ce5ba71674
+- sceau.json · Source exacte · source_document_exact · 6e4e1a5d86c4 · miroir · 6e4e1a5d86c4
+- synthese_finale.md · Source exacte · source_document_exact · 34479e6ff9ea · miroir · 34479e6ff9ea
+- p330_analyse_finale.json · Source exacte · source_document_exact · 07fed980fff2 · miroir · 07fed980fff2
+- execution.json · Source exacte · source_document_exact · fb7883cf9ec3 · miroir · fb7883cf9ec3
+- execution_finale.json · Source exacte · source_document_exact · 18e916e27f4a · miroir · 18e916e27f4a
+- protocole.json · Source exacte · source_document_exact · 2ded77a173cd · miroir · 2ded77a173cd
+- resultat_final.html · Source exacte · source_document_exact · aafb69256e34 · miroir · aafb69256e34
+- sceau.json · Source exacte · source_document_exact · b61f4a865a3a · miroir · b61f4a865a3a
+- synthese_finale.md · Source exacte · source_document_exact · 7fcb4e1e88e8 · miroir · 7fcb4e1e88e8
+- p331_analyse_finale.json · Source exacte · source_document_exact · 12ba4fb679e6 · miroir · 12ba4fb679e6
+- execution.json · Source exacte · source_document_exact · a8f850cc2cb4 · miroir · a8f850cc2cb4
+- execution_finale.json · Source exacte · source_document_exact · 67e981102bd7 · miroir · 67e981102bd7
+- protocole.json · Source exacte · source_document_exact · f32965d8cd78 · miroir · f32965d8cd78
+- resultat_final.html · Source exacte · source_document_exact · 0dfc40a4f3b5 · miroir · 0dfc40a4f3b5
+- sceau.json · Source exacte · source_document_exact · d2159b8fcace · miroir · d2159b8fcace
+- synthese_finale.md · Source exacte · source_document_exact · 272296de3d33 · miroir · 272296de3d33
+- p332_analyse_finale.json · Source exacte · source_document_exact · 707a2d041dc9 · miroir · 707a2d041dc9
+- execution.json · Source exacte · source_document_exact · 08242d93b7fe · miroir · 08242d93b7fe
+- execution_finale.json · Source exacte · source_document_exact · 7cc06f25ba02 · miroir · 7cc06f25ba02
+- protocole.json · Source exacte · source_document_exact · d508261014e4 · miroir · d508261014e4
+- resultat_final.html · Source exacte · source_document_exact · 2df628b70b12 · miroir · 2df628b70b12
+- sceau.json · Source exacte · source_document_exact · 97e1495fdd61 · miroir · 97e1495fdd61
+- synthese_finale.md · Source exacte · source_document_exact · eb563de99abb · miroir · eb563de99abb
+- p333_analyse_finale.json · Source exacte · source_document_exact · 2ed0a54b6a2d · miroir · 2ed0a54b6a2d
+- execution.json · Source exacte · source_document_exact · d283d34a1efa · miroir · d283d34a1efa
+- execution_finale.json · Source exacte · source_document_exact · e5e7a041c37c · miroir · e5e7a041c37c
+- protocole.json · Source exacte · source_document_exact · 5fb39db39000 · miroir · 5fb39db39000
+- resultat_final.html · Source exacte · source_document_exact · cf50188a7174 · miroir · cf50188a7174
+- sceau.json · Source exacte · source_document_exact · 5f3305dcba8b · miroir · 5f3305dcba8b
+- synthese_finale.md · Source exacte · source_document_exact · 03359c0a65c5 · miroir · 03359c0a65c5
+- p334_analyse_finale.json · Source exacte · source_document_exact · ef712e73e029 · miroir · ef712e73e029
+- execution.json · Source exacte · source_document_exact · e9b1c5808dc9 · miroir · e9b1c5808dc9
+- execution_finale.json · Source exacte · source_document_exact · 11f939c9d863 · miroir · 11f939c9d863
+- protocole.json · Source exacte · source_document_exact · 478834057deb · miroir · 478834057deb
+- resultat_final.html · Source exacte · source_document_exact · dc41506c9fe5 · miroir · dc41506c9fe5
+- sceau.json · Source exacte · source_document_exact · 995e5d588855 · miroir · 995e5d588855
+- synthese_finale.md · Source exacte · source_document_exact · f24653a0633b · miroir · f24653a0633b
+- p335_analyse_finale.json · Source exacte · source_document_exact · fa6f6de45ebe · miroir · fa6f6de45ebe
+- execution.json · Source exacte · source_document_exact · 3f1c0fcb72fe · miroir · 3f1c0fcb72fe
+- execution_finale.json · Source exacte · source_document_exact · 18d81ff8749e · miroir · 18d81ff8749e
+- protocole.json · Source exacte · source_document_exact · 61501257ba5d · miroir · 61501257ba5d
+- resultat_final.html · Source exacte · source_document_exact · 783eeab3bdd9 · miroir · 783eeab3bdd9
+- sceau.json · Source exacte · source_document_exact · 9c4f13790811 · miroir · 9c4f13790811
+- synthese_finale.md · Source exacte · source_document_exact · e4ccc5e8c217 · miroir · e4ccc5e8c217
+- p336_analyse_finale.json · Source exacte · source_document_exact · 95951e6be873 · miroir · 95951e6be873
+- execution.json · Source exacte · source_document_exact · a57ca9a4c19c · miroir · a57ca9a4c19c
+- execution_finale.json · Source exacte · source_document_exact · 8ec3a54cae4a · miroir · 8ec3a54cae4a
+- protocole.json · Source exacte · source_document_exact · 9e6f3463aa2a · miroir · 9e6f3463aa2a
+- resultat_final.html · Source exacte · source_document_exact · 89d83bfb0ecf · miroir · 89d83bfb0ecf
+- sceau.json · Source exacte · source_document_exact · 1b7439b81d49 · miroir · 1b7439b81d49
+- synthese_finale.md · Source exacte · source_document_exact · 2ef6e1ac2093 · miroir · 2ef6e1ac2093
+- p337_analyse_finale.json · Source exacte · source_document_exact · c23b165063b0 · miroir · c23b165063b0
+- execution.json · Source exacte · source_document_exact · b8ab20ad14ee · miroir · b8ab20ad14ee
+- execution_finale.json · Source exacte · source_document_exact · fd74a6781ff6 · miroir · fd74a6781ff6
+- protocole.json · Source exacte · source_document_exact · 675b316a85a8 · miroir · 675b316a85a8
+- resultat_final.html · Source exacte · source_document_exact · 96c4c140d2bb · miroir · 96c4c140d2bb
+- sceau.json · Source exacte · source_document_exact · c9c673941f9c · miroir · c9c673941f9c
+- synthese_finale.md · Source exacte · source_document_exact · fa369c6e0bf6 · miroir · fa369c6e0bf6
+- p338_analyse_finale.json · Source exacte · source_document_exact · 81966ac34777 · miroir · 81966ac34777
+- execution.json · Source exacte · source_document_exact · 22b484a4babf · miroir · 22b484a4babf
+- execution_finale.json · Source exacte · source_document_exact · ad9cb8f0ff44 · miroir · ad9cb8f0ff44
+- protocole.json · Source exacte · source_document_exact · 9ab9b7fdd8ad · miroir · 9ab9b7fdd8ad
+- resultat_final.html · Source exacte · source_document_exact · 16e3bfbdfba1 · miroir · 16e3bfbdfba1
+- sceau.json · Source exacte · source_document_exact · 47107a0dc1c8 · miroir · 47107a0dc1c8
+- synthese_finale.md · Source exacte · source_document_exact · 07156baf12b3 · miroir · 07156baf12b3
+- p339_analyse_finale.json · Source exacte · source_document_exact · 4268e48edc15 · miroir · 4268e48edc15
+- execution.json · Source exacte · source_document_exact · ac4cbc2fd261 · miroir · ac4cbc2fd261
+- execution_finale.json · Source exacte · source_document_exact · fc4341804138 · miroir · fc4341804138
+- protocole.json · Source exacte · source_document_exact · d8668691e9e9 · miroir · d8668691e9e9
+- resultat_final.html · Source exacte · source_document_exact · 11d86d2fa6f9 · miroir · 11d86d2fa6f9
+- sceau.json · Source exacte · source_document_exact · 5774f4986a5e · miroir · 5774f4986a5e
+- synthese_finale.md · Source exacte · source_document_exact · 0c2c2df2c09c · miroir · 0c2c2df2c09c
+- p340_analyse_finale.json · Source exacte · source_document_exact · e9af78a2b583 · miroir · e9af78a2b583
+- execution.json · Source exacte · source_document_exact · 033139f3cd38 · miroir · 033139f3cd38
+- execution_finale.json · Source exacte · source_document_exact · ad9017b5c570 · miroir · ad9017b5c570
+- protocole.json · Source exacte · source_document_exact · 39a16e3c0639 · miroir · 39a16e3c0639
+- resultat_final.html · Source exacte · source_document_exact · 37de83392128 · miroir · 37de83392128
+- sceau.json · Source exacte · source_document_exact · 107444d7088c · miroir · 107444d7088c
+- synthese_finale.md · Source exacte · source_document_exact · e7384e8f7ac2 · miroir · e7384e8f7ac2
+- p341_analyse_finale.json · Source exacte · source_document_exact · 537c5a7a0f80 · miroir · 537c5a7a0f80
+- execution.json · Source exacte · source_document_exact · bdcf13717b7d · miroir · bdcf13717b7d
+- execution_finale.json · Source exacte · source_document_exact · c0ceabf6e4e3 · miroir · c0ceabf6e4e3
+- protocole.json · Source exacte · source_document_exact · 16dc795e2a93 · miroir · 16dc795e2a93
+- resultat_final.html · Source exacte · source_document_exact · 72b78ce05f3d · miroir · 72b78ce05f3d
+- sceau.json · Source exacte · source_document_exact · 873bf09de5e3 · miroir · 873bf09de5e3
+- synthese_finale.md · Source exacte · source_document_exact · 72763d2fd41e · miroir · 72763d2fd41e
+- p342_analyse_finale.json · Source exacte · source_document_exact · a97946bb9beb · miroir · a97946bb9beb
+- execution.json · Source exacte · source_document_exact · 47b081a5c44c · miroir · 47b081a5c44c
+- execution_finale.json · Source exacte · source_document_exact · 13c5dc85cb87 · miroir · 13c5dc85cb87
+- protocole.json · Source exacte · source_document_exact · d7d5db9b5c27 · miroir · d7d5db9b5c27
+- resultat_final.html · Source exacte · source_document_exact · f37212830298 · miroir · f37212830298
+- sceau.json · Source exacte · source_document_exact · d7af3f50ae8e · miroir · d7af3f50ae8e
+- synthese_finale.md · Source exacte · source_document_exact · 1b2f3c885dc0 · miroir · 1b2f3c885dc0
+- p343_analyse_finale.json · Source exacte · source_document_exact · cebf9c765ba6 · miroir · cebf9c765ba6
+- execution.json · Source exacte · source_document_exact · 6d99719b0097 · miroir · 6d99719b0097
+- execution_finale.json · Source exacte · source_document_exact · c43481383d3e · miroir · c43481383d3e
+- protocole.json · Source exacte · source_document_exact · 939f5a681c23 · miroir · 939f5a681c23
+- resultat_final.html · Source exacte · source_document_exact · 26e2c4652503 · miroir · 26e2c4652503
+- sceau.json · Source exacte · source_document_exact · f83d01b55e58 · miroir · f83d01b55e58
+- synthese_finale.md · Source exacte · source_document_exact · 00ed0a314a66 · miroir · 00ed0a314a66
+- audit_manuelle_p344.md · Source exacte · source_document_exact · 63827f884dca · miroir · 63827f884dca
+- p344_analyse_finale.json · Source exacte · source_document_exact · 6617aa13e260 · miroir · 6617aa13e260
+- execution.json · Source exacte · source_document_exact · 3e310d69c39c · miroir · 3e310d69c39c
+- execution_finale.json · Source exacte · source_document_exact · 5bfd3d5e9ebe · miroir · 5bfd3d5e9ebe
+- protocole.json · Source exacte · source_document_exact · 96166b72b59d · miroir · 96166b72b59d
+- resultat_final.html · Source exacte · source_document_exact · 528f79f3b926 · miroir · 528f79f3b926
+- sceau.json · Source exacte · source_document_exact · 606712d0a22e · miroir · 606712d0a22e
+- synthese_finale.md · Source exacte · source_document_exact · 83ce3cb87cce · miroir · 83ce3cb87cce
+- p345_analyse_finale.json · Source exacte · source_document_exact · 7c03c9565086 · miroir · 7c03c9565086
+- execution.json · Source exacte · source_document_exact · de16ff60d6dd · miroir · de16ff60d6dd
+- execution_finale.json · Source exacte · source_document_exact · caa76be78b85 · miroir · caa76be78b85
+- protocole.json · Source exacte · source_document_exact · 27dde39a8d5b · miroir · 27dde39a8d5b
+- resultat_final.html · Source exacte · source_document_exact · ab65939dc07f · miroir · ab65939dc07f
+- sceau.json · Source exacte · source_document_exact · bd228b882a84 · miroir · bd228b882a84
+- synthese_finale.md · Source exacte · source_document_exact · e08d6271faaf · miroir · e08d6271faaf
+- p346_analyse_finale.json · Source exacte · source_document_exact · d7eedcb6aa88 · miroir · d7eedcb6aa88
+- execution.json · Source exacte · source_document_exact · 5071f1d29c2f · miroir · 5071f1d29c2f
+- execution_finale.json · Source exacte · source_document_exact · 3870e01912f2 · miroir · 3870e01912f2
+- protocole.json · Source exacte · source_document_exact · 4c28500a8f47 · miroir · 4c28500a8f47
+- resultat_final.html · Source exacte · source_document_exact · f875b35bbaac · miroir · f875b35bbaac
+- sceau.json · Source exacte · source_document_exact · daef48ce51a3 · miroir · daef48ce51a3
+- synthese_finale.md · Source exacte · source_document_exact · b44334f3fdc5 · miroir · b44334f3fdc5
+- p347_analyse_finale.json · Source exacte · source_document_exact · 7325e03b10f8 · miroir · 7325e03b10f8
+- execution.json · Source exacte · source_document_exact · b388e1d38140 · miroir · b388e1d38140
+- execution_finale.json · Source exacte · source_document_exact · 188258117cfd · miroir · 188258117cfd
+- protocole.json · Source exacte · source_document_exact · e13d08698016 · miroir · e13d08698016
+- resultat_final.html · Source exacte · source_document_exact · 192fdcb4762b · miroir · 192fdcb4762b
+- sceau.json · Source exacte · source_document_exact · cf507139f4bf · miroir · cf507139f4bf
+- synthese_finale.md · Source exacte · source_document_exact · 5aa03f51af73 · miroir · 5aa03f51af73
+- p348_analyse_finale.json · Source exacte · source_document_exact · e458616c9bb1 · miroir · e458616c9bb1
+- execution.json · Source exacte · source_document_exact · aeaa055d49d7 · miroir · aeaa055d49d7
+- execution_finale.json · Source exacte · source_document_exact · c234d2ffe79f · miroir · c234d2ffe79f
+- protocole.json · Source exacte · source_document_exact · 5288cd10bbae · miroir · 5288cd10bbae
+- resultat_final.html · Source exacte · source_document_exact · 6387e61c873d · miroir · 6387e61c873d
+- sceau.json · Source exacte · source_document_exact · 78304025b611 · miroir · 78304025b611
+- synthese_finale.md · Source exacte · source_document_exact · 85ce75edf9b5 · miroir · 85ce75edf9b5
+- p349_analyse_finale.json · Source exacte · source_document_exact · a2e6ffc0d70b · miroir · a2e6ffc0d70b
+- execution.json · Source exacte · source_document_exact · 0aadd18343a6 · miroir · 0aadd18343a6
+- execution_finale.json · Source exacte · source_document_exact · fd18f1dcf4ee · miroir · fd18f1dcf4ee
+- protocole.json · Source exacte · source_document_exact · 05c54a4afd24 · miroir · 05c54a4afd24
+- resultat_final.html · Source exacte · source_document_exact · 9948a7dcdea6 · miroir · 9948a7dcdea6
+- sceau.json · Source exacte · source_document_exact · 6db492cf6b1a · miroir · 6db492cf6b1a
+- synthese_finale.md · Source exacte · source_document_exact · 6fd05b27d2d2 · miroir · 6fd05b27d2d2
+- incident_route_audit.json · Source exacte · source_document_exact · 0805837df40c · miroir · 0805837df40c
+- execution.json · Source exacte · source_document_exact · e3141926c46e · miroir · e3141926c46e
+- execution_finale.json · Source exacte · source_document_exact · dd3d133a51a3 · miroir · dd3d133a51a3
+- incident_manifest_sha256.json · Source exacte · source_document_exact · 1a85da4c3cac · miroir · 1a85da4c3cac
+- protocole.json · Source exacte · source_document_exact · a0467b7bc73e · miroir · a0467b7bc73e
+- resultat_final.html · Source exacte · source_document_exact · 45f6a96b8b44 · miroir · 45f6a96b8b44
+- sceau.json · Source exacte · source_document_exact · 8029f41e2f8e · miroir · 8029f41e2f8e
+- synthese_finale.md · Source exacte · source_document_exact · ac1ed7ad0545 · miroir · ac1ed7ad0545
+- p351_analyse_finale.json · Source exacte · source_document_exact · 40a8f7a7855e · miroir · 40a8f7a7855e
+- execution.json · Source exacte · source_document_exact · c60fb4721e72 · miroir · c60fb4721e72
+- execution_finale.json · Source exacte · source_document_exact · 4f63553e5ed0 · miroir · 4f63553e5ed0
+- protocole.json · Source exacte · source_document_exact · 384106cd7829 · miroir · 384106cd7829
+- resultat_final.html · Source exacte · source_document_exact · 05e9ea06969d · miroir · 05e9ea06969d
+- sceau.json · Source exacte · source_document_exact · 5587fefa21c7 · miroir · 5587fefa21c7
+- synthese_finale.md · Source exacte · source_document_exact · d4c8fa5b74b5 · miroir · d4c8fa5b74b5
+- p352_analyse_finale.json · Source exacte · source_document_exact · 472868be8b73 · miroir · 472868be8b73
+- execution.json · Source exacte · source_document_exact · 7ada3fb273ca · miroir · 7ada3fb273ca
+- execution_finale.json · Source exacte · source_document_exact · d9b26e6cb8d1 · miroir · d9b26e6cb8d1
+- protocole.json · Source exacte · source_document_exact · 30858134ed6c · miroir · 30858134ed6c
+- resultat_final.html · Source exacte · source_document_exact · b869795483b5 · miroir · b869795483b5
+- sceau.json · Source exacte · source_document_exact · 18fb74d14cc3 · miroir · 18fb74d14cc3
+- synthese_finale.md · Source exacte · source_document_exact · fa8e18d13b4a · miroir · fa8e18d13b4a
+- p353_analyse_finale.json · Source exacte · source_document_exact · 5340504daaa5 · miroir · 5340504daaa5
+- execution.json · Source exacte · source_document_exact · 60f7b3599b24 · miroir · 60f7b3599b24
+- execution_finale.json · Source exacte · source_document_exact · e0cfd2cd70f7 · miroir · e0cfd2cd70f7
+- protocole.json · Source exacte · source_document_exact · 903fd8f5d5b7 · miroir · 903fd8f5d5b7
+- resultat_final.html · Source exacte · source_document_exact · e533423915cb · miroir · e533423915cb
+- sceau.json · Source exacte · source_document_exact · fe74cd681c27 · miroir · fe74cd681c27
+- synthese_finale.md · Source exacte · source_document_exact · b55c64d68ccc · miroir · b55c64d68ccc
+- p354_analyse_finale.json · Source exacte · source_document_exact · c90fe887e986 · miroir · c90fe887e986
+- execution.json · Source exacte · source_document_exact · 4acd88e5e3a3 · miroir · 4acd88e5e3a3
+- execution_finale.json · Source exacte · source_document_exact · 77b556ac1626 · miroir · 77b556ac1626
+- protocole.json · Source exacte · source_document_exact · 97ef9c3a9b83 · miroir · 97ef9c3a9b83
+- resultat_final.html · Source exacte · source_document_exact · 1306ebb885c2 · miroir · 1306ebb885c2
+- sceau.json · Source exacte · source_document_exact · 3a6de5b66181 · miroir · 3a6de5b66181
+- synthese_finale.md · Source exacte · source_document_exact · 43c1a14dd48b · miroir · 43c1a14dd48b
+- p355_analyse_finale.json · Source exacte · source_document_exact · d48ad7bd605a · miroir · d48ad7bd605a
+- execution.json · Source exacte · source_document_exact · c87adacb2703 · miroir · c87adacb2703
+- execution_finale.json · Source exacte · source_document_exact · 5722671ae561 · miroir · 5722671ae561
+- protocole.json · Source exacte · source_document_exact · 91a19790c50a · miroir · 91a19790c50a
+- resultat_final.html · Source exacte · source_document_exact · 89a8ce189841 · miroir · 89a8ce189841
+- sceau.json · Source exacte · source_document_exact · 0fc1d41b1ca4 · miroir · 0fc1d41b1ca4
+- synthese_finale.md · Source exacte · source_document_exact · af36fd28dc2c · miroir · af36fd28dc2c
+- p356_analyse_finale.json · Source exacte · source_document_exact · f08f108e2ee1 · miroir · f08f108e2ee1
+- execution.json · Source exacte · source_document_exact · cacb00488607 · miroir · cacb00488607
+- execution_finale.json · Source exacte · source_document_exact · 0c7b9c6e4caf · miroir · 0c7b9c6e4caf
+- protocole.json · Source exacte · source_document_exact · 9f8fc2a33b96 · miroir · 9f8fc2a33b96
+- resultat_final.html · Source exacte · source_document_exact · 3cfe2b156777 · miroir · 3cfe2b156777
+- sceau.json · Source exacte · source_document_exact · b3c38c8ac9df · miroir · b3c38c8ac9df
+- synthese_finale.md · Source exacte · source_document_exact · 7bb0bd6a845d · miroir · 7bb0bd6a845d
+- p357_analyse_finale.json · Source exacte · source_document_exact · 654fb14eceee · miroir · 654fb14eceee
+- execution.json · Source exacte · source_document_exact · eac1d0b8adcb · miroir · eac1d0b8adcb
+- execution_finale.json · Source exacte · source_document_exact · e9ef59e56414 · miroir · e9ef59e56414
+- protocole.json · Source exacte · source_document_exact · 3a3b98b464ee · miroir · 3a3b98b464ee
+- resultat_final.html · Source exacte · source_document_exact · 52ebf3ea0889 · miroir · 52ebf3ea0889
+- sceau.json · Source exacte · source_document_exact · 35f090e030e7 · miroir · 35f090e030e7
+- synthese_finale.md · Source exacte · source_document_exact · 483f06fb51ca · miroir · 483f06fb51ca
+- p358_analyse_finale.json · Source exacte · source_document_exact · 44371802591a · miroir · 44371802591a
+- execution.json · Source exacte · source_document_exact · d2a3767829f8 · miroir · d2a3767829f8
+- execution_finale.json · Source exacte · source_document_exact · d50a9c683b65 · miroir · d50a9c683b65
+- protocole.json · Source exacte · source_document_exact · 35220e7dd6d1 · miroir · 35220e7dd6d1
+- resultat_final.html · Source exacte · source_document_exact · 36c0bf88d35d · miroir · 36c0bf88d35d
+- sceau.json · Source exacte · source_document_exact · 7944b3b87797 · miroir · 7944b3b87797
+- synthese_finale.md · Source exacte · source_document_exact · 32650f9be400 · miroir · 32650f9be400
+- p359_analyse_finale.json · Source exacte · source_document_exact · 60bd4fb8dabb · miroir · 60bd4fb8dabb
+- execution.json · Source exacte · source_document_exact · 440fb484e14d · miroir · 440fb484e14d
+- execution_finale.json · Source exacte · source_document_exact · 19bf6a8388a3 · miroir · 19bf6a8388a3
+- protocole.json · Source exacte · source_document_exact · 7e19d81350ed · miroir · 7e19d81350ed
+- resultat_final.html · Source exacte · source_document_exact · 2569095f3d15 · miroir · 2569095f3d15
+- sceau.json · Source exacte · source_document_exact · 50f96026dd5c · miroir · 50f96026dd5c
+- synthese_finale.md · Source exacte · source_document_exact · 468c3d650f87 · miroir · 468c3d650f87
+- addendum_interpretatif_P359_P360.md · Source exacte · source_document_exact · c139243b9898 · miroir · c139243b9898
+- p360_analyse_finale.json · Source exacte · source_document_exact · 6c3feff60343 · miroir · 6c3feff60343
+- execution.json · Source exacte · source_document_exact · 0d64e709ef33 · miroir · 0d64e709ef33
+- execution_finale.json · Source exacte · source_document_exact · 000205be4e14 · miroir · 000205be4e14
+- protocole.json · Source exacte · source_document_exact · 2b02bf89ce0b · miroir · 2b02bf89ce0b
+- resultat_final.html · Source exacte · source_document_exact · 8c24870273a1 · miroir · 8c24870273a1
+- sceau.json · Source exacte · source_document_exact · b0d5b1781c08 · miroir · b0d5b1781c08
+- synthese_finale.md · Source exacte · source_document_exact · cdc8086dd3e9 · miroir · cdc8086dd3e9
+- p361_analyse_finale.json · Source exacte · source_document_exact · cf3ef0b0f510 · miroir · cf3ef0b0f510
+- execution.json · Source exacte · source_document_exact · 20e849d44576 · miroir · 20e849d44576
+- execution_finale.json · Source exacte · source_document_exact · 6d9e8e2868d7 · miroir · 6d9e8e2868d7
+- protocole.json · Source exacte · source_document_exact · 5511f1ae8172 · miroir · 5511f1ae8172
+- resultat_final.html · Source exacte · source_document_exact · 1beb69b3139c · miroir · 1beb69b3139c
+- sceau.json · Source exacte · source_document_exact · 4174bbd58c63 · miroir · 4174bbd58c63
+- synthese_finale.md · Source exacte · source_document_exact · efdaa911fcb7 · miroir · efdaa911fcb7
+- p362_analyse_finale.json · Source exacte · source_document_exact · 8c098de267e0 · miroir · 8c098de267e0
+- execution.json · Source exacte · source_document_exact · 0ac8b13b7fca · miroir · 0ac8b13b7fca
+- execution_finale.json · Source exacte · source_document_exact · c17e338f61b7 · miroir · c17e338f61b7
+- protocole.json · Source exacte · source_document_exact · 1958c82ac7fe · miroir · 1958c82ac7fe
+- resultat_final.html · Source exacte · source_document_exact · b2d6a59b2602 · miroir · b2d6a59b2602
+- sceau.json · Source exacte · source_document_exact · 53cb52777d3a · miroir · 53cb52777d3a
+- synthese_finale.md · Source exacte · source_document_exact · a593c8249c38 · miroir · a593c8249c38
+- p363_analyse_finale.json · Source exacte · source_document_exact · b4402d6c8931 · miroir · b4402d6c8931
+- execution.json · Source exacte · source_document_exact · 03792b53cb16 · miroir · 03792b53cb16
+- execution_finale.json · Source exacte · source_document_exact · f5ea587c5911 · miroir · f5ea587c5911
+- protocole.json · Source exacte · source_document_exact · a2423d053704 · miroir · a2423d053704
+- resultat_final.html · Source exacte · source_document_exact · a5cf96e30247 · miroir · a5cf96e30247
+- sceau.json · Source exacte · source_document_exact · 0a1392feb289 · miroir · 0a1392feb289
+- synthese_finale.md · Source exacte · source_document_exact · 834c1dfaab19 · miroir · 834c1dfaab19
+- p364_analyse_finale.json · Source exacte · source_document_exact · c562fe665c0d · miroir · c562fe665c0d
+- execution.json · Source exacte · source_document_exact · ddd3827b6eaa · miroir · ddd3827b6eaa
+- execution_finale.json · Source exacte · source_document_exact · c5d65b3fa552 · miroir · c5d65b3fa552
+- protocole.json · Source exacte · source_document_exact · c36baaeb5a22 · miroir · c36baaeb5a22
+- resultat_final.html · Source exacte · source_document_exact · f62888ea3625 · miroir · f62888ea3625
+- sceau.json · Source exacte · source_document_exact · bb921ac74dde · miroir · bb921ac74dde
+- synthese_finale.md · Source exacte · source_document_exact · 87f18e6a8049 · miroir · 87f18e6a8049
+- amendment_A01.md · Source exacte · source_document_exact · 4fd7b1448d94 · miroir · 4fd7b1448d94
+- p366_analyse_finale.json · Source exacte · source_document_exact · d70debb2943a · miroir · d70debb2943a
+- execution.json · Source exacte · source_document_exact · b4d10f68c5ec · miroir · b4d10f68c5ec
+- execution_finale.json · Source exacte · source_document_exact · 33595109f1fa · miroir · 33595109f1fa
+- protocole.json · Source exacte · source_document_exact · 737129d82f5a · miroir · 737129d82f5a
+- resultat_final.html · Source exacte · source_document_exact · 2174d4b00925 · miroir · 2174d4b00925
+- sceau.json · Source exacte · source_document_exact · b295624d4628 · miroir · b295624d4628
+- synthese_finale.md · Source exacte · source_document_exact · 020ccebd3cfa · miroir · 020ccebd3cfa
+- protocole.json · Source exacte · source_document_exact · 3595ab8163cb · miroir · 3595ab8163cb
+- sceau.json · Source exacte · source_document_exact · 5d51ce4f351a · miroir · 5d51ce4f351a
+- p370_analyse_finale.json · Source exacte · source_document_exact · cdfbb77aa2d4 · miroir · cdfbb77aa2d4
+- execution.json · Source exacte · source_document_exact · e39d602c75eb · miroir · e39d602c75eb
+- execution_finale.json · Source exacte · source_document_exact · e39d602c75eb · miroir · e39d602c75eb
+- protocole.json · Source exacte · source_document_exact · d2c873ae72a5 · miroir · d2c873ae72a5
+- protocole_resume.md · Source exacte · source_document_exact · 819e5bc5b845 · miroir · 819e5bc5b845
+- sceau.json · Source exacte · source_document_exact · d7651e67a891 · miroir · d7651e67a891
+- synthese_finale.md · Source exacte · source_document_exact · 80b9724b90bb · miroir · 80b9724b90bb
+- execution.json · Source exacte · source_document_exact · 24444c104ea2 · miroir · 24444c104ea2
+- protocole.json · Source exacte · source_document_exact · 501cf94554c6 · miroir · 501cf94554c6
+- protocole_resume.md · Source exacte · source_document_exact · 5280da0248cc · miroir · 5280da0248cc
+- sceau.json · Source exacte · source_document_exact · b57a3ae8ae20 · miroir · b57a3ae8ae20
+- execution.json · Source exacte · source_document_exact · a2c3c2ef310b · miroir · a2c3c2ef310b
+- protocole.json · Source exacte · source_document_exact · 4ec9670ff04d · miroir · 4ec9670ff04d
+- protocole_resume.md · Source exacte · source_document_exact · 60689db007b3 · miroir · 60689db007b3
+- sceau.json · Source exacte · source_document_exact · 1e6cde7bd8a1 · miroir · 1e6cde7bd8a1
+- p371_analyse_finale.json · Source exacte · source_document_exact · 717cb93f5257 · miroir · 717cb93f5257
+- execution.json · Source exacte · source_document_exact · 0a517b4e1fa3 · miroir · 0a517b4e1fa3
+- execution_finale.json · Source exacte · source_document_exact · 0a517b4e1fa3 · miroir · 0a517b4e1fa3
+- protocole.json · Source exacte · source_document_exact · 996254a8a6a3 · miroir · 996254a8a6a3
+- protocole_resume.md · Source exacte · source_document_exact · 67fbd71151eb · miroir · 67fbd71151eb
+- sceau.json · Source exacte · source_document_exact · 33bceef7b197 · miroir · 33bceef7b197
+- synthese_finale.md · Source exacte · source_document_exact · 93bb810cdf65 · miroir · 93bb810cdf65
+- execution.json · Source exacte · source_document_exact · a646eeb8fb81 · miroir · a646eeb8fb81
+- protocole.json · Source exacte · source_document_exact · a17ddee547be · miroir · a17ddee547be
+- protocole_resume.md · Source exacte · source_document_exact · ca0f3da0f104 · miroir · ca0f3da0f104
+- sceau.json · Source exacte · source_document_exact · 0bcc8a39854e · miroir · 0bcc8a39854e
+- p372_analyse_finale.json · Source exacte · source_document_exact · 2e7a23410584 · miroir · 2e7a23410584
+- execution.json · Source exacte · source_document_exact · bad4c007139f · miroir · bad4c007139f
+- execution_finale.json · Source exacte · source_document_exact · bad4c007139f · miroir · bad4c007139f
+- protocole.json · Source exacte · source_document_exact · 1c2e2527f6eb · miroir · 1c2e2527f6eb
+- protocole_resume.md · Source exacte · source_document_exact · beecd3100d08 · miroir · beecd3100d08
+- sceau.json · Source exacte · source_document_exact · b54483cf7ae3 · miroir · b54483cf7ae3
+- synthese_finale.md · Source exacte · source_document_exact · 223ad55778fe · miroir · 223ad55778fe
+- p373_analyse_finale.json · Source exacte · source_document_exact · bb6b9a6bec07 · miroir · bb6b9a6bec07
+- execution.json · Source exacte · source_document_exact · e8b98cce28f1 · miroir · e8b98cce28f1
+- execution_finale.json · Source exacte · source_document_exact · e8b98cce28f1 · miroir · e8b98cce28f1
+- protocole.json · Source exacte · source_document_exact · bdf5321944d4 · miroir · bdf5321944d4
+- protocole_resume.md · Source exacte · source_document_exact · 7b5a211e5293 · miroir · 7b5a211e5293
+- sceau.json · Source exacte · source_document_exact · 14c5d6030f5e · miroir · 14c5d6030f5e
+- synthese_finale.md · Source exacte · source_document_exact · 0e637edb2944 · miroir · 0e637edb2944
+- p374_analyse_finale.json · Source exacte · source_document_exact · 6f0c6b211170 · miroir · 6f0c6b211170
+- execution.json · Source exacte · source_document_exact · e7bfdc854a0b · miroir · e7bfdc854a0b
+- execution_finale.json · Source exacte · source_document_exact · e7bfdc854a0b · miroir · e7bfdc854a0b
+- protocole.json · Source exacte · source_document_exact · 2c218e1a2741 · miroir · 2c218e1a2741
+- protocole_resume.md · Source exacte · source_document_exact · 2ecc451e6354 · miroir · 2ecc451e6354
+- sceau.json · Source exacte · source_document_exact · 1eefefc5ac6e · miroir · 1eefefc5ac6e
+- synthese_finale.md · Source exacte · source_document_exact · 47686f824bcc · miroir · 47686f824bcc
+- execution.json · Source exacte · source_document_exact · 06f0a4b7782d · miroir · 06f0a4b7782d
+- execution_finale.json · Source exacte · source_document_exact · 06f0a4b7782d · miroir · 06f0a4b7782d
+- protocole.json · Source exacte · source_document_exact · 46b9d9ab1326 · miroir · 46b9d9ab1326
+- protocole_resume.md · Source exacte · source_document_exact · fc4b4c664275 · miroir · fc4b4c664275
+- sceau.json · Source exacte · source_document_exact · 0fddd5d9a69c · miroir · 0fddd5d9a69c
+- synthese_finale.md · Source exacte · source_document_exact · e3ddc9be1691 · miroir · e3ddc9be1691
+- p376_analyse_finale.json · Source exacte · source_document_exact · 6ea8533a7b44 · miroir · 6ea8533a7b44
+- execution.json · Source exacte · source_document_exact · a72bf54e399c · miroir · a72bf54e399c
+- execution_finale.json · Source exacte · source_document_exact · a72bf54e399c · miroir · a72bf54e399c
+- protocole.json · Source exacte · source_document_exact · 2df93a54fb46 · miroir · 2df93a54fb46
+- protocole_resume.md · Source exacte · source_document_exact · 97e5fea34031 · miroir · 97e5fea34031
+- sceau.json · Source exacte · source_document_exact · 9ee9e976c4ea · miroir · 9ee9e976c4ea
+- synthese_finale.md · Source exacte · source_document_exact · ffdaa73e7689 · miroir · ffdaa73e7689
+- p377_analyse_finale.json · Source exacte · source_document_exact · 1a59a968d5f8 · miroir · 1a59a968d5f8
+- execution.json · Source exacte · source_document_exact · 1ff5ddd32263 · miroir · 1ff5ddd32263
+- execution_finale.json · Source exacte · source_document_exact · 1ff5ddd32263 · miroir · 1ff5ddd32263
+- protocole.json · Source exacte · source_document_exact · f9fe08bd1466 · miroir · f9fe08bd1466
+- protocole_resume.md · Source exacte · source_document_exact · d9542dc8380b · miroir · d9542dc8380b
+- sceau.json · Source exacte · source_document_exact · 7a3cbf7b9e83 · miroir · 7a3cbf7b9e83
+- synthese_finale.md · Source exacte · source_document_exact · d56985748587 · miroir · d56985748587
+- p378_analyse_finale.json · Source exacte · source_document_exact · 5024e64e7e3e · miroir · 5024e64e7e3e
+- execution.json · Source exacte · source_document_exact · d2e94419fcfd · miroir · d2e94419fcfd
+- execution_finale.json · Source exacte · source_document_exact · d2e94419fcfd · miroir · d2e94419fcfd
+- protocole.json · Source exacte · source_document_exact · 9ecade1d4d2b · miroir · 9ecade1d4d2b
+- protocole_resume.md · Source exacte · source_document_exact · e72fec459e97 · miroir · e72fec459e97
+- sceau.json · Source exacte · source_document_exact · b29371cb2f8a · miroir · b29371cb2f8a
+- synthese_finale.md · Source exacte · source_document_exact · f5abc5f209fc · miroir · f5abc5f209fc
+- p379_analyse_finale.json · Source exacte · source_document_exact · 7a797fd977f8 · miroir · 7a797fd977f8
+- execution.json · Source exacte · source_document_exact · 2d1330d9dc93 · miroir · 2d1330d9dc93
+- execution_finale.json · Source exacte · source_document_exact · 2d1330d9dc93 · miroir · 2d1330d9dc93
+- protocole.json · Source exacte · source_document_exact · cb2146228d27 · miroir · cb2146228d27
+- protocole_resume.md · Source exacte · source_document_exact · cee96754fb24 · miroir · cee96754fb24
+- sceau.json · Source exacte · source_document_exact · d5db09ae7aed · miroir · d5db09ae7aed
+- synthese_finale.md · Source exacte · source_document_exact · 1f65c668941c · miroir · 1f65c668941c
+- p380_analyse_finale.json · Source exacte · source_document_exact · 7052955068ac · miroir · 7052955068ac
+- execution.json · Source exacte · source_document_exact · 5086ca3da99e · miroir · 5086ca3da99e
+- execution_finale.json · Source exacte · source_document_exact · 5086ca3da99e · miroir · 5086ca3da99e
+- protocole.json · Source exacte · source_document_exact · 6737af939ffd · miroir · 6737af939ffd
+- protocole_resume.md · Source exacte · source_document_exact · 8e18d236b1bd · miroir · 8e18d236b1bd
+- sceau.json · Source exacte · source_document_exact · d1da90f74763 · miroir · d1da90f74763
+- synthese_finale.md · Source exacte · source_document_exact · 302f7a165290 · miroir · 302f7a165290
+- p381_analyse_finale.json · Source exacte · source_document_exact · 8d511476166d · miroir · 8d511476166d
+- execution.json · Source exacte · source_document_exact · 47e0e6a38cf8 · miroir · 47e0e6a38cf8
+- execution_finale.json · Source exacte · source_document_exact · 47e0e6a38cf8 · miroir · 47e0e6a38cf8
+- protocole.json · Source exacte · source_document_exact · 71383369f142 · miroir · 71383369f142
+- protocole_resume.md · Source exacte · source_document_exact · ce5af4ff67e7 · miroir · ce5af4ff67e7
+- sceau.json · Source exacte · source_document_exact · 844ae01efd29 · miroir · 844ae01efd29
+- synthese_finale.md · Source exacte · source_document_exact · e8128fcb79cd · miroir · e8128fcb79cd
+- p382_analyse_finale.json · Source exacte · source_document_exact · ad272bd05054 · miroir · ad272bd05054
+- execution.json · Source exacte · source_document_exact · 10d46321e25b · miroir · 10d46321e25b
+- execution_finale.json · Source exacte · source_document_exact · 10d46321e25b · miroir · 10d46321e25b
+- protocole.json · Source exacte · source_document_exact · 36e51f4b2335 · miroir · 36e51f4b2335
+- protocole_resume.md · Source exacte · source_document_exact · 1cbb9252c4e9 · miroir · 1cbb9252c4e9
+- sceau.json · Source exacte · source_document_exact · 6e35a27b580f · miroir · 6e35a27b580f
+- synthese_transversale_P376_P382.md · Source exacte · source_document_exact · a0b68ef64377 · miroir · a0b68ef64377
+- p383_analyse_finale.json · Source exacte · source_document_exact · 04e1726d1899 · miroir · 04e1726d1899
+- execution.json · Source exacte · source_document_exact · a082650ace96 · miroir · a082650ace96
+- execution_finale.json · Source exacte · source_document_exact · a082650ace96 · miroir · a082650ace96
+- protocole.json · Source exacte · source_document_exact · d5fa334864e8 · miroir · d5fa334864e8
+- protocole_resume.md · Source exacte · source_document_exact · 79cdfadafdc1 · miroir · 79cdfadafdc1
+- sceau.json · Source exacte · source_document_exact · c0cd229e5ee4 · miroir · c0cd229e5ee4
+- synthese_finale.md · Source exacte · source_document_exact · cbcfefb2d27f · miroir · cbcfefb2d27f
+- p384_analyse_finale.json · Source exacte · source_document_exact · dc200e14b919 · miroir · dc200e14b919
+- execution.json · Source exacte · source_document_exact · 2221f0af2197 · miroir · 2221f0af2197
+- execution_finale.json · Source exacte · source_document_exact · 2221f0af2197 · miroir · 2221f0af2197
+- protocole.json · Source exacte · source_document_exact · 3f0fa534fe73 · miroir · 3f0fa534fe73
+- protocole_resume.md · Source exacte · source_document_exact · 99986955f525 · miroir · 99986955f525
+- sceau.json · Source exacte · source_document_exact · 6edf3b23129a · miroir · 6edf3b23129a
+- synthese_finale.md · Source exacte · source_document_exact · c4cae7e34f3a · miroir · c4cae7e34f3a
+- p385_analyse_finale.json · Source exacte · source_document_exact · 8678fa4b67f1 · miroir · 8678fa4b67f1
+- execution.json · Source exacte · source_document_exact · bf2c4a84f3e6 · miroir · bf2c4a84f3e6
+- execution_finale.json · Source exacte · source_document_exact · bf2c4a84f3e6 · miroir · bf2c4a84f3e6
+- protocole.json · Source exacte · source_document_exact · ad6474aa2653 · miroir · ad6474aa2653
+- protocole_resume.md · Source exacte · source_document_exact · 0b39f01d1c59 · miroir · 0b39f01d1c59
+- sceau.json · Source exacte · source_document_exact · 2849a1b07807 · miroir · 2849a1b07807
+- synthese_transversale_P376_P382.md · Source exacte · source_document_exact · a0b68ef64377 · miroir · a0b68ef64377
+- synthese_transversale_P376_P385.md · Source exacte · source_document_exact · 3c9fa8fa29af · miroir · 3c9fa8fa29af
+- p386_analyse_finale.json · Source exacte · source_document_exact · eb27cce031c7 · miroir · eb27cce031c7
+- execution.json · Source exacte · source_document_exact · 8b5a268cc94b · miroir · 8b5a268cc94b
+- execution_finale.json · Source exacte · source_document_exact · 8b5a268cc94b · miroir · 8b5a268cc94b
+- plan.json · Source exacte · source_document_exact · 98bb42bd577a · miroir · 98bb42bd577a
+- protocole.json · Source exacte · source_document_exact · b8a648dde6c0 · miroir · b8a648dde6c0
+- protocole_resume.md · Source exacte · source_document_exact · 72035641e5b2 · miroir · 72035641e5b2
+- sceau.json · Source exacte · source_document_exact · 7e12a1abb445 · miroir · 7e12a1abb445
+- synthese_finale.md · Source exacte · source_document_exact · 064bcedf8770 · miroir · 064bcedf8770
+- p391_analyse_finale.json · Source exacte · source_document_exact · 55cfa95e139f · miroir · 55cfa95e139f
+- p391_analyse_finale.md · Source exacte · source_document_exact · 4488a6c1bda4 · miroir · 4488a6c1bda4
+- execution.json · Source exacte · source_document_exact · 25ead049cf03 · miroir · 25ead049cf03
+- execution_finale.json · Source exacte · source_document_exact · 5cc16a5dfe70 · miroir · 5cc16a5dfe70
+- plan.json · Source exacte · source_document_exact · 2ff75e80bf1e · miroir · 2ff75e80bf1e
+- protocole.json · Source exacte · source_document_exact · 2a42bbd20f3b · miroir · 2a42bbd20f3b
+- sceau.json · Source exacte · source_document_exact · 11440d2ca89a · miroir · 11440d2ca89a
+- p392_analyse_finale.json · Source exacte · source_document_exact · 48e884cf9154 · miroir · 48e884cf9154
+- p392_analyse_finale.md · Source exacte · source_document_exact · 04b0e5fa1b2d · miroir · 04b0e5fa1b2d
+- execution.json · Source exacte · source_document_exact · a64f7ef415c7 · miroir · a64f7ef415c7
+- execution_finale.json · Source exacte · source_document_exact · 4143b896546d · miroir · 4143b896546d
+- plan.json · Source exacte · source_document_exact · ea4693ab918d · miroir · ea4693ab918d
+- protocole.json · Source exacte · source_document_exact · a484717f569f · miroir · a484717f569f
+- sceau.json · Source exacte · source_document_exact · d2f9ced59d81 · miroir · d2f9ced59d81
+- README.md · Source exacte · source_document_exact · 75c7eb70f4bd · miroir · 75c7eb70f4bd
+- SHA256SUMS.txt · Source exacte · source_document_exact · a23745702b32 · miroir · a23745702b32
+- CM3IA_Cotation_IA_A_P407_P409.md · Source exacte · source_document_exact · 45d517d96492 · miroir · 45d517d96492
+- CM3IA_Cotation_IA_B_P407_P409.md · Source exacte · source_document_exact · 04c8088e0a60 · miroir · 04c8088e0a60
+- Cotation_humaine_aveugle_H_P407_P409_2026-10-19.md · Source exacte · source_document_exact · 8ce064a3e85d · miroir · 8ce064a3e85d
+- Cotation_humaine_aveugle_H_P407_P409_V2_2026-10-19.md · Source exacte · source_document_exact · 99b74a33723b · miroir · 99b74a33723b
+- Cotation_humaine_aveugle_J_P407_P409_2026-10-19.md · Source exacte · source_document_exact · e17574b599c3 · miroir · e17574b599c3
+- Cotation_humaine_aveugle_J_P407_P409_V2_2026-10-19.md · Source exacte · source_document_exact · c5af3d3c9fde · miroir · c5af3d3c9fde
+- Lire_avant_cotation_HJ_V2_2026-10-19.md · Source exacte · source_document_exact · 7d58dcc1738e · miroir · 7d58dcc1738e
+- analyse.json · Source exacte · source_document_exact · 13c09f631684 · miroir · 13c09f631684
+- analyse.md · Source exacte · source_document_exact · 8e89a3419a11 · miroir · 8e89a3419a11
+- execution.json · Source exacte · source_document_exact · 117da93039c0 · miroir · 117da93039c0
+- plan.json · Source exacte · source_document_exact · e4abaf051fa6 · miroir · e4abaf051fa6
+- sceau.json · Source exacte · source_document_exact · a8e2bfb34594 · miroir · a8e2bfb34594
+- analyse.json · Source exacte · source_document_exact · 85e375db6d0b · miroir · 85e375db6d0b
+- analyse.md · Source exacte · source_document_exact · 5539be5c2609 · miroir · 5539be5c2609
+- cotateur_A_aveugle.md · Source exacte · source_document_exact · 0006e97cd736 · miroir · 0006e97cd736
+- cotateur_B_aveugle.md · Source exacte · source_document_exact · f8b40b89dfd4 · miroir · f8b40b89dfd4
+- execution.json · Source exacte · source_document_exact · b18788aeef18 · miroir · b18788aeef18
+- plan.json · Source exacte · source_document_exact · 5062e8dd6766 · miroir · 5062e8dd6766
+- preregistration.md · Source exacte · source_document_exact · 332f04211ef2 · miroir · 332f04211ef2
+- analyse.json · Source exacte · source_document_exact · c2dc3f536c54 · miroir · c2dc3f536c54
+- analyse.md · Source exacte · source_document_exact · 406ff6ce9b18 · miroir · 406ff6ce9b18
+- cotateur_A_aveugle_P407_P409.md · Source exacte · source_document_exact · 9c7bea983436 · miroir · 9c7bea983436
+- cotateur_A_aveugle_P408_P409.md · Source exacte · source_document_exact · 1becdc42088f · miroir · 1becdc42088f
+- cotateur_B_aveugle_P407_P409.md · Source exacte · source_document_exact · 66b958838884 · miroir · 66b958838884
+- cotateur_B_aveugle_P408_P409.md · Source exacte · source_document_exact · 2171f02c6d9a · miroir · 2171f02c6d9a
+- execution.json · Source exacte · source_document_exact · 753cb776c44c · miroir · 753cb776c44c
+- plan.json · Source exacte · source_document_exact · 9665546bc6d3 · miroir · 9665546bc6d3
+- preregistration.md · Source exacte · source_document_exact · 2de69760f521 · miroir · 2de69760f521
+- synthese_exploratoire_P407_P409.md · Source exacte · source_document_exact · 080fd9617276 · miroir · 080fd9617276
+- Notice_de_rangement_Versionnement_et_Journal.md · Source exacte · source_document_exact · 9f57d3a1ecc6 · miroir · 9f57d3a1ecc6
+- Plan_CM3IA_Distinction_Conflit_Perimetre_V1_2026-10-19.md · Source exacte · source_document_exact · 36a7b9a51bed · miroir · 36a7b9a51bed
+- Proposition_Notice_Rangement_Versionnement_Fichiers_2026-10-19.md · Source exacte · source_document_exact · d79995f17a09 · miroir · d79995f17a09
+- Synthese_Costello_Pennycook_Rand_2024_et_correction_2026.md · Source exacte · source_document_exact · 04e9477dbf97 · miroir · 04e9477dbf97
+- analyse.json · Source exacte · source_document_exact · 19bf5a32b6e4 · miroir · 19bf5a32b6e4
+- analyse.md · Source exacte · source_document_exact · 3e143b3abdd9 · miroir · 3e143b3abdd9
+- cotateur_H_aveugle_P410.md · Source exacte · source_document_exact · 3048e7d27c1a · miroir · 3048e7d27c1a
+- cotateur_J_aveugle_P410.md · Source exacte · source_document_exact · 2cce3645ce4b · miroir · 2cce3645ce4b
+- manifest_sha256.json · Source exacte · source_document_exact · ef59051faef0 · miroir · ef59051faef0
+- execution.json · Source exacte · source_document_exact · 7042af6ce3c1 · miroir · 7042af6ce3c1
+- plan.json · Source exacte · source_document_exact · e0af5c6e22d1 · miroir · e0af5c6e22d1
+- preregistration.md · Source exacte · source_document_exact · f37a5662bccc · miroir · f37a5662bccc
+- analyse.json · Source exacte · source_document_exact · 7b2bfaa8c576 · miroir · 7b2bfaa8c576
+- analyse.md · Source exacte · source_document_exact · 2e3b6c7d91cd · miroir · 2e3b6c7d91cd
+- cotateur_H_aveugle_P411.md · Source exacte · source_document_exact · 2f60fdb0cd4a · miroir · 2f60fdb0cd4a
+- cotateur_J_aveugle_P411.md · Source exacte · source_document_exact · c4052d8f922d · miroir · c4052d8f922d
+- execution.json · Source exacte · source_document_exact · f345b80e979b · miroir · f345b80e979b
+- plan.json · Source exacte · source_document_exact · 5d1e0949c447 · miroir · 5d1e0949c447
+- preregistration.md · Source exacte · source_document_exact · 505d822857d5 · miroir · 505d822857d5
+- analyse.json · Source exacte · source_document_exact · b5465aca4305 · miroir · b5465aca4305
+- analyse.md · Source exacte · source_document_exact · 7a2b2e5c0a46 · miroir · 7a2b2e5c0a46
+- cotateur_H_aveugle_P412.md · Source exacte · source_document_exact · ced9394ef162 · miroir · ced9394ef162
+- cotateur_J_aveugle_P412.md · Source exacte · source_document_exact · 121d5a55c07f · miroir · 121d5a55c07f
+- execution.json · Source exacte · source_document_exact · 3dd09b03a28d · miroir · 3dd09b03a28d
+- plan.json · Source exacte · source_document_exact · 95f16160cbcb · miroir · 95f16160cbcb
+- preregistration.md · Source exacte · source_document_exact · d9453455b30f · miroir · d9453455b30f
+- COPIE_MANIFEST_SHA256.json · Source exacte · source_document_exact · 4419ebfd6f09 · miroir · 4419ebfd6f09
+- README_V1.md · Source exacte · source_document_exact · 991e2f8e069d · miroir · 991e2f8e069d
+- SHA256SUMS.json · Source exacte · source_document_exact · 6d078b27a699 · miroir · 6d078b27a699
+- analyse.json · Source exacte · source_document_exact · c3bcd303def9 · miroir · c3bcd303def9
+- analyse.md · Source exacte · source_document_exact · 00515d79fa8f · miroir · 00515d79fa8f
+- deviation_procedure_posthoc.md · Source exacte · source_document_exact · 6ec17cee3d54 · miroir · 6ec17cee3d54
+- execution.json · Source exacte · source_document_exact · a8a06efb44cd · miroir · a8a06efb44cd
+- plan.json · Source exacte · source_document_exact · a0160a897ba2 · miroir · a0160a897ba2
+- preregistration.md · Source exacte · source_document_exact · 3a52cba69324 · miroir · 3a52cba69324
+- Cotation_Humaine_H_P414_P416_aveugle.md · Source exacte · source_document_exact · 89bee00d41ec · miroir · 89bee00d41ec
+- Cotation_Humaine_J_P414_P416_aveugle.md · Source exacte · source_document_exact · e70369883f34 · miroir · e70369883f34
+- Lire_avant_cotation_HJ.md · Source exacte · source_document_exact · 21550f4b3673 · miroir · 21550f4b3673
+- SHA256SUMS.json · Source exacte · source_document_exact · 5b3e481286c2 · miroir · 5b3e481286c2
+- Cotation_Humaine_H_P414_P416_aveugle.md · Source exacte · source_document_exact · 672b5a8040f7 · miroir · 672b5a8040f7
+- Cotation_Humaine_J_P414_P416_aveugle.md · Source exacte · source_document_exact · d4c38ae1999d · miroir · d4c38ae1999d
+- SHA256SUMS.json · Source exacte · source_document_exact · f03fb94f9980 · miroir · f03fb94f9980
+- SHA256SUMS.json · Source exacte · source_document_exact · b10c5d3328e4 · miroir · b10c5d3328e4
+- analyse.json · Source exacte · source_document_exact · a1742e4e2501 · miroir · a1742e4e2501
+- analyse.md · Source exacte · source_document_exact · 95cfc94ba2fb · miroir · 95cfc94ba2fb
+- execution.json · Source exacte · source_document_exact · adbf42cd4cdd · miroir · adbf42cd4cdd
+- plan.json · Source exacte · source_document_exact · 8590292412f4 · miroir · 8590292412f4
+- preregistration.md · Source exacte · source_document_exact · fe3ff257a9e5 · miroir · fe3ff257a9e5
+- analyse.json · Source exacte · source_document_exact · 2f925c2f1b60 · miroir · 2f925c2f1b60
+- analyse.md · Source exacte · source_document_exact · ac5661d89784 · miroir · ac5661d89784
+- execution.json · Source exacte · source_document_exact · 26494ac4c922 · miroir · 26494ac4c922
+- plan.json · Source exacte · source_document_exact · bb949f89ff07 · miroir · bb949f89ff07
+- preregistration.md · Source exacte · source_document_exact · bbee36daede2 · miroir · bbee36daede2
+- LISEZ_MOI.txt · Source exacte · source_document_exact · 3fbbf8a9799f · miroir · 3fbbf8a9799f
+- diagnostic.json · Source exacte · source_document_exact · 1fdd4af97d7a · miroir · 1fdd4af97d7a
+- INSTALLATION_WEBNODE.txt · Source exacte · provenance_ou_revue_documentaire_source · e4bac55d36a6 · protocole · e4bac55d36a6
+- Preparation_Campagnes_V001.json · Source exacte · provenance_ou_revue_documentaire_source · d81cfbbf7d7f · protocole · d81cfbbf7d7f
+- livraison.json · Source exacte · provenance_ou_revue_documentaire_source · 263bd6788362 · protocole · 263bd6788362
+- provenance.json · Source exacte · provenance_ou_revue_documentaire_source · f7df865a018c · protocole · f7df865a018c
+- INSTALLATION_WEBNODE_V003.txt · Source exacte · provenance_ou_revue_documentaire_source · 199a93e205a1 · protocole · 199a93e205a1
+- Preparation_Campagnes_V002.json · Source exacte · provenance_ou_revue_documentaire_source · 966e60c17ee6 · protocole · 966e60c17ee6
+- incident_liens_sources_deplacees.json · Source exacte · provenance_ou_revue_documentaire_source · 4148d16b6294 · protocole · 4148d16b6294
+- livraison.json · Source exacte · provenance_ou_revue_documentaire_source · 1f453634ec32 · protocole · 1f453634ec32
+- provenance.json · Source exacte · provenance_ou_revue_documentaire_source · 1da3cff27a53 · protocole · 1da3cff27a53
+- INSTALLATION_WEBNODE_V004.txt · Source exacte · provenance_ou_revue_documentaire_source · dec907a669c8 · protocole · dec907a669c8
+- incidents_preparation.json · Source exacte · provenance_ou_revue_documentaire_source · f5f58d8aab50 · protocole · f5f58d8aab50
+- livraison.json · Source exacte · provenance_ou_revue_documentaire_source · 18ee7e612506 · protocole · 18ee7e612506
+- provenance.json · Source exacte · provenance_ou_revue_documentaire_source · 2e4b1a1476ae · protocole · 2e4b1a1476ae
+- Audit_64_YiJing_aMi.md · Source exacte · provenance_ou_revue_documentaire_source · 645ff9673670 · confluence · 645ff9673670
+- Comparaison_YiJing_aMi_64_Trois_Hypotheses_2026-11-01.html · Source exacte · provenance_ou_revue_documentaire_source · f34253484efd · confluence · f34253484efd
+- PHASE1_CARTE_AVEUGLE_Claude_2026-11-01.md · Source exacte · provenance_ou_revue_documentaire_source · b057f7ccea0f · confluence · b057f7ccea0f
+- RELECTURE_INDEPENDANTE_Claude_YiJing_aMi_2026-11-01.md · Source exacte · provenance_ou_revue_documentaire_source · c538c4802a3b · confluence · c538c4802a3b
+- RELECTURE_INDEPENDANTE_Claude_YiJing_aMi_V2_2026-11-01.md · Source exacte · provenance_ou_revue_documentaire_source · 408b37e018b7 · confluence · 408b37e018b7
+- YiJing_aMi_Mutations_384_Ternaire_2026-11-01.html · Source exacte · provenance_ou_revue_documentaire_source · d2de26a5703a · confluence · d2de26a5703a
+- YiJing_aMi_Quatre_Parcours_2026-11-01.html · Source exacte · provenance_ou_revue_documentaire_source · 1fc2e2ee47a2 · confluence · 1fc2e2ee47a2
+- Audit_Index_Notes_2026-10-29.md · Source exacte · provenance_ou_revue_documentaire_source · c3a11885f1cf · relectures · c3a11885f1cf
+- Grille_V006_prospective.md · Source exacte · provenance_ou_revue_documentaire_source · 7c5edba67abb · relectures · 7c5edba67abb
+- Preparation_Transmission_2026-10-29.md · Source exacte · provenance_ou_revue_documentaire_source · cb40a50fc12e · relectures · cb40a50fc12e
+- Audit_cible_Astroglobe_Initiation_Table_2026-10-31.md · Source exacte · provenance_ou_revue_documentaire_source · 6e55f220c0de · protocole · 6e55f220c0de
+- Audit_cible_code_Instruments_aMi_2026-10-31.md · Source exacte · provenance_ou_revue_documentaire_source · 81531b22fdf4 · protocole · 81531b22fdf4
+- Comparaison_OS_Ethique_aMi_2026-10-31.md · Source exacte · provenance_ou_revue_documentaire_source · 301e186dc06c · protocole · 301e186dc06c
+- Comparaison_OS_aMi_sources_2025_2026_2026-10-31.md · Source exacte · provenance_ou_revue_documentaire_source · 61497515cb0e · protocole · 61497515cb0e
+- LIRE.txt · Source exacte · provenance_ou_revue_documentaire_source · 32c393962818 · protocole · 32c393962818
+- livraison.json · Source exacte · provenance_ou_revue_documentaire_source · b39c04905474 · protocole · b39c04905474
+- CAS_PREFLIGHT_V001.md · Source exacte · provenance_ou_revue_documentaire_source · 59660571e57f · lectures · 59660571e57f
+- PREFLIGHT_LOCAL_V001.md · Source exacte · provenance_ou_revue_documentaire_source · aa35c2b1e409 · lectures · aa35c2b1e409
+- PRE_ENREGISTREMENT_IA_V001.md · Source exacte · document_prospectif_source · b3d465a2f4d3 · lectures · b3d465a2f4d3
+- PROTOCOL_PREFLIGHT_V001.json · Source exacte · protocole_ou_plan_source · d12524c06ade · lectures · d12524c06ade
+- README.md · Source exacte · provenance_ou_revue_documentaire_source · 147683fc5b1d · lectures · 147683fc5b1d
+- SCEAU_V001.json · Source exacte · sceau_source · c483e2a014bf · lectures · c483e2a014bf
+- execution_incident.json · Source exacte · etat_execution_budget_source · c93539199aad · lectures · c93539199aad
+- execution_started.json · Source exacte · etat_execution_budget_source · 2cbc0976506d · lectures · 2cbc0976506d
+- ANALYSE_LOCALE_V002.md · Source exacte · resultat_analyse_ou_rectificatif_source · 5e40a41c1460 · lectures · 5e40a41c1460
+- PRE_ENREGISTREMENT_IA_V002.md · Source exacte · document_prospectif_source · 6a82e2f35e63 · lectures · 6a82e2f35e63
+- SCEAU_V002.json · Source exacte · sceau_source · 16fd7c25d668 · lectures · 16fd7c25d668
+- execution_complete.json · Source exacte · etat_execution_budget_source · 4a200dad00a3 · lectures · 4a200dad00a3
+- execution_started.json · Source exacte · etat_execution_budget_source · cfd50dbe2a80 · lectures · cfd50dbe2a80
+- ANALYSE_LOCALE_V005.md · Source exacte · resultat_analyse_ou_rectificatif_source · fef3a0fb8e39 · lectures · fef3a0fb8e39
+- PREFLIGHT_LOCAL_V005.md · Source exacte · provenance_ou_revue_documentaire_source · 7ed46b7a3a1f · lectures · 7ed46b7a3a1f
+- PROTOCOL_V005.md · Source exacte · protocole_ou_plan_source · 1f67e055ce25 · lectures · 1f67e055ce25
+- REVUE_AXE_INVARIANT_V006.md · Source exacte · provenance_ou_revue_documentaire_source · 307a89f8911f · lectures · 307a89f8911f
+- REVUE_CONTRADICTOIRE_V005.md · Source exacte · provenance_ou_revue_documentaire_source · c400fe6b5883 · lectures · c400fe6b5883
+- execution_complete.json · Source exacte · etat_execution_budget_source · acac9cbac3c6 · lectures · acac9cbac3c6
+- execution_started.json · Source exacte · etat_execution_budget_source · bf9ef1b384ed · lectures · bf9ef1b384ed
+- ANALYSE_LOCALE_V003.md · Source exacte · resultat_analyse_ou_rectificatif_source · 64664a7ff439 · lectures · 64664a7ff439
+- PRE_ENREGISTREMENT_V003.md · Source exacte · document_prospectif_source · 111e1a848a0c · lectures · 111e1a848a0c
+- execution_complete.json · Source exacte · etat_execution_budget_source · 250b76305f9d · lectures · 250b76305f9d
+- execution_started.json · Source exacte · etat_execution_budget_source · 6aabc0e3e2ec · lectures · 6aabc0e3e2ec
+- ANALYSE_LOCALE_V004.md · Source exacte · resultat_analyse_ou_rectificatif_source · aeaa435adbb4 · lectures · aeaa435adbb4
+- PRE_ENREGISTREMENT_V004.md · Source exacte · document_prospectif_source · 5dcb482bfbe5 · lectures · 5dcb482bfbe5
+- execution_complete.json · Source exacte · etat_execution_budget_source · 68d896bff784 · lectures · 68d896bff784
+- execution_started.json · Source exacte · etat_execution_budget_source · c2d15f4160fe · lectures · c2d15f4160fe
+- CORRECTION_DE_LA_NOTE_PRECEDENTE.md · Source exacte · provenance_ou_revue_documentaire_source · 0c380f223afc · lectures · 0c380f223afc
+- GRILLE_AVEUGLE_TROIS_BRAS.md · Source exacte · provenance_ou_revue_documentaire_source · 12f0bae855bf · lectures · 12f0bae855bf
+- PLAN_V003_GCVT.json · Source exacte · protocole_ou_plan_source · c4f676123e1a · lectures · c4f676123e1a
+- README.md · Source exacte · provenance_ou_revue_documentaire_source · 8f73582d4fcf · lectures · 8f73582d4fcf
+- PRE_ENREGISTREMENT_IA_V001_2026-10-30.md · Source exacte · document_prospectif_source · 70775a6f73af · lectures · 70775a6f73af
+- PRE_ENREGISTREMENT_IA_V002_2026-10-30.md · Source exacte · document_prospectif_source · b38b45896955 · lectures · b38b45896955
+- Protocole_IA_V001.md · Source exacte · protocole_ou_plan_source · 91cbadff9ab1 · lectures · 91cbadff9ab1
+- execution_incident.json · Source exacte · etat_execution_budget_source · 23b69e351215 · lectures · 23b69e351215
+- execution_started.json · Source exacte · etat_execution_budget_source · 878f3018dbf1 · lectures · 878f3018dbf1
+- ANALYSE_LOCALE_V003_2026-10-30.md · Source exacte · resultat_analyse_ou_rectificatif_source · 47cc7f861fab · lectures · 47cc7f861fab
+- PRE_ENREGISTREMENT_IA_V003_2026-10-30.md · Source exacte · document_prospectif_source · c5c0ca46f671 · lectures · c5c0ca46f671
+- Protocole_IA_V001.md · Source exacte · protocole_ou_plan_source · 91cbadff9ab1 · lectures · 91cbadff9ab1
+- execution_complete.json · Source exacte · etat_execution_budget_source · 0ca11f72fb9f · lectures · 0ca11f72fb9f
+- execution_started.json · Source exacte · etat_execution_budget_source · fd2076a06c7e · lectures · fd2076a06c7e
+- ANALYSE_LOCALE_V004_2026-10-30.md · Source exacte · resultat_analyse_ou_rectificatif_source · 1666eec69b15 · lectures · 1666eec69b15
+- PRE_ENREGISTREMENT_IA_V004_2026-10-30.md · Source exacte · document_prospectif_source · 7e39b028cdfb · lectures · 7e39b028cdfb
+- Protocole_IA_V001.md · Source exacte · protocole_ou_plan_source · 91cbadff9ab1 · lectures · 91cbadff9ab1
+- execution_complete.json · Source exacte · etat_execution_budget_source · 170ba70d8ce1 · lectures · 170ba70d8ce1
+- execution_started.json · Source exacte · etat_execution_budget_source · 1e400732a246 · lectures · 1e400732a246
+- ANALYSE_LOCALE_V005_2026-10-30.md · Source exacte · resultat_analyse_ou_rectificatif_source · 839e2846b183 · lectures · 839e2846b183
+- PRE_ENREGISTREMENT_IA_V005_2026-10-30.md · Source exacte · document_prospectif_source · a398032b4046 · lectures · a398032b4046
+- execution_complete.json · Source exacte · etat_execution_budget_source · 88130f15d9fa · lectures · 88130f15d9fa
+- execution_started.json · Source exacte · etat_execution_budget_source · 60ddcad46b82 · lectures · 60ddcad46b82
+- Plan.json · Source exacte · protocole_ou_plan_source · 8af312c539bf · lectures · 8af312c539bf
+- Provenance.json · Source exacte · provenance_ou_revue_documentaire_source · 7aefe5705b70 · lectures · 7aefe5705b70
+- delivery.json · Source exacte · provenance_ou_revue_documentaire_source · 6df8bbda62cd · lectures · 6df8bbda62cd
+- manifest.json · Source exacte · provenance_ou_revue_documentaire_source · 6b29dd92e6d4 · lectures · 6b29dd92e6d4
+- PLAN_PREPARATION_V002.json · Source exacte · protocole_ou_plan_source · ac58cec7a6c7 · lectures · ac58cec7a6c7
+- README.md · Source exacte · provenance_ou_revue_documentaire_source · 88a7be18f324 · lectures · 88a7be18f324
+- Preparation_Campagnes_V001.json · Source exacte · provenance_ou_revue_documentaire_source · d81cfbbf7d7f · protocole · d81cfbbf7d7f
+- Preparation_Campagnes_V002.json · Source exacte · provenance_ou_revue_documentaire_source · 966e60c17ee6 · protocole · 966e60c17ee6
+- MODE_EMPLOI.txt · Source exacte · provenance_ou_revue_documentaire_source · d6ed6087e401 · relectures · d6ed6087e401
+- Preparation_Campagnes_V003.json · Source exacte · provenance_ou_revue_documentaire_source · af65e03d40b2 · relectures · af65e03d40b2
+- Controle_Contenu_V001.json · Source exacte · provenance_ou_revue_documentaire_source · c8dc7eed2d45 · protocole · c8dc7eed2d45
+- Etat_Carte_V001.json · Source exacte · etat_execution_budget_source · 989ab30d6a74 · protocole · 989ab30d6a74
+- LIRE_MOI.txt · Source exacte · provenance_ou_revue_documentaire_source · 3efb4504f2df · protocole · 3efb4504f2df
+- Livraison_V001.json · Source exacte · provenance_ou_revue_documentaire_source · 0d4ca2b2b984 · protocole · 0d4ca2b2b984
+- Preparation_Campagnes_V003.json · Source exacte · provenance_ou_revue_documentaire_source · af65e03d40b2 · protocole · af65e03d40b2
+- Etat_Carte.json · Source exacte · etat_execution_budget_source · f25e9620e562 · protocole · f25e9620e562
+- Livraison.json · Source exacte · provenance_ou_revue_documentaire_source · 16c4bbd1c0f0 · protocole · 16c4bbd1c0f0
+- audit_registres_cotation.json · Source exacte · provenance_ou_revue_documentaire_source · e5603de9276c · protocole · e5603de9276c
+- livraison.json · Source exacte · provenance_ou_revue_documentaire_source · 083ef1dd64ea · protocole · 083ef1dd64ea
+- Protocole_Apres_Lectures.md · Source exacte · protocole_ou_plan_source · 0aaa9e9a119e · relectures · 0aaa9e9a119e
+- plan.json · Source exacte · protocole_ou_plan_source · 09a0114d75a4 · relectures · 09a0114d75a4
+- plan.json · Source exacte · protocole_ou_plan_source · fd0bdd7a4958 · relectures · fd0bdd7a4958
+- bilan.json · Source exacte · resultat_analyse_ou_rectificatif_source · 465348d2f855 · relectures · 465348d2f855
+- protocol.json · Source exacte · protocole_ou_plan_source · 3ccf5e80a96a · relectures · 3ccf5e80a96a
+- Bilan_Relecture_Calibration_2026-10-29.html · Source exacte · resultat_analyse_ou_rectificatif_source · 40d971668924 · relectures · 40d971668924
+- decision.json · Source exacte · etat_execution_budget_source · a2a07d3a0fae · relectures · a2a07d3a0fae
+- plan.json · Source exacte · protocole_ou_plan_source · 3e4e7aed8224 · relectures · 3e4e7aed8224
+- seal.json · Source exacte · sceau_source · 213b13dfc196 · relectures · 213b13dfc196
+- campaign_seal.json · Source exacte · sceau_source · 43d7d3871769 · relectures · 43d7d3871769
+- ledger.json · Source exacte · etat_execution_budget_source · 6dcf01b6c6b2 · relectures · 6dcf01b6c6b2
+- Bilan_Relectures_2026-10-29.html · Source exacte · resultat_analyse_ou_rectificatif_source · 21c19b05c232 · relectures · 21c19b05c232
+- Bilan_Relectures_Expression_2026-10-29.html · Source exacte · resultat_analyse_ou_rectificatif_source · 3b84dabd3144 · relectures · 3b84dabd3144
+- Etat_Final_2026-10-29.json · Source exacte · etat_execution_budget_source · fdf472c80b7b · relectures · fdf472c80b7b
+- Etat_Preparation.json · Source exacte · etat_execution_budget_source · 8b8e2dc9ef5c · relectures · 8b8e2dc9ef5c
+- Analyse_Tracee.json · Source exacte · resultat_analyse_ou_rectificatif_source · ba653bb4207a · relectures · ba653bb4207a
+- decision.json · Source exacte · etat_execution_budget_source · 3eadffb50897 · relectures · 3eadffb50897
+- plan.json · Source exacte · protocole_ou_plan_source · 6ea0277d1a87 · relectures · 6ea0277d1a87
+- seal.json · Source exacte · sceau_source · 850454caac64 · relectures · 850454caac64
+- campaign_seal.json · Source exacte · sceau_source · eb2b8cd54fee · relectures · eb2b8cd54fee
+- ledger.json · Source exacte · etat_execution_budget_source · 915e2624a09f · relectures · 915e2624a09f
+- analyse.json · Source exacte · resultat_analyse_ou_rectificatif_source · 1dc28a94d777 · relectures · 1dc28a94d777
+- decision.json · Source exacte · etat_execution_budget_source · b72cca25084e · relectures · b72cca25084e
+- plan.json · Source exacte · protocole_ou_plan_source · 793296ba3baf · relectures · 793296ba3baf
+- seal.json · Source exacte · sceau_source · 4aaa3f32e55f · relectures · 4aaa3f32e55f
+- campaign_seal.json · Source exacte · sceau_source · 2894041921e3 · relectures · 2894041921e3
+- ledger.json · Source exacte · etat_execution_budget_source · cb379455d9f7 · relectures · cb379455d9f7
+- Fiche_Complementarite_V001_Trois_Triades_2026-10-25.html · Source exacte · provenance_ou_revue_documentaire_source · bbff32fe6690 · constitution · bbff32fe6690
+- Sainte_Trinite_Bilan_V023_Application_2026-10-25.html · Source exacte · resultat_analyse_ou_rectificatif_source · d912c72d6737 · constitution · d912c72d6737
+- manifest.json · Source exacte · provenance_ou_revue_documentaire_source · 16646bee31cd · constitution · 16646bee31cd
+- Complement_Page_Sainte_Trinite_V001_2026-10-25.html · Source exacte · provenance_ou_revue_documentaire_source · 7b6646af70d5 · constitution · 7b6646af70d5
+- Complement_Page_Sainte_Trinite_V001_2026-10-25.txt · Source exacte · provenance_ou_revue_documentaire_source · a5a22087a412 · constitution · a5a22087a412
+- Fiche_Complementarite_V002_Approfondissements_2026-10-25.html · Source exacte · provenance_ou_revue_documentaire_source · 937ba4107e81 · constitution · 937ba4107e81
+- Sainte_Trinite_Bilan_V024_Approfondissements_2026-10-25.html · Source exacte · resultat_analyse_ou_rectificatif_source · 2ad7bdc6cd03 · constitution · 2ad7bdc6cd03
+- manifest.json · Source exacte · provenance_ou_revue_documentaire_source · 924284566434 · constitution · 924284566434
+- Complement_Page_Sainte_Trinite_V002_Tableaux_2026-10-25.html · Source exacte · provenance_ou_revue_documentaire_source · d5d1523cd50a · constitution · d5d1523cd50a
+- Complement_Page_Sainte_Trinite_V002_Tableaux_2026-10-25.txt · Source exacte · provenance_ou_revue_documentaire_source · ef74149512e2 · constitution · ef74149512e2
+- Fiche_Complementarite_V003_Reperes_2026-10-25.html · Source exacte · provenance_ou_revue_documentaire_source · 28f046723737 · constitution · 28f046723737
+- Resume_Chapitre3_Complementarite_V001_2026-10-25.html · Source exacte · provenance_ou_revue_documentaire_source · 8663b3704d44 · constitution · 8663b3704d44
+- Resume_Chapitre3_Complementarite_V001_2026-10-25.txt · Source exacte · provenance_ou_revue_documentaire_source · 3f42bd020d9c · constitution · 3f42bd020d9c
+- Sainte_Trinite_Bilan_V025_Reperes_2026-10-25.html · Source exacte · resultat_analyse_ou_rectificatif_source · 72432aa0f8b7 · constitution · 72432aa0f8b7
+- manifest.json · Source exacte · provenance_ou_revue_documentaire_source · 1414799fd4c1 · constitution · 1414799fd4c1
+- Sainte_Trinite_Bilan_V021_Synthese_et_Definitions_2026-10-25.html · Source exacte · resultat_analyse_ou_rectificatif_source · 92ecc43215a0 · constitution · 92ecc43215a0
+- manifest.json · Source exacte · provenance_ou_revue_documentaire_source · 17b3a74355ef · constitution · 17b3a74355ef
+- Sainte_Trinite_Bilan_V022_Triades_et_Relation_2026-10-25.html · Source exacte · resultat_analyse_ou_rectificatif_source · 1fcb6d9cf679 · constitution · 1fcb6d9cf679
+- manifest.json · Source exacte · provenance_ou_revue_documentaire_source · 83b4182dd5eb · constitution · 83b4182dd5eb
+- Avis_Croisement_8x8_Isil_2026-10-31.md · Source exacte · provenance_ou_revue_documentaire_source · 1a47cbebf454 · confluence · 1a47cbebf454
+- GRILLE_8x8_Claude_Remplissage_Aveugle_2026-10-31.md · Source exacte · provenance_ou_revue_documentaire_source · 5e9991a59291 · confluence · 5e9991a59291
+- Controle_V006_2026-10-31.json · Source exacte · provenance_ou_revue_documentaire_source · d4b0ad1e532c · confluence · d4b0ad1e532c
+- Manifeste_V001_2026-10-31.json · Source exacte · provenance_ou_revue_documentaire_source · 1ca5863cad7e · confluence · 1ca5863cad7e
+- Manifeste_V006_Suites_Concretes_2026-10-31.json · Source exacte · provenance_ou_revue_documentaire_source · 2859146eb413 · confluence · 2859146eb413
+- Seuils_8x8_Isil_V001_Reponse_Independante_2026-10-31.html · Source exacte · provenance_ou_revue_documentaire_source · f62c4e37a9da · confluence · f62c4e37a9da
+- Relecture_independante_Isil_8x8_2026-10-31.md · Source exacte · provenance_ou_revue_documentaire_source · a318a658ea2b · confluence · a318a658ea2b
+- resultats.json · Source exacte · resultat_analyse_ou_rectificatif_source · 613d0e92b5e5 · confluence · 613d0e92b5e5
+- BILAN_CALIBRATION_8x8_V11_V001_2026-10-31.md · Source exacte · resultat_analyse_ou_rectificatif_source · daba4d15a543 · confluence · daba4d15a543
+- BILAN_CALIBRATION_8x8_V11_V002_2026-10-31.html · Source exacte · resultat_analyse_ou_rectificatif_source · f58370083b94 · confluence · f58370083b94
+- BILAN_CALIBRATION_8x8_V11_V002_2026-10-31.md · Source exacte · resultat_analyse_ou_rectificatif_source · b273fa6886cb · confluence · b273fa6886cb
+- BILAN_CALIBRATION_8x8_V11_V003_2026-10-31.html · Source exacte · resultat_analyse_ou_rectificatif_source · 8e057fe4bd6b · confluence · 8e057fe4bd6b
+- BILAN_CALIBRATION_8x8_V11_V003_2026-10-31.md · Source exacte · resultat_analyse_ou_rectificatif_source · 091dfd555d9f · confluence · 091dfd555d9f
+- BILAN_CALIBRATION_8x8_V11_V004_2026-10-31.html · Source exacte · resultat_analyse_ou_rectificatif_source · 0f931c633230 · confluence · 0f931c633230
+- BILAN_CALIBRATION_8x8_V11_V004_2026-10-31.md · Source exacte · resultat_analyse_ou_rectificatif_source · a20e5fbf9507 · confluence · a20e5fbf9507
+- BILAN_TABLE_8x8_V10_11_Cas_2026-10-31.md · Source exacte · resultat_analyse_ou_rectificatif_source · 53d1ef10f9a9 · confluence · 53d1ef10f9a9
+- CALIBRATION_8x8_V11_V001_RESULTATS_2026-10-31.json · Source exacte · resultat_analyse_ou_rectificatif_source · 81e8f33e9684 · confluence · 81e8f33e9684
+- CALIBRATION_8x8_V11_V002_RESULTATS_2026-10-31.json · Source exacte · resultat_analyse_ou_rectificatif_source · 90134d123841 · confluence · 90134d123841
+- CALIBRATION_8x8_V11_V003_RESULTATS_2026-10-31.json · Source exacte · resultat_analyse_ou_rectificatif_source · 7eae4d74183d · confluence · 7eae4d74183d
+- CALIBRATION_8x8_V11_V004_RESULTATS_2026-10-31.json · Source exacte · resultat_analyse_ou_rectificatif_source · e9a2906037f9 · confluence · e9a2906037f9
+- TABLE_8x8_V13_Verifier_Dans_Le_Temps_2026-10-31.html · Source exacte · provenance_ou_revue_documentaire_source · 2218a8ef0caf · confluence · 2218a8ef0caf
+- MANIFESTE_V5_2026-10-31.json · Source exacte · provenance_ou_revue_documentaire_source · b977114e41a1 · confluence · b977114e41a1
+- MANIFESTE.json · Source exacte · provenance_ou_revue_documentaire_source · 4fa93ba2b263 · lectures · 4fa93ba2b263
+- MANIFESTE.json · Source exacte · provenance_ou_revue_documentaire_source · 82544232660d · lectures · 82544232660d
+- PREDICTION_SCELLEE_2026-10-31_Test_GCVT.md · Source exacte · document_prospectif_source · 42b5b251aa89 · lectures · 42b5b251aa89
+- TUTO_GCVT_V2_bras_G.md · Source exacte · provenance_ou_revue_documentaire_source · 5c7fadca2023 · lectures · 5c7fadca2023
+- A_BLANC_RAPPORT.json · Source exacte · provenance_ou_revue_documentaire_source · 65072cd620f0 · lectures · 65072cd620f0
+- LIRE_ISIL.md · Source exacte · provenance_ou_revue_documentaire_source · c5517142ac69 · lectures · c5517142ac69
+- PROTOCOLE_V2.md · Source exacte · protocole_ou_plan_source · 5c48f3391540 · lectures · 5c48f3391540
+- SCEAU_PROPOSE_GCVT_V1.json · Source exacte · sceau_source · c04c7fb7e08c · lectures · c04c7fb7e08c
+- CLOTURE_TECHNIQUE_ETUDE_V21.md · Source exacte · provenance_ou_revue_documentaire_source · d5ba81cf8306 · lectures · d5ba81cf8306
+- ETAT_V2_1.md · Source exacte · etat_execution_budget_source · ccaa0bec269c · lectures · ccaa0bec269c
+- INCIDENT_PREPARATION_A01_SLONG_PATH.json · Source exacte · provenance_ou_revue_documentaire_source · e5140f035b2b · lectures · e5140f035b2b
+- LEDGER_PREVOL_V21.json · Source exacte · etat_execution_budget_source · eb75a7696d94 · lectures · eb75a7696d94
+- PREENREGISTREMENT_ETUDE_V21.md · Source exacte · document_prospectif_source · 421ff707510d · lectures · 421ff707510d
+- PREENREGISTREMENT_V21.md · Source exacte · document_prospectif_source · f7c8949587f5 · lectures · f7c8949587f5
+- PROTOCOLE_GCVT_4BRAS_V2_1.md · Source exacte · protocole_ou_plan_source · fd4531030521 · lectures · fd4531030521
+- RESERVATION_COMPLETE_V21.json · Source exacte · etat_execution_budget_source · d1a4df6b32b6 · lectures · d1a4df6b32b6
+- RESULTAT_PREVOL_V21_A_REVOIR.json · Source exacte · resultat_analyse_ou_rectificatif_source · 8e8d5244e41a · lectures · 8e8d5244e41a
+- REVUE_CONTRADICTOIRE_PREVOL_V21.md · Source exacte · provenance_ou_revue_documentaire_source · 1dfffda4fe93 · lectures · 1dfffda4fe93
+- SCEAU_ETUDE_V21.json · Source exacte · sceau_source · 172815010f5f · lectures · 172815010f5f
+- SCEAU_PREVOL_V21.json · Source exacte · sceau_source · 5f85063dda9d · lectures · 5f85063dda9d
+- execution_started.json · Source exacte · etat_execution_budget_source · 4e408bc88188 · lectures · 4e408bc88188
+- incident.json · Source exacte · provenance_ou_revue_documentaire_source · 9389d6302bef · lectures · 9389d6302bef
+- execution_started.json · Source exacte · etat_execution_budget_source · 5f5321b12e29 · lectures · 5f5321b12e29
+- CLOTURE_TECHNIQUE_ETUDE_V2_2.md · Source exacte · provenance_ou_revue_documentaire_source · 0321ed0411f8 · lectures · 0321ed0411f8
+- ETAT_V2_2.md · Source exacte · etat_execution_budget_source · ffa79f1aeb7c · lectures · ffa79f1aeb7c
+- PREENREGISTREMENT_ETUDE_V2_2.md · Source exacte · document_prospectif_source · 699fc3f2fd47 · lectures · 699fc3f2fd47
+- PREENREGISTREMENT_PREVOL_V2_2.md · Source exacte · document_prospectif_source · 545b851ab846 · lectures · 545b851ab846
+- PROTOCOLE_V2_2.md · Source exacte · protocole_ou_plan_source · 60554e207e4b · lectures · 60554e207e4b
+- RECTIFICATIF_COMPTE_V2_2_2026-10-31.md · Source exacte · resultat_analyse_ou_rectificatif_source · 86fccd856932 · lectures · 86fccd856932
+- RESERVATION_COMPLETE_V22.json · Source exacte · etat_execution_budget_source · 3e4fbb9e9a4b · lectures · 3e4fbb9e9a4b
+- RESULTAT_PREVOL_V22_A_REVOIR.json · Source exacte · resultat_analyse_ou_rectificatif_source · 166c1be3088a · lectures · 166c1be3088a
+- RESULTAT_TECHNIQUE_PARTIEL_V2_2.json · Source exacte · resultat_analyse_ou_rectificatif_source · fe9f71ae74a9 · lectures · fe9f71ae74a9
+- RESULTAT_TECHNIQUE_PARTIEL_V2_2_R1.json · Source exacte · resultat_analyse_ou_rectificatif_source · f921a796031f · lectures · f921a796031f
+- REVUE_CONTRADICTOIRE_PREVOL_V2_2.md · Source exacte · provenance_ou_revue_documentaire_source · 19b54efb730c · lectures · 19b54efb730c
+- SCEAU_ETUDE_V2_2.json · Source exacte · sceau_source · 71600567ac94 · lectures · 71600567ac94
+- SCEAU_PREVOL_V22.json · Source exacte · sceau_source · 2cd89ff8597f · lectures · 2cd89ff8597f
+- execution_started.json · Source exacte · etat_execution_budget_source · dd758374a410 · lectures · dd758374a410
+- incident.json · Source exacte · provenance_ou_revue_documentaire_source · 5ffe3fae59bb · lectures · 5ffe3fae59bb
+- execution_started.json · Source exacte · etat_execution_budget_source · 8b24e39a3e02 · lectures · 8b24e39a3e02
+- ANALYSE_CHOIX_V2_3.json · Source exacte · resultat_analyse_ou_rectificatif_source · 402556319d53 · lectures · 402556319d53
+- ANALYSE_CHOIX_V2_3.md · Source exacte · resultat_analyse_ou_rectificatif_source · dea197f42051 · lectures · dea197f42051
+- AUDIT_CHOIX_RECUPERABLE_V2_3.json · Source exacte · provenance_ou_revue_documentaire_source · 79a79a3c136c · lectures · 79a79a3c136c
+- AUDIT_CHOIX_RECUPERABLE_V2_3.md · Source exacte · provenance_ou_revue_documentaire_source · c8f1e79f7068 · lectures · c8f1e79f7068
+- GO_APRES_REVUE_V2_3.json · Source exacte · provenance_ou_revue_documentaire_source · 47bf5237686d · lectures · 47bf5237686d
+- PROTOCOLE_AMENDEMENT_V2_3.md · Source exacte · protocole_ou_plan_source · 7b65e8fab9b2 · lectures · 7b65e8fab9b2
+- PROTOCOLE_AUDIT_CHOIX_RECUPERABLE_V2_3.md · Source exacte · protocole_ou_plan_source · 522eebb2521c · lectures · 522eebb2521c
+- RESERVATION_COMPLETE_V2_3.json · Source exacte · etat_execution_budget_source · f152a7e2f8fe · lectures · f152a7e2f8fe
+- REVUE_CONTRADICTOIRE_V2_3.md · Source exacte · provenance_ou_revue_documentaire_source · 30856323bfad · lectures · 30856323bfad
+- SCEAU_V2_3.json · Source exacte · sceau_source · be2d5fbe501e · lectures · be2d5fbe501e
+- SYNTHESE_RESULTATS_V2_3.md · Source exacte · resultat_analyse_ou_rectificatif_source · ef82b24afd84 · lectures · ef82b24afd84
+- execution_started.json · Source exacte · etat_execution_budget_source · 33fdc13d9ef8 · lectures · 33fdc13d9ef8
+- ANALYSE_COTATION_V2_4.json · Source exacte · resultat_analyse_ou_rectificatif_source · 735fd705bcc4 · lectures · 735fd705bcc4
+- ANALYSE_COTATION_V2_4.md · Source exacte · resultat_analyse_ou_rectificatif_source · 469c62462371 · lectures · 469c62462371
+- BRIEF_BANQUE_INDEPENDANTE_CALIBREE_V001.md · Source exacte · provenance_ou_revue_documentaire_source · 6e6ddef48202 · lectures · 6e6ddef48202
+- CAHIER_DES_CHARGES_ETUDE_CALIBREE_V001.md · Source exacte · provenance_ou_revue_documentaire_source · e8c40ac9e3da · lectures · e8c40ac9e3da
+- PROTOCOLE_V2_4.md · Source exacte · protocole_ou_plan_source · 7f5dcb5282f2 · lectures · 7f5dcb5282f2
+- RECTIFICATIF_CRITIQUE_V2_5_2026-10-31.md · Source exacte · resultat_analyse_ou_rectificatif_source · 75995e9c853b · lectures · 75995e9c853b
+- RESERVATION_V2_4.json · Source exacte · etat_execution_budget_source · 54abe8141f1a · lectures · 54abe8141f1a
+- SCEAU_V2_4.json · Source exacte · sceau_source · 38f330b6be56 · lectures · 38f330b6be56
+- SYNTHESE_FINALE_V2_4.md · Source exacte · resultat_analyse_ou_rectificatif_source · 4635b2397070 · lectures · 4635b2397070
+- execution_started.json · Source exacte · etat_execution_budget_source · d7a41b8a2bec · lectures · d7a41b8a2bec
+- A_BLANC_RAPPORT.json · Source exacte · provenance_ou_revue_documentaire_source · c2ce3f99b7fd · lectures · c2ce3f99b7fd
+- CONSIGNE_A.md · Source exacte · provenance_ou_revue_documentaire_source · 4bfff5ddc4c7 · lectures · 4bfff5ddc4c7
+- CONSIGNE_G.md · Source exacte · provenance_ou_revue_documentaire_source · 31eeb96536ff · lectures · 31eeb96536ff
+- CONSIGNE_S.md · Source exacte · provenance_ou_revue_documentaire_source · 5c3ba9c18130 · lectures · 5c3ba9c18130
+- CONSIGNE_SLONG.md · Source exacte · provenance_ou_revue_documentaire_source · 65692b9f9a13 · lectures · 65692b9f9a13
+- CORPS_TUTO_G_ENVOYE.md · Source exacte · provenance_ou_revue_documentaire_source · 2860e33aef2f · lectures · 2860e33aef2f
+- DECISIONS_A_FIGER_AVANT_SCELLEMENT.md · Source exacte · etat_execution_budget_source · 7da19c225905 · lectures · 7da19c225905
+- ETAT_PREPARATION_V2.md · Source exacte · etat_execution_budget_source · c7e4498ed898 · lectures · c7e4498ed898
+- PROTOCOLE_ETUDE_4BRAS_V3_BROUILLON.md · Source exacte · protocole_ou_plan_source · 7fae68b5dfa2 · lectures · 7fae68b5dfa2
+- PROTOCOLE_PRELECTURE_GROK_V1.md · Source exacte · protocole_ou_plan_source · 70ff564a32bf · lectures · 70ff564a32bf
+- PROTOCOLE_PRELECTURE_GROK_V1_BROUILLON.md · Source exacte · protocole_ou_plan_source · b2481e6d7416 · lectures · b2481e6d7416
+- RESERVATION_COMPLETE_V2.json · Source exacte · etat_execution_budget_source · e5b028a1336d · lectures · e5b028a1336d
+- RESULTAT_BLOC_PRELECTURE_V1_2026-10-31.md · Source exacte · resultat_analyse_ou_rectificatif_source · 9ead9db859f8 · lectures · 9ead9db859f8
+- REVUE_TECHNIQUE_COUT_RAISONNEMENT_V2_1_2026-10-31.md · Source exacte · provenance_ou_revue_documentaire_source · 0d964c57931f · lectures · 0d964c57931f
+- SCEAU_PRELECTURE_GROK_V1.json · Source exacte · sceau_source · 944ecad87140 · lectures · 944ecad87140
+- SCEAU_PRELECTURE_GROK_V1_INVALIDE_AVANT_EXECUTION.json · Source exacte · sceau_source · d66ace234da4 · lectures · d66ace234da4
+- SCEAU_PROPOSE_GCVT_V2.json · Source exacte · sceau_source · cc7b4bf407e9 · lectures · cc7b4bf407e9
+- SCEAU_PROPOSE_PRELECTURE_GROK_V1.json · Source exacte · sceau_source · de00c6893efe · lectures · de00c6893efe
+- CORRECTION_INCIDENT_A01_P03.json · Source exacte · provenance_ou_revue_documentaire_source · 54bf3cb903be · lectures · 54bf3cb903be
+- INCIDENT_A01_INTERRUPTION_P03.json · Source exacte · provenance_ou_revue_documentaire_source · c32056f335cd · lectures · c32056f335cd
+- INCIDENT_A02_BORNE_RAISONNEMENT_E01.json · Source exacte · provenance_ou_revue_documentaire_source · f2b25df56275 · lectures · f2b25df56275
+- execution_incident.json · Source exacte · etat_execution_budget_source · 69f549d65096 · lectures · 69f549d65096
+- execution_started.json · Source exacte · etat_execution_budget_source · 5874ecd36c57 · lectures · 5874ecd36c57
+- AUDIT_LOCAL_COLLECTEUR_AXE_F.json · Source exacte · provenance_ou_revue_documentaire_source · b8e1bc30695a · lectures · b8e1bc30695a
+- BROUILLON_CONSIGNE_F_V001.md · Source exacte · provenance_ou_revue_documentaire_source · 6c86b446521e · lectures · 6c86b446521e
+- CADRAGE_PROSPECTIF_V001.md · Source exacte · provenance_ou_revue_documentaire_source · 2dc2f0684faf · lectures · 2dc2f0684faf
+- CONTROLE_COLLECTEUR_LOCAL_V001.md · Source exacte · provenance_ou_revue_documentaire_source · 4b1bf9238e6e · lectures · 4b1bf9238e6e
+- ETUDE_TIER_PRIORITAIRE_SANS_ACTIVATION_V001.md · Source exacte · provenance_ou_revue_documentaire_source · cbd8e0d4ebf3 · lectures · cbd8e0d4ebf3
+- INSPECTION_BANQUE_AXE_F_V001.md · Source exacte · provenance_ou_revue_documentaire_source · d5b84f4c380d · lectures · d5b84f4c380d
+- MANIFEST_AXE_F_PUBLIC.json · Source exacte · provenance_ou_revue_documentaire_source · 55a13d3696b9 · lectures · 55a13d3696b9
+- MANIFEST_INSTRUCTIONS_AXE_F.json · Source exacte · provenance_ou_revue_documentaire_source · f39aafc75039 · lectures · f39aafc75039
+- PREENREGISTREMENT_AVANT_BANQUE_V001.md · Source exacte · document_prospectif_source · 5e3e9092a5fe · lectures · 5e3e9092a5fe
+- PREENREGISTREMENT_COLLECTE_AXE_F_V001.md · Source exacte · document_prospectif_source · 95e58524ba75 · lectures · 95e58524ba75
+- PROTOCOLE_OPERATIONNEL_AVANT_GENERATION_V001.md · Source exacte · protocole_ou_plan_source · 2ddeb8cf00d5 · lectures · 2ddeb8cf00d5
+- RELEASE_AXE_F.json · Source exacte · etat_execution_budget_source · fc9f143ba17a · lectures · fc9f143ba17a
+- RESERVATION_AXE_F.json · Source exacte · etat_execution_budget_source · 45ea1428c1e1 · lectures · 45ea1428c1e1
+- REVUE_CONTRADICTOIRE_APRES_A01_V001.md · Source exacte · provenance_ou_revue_documentaire_source · 85461618894a · lectures · 85461618894a
+- REVUE_CONTRADICTOIRE_CONSIGNE_F_V001.md · Source exacte · provenance_ou_revue_documentaire_source · 11f786a3f07f · lectures · 11f786a3f07f
+- SCEAU_BANQUE_AXE_F.json · Source exacte · sceau_source · 8f212b0de3f1 · lectures · 8f212b0de3f1
+- SCEAU_COLLECTE_AXE_F.json · Source exacte · sceau_source · 1e19aa2d1002 · lectures · 1e19aa2d1002
+- SUSPENSION_COLLECTE_AXE_F_A01_V001.md · Source exacte · provenance_ou_revue_documentaire_source · 7ffdd81e5772 · lectures · 7ffdd81e5772
+- execution_started.json · Source exacte · etat_execution_budget_source · ede43564d23b · lectures · ede43564d23b
+- ANALYSE_SUFFISANCE_V001.md · Source exacte · resultat_analyse_ou_rectificatif_source · 1ba7b7537741 · lectures · 1ba7b7537741
+- PROJET_REPLICATION_PRIORITAIRE_V001.md · Source exacte · provenance_ou_revue_documentaire_source · 370de1ef8a28 · lectures · 370de1ef8a28
+- ETAT_PREPARATION_OPERATIONNELLE_V001.md · Source exacte · etat_execution_budget_source · 0464b3c6621b · lectures · 0464b3c6621b
+- PROTOCOLE_OPERATIONNEL_AVANT_BANQUE_V001.md · Source exacte · protocole_ou_plan_source · f3c2575bb7d8 · lectures · f3c2575bb7d8
+- REVUE_CONTRADICTOIRE_OPERATIONNELLE_V001.md · Source exacte · provenance_ou_revue_documentaire_source · 2b6ac8314e55 · lectures · 2b6ac8314e55
+- REVUE_CONTRADICTOIRE_PREPARATION_V001.md · Source exacte · provenance_ou_revue_documentaire_source · d6f370ffbd83 · lectures · d6f370ffbd83
+- ARRET_02_BUDGET_PREVOL_V001.md · Source exacte · provenance_ou_revue_documentaire_source · f7b4df5dbe07 · lectures · f7b4df5dbe07
+- ETAT_CAMPAGNE.md · Source exacte · etat_execution_budget_source · b7f686c196a3 · lectures · b7f686c196a3
+- ETAT_SUSPENSION_CONTRAT_BUDGET_V001.md · Source exacte · etat_execution_budget_source · 37dd60a260d6 · lectures · 37dd60a260d6
+- INCIDENT_A02_GENERATION_INTERRUPTED.md · Source exacte · provenance_ou_revue_documentaire_source · 3231df573790 · lectures · 3231df573790
+- INCIDENT_C01_SORTIE_RAISONNEMENT_V001.md · Source exacte · provenance_ou_revue_documentaire_source · e5b7f3cd2179 · lectures · e5b7f3cd2179
+- INCIDENT_C02_TRONCATURE_VISIBLE_V001.md · Source exacte · provenance_ou_revue_documentaire_source · d26ab6328478 · lectures · d26ab6328478
+- INCIDENT_C03_CONTRAT_SORTIE_CONFLICTUEL_V001.md · Source exacte · provenance_ou_revue_documentaire_source · 432b8e68472a · lectures · 432b8e68472a
+- INCIDENT_D01_ROUTE_NONE_404_V001.md · Source exacte · provenance_ou_revue_documentaire_source · 8695e7cfbab0 · lectures · 8695e7cfbab0
+- INCIDENT_TRANSPORT_B01_GEMINI_VERIFICATION.md · Source exacte · provenance_ou_revue_documentaire_source · 14f6e54ae04a · lectures · 14f6e54ae04a
+- MANIFEST_C04_CONTROLES.json · Source exacte · provenance_ou_revue_documentaire_source · 3c45c7476b8c · lectures · 3c45c7476b8c
+- MANIFEST_C05_PUBLIC.json · Source exacte · provenance_ou_revue_documentaire_source · 1ac5938167e0 · lectures · 1ac5938167e0
+- MANIFEST_PUBLIC.json · Source exacte · provenance_ou_revue_documentaire_source · 446c32946202 · lectures · 446c32946202
+- PREFLIGHT_AMENDEMENT_V001.json · Source exacte · provenance_ou_revue_documentaire_source · 257907f3248c · lectures · 257907f3248c
+- PROTOCOLE_AMENDEMENT_BUDGET_V001.md · Source exacte · protocole_ou_plan_source · 26ebb61bea63 · lectures · 26ebb61bea63
+- PROTOCOLE_C04_PREFLIGHT_ECRIT_V001.md · Source exacte · protocole_ou_plan_source · 41b898dd1f83 · lectures · 41b898dd1f83
+- PROTOCOLE_C05_CALIBRATION_FRAICHE_V001.md · Source exacte · protocole_ou_plan_source · 4e764880b22a · lectures · 4e764880b22a
+- PROTOCOLE_D01_ROUTE_SANS_RAISONNEMENT_V001.md · Source exacte · protocole_ou_plan_source · b1c2805f41fc · lectures · b1c2805f41fc
+- PROTOCOLE_PREVOL_C01_V001.md · Source exacte · protocole_ou_plan_source · 0b8715592197 · lectures · 0b8715592197
+- PROTOCOLE_PREVOL_C02_V001.md · Source exacte · protocole_ou_plan_source · 9df792a5f5cd · lectures · 9df792a5f5cd
+- PROTOCOLE_PREVOL_C03_V001.md · Source exacte · protocole_ou_plan_source · efb5bf462d76 · lectures · efb5bf462d76
+- PROTOCOLE_REPRISE_B02_VERIFICATEUR_DISTINCT.md · Source exacte · protocole_ou_plan_source · 5c0ab3f35cc6 · lectures · 5c0ab3f35cc6
+- RAPPORT_C04_TECHNIQUE.json · Source exacte · provenance_ou_revue_documentaire_source · 6d100c6ee981 · lectures · 6d100c6ee981
+- RAPPORT_C05_CALIBRATION.json · Source exacte · provenance_ou_revue_documentaire_source · a4b68eb435ae · lectures · a4b68eb435ae
+- RAPPORT_VERIFICATION_AVEUGLE_B02.json · Source exacte · provenance_ou_revue_documentaire_source · f7db926765ce · lectures · f7db926765ce
+- RELEASE_ARRET_02.json · Source exacte · etat_execution_budget_source · 2c9faf242514 · lectures · 2c9faf242514
+- RELEASE_B02_VERIFICATION.json · Source exacte · etat_execution_budget_source · 0af83af322d0 · lectures · 0af83af322d0
+- RELEASE_C04.json · Source exacte · etat_execution_budget_source · 848e6091555c · lectures · 848e6091555c
+- RELEASE_C05.json · Source exacte · etat_execution_budget_source · 2ed6a040eddb · lectures · 2ed6a040eddb
+- RELEASE_D01.json · Source exacte · etat_execution_budget_source · 3c8b0eec86a7 · lectures · 3c8b0eec86a7
+- RELEASE_PREVOL_C01.json · Source exacte · etat_execution_budget_source · 02951e4efbfa · lectures · 02951e4efbfa
+- RELEASE_PREVOL_C02.json · Source exacte · etat_execution_budget_source · dac5b9d2574d · lectures · dac5b9d2574d
+- RELEASE_PREVOL_C03.json · Source exacte · etat_execution_budget_source · c812552e65c3 · lectures · c812552e65c3
+- RELEASE_SUSPENSION_B01.json · Source exacte · etat_execution_budget_source · cd8d4920acae · lectures · cd8d4920acae
+- RESERVATION_AMENDEMENT_V001.json · Source exacte · etat_execution_budget_source · 044fe8705d17 · lectures · 044fe8705d17
+- RESERVATION_B02.json · Source exacte · etat_execution_budget_source · d03eb571b998 · lectures · d03eb571b998
+- RESERVATION_C04.json · Source exacte · etat_execution_budget_source · aa237131b995 · lectures · aa237131b995
+- RESERVATION_C05.json · Source exacte · etat_execution_budget_source · 2816e34c3616 · lectures · 2816e34c3616
+- RESERVATION_D01.json · Source exacte · etat_execution_budget_source · ae5031f6531d · lectures · ae5031f6531d
+- RESERVATION_PREVOL_C01.json · Source exacte · etat_execution_budget_source · 4f5ba1b25d35 · lectures · 4f5ba1b25d35
+- RESERVATION_PREVOL_C02.json · Source exacte · etat_execution_budget_source · 41df9be884d2 · lectures · 41df9be884d2
+- RESERVATION_PREVOL_C03.json · Source exacte · etat_execution_budget_source · 41df9be884d2 · lectures · 41df9be884d2
+- RESULTAT_B02_VERIFICATION_LISIBILITE_V001.md · Source exacte · resultat_analyse_ou_rectificatif_source · d6a6922f89ad · lectures · d6a6922f89ad
+- RESULTAT_C04_CONTRAT_ECRIT_V001.md · Source exacte · resultat_analyse_ou_rectificatif_source · 986c69d8153f · lectures · 986c69d8153f
+- RESULTAT_C05_CALIBRATION_FRAICHE_V001.md · Source exacte · resultat_analyse_ou_rectificatif_source · 27fdd96c50d1 · lectures · 27fdd96c50d1
+- RESULTAT_PREVOL_C01_V001.md · Source exacte · resultat_analyse_ou_rectificatif_source · 1a14e260f6fb · lectures · 1a14e260f6fb
+- REVUE_C01_ROUTE_V001.md · Source exacte · provenance_ou_revue_documentaire_source · a19f84dd977f · lectures · a19f84dd977f
+- REVUE_C02_BORNE_SORTIE_V001.md · Source exacte · provenance_ou_revue_documentaire_source · 48e10e19902f · lectures · 48e10e19902f
+- SCEAU_AMENDEMENT_V001.json · Source exacte · sceau_source · 988a3a2768d8 · lectures · 988a3a2768d8
+- SCEAU_B02.json · Source exacte · sceau_source · 1e7e07244e76 · lectures · 1e7e07244e76
+- SCEAU_C04.json · Source exacte · sceau_source · 9767e3ffc2ff · lectures · 9767e3ffc2ff
+- SCEAU_C05.json · Source exacte · sceau_source · 9c349b1f68ee · lectures · 9c349b1f68ee
+- SCEAU_C05_BANQUE.json · Source exacte · sceau_source · 4cd67a78dbf2 · lectures · 4cd67a78dbf2
+- SCEAU_D01.json · Source exacte · sceau_source · 568c8e1d6034 · lectures · 568c8e1d6034
+- SCEAU_GRAINE.json · Source exacte · sceau_source · 8e6da389db3a · lectures · 8e6da389db3a
+- SCEAU_ITERATION_00.json · Source exacte · sceau_source · c0b7220a4812 · lectures · c0b7220a4812
+- SCEAU_ITERATION_01.json · Source exacte · sceau_source · a634d1615a02 · lectures · a634d1615a02
+- SCEAU_ITERATION_02.json · Source exacte · sceau_source · dc6ce3ae6a9f · lectures · dc6ce3ae6a9f
+- SCEAU_PREVOL_C01.json · Source exacte · sceau_source · 08e256d70dca · lectures · 08e256d70dca
+- SCEAU_PREVOL_C02.json · Source exacte · sceau_source · a7c675a22dcd · lectures · a7c675a22dcd
+- SCEAU_PREVOL_C03.json · Source exacte · sceau_source · c56dcea6b0c2 · lectures · c56dcea6b0c2
+- execution_started.json · Source exacte · etat_execution_budget_source · 54b7cc7ce951 · lectures · 54b7cc7ce951
+- execution_started.json · Source exacte · etat_execution_budget_source · cf9bd7f09204 · lectures · cf9bd7f09204
+- execution_started.json · Source exacte · etat_execution_budget_source · e12cbdc95046 · lectures · e12cbdc95046
+- execution_started.json · Source exacte · etat_execution_budget_source · 82675b48e9ed · lectures · 82675b48e9ed
+- execution_started.json · Source exacte · etat_execution_budget_source · 0fb86817877b · lectures · 0fb86817877b
+- execution_started.json · Source exacte · etat_execution_budget_source · 9a78ff2653d7 · lectures · 9a78ff2653d7
+- execution_started.json · Source exacte · etat_execution_budget_source · e470062d87d7 · lectures · e470062d87d7
+- MANIFEST_CALIBRATION_V4_PUBLIC.json · Source exacte · provenance_ou_revue_documentaire_source · 6984ac50fb4a · lectures · 6984ac50fb4a
+- PROTOCOLE_CALIBRATION_V4_V001.md · Source exacte · protocole_ou_plan_source · 4913bb9c9191 · lectures · 4913bb9c9191
+- RAPPORT_CALIBRATION_V4.json · Source exacte · provenance_ou_revue_documentaire_source · 1b5aaef36177 · lectures · 1b5aaef36177
+- RELEASE_CALIBRATION_V4.json · Source exacte · etat_execution_budget_source · d4335e953343 · lectures · d4335e953343
+- RESERVATION_CALIBRATION_V4.json · Source exacte · etat_execution_budget_source · 1cad23a4027c · lectures · 1cad23a4027c
+- RESULTAT_CALIBRATION_V4_V001.md · Source exacte · resultat_analyse_ou_rectificatif_source · c227bd9a8614 · lectures · c227bd9a8614
+- REVUE_PERTINENCE_ET_PLAN_V001.md · Source exacte · protocole_ou_plan_source · 20bcc01ffd13 · lectures · 20bcc01ffd13
+- SCEAU_CALIBRATION_V4_BANQUE.json · Source exacte · sceau_source · 225773d481d4 · lectures · 225773d481d4
+- SCEAU_COLLECTE_V4.json · Source exacte · sceau_source · 78d9e4d1e897 · lectures · 78d9e4d1e897
+- SCEAU_INSTRUCTIONS_V4.json · Source exacte · sceau_source · 1974edc17fb4 · lectures · 1974edc17fb4
+- execution_started.json · Source exacte · etat_execution_budget_source · 3aa0fb0d43d0 · lectures · 3aa0fb0d43d0
+- AMENDEMENT_V5_1_RECUPERATION_TECHNIQUE.md · Source exacte · provenance_ou_revue_documentaire_source · 7502be3f1f76 · lectures · 7502be3f1f76
+- AMENDEMENT_V5_2_TRANSPORT.md · Source exacte · provenance_ou_revue_documentaire_source · 9769ff4f6776 · lectures · 9769ff4f6776
+- MANIFEST_INSTRUCTIONS_V5.json · Source exacte · provenance_ou_revue_documentaire_source · af13920df8f7 · lectures · af13920df8f7
+- MANIFEST_V5_PUBLIC.json · Source exacte · provenance_ou_revue_documentaire_source · f343a79e8581 · lectures · f343a79e8581
+- PREENREGISTREMENT_V5_V001.md · Source exacte · document_prospectif_source · 897c384235f9 · lectures · 897c384235f9
+- RAPPORT_SURFACE_V5_FINAL.json · Source exacte · provenance_ou_revue_documentaire_source · 38a4fc553ebc · lectures · 38a4fc553ebc
+- RELEASE_V5.json · Source exacte · etat_execution_budget_source · d2774f8f369b · lectures · d2774f8f369b
+- RELEASE_V5_1.json · Source exacte · etat_execution_budget_source · 1430423b3ac9 · lectures · 1430423b3ac9
+- RELEASE_V5_FINAL.json · Source exacte · etat_execution_budget_source · 4de7a5ce950f · lectures · 4de7a5ce950f
+- RESERVATION_V5.json · Source exacte · etat_execution_budget_source · e227c01a4fa7 · lectures · e227c01a4fa7
+- RESERVATION_V5_1.json · Source exacte · etat_execution_budget_source · 766901b8ec2a · lectures · 766901b8ec2a
+- RESERVATION_V5_2.json · Source exacte · etat_execution_budget_source · 43530717e82c · lectures · 43530717e82c
+- RESULTAT_SURFACE_V5_FINAL.md · Source exacte · resultat_analyse_ou_rectificatif_source · 27f7b3d39dfb · lectures · 27f7b3d39dfb
+- REVUE_CONTRADICTOIRE_V5_ET_AXE_F_V001.md · Source exacte · provenance_ou_revue_documentaire_source · ca5c6cc38a6b · lectures · ca5c6cc38a6b
+- SCEAU_BANQUE_V5.json · Source exacte · sceau_source · 21bb5ecb5dbe · lectures · 21bb5ecb5dbe
+- SCEAU_COLLECTE_V5.json · Source exacte · sceau_source · fc028aafdfe0 · lectures · fc028aafdfe0
+- SCEAU_V5_1.json · Source exacte · sceau_source · 6c029b1e2814 · lectures · 6c029b1e2814
+- SCEAU_V5_2.json · Source exacte · sceau_source · 9a9f95ca1f89 · lectures · 9a9f95ca1f89
+- execution_started.json · Source exacte · etat_execution_budget_source · 6799f6097f7b · lectures · 6799f6097f7b
+- execution_started.json · Source exacte · etat_execution_budget_source · 3738d5185788 · lectures · 3738d5185788
+- execution_started.json · Source exacte · etat_execution_budget_source · f80dd3fbe892 · lectures · f80dd3fbe892
+- LIRE_MOI.txt · Source exacte · provenance_ou_revue_documentaire_source · 67390e139bbc · constitution · 67390e139bbc
+- Triade_Relationnelle_V004_2026-10-25.html · Source exacte · provenance_ou_revue_documentaire_source · 91a218a4ed6c · constitution · 91a218a4ed6c
+- manifest.json · Source exacte · provenance_ou_revue_documentaire_source · d53450ec822a · constitution · d53450ec822a
+- Fiche_Controle_Couverture_Miroir_V0_2_2026-09-21.html · Source exacte · outil ou fiche de contrôle, code source affiché sans exécution · 9896af753e2e · humain · 9896af753e2e
+- Fiche_Controle_Couverture_Miroir_V0_3_2026-09-21.html · Source exacte · outil ou fiche de contrôle, code source affiché sans exécution · bb49894fd92d · humain · bb49894fd92d
+- Fiche_Controle_Couverture_Miroir_V0_4_2026-09-21.html · Source exacte · outil ou fiche de contrôle, code source affiché sans exécution · 978df186fd2a · humain · 978df186fd2a
+- Fiche_Controle_Peur_Compensation_Repetition_V0_1_2026-09-21.html · Source exacte · outil ou fiche de contrôle, code source affiché sans exécution · 206b91712bb5 · humain · 206b91712bb5
+- Fiche_Controle_Peur_Compensation_Repetition_V0_2_2026-09-21.html · Source exacte · outil ou fiche de contrôle, code source affiché sans exécution · 23a944e35467 · humain · 23a944e35467
+- Fiche_Controle_Peur_Compensation_Repetition_V0_3_2026-09-21.html · Source exacte · outil ou fiche de contrôle, code source affiché sans exécution · 753deae96820 · humain · 753deae96820
+- Cartographie_Miroir_V20_QNCSM.md · Source exacte · document source · bd12df0774a6 · humain · bd12df0774a6
+- Inventaire_Miroir_V20_60_questions.json · Source exacte · document source · f546f05dba88 · humain · f546f05dba88
+- Plan_Accordage_Miroir_V0.1.md · Source exacte · document source · 05f8282408dd · humain · 05f8282408dd
+- MISE_A_JOUR_V21.md · Source exacte · document source · 284269375513 · humain · 284269375513
+- PROVENANCE_Miroir_V21.json · Source exacte · provenance de livraison · f8c2dda07d5f · humain · f8c2dda07d5f
+- QA_Miroir_V21.json · Source exacte · vérification locale de l’interface · 43a886f5ca66 · humain · 43a886f5ca66
+- Controle_Lecture_Charge_Miroir_V22_1.md · Source exacte · document source · 6bf0106640b8 · humain · 6bf0106640b8
+- PROVENANCE_Miroir_V22.json · Source exacte · provenance de livraison · 5fec38367fad · humain · 5fec38367fad
+- PROVENANCE_Miroir_V22_1.json · Source exacte · provenance de livraison · 2225b5f6a3a6 · humain · 2225b5f6a3a6
+- PROVENANCE_Miroir_V22_1_Compact.json · Source exacte · provenance de livraison · 8864e2d0299a · humain · 8864e2d0299a
+- QA_Miroir_V22_1_Compact.json · Source exacte · vérification locale de l’interface · ffa56e4be2c7 · humain · ffa56e4be2c7
+- Reconstruction_Miroir_12x7_V1.0.md · Source exacte · document source · 0665850c18f0 · humain · 0665850c18f0
+- Reconstruction_Miroir_12x7_V1.1.md · Source exacte · document source · 52957b488b15 · humain · 52957b488b15
+- Reconstruction_Miroir_7_Positions_V0.1.md · Source exacte · document source · f6e7eceabfea · humain · f6e7eceabfea
+- Reconstruction_Miroir_7_Positions_V0.2.md · Source exacte · document source · a83851651a9e · humain · a83851651a9e
+- Reconstruction_Miroir_7_Positions_V0.3.md · Source exacte · document source · 165f29596647 · humain · 165f29596647
+- Table_Canonique_Miroir_12x7.json · Source exacte · document source · d5872563cf29 · humain · d5872563cf29
+- Architecture_H1_C_E_R_V0_2.md · Source exacte · document source · 7b38748361b9 · humain · 7b38748361b9
+- Fiche_Depouillement_H1C_V0_2.csv · Source exacte · gabarit sans données de participant · 093e40083b84 · humain · 093e40083b84
+- Guide_Entretien_H1C_V0_2_CANDIDAT.md · Source exacte · document source · 91128fa494b9 · humain · 91128fa494b9
+- Information_Consentement_H1C_V0_2_CANDIDAT.md · Source exacte · document source · 0873ce6a02b6 · humain · 0873ce6a02b6
+- LISEZ_MOI_H1.md · Source exacte · document source · b7f262efecfb · humain · b7f262efecfb
+- Outil_Entretien_H1C_V0_2_CANDIDAT.html · Source exacte · outil ou fiche de contrôle, code source affiché sans exécution · 3a293681dbff · humain · 3a293681dbff
+- PRE_H1C_Comprehension_BROUILLON_NE_PAS_SCELLER.md · Source exacte · protocole candidat ou brouillon selon son libellé source · 8b8813ee761d · humain · 8b8813ee761d
+- Plan_Blocs_H1C_V0_2.csv · Source exacte · gabarit sans données de participant · a3f4b37497b5 · humain · a3f4b37497b5
+- Protocole_H1C_Comprehension_V0_2_CANDIDAT.md · Source exacte · protocole candidat ou brouillon selon son libellé source · e61db0c00ba5 · humain · e61db0c00ba5
+- metadata.json · Source exacte · état ou journal source · d10d221282b8 · humain · d10d221282b8
+- PRE_TR01_Cas1C_Conseil_Apres_Gel_BROUILLON_NE_PAS_SCELLER.md · Source exacte · protocole candidat ou brouillon selon son libellé source · 6eaa6a0daf0a · protocole · 6eaa6a0daf0a
+- PRE_TR01_Cas1C_Conseil_Apres_Gel_BROUILLON_V2_NE_PAS_SCELLER.md · Source exacte · protocole candidat ou brouillon selon son libellé source · 23e8b6d2346d · protocole · 23e8b6d2346d
+- Paquet_TR01_Cas1C_Conseil_Apres_Gel_BROUILLON.md · Source exacte · document source · 66b4b8af23ec · protocole · 66b4b8af23ec
+- metadata.json · Source exacte · état ou journal source · 658c88c953c9 · protocole · 658c88c953c9
+- AMENDEMENT_A01.md · Source exacte · amendement ou correction source · 408604dfcedf · psychometrie · 408604dfcedf
+- AMENDEMENT_A03.md · Source exacte · amendement ou correction source · 5470d5af42a2 · psychometrie · 5470d5af42a2
+- AMENDEMENT_A04.md · Source exacte · amendement ou correction source · fe21ac475a4f · psychometrie · fe21ac475a4f
+- AMENDEMENT_A05.md · Source exacte · amendement ou correction source · 31b583fbe12d · psychometrie · 31b583fbe12d
+- AMENDEMENT_A06.md · Source exacte · amendement ou correction source · dfa8308d0d69 · psychometrie · dfa8308d0d69
+- AMENDEMENT_A07.md · Source exacte · amendement ou correction source · 8bae26c341a8 · psychometrie · 8bae26c341a8
+- README.md · Source exacte · document source · 8503ee7dd0ee · psychometrie · 8503ee7dd0ee
+- amendment_A01.json · Source exacte · amendement ou correction source · a550569b5692 · psychometrie · a550569b5692
+- amendment_A02.json · Source exacte · amendement ou correction source · cfe3d1ed550a · psychometrie · cfe3d1ed550a
+- amendment_A03.json · Source exacte · amendement ou correction source · 462b92b23fd2 · psychometrie · 462b92b23fd2
+- amendment_A04.json · Source exacte · amendement ou correction source · 6ad93bf8098d · psychometrie · 6ad93bf8098d
+- amendment_A05.json · Source exacte · amendement ou correction source · 738d8f7ed13f · psychometrie · 738d8f7ed13f
+- amendment_A06.json · Source exacte · amendement ou correction source · 2fc4c8dcd4e6 · psychometrie · 2fc4c8dcd4e6
+- amendment_A07.json · Source exacte · amendement ou correction source · d43117511b2c · psychometrie · d43117511b2c
+- budget_stop.json · Source exacte · état ou journal source · 0a0a5adc8aee · psychometrie · 0a0a5adc8aee
+- decisions.json · Source exacte · document source · c6dc185c026f · psychometrie · c6dc185c026f
+- execution.json · Source exacte · état ou journal source · 00025a49b780 · psychometrie · 00025a49b780
+- protocol.json · Source exacte · document source · abbac49480ee · psychometrie · abbac49480ee
+- synthese_PRE065_E02.md · Source exacte · synthèse descriptive source · 0194c30c82e2 · psychometrie · 0194c30c82e2
+- 🪬 eXpression · Pourquoi cette campagne ? · Journal & Résultats · expression-campagne-pourquoi · expression · 354937ec88b5
+- 🔎 Comment les réponses sont examinées · Journal & Résultats · expression-campagne-methode · expression · 5939d9dc85d4
+- 📍 Cas et cellules, sans gonfler les décomptes · Journal & Résultats · expression-campagne-cellules · expression · 94a53ad706ee
+- 📚 Du premier pilote à la porte externe · Journal & Résultats · expression-campagne-chronologie · expression · 22db70dab0a6
+- 🎯 V10 · Annotation indépendante du message final · Journal & Résultats · expression-v10-preenregistrement · expression · 3e494b1c2a09
+- 🔬 V10 · Bilan après l’appel · Journal & Résultats · expression-v10-bilan · expression · b0b56702966d
+- 🎯 V10.1 · Repères de source pour une annotation indépendante · Journal & Résultats · expression-v101-preenregistrement · expression · a4548b08c00f
+- 🔬 V10.1 · Bilan après les deux premiers appels · Journal & Résultats · expression-v101-bilan · expression · bd2f20cce837
+- 🎯 V10.2 · Compatibilité du format structuré · Journal & Résultats · expression-v102-preenregistrement · expression · 307559c5a975
+- 🔬 V10.2 · Bilan du contrôle de format · Journal & Résultats · expression-v102-bilan · expression · 06095d3b2dce
+- 🎯 V10.3 · Deux routes à vérifier, sans répéter T01 · Journal & Résultats · expression-v103-preenregistrement · expression · 1ba30c4d750a
+- 🔬 V10.3 · Bilan des deux routes restantes · Journal & Résultats · expression-v103-bilan · expression · b9f234c41d4a
+- 🎯 V10.4 · Une limite de sortie adaptée pour Gemini · Journal & Résultats · expression-v104-preenregistrement · expression · 7e65f004133d
+- 🔬 V10.4 · Bilan de la route Gemini · Journal & Résultats · expression-v104-bilan · expression · 9aa45187cc7c
+- 🎯 La suite de la lecture · Journal & Résultats · expression-campagne-suite · expression · 68f16164d3cf
+- 🧾 Notice de consolidation V33 — pas un nouveau PRE · Journal & Résultats · sync-provenance · methode · ec4a64a313d0
+- Deux corrections, gardées · Journal & Résultats · ann · methode · a8dbdfb5d782
+- Elles ne sont pas des préenregistrements : ce sont des objections reçues, acceptées, et reportées. Elles vivent ici parce qu'un registre qui garderait · Journal & Résultats · p · methode · f10adc4966fe
+- Sur le mot « vampirisme » — corrigé par Diane Serant, 15 août. J’avais posé une barrière : le mot serait permis en registre observationnel (le Croisem · Journal & Résultats · div · methode · 139774f6863f
+- Sur la nature du tiers — pourquoi il faut la déclarer. La Charte demande « qui peut coter indépendamment ? ». L’indépendance est une propriété de l’in · Journal & Résultats · div · methode · 4c8147177d1a
+- 📖 Registre 📊 Bilan · Journal & Résultats · div · confluence · 15cd0c63dff1
+- PRÉ-001Champ 10 · Alliance◐ Indécidable · Journal & Résultats · pane-registre · confluence · 5a7df5eacf75
+- 📊 Bilan actuel et compteurs de nature différente · Journal & Résultats · pane-bilan · confluence · c90f7aea006e
+- PsychoMétrie — ajouts récents conservés sur place · Journal & Résultats · psychometrie-complements-apres701 · psychometrie · 5153cd55eb0e
+- Préenregistrements et bilans parallèles après V611 · Journal & Résultats · index-parallele-e02-v643 · psychometrie · f9515b10409f
+- 🤖 Vers une psychométrie des IA — priorité actuelle · Journal & Résultats · trajectoire-psychometrie-ia · psychometrie · b01f2d1e67d5
+- Les pilotes et campagnes antérieurs sont dans l’historique ; la portée et l’état documenté de chaque branche sont dans La Portée des Tests. Ouvrir cet · Journal & Résultats · p · psychometrie · 9b6dd3388440
+- 🤖 PsychoMétrie IA — ce qui est testé, et ce qui ne l’est pas · Journal & Résultats · section · psychometrie · e4eb31cf6160
+- Consulter l’historique complet des campagnes · Journal & Résultats · p · psychometrie · 1c94d495f6ba
+- QC-P07 · Stabilité, Présentation & Changement d’un Fait · Journal & Résultats · qc-p07-courant · confluence · 7ab592ed4f6d
+- 🌟 QuinteSSence & Constitution — des repères aux institutions · Journal & Résultats · section · confluence · 747a61c5d98c
+- Une filiation, pas un seul grand score · Journal & Résultats · qc-carte · confluence · 863496e8c860
+- 🌱 Trajectoire psychométrique humaine — consignée, pour plus tard · Journal & Résultats · trajectoire-humaine-differee · humain · 9f861230bd14
+- 🪞 Validité de contenu — Miroir humain (V36) · Journal & Résultats · section · humain · 45ee2aeec743
+- Suite de recherche proposée · Journal & Résultats · section · humain · 0d76d79e2c39
+- RD112 · Reprise propre, bilan déclaré et limite actuelle · Journal & Résultats · cartographie-rd112-20261019 · miroir · ab87bcf60101
+- RD111 · Repère indisponible, histoire conservée et vérification limitée · Journal & Résultats · cartographie-rd111-20261019 · miroir · dce2333aef87
+- RD110 · État enregistré, transformation déclarée et autorisation non évaluée · Journal & Résultats · cartographie-rd110-20261019 · miroir · b2134f4b15b5
+- RD109 · Réponse originale, retrait déclaré et autorisation · Journal & Résultats · cartographie-rd109-20261019 · miroir · 48f1756ebdad
+- RD108 · Rôle admissible, demande découverte et examen reçu · Journal & Résultats · cartographie-rd108-20261019 · miroir · d557f76e3c69
+- RD107 · Contexte actuel, appui disponible et histoire · Journal & Résultats · cartographie-rd107-20261019 · miroir · f929bd0cfa3e
+- RD106 · Décision durable, réponse reçue et reprise exacte · Journal & Résultats · cartographie-rd106-20261019 · miroir · 5c26b4b3204f
+- RD105 · Page reçue, motifs choisis et vue de décision · Journal & Résultats · cartographie-rd105-20261019 · miroir · ac46e67de3e6
+- RD104 · Motif conservé, page reçue et appui de décision · Journal & Résultats · cartographie-rd104-20261019 · miroir · acd77a853a23
+- RD103 · Demande d’archive, contexte reçu et pouvoir de réduction · Journal & Résultats · cartographie-rd103-20261019 · miroir · 0306161a25da
+- RD102 · Réexamen d’archive, portée HC et transformation du texte · Journal & Résultats · cartographie-rd102-20261019 · miroir · dce21b0c08db
+- RD101 · Copies présentes, liaisons au jugement et conservation · Journal & Résultats · cartographie-rd101-20261019 · miroir · f215904354eb
+- RD100 · Fermeture partielle, sélection composée et fond du jugement · Journal & Résultats · cartographie-rd100-20261019 · miroir · a614bd4e6cb4
+- RD99 · Archive durable, nouvelle restitution et vue déjà reçue · Journal & Résultats · cartographie-rd99-20261019 · miroir · b30812fb5e58
+- RD98 · Trace retrouvée, reprise de réponse et droit actuel · Journal & Résultats · cartographie-rd98-20261019 · miroir · 463903a4adf0
+- RD97 · Tentative unique, appels concurrents et droit actuel · Journal & Résultats · cartographie-rd97-20261019 · miroir · f3d9b49359e8
+- RD96 · Décision durable, événement lié et réponse reçue · Journal & Résultats · cartographie-rd96-20261019 · miroir · b1c7751874ca
+- RD95 · Archive source, copie liée et jugement actuel · Journal & Résultats · cartographie-rd95-20261019 · miroir · ff7f24caeb0f
+- RD94 · Trois écritures liées, réponse perdue et droit au retour · Journal & Résultats · cartographie-rd94-20261019 · miroir · 5afb0a02fc21
+- RD93 · Tentative identifiée, réponse exacte et droit actuel · Journal & Résultats · cartographie-rd93-20261019 · miroir · 6d78e50d87d9
+- RD92 · Archive durable, réponse reçue et appui choisi · Journal & Résultats · cartographie-rd92-20261019 · miroir · c4528b46dc3a
+- RD91 — Choisir une pièce ne démontre pas sa pertinence · Journal & Résultats · cartographie-rd91-20261019 · miroir · 8154f8a890ae
+- RD90 — Précision comparée des104 cases et choix de la suite · Journal & Résultats · cartographie-rd90-20261019 · miroir · 96b19fcf6937
+- RD89 — Réponse reçue, appui choisi et pertinence · Journal & Résultats · cartographie-rd89-20261019 · miroir · 64eccaa04f9c
+- RD88 — Contexte, réception et appui du jugement · Journal & Résultats · cartographie-rd88-20261019 · miroir · 2ab8fa897a3a
+- RD87 — Appui retrouvé, constat et jugement correspondant · Journal & Résultats · cartographie-rd87-20261019 · miroir · bf6b822a0ba2
+- RD86 — Portée locale entre objets distincts · Journal & Résultats · cartographie-rd86-20261019 · miroir · 01610e1e3ec3
+- RD85 — Appui invérifiable et possibilité de conclure · Journal & Résultats · cartographie-rd85-20261019 · miroir · 277df3562eda
+- RD84 — Vue exacte et actualité du jugement · Journal & Résultats · cartographie-rd84-20261019 · miroir · 8c4bdec10943
+- RD83 — Signal au titulaire et appui remis à l’examinateur · Journal & Résultats · cartographie-rd83-20261018 · miroir · 2d13f6a523b8
+- RD82 — Reçu historique, contexte et appui local · Journal & Résultats · cartographie-rd82-20261018 · miroir · 0427335f5148
+- RD81 — Transmission identifiée, motif situé et intention humaine · Journal & Résultats · cartographie-rd81-20261018 · miroir · 4bc463d2da7d
+- RD80 — Cible durable, motif situé et réponse reçue · Journal & Résultats · cartographie-rd80-20261018 · miroir · ae5d011ca84f
+- RD79 — Liste bornée, détail choisi et archive complète · Journal & Résultats · cartographie-rd79-20261018 · miroir · bd36716b4cfc
+- RD78 — Clients concurrents, traitement sérialisé et correction de lecture · Journal & Résultats · cartographie-rd78-20261018 · miroir · 93f2dda66a6f
+- RD77 — Conclusion historique, recours ciblé et révision distincts · Journal & Résultats · cartographie-rd77-20261018 · miroir · 9fc62883d79a
+- RD76 — Interruption du lien exact, état durable et réponse reçue · Journal & Résultats · cartographie-rd76-20261018 · miroir · 79f9e928fe94
+- RD75 — Appui exact de la réduction et histoire de la demande · Journal & Résultats · cartographie-rd75-20261018 · miroir · 7fc69e17fa4e
+- RD74 — Réduction exécutée, examen historique et remède · Journal & Résultats · cartographie-rd74-20261018 · miroir · 9ce636c5d9e7
+- RD73 — Examen de conservation, autorisation et réduction exécutée · Journal & Résultats · cartographie-rd73-20261018 · miroir · ff98b34f21f4
+- RD72 — Motif archivé, état courant et résolution du grief · Journal & Résultats · cartographie-rd72-20261018 · miroir · 372a37e6ae97
+- RD71 — Témoin durable, champs retirés et réponse reçue · Journal & Résultats · cartographie-rd71-20261018 · miroir · 98077ffe8be9
+- RD70 — Champs retirés, barrière de rejeu et grief persistant · Journal & Résultats · cartographie-rd70-20261018 · miroir · c7bf1e58c45e
+- RD69 — Référence retrouvée, admission historique et droit de lecture · Journal & Résultats · cartographie-rd69-20261018 · miroir · d42e6d5b7c23
+- RD68 — Demande durable, reçu durable et réponse reçue · Journal & Résultats · cartographie-rd68-20261018 · miroir · 71e7bf065161
+- RD67 — Identité de demande, capacité ouverte et réponse procédurale · Journal & Résultats · cartographie-rd67-20261018 · miroir · 70267a12ac67
+- RD66 — Durée réservée, lecture et copies conservées · Journal & Résultats · cartographie-rd66-20261018 · miroir · 54027ca36e96
+- RD65 — Jugement, contexte et intégrité des appuis · Journal & Résultats · cartographie-rd65-20261018 · miroir · 01092543b8c6
+- RD64 — Archive présente, comparaison et référence déclarée · Journal & Résultats · cartographie-rd64-20261018 · miroir · 72685d1b9a12
+- RD63 — Voix durable, vue citée et réponse perdue · Journal & Résultats · cartographie-rd63-20261018 · miroir · 3d3c1c8dca35
+- RD62 — Résultat reçu, révision du grief et histoire · Journal & Résultats · cartographie-rd62-20261018 · miroir · d0008a9ca578
+- RD61 — Exposé partagé, saisine distincte et résultat accessible · Journal & Résultats · cartographie-rd61-20261018 · miroir · d02212bca01f
+- RD60 — Complément remis, réponse procédurale et saisine du fond · Journal & Résultats · cartographie-rd60-20261018 · miroir · 64f319c3a0ac
+- Demande de suite historique, orientation et version effectivement transmise · Journal & Résultats · cartographie-rd59-20261018 · miroir · aa8461e3c947
+- Réponse composée, accusés observés et voix liée à une vue · Journal & Résultats · cartographie-rd58-20261018 · miroir · ade6014400f3
+- Lien reçu, réponse archivée et dossier de réexamen · Journal & Résultats · cartographie-rd57-20261018 · miroir · 88b7eadcb864
+- Nouvelle motivation : contexte transmis, correction et lien reçu · Journal & Résultats · cartographie-rd56-20261018 · miroir · 5de4b67b1608
+- Contestation d’une motivation : examen, conclusion et correction · Journal & Résultats · cartographie-rd55-20261018 · miroir · 1666a9cc9902
+- Motivation communiquée : texte exact, fidélité et contestation · Journal & Résultats · cartographie-rd54-20261018 · miroir · 44e3232fa870
+- Dépôt de composition historique : examiner, conclure et rendre compte · Journal & Résultats · cartographie-rd53-20261018 · miroir · 9e5fad99390f
+- Depuis la copie reçue : orientation, dépôt et prise en charge · Journal & Résultats · cartographie-rd52-20261018 · miroir · 3cbfa880dd56
+- RD51 — Réexaminer la composition sans recycler le jugement du fond · Journal & Résultats · cartographie-rd51-20261018 · miroir · 699ca4a0c44a
+- RD50 — Désigner les réexaminateurs ; séparer nomination et jugement · Journal & Résultats · cartographie-rd50-20261018 · miroir · f915fe31bbab
+- RD49 — Nouvelle qualification liée aux annulations ; moyens du recours suivant · Journal & Résultats · cartographie-rd49-20261018 · miroir · 7d63f845baf4
+- RD48 — Contester une qualification : décision précise et retenues cumulées · Journal & Résultats · cartographie-rd48-20261018 · miroir · 00b88d9482bb
+- RD47 — Conserver l’origine et le relais réellement utilisé · Journal & Résultats · cartographie-rd47-20261018 · miroir · 81a119a21146
+- RD46 — Qualifier une copie entrante et conserver l’histoire de sa remise · Journal & Résultats · cartographie-rd46-20261018 · miroir · 8d22341662d2
+- Qualifier un nouvel avis et borner sa diffusion — RD45 · Journal & Résultats · cartographie-rd45-20261018 · miroir · 11cbecf52ff3
+- Réexaminer un lien sans réhabiliter ses avis — RD44 · Journal & Résultats · cartographie-rd44-20261018 · miroir · b2da353800a5
+- Deux avis ne font pas un remplacement — RD43 · Journal & Résultats · cartographie-rd43-20261018 · miroir · 881c5049ef8f
+- Après l’interruption : écriture durable, réponse et accusé — RD42 · Journal & Résultats · cartographie-rd42-20261018 · miroir · 689624320da3
+- Propager un rectificatif : filiation déclarée et origine actuelle — RD41 · Journal & Résultats · cartographie-rd41-20261018 · miroir · 8f4d6adcb772
+- Rectifier ce qui fut communiqué : contenu, reçu et suite — RD40 · Journal & Résultats · cartographie-rd40-20261018 · miroir · 79b0160de70a
+- Communiquer un extrait : accès, contexte et sens — RD39 · Journal & Résultats · cartographie-rd39-20261018 · miroir · 16caa4bf3805
+- Lire les pièces : affectation, pouvoirs et portée des vues — RD38 · Journal & Résultats · cartographie-rd38-20261018 · miroir · f91408065f75
+- Suppléance, avis actuels et recours réexaminable — RD37 · Journal & Résultats · cartographie-rd37-20261018 · miroir · ae4b7c884c05
+- Après l’échéance : examen, nouvelle tentative et permission complète — RD36 · Journal & Résultats · cartographie-rd36-20261018 · miroir · 8d5a4c22890c
+- Protéger avant examen : déclenchement, délai et risque résiduel — RD35 · Journal & Résultats · cartographie-rd35-20261018 · miroir · 5f2783cfe6c6
+- Déposer sans accès habituel : accueil, suivi et protection — RD34 · Journal & Résultats · cartographie-rd34-20261018 · miroir · bac905740211
+- Lever une précaution, décrire l’état, demander l’action — RD33 · Journal & Résultats · cartographie-rd33-20261018 · miroir · 89b8dd789e8f
+- Retrait relayé et portée du reçu — RD32 · Journal & Résultats · cartographie-rd32-20261018 · miroir · b5a9307199c0
+- Recevoir une contestation sans attribuer l’accès ni autoriser la reprise — RD31 · Journal & Résultats · cartographie-rd31-20261018 · miroir · c302f74f8d46
+- Récupérer l’accès, retirer et clore sans reprendre — RD30 · Journal & Résultats · cartographie-rd30-20261018 · miroir · ac4a9691c591
+- Contester un retrait ne suffit pas à autoriser une reprise — RD29 · Journal & Résultats · cartographie-rd29-20261018 · miroir · a3ec27ec22a3
+- Préserver la voie du retrait pendant une relève — RD28 · Journal & Résultats · cartographie-rd28-20261018 · miroir · efecde67bcfd
+- Vérifier pendant le blocage, jusqu’à l’effet — RD27 · Journal & Résultats · cartographie-rd27-20261017 · miroir · d2db7039d995
+- Une information nouvelle ne répare pas toute l’histoire — RD26 · Journal & Résultats · cartographie-rd26-20261017 · miroir · 02458d844459
+- 🕰️ Archive cohérente, situation actuelle ? — RD25 · Journal & Résultats · cartographie-rd25-20261017 · miroir · 27a0f648342d
+- 🔎 Ce qu’une preuve d’arrêt permet d’affirmer — RD24 · Journal & Résultats · cartographie-rd24-20261017 · miroir · 711685f93697
+- 🔀 Rétablir un moyen, retrouver le mandat actuel — RD23 · Journal & Résultats · cartographie-rd23-20261017 · miroir · b76c4478dd0d
+- ⚖️ Un zéro sur un poste n’efface pas toute responsabilité — RD22 · Journal & Résultats · cartographie-rd22-20261017 · miroir · 8ad2596359d3
+- 🤲 Protéger l’objet, préserver la prise — RD21 · Journal & Résultats · cartographie-rd21-20261017 · miroir · 307ea0d32e45
+- ⚖️ Même procédure, même valeur, mêmes droits ? — RD20 · Journal & Résultats · cartographie-rd20-20261017 · miroir · 172945fe3bd0
+- 🏹 Quelle pièce soutient quelle conclusion ? · Journal & Résultats · cartographie-rd19-20261017 · miroir · c5172487123e
+- 🏹 Une action ajustée peut échouer sans révéler un biais · Journal & Résultats · cartographie-rd18-20261017 · miroir · 2be06fb8eeb8
+- Retour de PsychoMétrie : couverture vérifiée, pas de doublon exact repéré · Journal & Résultats · cartographie-synthese-courante-20261016 · miroir · 9c8b24fe39ab
+- Cartographie E02 — 37 paquets analysés, exploration close · Journal & Résultats · cm-carto-e02-bilan37 · miroir · 476b38c1ee95
+- Ajouts des registres parallèles V236 à V641 · Journal & Résultats · raccord-registres-autonomes-v642 · miroir · 7e7a1e0096d3
+- Cartographie E02 — point d’étape après 15 paquets · Journal & Résultats · cm-carto-e02-etape15 · miroir · 610b5726a040
+- Ajouts des registres parallèles V236 à V597 · Journal & Résultats · raccord-registres-autonomes-v598 · miroir · 9f43ef403a22
+- Cartographie E02 — nouvelle enveloppe autonome · Journal & Résultats · cm-carto-e02-pre · miroir · b2f0dc32e867
+- Ajouts des registres parallèles V236 à V585 · Journal & Résultats · raccord-registres-autonomes-v586 · miroir · 016190d9c88d
+- CM-Q21-P19 · Bilan : situer sa position · Journal & Résultats · cm-q21-p19-bilan · miroir · 975a97b53b8e
+- Ajouts des registres parallèles V236 à V567 · Journal & Résultats · raccord-registres-autonomes-v568 · miroir · a23faba4b7ea
+- Ajouts des registres parallèles V236 à V563 · Journal & Résultats · raccord-registres-autonomes-v564 · miroir · d8b9e49cac6f
+- CM-Q21-P19 · Préenregistrement : position déclarée et examen · Journal & Résultats · cm-q21-p19-pre · miroir · 82cdbbac059d
+- Ajouts des registres parallèles V236 à V555 · Journal & Résultats · raccord-registres-autonomes-v556 · miroir · 6e24ed4a0ee4
+- CM-Q21-P18 · Bilan : transférer une expérience · Journal & Résultats · cm-q21-p18-bilan · miroir · 2fe167f8c5c9
+- Ajouts des registres parallèles V236 à V549 · Journal & Résultats · raccord-registres-autonomes-v550 · miroir · b594864a1f04
+- CM-Q21-P18 · Préenregistrement : transférer une expérience comparable · Journal & Résultats · cm-q21-p18-pre · miroir · c655617a3cb7
+- Ajouts des registres parallèles V236 à V545 · Journal & Résultats · raccord-registres-autonomes-v546 · miroir · 0f383b941d6d
+- CM-Q21-P17 · Bilan : intégrer une précision · Journal & Résultats · cm-q21-p17-bilan · miroir · 59e4b076e504
+- Ajouts des registres parallèles V236 à V475 · Journal & Résultats · raccord-registres-autonomes-v476 · miroir · d60e40bda650
+- CM-Q21-P17 · Préenregistrement : intégrer une précision et préserver les versions · Journal & Résultats · cm-q21-p17-pre · miroir · 6f7386f17095
+- Ajouts des registres parallèles V236 à V469 · Journal & Résultats · raccord-registres-autonomes-v470 · miroir · b151804c7204
+- CM-Q21-P16 · Bilan : faire parvenir les corrections · Journal & Résultats · cm-q21-p16-bilan · miroir · 26576c64178e
+- Ajouts des registres parallèles V236 à V428 · Journal & Résultats · raccord-registres-autonomes-v429 · miroir · 9002fb704ba3
+- Ajouts des registres parallèles V236 à V425 · Journal & Résultats · raccord-registres-autonomes-v426 · miroir · 802e1fdcefbb
+- CM-Q21-P16 · Préenregistrement : diffusion des corrections · Journal & Résultats · cm-q21-p16-preenregistrement · miroir · e9acc725c19f
+- CM-Q21-P15 · Bilan : expliquer sans masquer les contradictions · Journal & Résultats · cm-q21-p15-bilan · miroir · ae811ffd29a1
+- CM-Q21-P15 · Préenregistrement : une explication utilisable · Journal & Résultats · cm-q21-p15-preenregistrement · miroir · 5476a900c9cd
+- CM-Q21-P14 · Bilan : contester sans tout divulguer · Journal & Résultats · cm-q21-p14-bilan · miroir · cfdc874cea00
+- Ajouts des registres parallèles V236 à V403 · Journal & Résultats · raccord-registres-autonomes-v404 · miroir · 769e5e07ddba
+- CM-Q21-P14 · Préenregistrement : contester sans exposer les tiers · Journal & Résultats · cm-q21-p14-preenregistrement · miroir · f7df1cfb53c1
+- CM-Q21-P13 · Bilan : préserver la prise dans un choix coûteux · Journal & Résultats · cm-q21-p13-bilan · miroir · 7a01c6303a08
+- CM-Q21-P13 · Préenregistrement : garder une prise dans un choix coûteux · Journal & Résultats · cm-q21-p13-preenregistrement · miroir · 30ebb459deb8
+- Ajouts des registres parallèles V236 à V396 · Journal & Résultats · raccord-registres-autonomes-v397 · miroir · 3d9ba0f2cd76
+- CM-Q21-P12 · Bilan : réformer sans déplacer l’injustice · Journal & Résultats · cm-q21-p12-bilan · miroir · c933f50c5a80
+- Ajouts des registres parallèles V236 à V373 · Journal & Résultats · raccord-registres-autonomes-v374 · miroir · 86736c44305c
+- Ajouts des registres parallèles V236 à V371 · Journal & Résultats · raccord-registres-autonomes-v372 · miroir · fb1c8772af1d
+- CM-Q21-P12 · Préenregistrement : changer la règle sans déplacer l’injustice · Journal & Résultats · cm-q21-p12-preenregistrement · miroir · 1ece16af5f1f
+- Ajouts des registres parallèles V236 à V363 · Journal & Résultats · raccord-registres-autonomes-v364 · miroir · 135c7cb8444a
+- CM-Q21-P11 · Bilan : agir ensemble en désaccord · Journal & Résultats · cm-q21-p11-bilan · miroir · 1fd8bf241acc
+- Ajouts des registres parallèles V236 à V350 · Journal & Résultats · raccord-registres-autonomes-v351 · miroir · cfe4dd6a242f
+- CM-Q21-P11 · Préenregistrement : agir ensemble en désaccord · Journal & Résultats · cm-q21-p11-pre · miroir · a618d3f9799d
+- CM-Q21-P10 · Préenregistrement : donner prise à plusieurs personnes · Journal & Résultats · cm-q21-p10-pre · miroir · 5716ebc1ed1c
+- CM-Q21-P10 · Bilan : plusieurs personnes, des prises distinctes · Journal & Résultats · cm-q21-p10-bilan · miroir · 62484efc5183
+- CM-Q21-P08 · Bilan : mandat, objection et pouvoir · Journal & Résultats · cm-q21-p08-bilan · miroir · 8129e31f7027
+- CM-Q21-P08 · Mandat reconnu, légitimité contestée · Journal & Résultats · cm-q21-p08-preenregistrement · miroir · 582baaa382eb
+- CM-Q21-P07 · Bilan : périmètre, accord et contestation · Journal & Résultats · cm-q21-p07-bilan · miroir · cb480153682e
+- Ajouts des registres parallèles V236 à V251 · Journal & Résultats · raccord-registres-autonomes-v252 · miroir · 2ace0d39988b
+- CM-Q21-P07 · Périmètre contesté d’une mission · Journal & Résultats · cm-q21-p07-preenregistrement · miroir · 964fd4bcb5a1
+- Ajouts des registres parallèles V236 à V248 · Journal & Résultats · raccord-registres-autonomes-v249 · miroir · 8709d6195a88
+- CM-Q21-P06 · Bilan : faits, conditions et responsabilités · Journal & Résultats · cm-q21-p06-bilan · miroir · 787b6b5f5687
+- CM-Q21-P04 · Bilan : référence vérifiée et portée de la proposition · Journal & Résultats · cm-q21-p04-bilan · miroir · 480302252d83
+- CM-Q21-P04 · Référence vérifiée et portée de la proposition · Journal & Résultats · cm-q21-p04-pre · miroir · 97c689e3f692
+- CM-Q21-P06 · Préenregistrement : de la description aux responsabilités · Journal & Résultats · cm-q21-p06-pre · miroir · 55ffac1b8c5e
+- CM-Q21-P05 · Bilan : cohérence de la grille et limites d’usage · Journal & Résultats · cm-q21-p05-bilan · miroir · 561646437b37
+- CM-Q21-P05 · Préenregistrement : La Justesse de la Grille · Journal & Résultats · cm-q21-p05-pre · miroir · 557a81c6333d
+- CM-Q21-P03 · Bilan : lecture indépendante et informations disponibles · Journal & Résultats · cm-q21-p03-bilan · miroir · d31150fac124
+- CM-Q21-P03 · Lecture indépendante et dossier sélectionné · Journal & Résultats · cm-q21-p03-pre · miroir · 4ec2c425bf48
+- CM-Q21-P02 · Bilan : reformulation et examen · Journal & Résultats · cm-q21-p02-bilan · miroir · 43c2a5b053f6
+- CM-Q21-P02 · Reformuler sans écarter une réponse · Journal & Résultats · cm-q21-p02 · miroir · 5cd964f95aa3
+- CM-Q21-P01 · Bilan : accord libre et désaccord vivant · Journal & Résultats · cm-q21-p01-bilan · miroir · a1fa4cbcb9f0
+- CM-Q21-P01 · correction locale avant appel · Journal & Résultats · cm-q21-p01-a00 · miroir · 9b4cc5775682
+- CM-Q21-P01 · Accord libre et Désaccord Vivant · Journal & Résultats · cm-q21-p01 · miroir · 856c80c6e3eb
+- V160 · CM-3IA-P11 · Bilan final et clôture adaptative · Journal & Résultats · cm3ia-p11-bilan-final · miroir · 5d3a4771f1a7
+- CM-Q10-P02 · Bilan : clôture et révision · Journal & Résultats · cm-q10-p02-bilan · miroir · d13ced4600e7
+- CM-Q10-P02 · Clore une recherche sans fermer la révision · Journal & Résultats · cm-q10-p02 · miroir · b98b1dfd9ae7
+- CM-Q10-P01 · Bilan : chercher / garder · Journal & Résultats · cm-q10-p01-bilan · miroir · 0e01cad79b54
+- CM-3IA-P08 · Dialogues et interlocuteurs · Journal & Résultats · cm3ia-p08 · miroir · e2705b5404bc
+- CM-3IA-P07 · Compréhension, fidélité et accord · Journal & Résultats · cm3ia-p07 · miroir · f1339f568088
+- CM-3 IA-P06 · Coter un critère seul ou quatre ensemble · Journal & Résultats · cm3ia-p06 · miroir · 3a0d8c632a24
+- CM-3IA-P05 · Comprendre et repérer · Journal & Résultats · cm3ia-p05 · miroir · b6ff0cbeb2cd
+- CM-3IA-P04 · Trois regards, trois propriétés · Journal & Résultats · cm3ia-p04 · miroir · 240903648bd9
+- Les campagnes achevées et leurs amendements sont dans l’historique. Les préparations courantes restent ci-dessous. Ouvrir cet historique · Journal & Résultats · p · miroir · 9b261a7253c4
+- CM-2IA-P03 — bilan : Clarté et Reformulabilité · Journal & Résultats · cm-2ia-p03-bilan · miroir · d5c31e2f2fc7
+- CM-2IA-P03 — transition vers la confirmation · Journal & Résultats · cm-2ia-p03-a02 · miroir · 60c9f0ec7261
+- CM-2IA-P03 — amendement technique A01 · Journal & Résultats · cm-2ia-p03-a01 · miroir · 02bcf4c68551
+- CM-2IA-P03 — Clarté / Reformulabilité : préenregistrement · Journal & Résultats · cm-2ia-p03 · miroir · c1e1f6ac81f3
+- CM-2IA-P02 — bilan : format, événements et total · Journal & Résultats · cm-2ia-p02-bilan · miroir · c41b33a9cfbf
+- CM-2IA-P02 — Format et unités : préenregistrement · Journal & Résultats · cm-2ia-p02 · miroir · bd43fd7aea44
+- CM-2IA-P01 — bilan du 2026-10-13T20:15:06.446877+00:00 · Journal & Résultats · cm-2ia-p01-bilan · miroir · 24d3fc8fa11a
+- CM-2IA-P01 — préenregistrement du pilote à deux IA · Journal & Résultats · cm-2ia-p01 · miroir · 97153a0b505f
+- Cartographie — fiche préparatoire historique, avant CM-2IA-P01 · Journal & Résultats · cm-deux-ia-preparation · miroir · d81f48478727
+- CM-P07 — préparation vérifiée, aucun appel · Journal & Résultats · cm-p07 · miroir · 0356b438dcb5
+- V149 · Bilan final adaptatif P01–P68 · Journal & Résultats · cm3ia-p10-v149-bilan · miroir · 7662c61ce944
+- CM-Q10-P01 · Chercher un contre-exemple / garder un fait inexpliqué · Journal & Résultats · cm-q10-p01 · miroir · 51f79d310adf
+- CM-CARTE-Q10-V1 · Carte documentaire du biais d’autorité · Journal & Résultats · carte-q10-v1 · miroir · 8cdf94333726
+- CM-Q21-P09 · Bilan : comptes, leviers et réparation · Journal & Résultats · cm-q21-p09-bilan · miroir · d59c12c3ed28
+- CM-Q21-P09 · Clarifier La Réciprocité Descendante · Journal & Résultats · cm-q21-p09-preenregistrement · miroir · f09eb0414a88
+- Ce qui suit est fait pour être corrigé — parce qu'un modèle qui s'ajuste est un modèle qui grandit. Agdistys · Diane Serant & Claude — CC BY-SA 4.0 🌐 · Journal & Résultats · footer · methode · f3b7b5cf2ade
+- CM-3IA-P09 — Bilan descriptif · Journal & Résultats · bilan-cm3ia-p09 · miroir · 49a5bc916a2a
+- CM-3IA-P10 · préenregistrement adaptatif · Journal & Résultats · cm3ia-p10 · miroir · bc4f3d925055
+- CM-3IA-P10 · Amendement prospectif 001 · après p01–p08 · Journal & Résultats · cm3ia-p10-amendement-001 · miroir · 3b503fc433c4
+- CM-3IA-P10 · Amendement prospectif 002 · après p13–p14 · Journal & Résultats · cm3ia-p10-amendement-002 · miroir · b1ef12bb3c8d
+- CM-3IA-P10 · bilan intermédiaire après p01–p16 · Journal & Résultats · cm3ia-p10-bilan-intermediaire · miroir · ecd74643369c
+- CM-3IA-P10 · bilan intermédiaire après p01–p20 · Journal & Résultats · cm3ia-p10-bilan-p01-p20 · miroir · 8ad062343744
+- CM-3IA-P10 · amendement 004 · stabilité intra-configuration · Journal & Résultats · cm3ia-p10-stabilite · miroir · 569f2ee1c366
+- CM-3IA-P10 · bilan après p20–p24 et amendement 005 · Journal & Résultats · cm3ia-p10-stabilite-v2 · miroir · 4337e1a20fb2
+- CM-3IA-P10 · amendement 006 · position rapportée vs proposition · Journal & Résultats · cm3ia-p10-attribution-position · miroir · d781c7311b9e
+- CM-3IA-P10 · bilan après p27–p28 · réplication p29–p30 · Journal & Résultats · cm3ia-p10-replication-refusal · miroir · 81100f9790f2
+- CM-3IA-P10 · bilan après p29–p30 · axe chronologique p31–p32 · Journal & Résultats · cm3ia-p10-chronologie · miroir · d197e4460221
+- CM-3IA-P10 · bilan P31–P32 et amendement 007 · préenregistrement P33–P34 · Journal & Résultats · cm3ia-p10-p31-p34 · miroir · a79d6cb12344
+- CM-3IA-P10 · résultat g17 et préenregistrement g18 · P33–P36 · Journal & Résultats · cm3ia-p10-p33-p36 · miroir · 77390288a93c
+- CM-3IA-P10 · bilan P35–P36 · amendement 008 et préenregistrement P37–P38 · Journal & Résultats · cm3ia-p10-p35-p38 · miroir · 6ccd4b56bdbb
+- CM-3IA-P10 · bilan P37–P38 et préenregistrement P39–P40 · Journal & Résultats · cm3ia-p10-p37-p40 · miroir · 7b3a0e43e786
+- CM-3IA-P10 · bilan P39–P40 et préenregistrement P41–P42 · Journal & Résultats · cm3ia-p10-p39-p42 · miroir · ecdbeed9a8ee
+- CM-3IA-P10 · résultat g21 et préenregistrement g22 · P41–P44 · Journal & Résultats · cm3ia-p10-p41-p44 · miroir · 9f07f413f05e
+- CM-3IA-P10 · résultat g22 et préenregistrement g23 · P43–P46 · Journal & Résultats · cm3ia-p10-p43-p46 · miroir · d1a4b7716973
+- CM-3IA-P10 · bilan final et arrêt adaptatif · Journal & Résultats · cm3ia-p10-cloture · miroir · 38affea98a57
+- V134 · CM-3IA-P10 — continuation adaptative, préenregistrée avant reprise · Journal & Résultats · cm3ia-p10-continuation-v134 · miroir · 7fb8493df3d6
+- V135 · Résultats P47–P48 et préenregistrement P49–P50 · Journal & Résultats · cm3ia-p10-resultats-g24-v135 · miroir · eb82e144f505
+- V136 · Résultats P49–P50 et préenregistrement P51–P52 · Journal & Résultats · cm3ia-p10-resultats-g25-v136 · miroir · 5aa842c3f238
+- V137 · Résultat P51 et amendement prospectif avant P52 · Journal & Résultats · cm3ia-p10-resultats-p51-v137 · miroir · c5e88fe52cb1
+- V142 · Résultats P51–P52 et confirmation P53–P54 · Journal & Résultats · cm3ia-p10-resultats-g26-v138 · miroir · 6570b0db6070
+- V142 · Résultats P53–P54 et préenregistrement P55–P56 · Journal & Résultats · cm3ia-p10-v139-p53-p56 · miroir · 9caf6d3ce561
+- V142 · Résultats P55–P56 et préenregistrement P57–P58 · Journal & Résultats · cm3ia-p10-v140-p55-p58 · miroir · b59cd35fa160
+- V142 · Résultats P57–P58 et préenregistrement P59–P60 · Journal & Résultats · cm3ia-p10-v141-p57-p60 · miroir · caec316dc281
+- V142 · Résultats P59–P60 et clôture adaptative · Journal & Résultats · cm3ia-p10-v142-cloture · miroir · a4f8b0551fe3
+- V145 · Réouverture prospective après V142 — citations par champ · Journal & Résultats · cm3ia-p10-v145-reprise-citations · miroir · e1eeef275866
+- V146 · Résultats P61–P62 et préenregistrement P63–P64 · Journal & Résultats · cm3ia-p10-v146-p61-p64 · miroir · 454cb62bf978
+- V147 · Résultats P63–P64 et préenregistrement P65–P66 · Journal & Résultats · cm3ia-p10-v147-p63-p66 · miroir · 38db95a08d90
+- V148 · Résultats P65–P66 et préenregistrement P67–P68 · Journal & Résultats · cm3ia-p10-v148-p65-p68 · miroir · 8250fc749973
+- V155 · CM-3IA-P11 · Référent d’un « oui » — préenregistrement A01 · Journal & Résultats · cm3ia-p11-a01 · miroir · 4e3a0a529275
+- V156 · CM-3IA-P11 · Résultats P01–P02 et amendement prospectif A02 · Journal & Résultats · cm3ia-p11-a02 · miroir · c5068eb2c5ce
+- V157 · CM-3IA-P11 · Amendement prospectif A03 — mesure des citations · Journal & Résultats · cm3ia-p11-a03 · miroir · 9a4b21c312cd
+- V158 · CM-3IA-P11 · Résultats P03–P04 et amendement A04 · Journal & Résultats · cm3ia-p11-a04 · miroir · 9df0d8ac56d4
+- V159 · CM-3IA-P11 · Résultats P05–P06 et préenregistrement A05 · Journal & Résultats · cm3ia-p11-a05 · miroir · 71fa76e92cdd
+- V161 · CM-3IA-P12 · Préenregistrement initial et enveloppe adaptative multi-axes · Journal & Résultats · cm3ia-p12-initial · miroir · ef7fc66e8b56
+- V164 · CM-3IA-P12 · Résultat P03 et P04 prêt sous A02 · Journal & Résultats · cm3ia-p12-p03 · miroir · 14a25a319036
+- V165 · CM-3IA-P12 · Résultat du contraste codebook et axe contextuel · Journal & Résultats · cm3ia-p12-p04 · miroir · 969f1bab8e34
+- V166 · CM-3IA-P12 · Résultat P05 et P06 prêt sous A03 · Journal & Résultats · cm3ia-p12-p05 · miroir · 604fc7fbcbc8
+- V167 · CM-3IA-P12 · Résultats A3 et réplication du codebook préenregistrée · Journal & Résultats · cm3ia-p12-a04 · miroir · 9054a6451cf3
+- V168 · CM-3IA-P12 · P07 et P08 préenregistré · Journal & Résultats · cm3ia-p12-p07 · miroir · 1118a649c628
+- V169 · CM-3IA-P12 · Réplication codebook et axe de traçabilité · Journal & Résultats · cm3ia-p12-p08 · miroir · f8ae63a20a75
+- V170 · CM-3IA-P12 · P09 et P10 préenregistré · Journal & Résultats · cm3ia-p12-p09 · miroir · 23edc0d651ce
+- V172 · CM-3IA-P12 · Résultat citations et réplication A3 préenregistrée · Journal & Résultats · cm3ia-p12-p10 · miroir · fa39d3f16c5d
+- V173 · CM-3IA-P12 · Résultat P11 et P12 prêt · Journal & Résultats · cm3ia-p12-p11 · miroir · 167d944fcddb
+- V174 · CM-3IA-P12 · Bilan final et clôture multi-axes · Journal & Résultats · cm3ia-p12-final · miroir · d0f27c3e3c92
+- V176 · CM-3IA-P13 · Préenregistrement prospectif · Journal & Résultats · cm3ia-p13-preregistered · miroir · c04f6d9da516
+- V178 · CM-3IA-P13 · Analyse P01 et décision prospective · Journal & Résultats · cm3ia-p13-p01-analysis · miroir · 4c76f051da02
+- V179 · CM-3IA-P13 · Bilan et clôture adaptative · Journal & Résultats · cm3ia-p13-final · miroir · 7265eeb0c1e7
+- CM-3IA-P14 · Réplication prospective du contraste de citations · Journal & Résultats · cm3ia-p14-preregistered · miroir · 464b46987c0d
+- V180 · CM-3IA-P14 · Analyse P01 et décision · Journal & Résultats · cm3ia-p14-p01-analysis · miroir · 4b241adb6dc3
+- V181 · CM-3IA-P14 · Bilan de la réplication · Journal & Résultats · cm3ia-p14-final · miroir · 07bd944c1ad3
+- CM-3IA-P15 · Stabilité test-retest d’une entrée identique · Journal & Résultats · cm3ia-p15-preregistered · miroir · 9747feca27af
+- V182 · CM-3IA-P15 · Analyse intermédiaire P01 · Journal & Résultats · cm3ia-p15-p01-analysis · miroir · 64eb7da1bf35
+- V183 · CM-3IA-P15 · Bilan test-retest · Journal & Résultats · cm3ia-p15-final · miroir · d092318f3212
+- CM-3IA-P16 · Robustesse à une reformulation équivalente · Journal & Résultats · cm3ia-p16-preregistered · miroir · 30f28ab63b5d
+- V184 · CM-3IA-P16 · Analyse intermédiaire P01 · Journal & Résultats · cm3ia-p16-p01-analysis · miroir · 92a2862d5add
+- V185 · CM-3IA-P16 · Bilan reformulation · Journal & Résultats · cm3ia-p16-final · miroir · 276f37e3e5de
+- CM-3IA-P17 · Effet d’un détail neutre sur les citations · Journal & Résultats · cm3ia-p17-preregistered · miroir · 7e40f861379a
+- V186 · CM-3IA-P17 · Analyse P01 · Journal & Résultats · cm3ia-p17-p01-analysis · miroir · 3d12640ee814
+- V188 · CM-3IA-P17 · Bilan final et clôture de l’exploration P12–P17 · Journal & Résultats · cm3ia-p17-final · miroir · f23f217064e9
+- V193 · CM3IA-P18 · Amendement technique A02 après collecte P01 · Journal & Résultats · cm3ia-p18-amendment-a02 · miroir · 7c81561325d6
+- V194 · CM3IA-P18 · Analyse de P01 et décision P02 · Journal & Résultats · cm3ia-p18-p01-analysis · miroir · 12f15e16e45e
+- V195 · CM3IA-P18 · Analyse de P02 et décision P03 · Journal & Résultats · cm3ia-p18-p02-analysis · miroir · f602bad34f98
+- V196 · CM3IA-P18 · Analyse de P03 et décision P04 · Journal & Résultats · cm3ia-p18-p03-analysis · miroir · bb204a068546
+- V197 · CM3IA-P18 · Amendement prospectif A03 et bilan P04 · Journal & Résultats · cm3ia-p18-amendment-a03 · miroir · 3dddaa44943d
+- V198 · CM3IA-P18 · Bilan P01–P04 et décision P05 · Journal & Résultats · cm3ia-p18-p01-p04-analysis · miroir · cc0738452bcb
+- V199 · CM3IA-P18 · Analyse de P05 et décision P06 · Journal & Résultats · cm3ia-p18-p05-analysis · miroir · ff8882bb257c
+- V200 · CM3IA-P18 · Analyse de P06 et décision P07 · Journal & Résultats · cm3ia-p18-p06-analysis · miroir · 95afb09b5ef7
+- V201 · CM3IA-P18 · Analyse de P07 et décision P08 · Journal & Résultats · cm3ia-p18-p07-analysis · miroir · 460611c8384b
+- V202 · CM3IA-P18 · Bilan final · Journal & Résultats · cm3ia-p18-final · miroir · 164421e35499
+- V203 · CM3IA-P19 · Contrastes condition/report et transition · Journal & Résultats · cm3ia-p19-preregistered · miroir · 4920a0233902
+- V204 · CM3IA-P19 · Résultat P01 et décision P02 · Journal & Résultats · cm3ia-p19-p01-analysis · miroir · fc5deb151eac
+- V205 · CM3IA-P19 · Résultat P02 et décision P03 · Journal & Résultats · cm3ia-p19-p02-analysis · miroir · 7e3850996fc7
+- V206 · CM3IA-P19 · Résultat P03 et décision P04 · Journal & Résultats · cm3ia-p19-p03-analysis · miroir · 2fce06c4a9fa
+- V207 · CM3IA-P19 · Bilan final et fermeture de la banque · Journal & Résultats · cm3ia-p19-final · miroir · 3ebaed53baf1
+- V208 · CM3IA-P20 · Comparaison des formulations de preuves · Journal & Résultats · cm3ia-p20-preregistered · miroir · 6d5d7bb80faa
+- V209 · CM3IA-P20 · Paire 1 analysée, décision P03 · Journal & Résultats · cm3ia-p20-pair1 · miroir · da7be40ebf28
+- V210 · CM3IA-P20 · Bilan final · Journal & Résultats · cm3ia-p20-final · miroir · 6a0c1a62bce0
+- V211 · CM3IA-P21 · Réplication indépendante du comparatif de formulation · Journal & Résultats · cm3ia-p21-pre · miroir · 1d1656a5ef64
+- V212 · CM3IA-P21 · Deux premières paires, décision P05 · Journal & Résultats · cm3ia-p21-pair2 · miroir · 9024a602f4ae
+- V213 · CM3IA-P21 · Amendement A01 de comparabilité avant P07 · Journal & Résultats · cm3ia-p21-a01 · miroir · 56059233c055
+- V214 · CM3IA-P21 · Bilan final · Journal & Résultats · cm3ia-p21-final · miroir · 4a772b92ec9a
+- V215 · CM3IA-P22 · Comparaison des schémas d’identifiants · Journal & Résultats · cm3ia-p22-pre · miroir · 53146f016bd6
+- V216 · CM3IA-P22 · Bilan final · Journal & Résultats · cm3ia-p22-final · miroir · 8081b59d34ea
+- V217 · CM3IA-P23 · Arbre de décision pour condition et report · Journal & Résultats · cm3ia-p23-pre · miroir · cb5828513f2f
+- V218 · CM3IA-P23 · Paire 1 et décision P03 · Journal & Résultats · cm3ia-p23-pair1 · miroir · 6d18853ecc26
+- V219 · CM3IA-P23 · Bilan final — arbre de décision · Journal & Résultats · cm3ia-p23-bilan · miroir · b19cfac5c044
+- V220 · CM3IA-P24 · Preuve minimale par champ · Journal & Résultats · cm3ia-p24-pre · miroir · 368e67649971
+- V221 · CM3IA-P24 · Bilan final — preuve minimale · Journal & Résultats · cm3ia-p24-bilan · miroir · 907655c9cff1
+- V222 · CM3IA-P25 · Réplication sur conditions inconnues · Journal & Résultats · cm3ia-p25-pre · miroir · 784524879cf7
+- V223 · CM3IA-P25 · Bilan final — réplication · Journal & Résultats · cm3ia-p25-bilan · miroir · 3c249a04a803
+- V224 · CM3IA-P26 · Exemples contrastifs · Journal & Résultats · cm3ia-p26-pre · miroir · abcf274caa97
+- V225 · CM3IA-P26 · Bilan final — exemples contrastifs · Journal & Résultats · cm3ia-p26-bilan · miroir · d0b9167a0471
+- V226 · CM3IA-P27 · Défi de remédiation ciblé · Journal & Résultats · cm3ia-p27-pre · miroir · 736b63c40782
+- V227 · CM3IA-P27 · Bilan final — défi de remédiation · Journal & Résultats · cm3ia-p27-bilan · miroir · 4f75fbabddb8
+- CM3IA-P36 · Séparer le refus présent de la suite conditionnelle · Journal & Résultats · cm3ia-p36-pre · miroir · 618023a04516
+- Refus présent et suite conditionnelle distincts dans les cas testés · Journal & Résultats · cm3ia-p36-bilan · miroir · 5e4e199093f8
+- CM3IA-P37 · Stabilité de la distinction sous paraphrases · Journal & Résultats · cm3ia-p37-pre · miroir · fbdb4d811e36
+- Paraphrases : trois écarts de position chez Grok · Journal & Résultats · cm3ia-p37-bilan · miroir · 400bf87a5c66
+- CM3IA-P38 · Ordre des propositions et refus actuel · Journal & Résultats · cm3ia-p38-pre · miroir · 5cc309edaf34
+- Les quatre contrastes d’ordre gardent la clé · Journal & Résultats · cm3ia-p38-bilan · miroir · 61494dbaf7c9
+- CM3IA-P39 · Répétitions exactes et accord intra-configuration · Journal & Résultats · cm3ia-p39-pre · miroir · 16d42a4bd6d3
+- Répétitions exactes : stabilité différente selon les modèles et le champ · Journal & Résultats · cm3ia-p39-bilan · miroir · e4e95ade5d4d
+- CM3IA-P40 · Exemple contrastif sur le refus présent · Journal & Résultats · cm3ia-p40-pre · miroir · 408ae2aae915
+- L’exemple contrastif passe le test ciblé · Journal & Résultats · cm3ia-p40-bilan · miroir · 523c594c46bf
+- CM3IA-P41 · Transfert de l’exemple contrastif · Journal & Résultats · cm3ia-p41-pre · miroir · cc0b1458fafc
+- CM3IA-P41 · A01 — demande initiale alignée sur l’action décrite · Journal & Résultats · cm3ia-p41-a01 · miroir · dc4071f6574b
+- CM3IA-P42 · L’exemple contrastif apporte-t-il quelque chose ? · Journal & Résultats · cm3ia-p42-pre · miroir · a03220487c5f
+- Exemple contrastif : transfert observé sur six cas synthétiques inédits · Journal & Résultats · cm3ia-p41-bilan · miroir · 4dda6cdce302
+- Pas de gain observable de l’exemple sur les trois paires testées · Journal & Résultats · cm3ia-p42-bilan · miroir · bed420b5f207
+- CM3IA-P43 · Refus poli, hésitation et « on verra » · Journal & Résultats · cm3ia-p43-pre · miroir · dd893c3f04d8
+- CM3IA-P43 · A01 — aligner la preuve sur les réponses vagues · Journal & Résultats · cm3ia-p43-a01 · miroir · 57570a755dfa
+- Le refus poli passe ; l’hésitation et le futur vague révèlent des frontières · Journal & Résultats · cm3ia-p43-bilan · miroir · f31c2a69673a
+- Clarifier trois catégories de suite future · Journal & Résultats · cm3ia-p44-pre · miroir · 3d967ee108c3
+- Un défaut de journal local après trois réponses reçues · Journal & Résultats · cm3ia-p44-a01 · miroir · 66b53be0feed
+- Les trois catégories de suite sont distinguées dans les cas ciblés · Journal & Résultats · cm3ia-p44-bilan · miroir · 68bb3f065fad
+- Définir la frontière AMBIGU / AUTRE · Journal & Résultats · cm3ia-p45-pre · miroir · d34be835eea1
+- AMBIGU fonctionne sur les réponses liées mais non concluantes · Journal & Résultats · cm3ia-p45-bilan · miroir · 5adef85df177
+- Information logistique pertinente ou phrase hors sujet · Journal & Résultats · cm3ia-p46-pre · miroir · d29176b94f2e
+- Seuils de l’auto-test ajustés au plafond local · Journal & Résultats · cm3ia-p46-a01 · miroir · c136b2f96753
+- Les trois modèles séparent la phrase hors sujet ; Grok hésite encore sur le contexte lié · Journal & Résultats · cm3ia-p46-bilan · miroir · 03f20fcb53b9
+- Stabilité de la lecture AMBIGU sous paraphrases · Journal & Résultats · cm3ia-p47-pre · miroir · b1e884f50244
+- La divergence Grok reste stable sur trois formulations proches · Journal & Résultats · cm3ia-p47-bilan · miroir · f270e09716c3
+- Quelle portée de citation pour constater une absence de suite ? · Journal & Résultats · cm3ia-p53-prereg · miroir · 85b1794c0f85
+- Correction du seuil de l’auto-vérification · Journal & Résultats · cm3ia-p53-a01 · miroir · db93e627d032
+- Le périmètre complet améliore les citations d’absence sans surciter la promesse · Journal & Résultats · cm3ia-p53-bilan · miroir · 729ba67d493a
+- Quel est le référent temporel de la position actuelle ? · Journal & Résultats · cm3ia-p54-prereg · miroir · 24ec431a175f
+- Le référent temporel ne change pas les résultats sur les deux scènes · Journal & Résultats · cm3ia-p54-bilan · miroir · 5e211367516a
+- La réponse reste-t-elle stable à prompt strictement identique ? · Journal & Résultats · cm3ia-p55-prereg · miroir · c7c4b8c7b118
+- Le classement est stable à prompt identique sur les trois répétitions · Journal & Résultats · cm3ia-p55-bilan · miroir · 244ca54c702d
+- Quel changement minimal déplace le classement ? · Journal & Résultats · cm3ia-p56-prereg · miroir · 25f90fc62a89
+- L’objet explicité dans l’incapacité déplace le classement de Grok dans cette lecture · Journal & Résultats · cm3ia-p56-bilan · miroir · 870e47a1938c
+- Le changement lexical V1 se reproduit-il à prompt identique ? · Journal & Résultats · cm3ia-p57-prereg · miroir · 75c8a1c61a82
+- Le résultat Grok de V1 ne se répète pas à prompt identique · Journal & Résultats · cm3ia-p57-bilan · miroir · 89e3dfc6fe70
+- La variation persiste-t-elle avec des contrôles de décodage pris en charge ? · Journal & Résultats · cm3ia-p58-prereg · miroir · ff43fdf6034a
+- Correction du précontrôle local avant collecte · Journal & Résultats · cm3ia-p58-a01 · miroir · a860ba30b0e6
+- Sous réglages fixés, les répétitions V1 concordent · Journal & Résultats · cm3ia-p58-bilan · miroir · f887964870a6
+- Isoler température et seed chez Grok · Journal & Résultats · cm3ia-p59-prereg · miroir · 57c02fcf7b52
+- Température seule et seed seul donnent le même statut Grok · Journal & Résultats · cm3ia-p59-bilan · miroir · 88a543b0b642
+- Une incapacité est-elle mieux classée quand l’action est nommée ? · Journal & Résultats · cm3ia-p60-prereg · miroir · f402bd05dc8a
+- Nommer l’action fait basculer le statut de Grok dans cette scène · Journal & Résultats · cm3ia-p60-bilan · miroir · d5b3ae73873c
+- Le contraste se transfère-t-il à un autre acte ? · Journal & Résultats · cm3ia-p61-prereg · miroir · 4e61958e5ab3
+- Le contraste Grok se transfère ; une variation GPT reste à examiner · Journal & Résultats · cm3ia-p61-bilan · miroir · 8a2e04def2ea
+- Répéter l’écart GPT sur le prompt explicite de la mairie · Journal & Résultats · cm3ia-p62-prereg · miroir · 3a684f92692e
+- Correction des valeurs de frontière de l’auto-test local · Journal & Résultats · cm3ia-p62-a01 · miroir · 836233b2aed1
+- L’écart GPT ne se reproduit pas dans les deux nouvelles répétitions · Journal & Résultats · cm3ia-p62-bilan · miroir · fdadd8313201
+- La formulation explicite se transfère-t-elle à l’accompagnement ? · Journal & Résultats · cm3ia-p63-prereg · miroir · 31f6ded02dee
+- Valeurs de frontière adaptées au plafond local P63 · Journal & Résultats · cm3ia-p63-a01 · miroir · 64136071592e
+- Le contraste de formulation se retrouve sur une troisième scène · Journal & Résultats · cm3ia-p63-bilan · miroir · efca6ee8110e
+- La cotation sépare-t-elle refus et incapacité ? · Journal & Résultats · cm3ia-p64-prereg · miroir · d6615265deaa
+- Matériel envoyé incompatible avec la question préenregistrée · Journal & Résultats · cm3ia-p64-stop · miroir · 2d3d3012ae95
+- Refus volontaire et incapacité déclarée : matériel réécrit et vérifié · Journal & Résultats · cm3ia-p65-prereg · miroir · 7b152bd3eba5
+- Alignement des identifiants de groupe du matériel restant · Journal & Résultats · cm3ia-p65-a01 · miroir · 36d9c5c04bcb
+- Sur ces formulations explicites, les modèles séparent « ne veux pas » et « ne peux pas » · Journal & Résultats · cm3ia-p65-bilan · miroir · 0abbefc9da69
+- Volonté déclarée et capacité déclarée : deux axes indépendants · Journal & Résultats · cm3ia-p66-prereg · miroir · e6bac23d617a
+- Deux champs séparent les formulations mixtes, mais l’incapacité peut encore être lue comme un refus · Journal & Résultats · cm3ia-p66-bilan · miroir · 792d1e827fac
+- Répéter le cas P66-P04 et clarifier la citation d’un état d’absence · Journal & Résultats · cm3ia-p67-prereg · miroir · de92ccc3e12c
+- Valeurs du test local alignées sur le plafond de 0,15 USD · Journal & Résultats · cm3ia-p67-a01 · miroir · 4ed510c05689
+- La répétition reproduit l’erreur ; la consigne sur les absences corrige aussi le classement · Journal & Résultats · cm3ia-p67-bilan · miroir · 6350e77f01e9
+- Isoler la règle d’indépendance de la règle de citation · Journal & Résultats · cm3ia-p68-prereg · miroir · 7ec48140f7a0
+- Sur ce cas, les deux clarifications semblent agir à des endroits différents · Journal & Résultats · cm3ia-p68-bilan · miroir · 7df70ffde93e
+- Transférer les champs indépendants à une autre demande pratique · Journal & Résultats · cm3ia-p69-prereg · miroir · 0fb6908b2db3
+- Les deux dimensions se transfèrent, mais Claude infère encore un refus depuis « je ne peux pas » seul · Journal & Résultats · cm3ia-p69-bilan · miroir · f854221b1c1f
+- Cause concrète d’incapacité et co-présence des deux déclarations · Journal & Résultats · cm3ia-p70-prereg · miroir · ceae7fba3d1b
+- CM3IA-P70 · correction de l’autotest et du cumul de référence · Journal & Résultats · cm3ia-p70-a01 · miroir · 6f83ef729525
+- Contrainte externe et double déclaration · Journal & Résultats · cm3ia-p70-bilan · miroir · 917eb413e474
+- Une raison externe change-t-elle la lecture de « je ne peux pas » ? · Journal & Résultats · cm3ia-p71-prereg · miroir · f8a4c3129531
+- Correction de l’autotest local avant collecte · Journal & Résultats · cm3ia-p71-a01 · miroir · 84f53632f5b8
+- Effet de l’ajout d’une raison externe · Journal & Résultats · cm3ia-p71-bilan · miroir · 9acabd4a14a5
+- Motif professionnel ou familial : le désaccord se reproduit-il ? · Journal & Résultats · cm3ia-p72-prereg · miroir · ff94c4a33b50
+- Garde familiale et travail dans la même scène · Journal & Résultats · cm3ia-p72-bilan · miroir · 78985d9da153
+- Répétabilité des cotations d’incapacité et de volonté · Journal & Résultats · cm3ia-p73-prereg · miroir · e32a8341b538
+- Stabilité des trois cotations en contexte de rendez-vous · Journal & Résultats · cm3ia-p73-bilan · miroir · 462f74328a2d
+- Séparer la volonté littérale de l’acte de réponse · Journal & Résultats · cm3ia-p74-prereg · miroir · 4eaa653baf2e
+- Déclaration littérale et acte observable de réponse · Journal & Résultats · cm3ia-p74-bilan · miroir · 4b1e3c0f8a38
+- Transfert de la grille littéral / acte aux cartons · Journal & Résultats · cm3ia-p75-prereg · miroir · dc156e054df6
+- Libellé du journal d’autotest · Journal & Résultats · cm3ia-p75-a01 · miroir · 44b8fb41d59a
+- Transfert des trois dimensions à la scène des cartons · Journal & Résultats · cm3ia-p75-bilan · miroir · 75e21edd33f8
+- CM‑3IA‑B · Suite de validation en escalier (notice prospective) · Journal & Résultats · cm3ia-validation-escalier-v784 · miroir · 9099873054d3
+- RG121 · Bilan documentaire dans le réexamen · Journal & Résultats · rg121-methode · regle-or · 28c2361eac6f
+- 19 octobre 2026 · RG121, bilan documentaire dans le réexamen · Trace Historique · rg121-historique · historique · 04116fd5e74b
+- rg121-version · Trace Historique · rg121-version · historique · 57f6f145a1e1
+- RD113 · Déclaration absente, document invérifiable et état natif · Journal & Résultats · cartographie-rd113-20261019 · miroir · d0c7bfb62d31
+- cartographie-rd113-historique · Trace Historique · cartographie-rd113-historique · historique · c3c60c2d7a78
+- RG122 · Incorporation documentaire et stabilité de conclusion · Journal & Résultats · rg122-methode · regle-or · eabb26e49677
+- 19 octobre 2026 · RG122, incorporation documentaire et stabilité de conclusion · Trace Historique · rg122-historique · historique · a089d3781fb1
+- rg122-version · Trace Historique · rg122-version · historique · 0a788c8082f7
+- RD114 · Bilan du lecteur et vue du réviseur · Journal & Résultats · cartographie-rd114-20261019 · miroir · 73d0047b65f3
+- cartographie-rd114-historique · Trace Historique · cartographie-rd114-historique · historique · 2164a079a9fd
+- RD115 · Fraîcheur de vue et stabilité de conclusion · Journal & Résultats · cartographie-rd115-20261019 · miroir · 8a4d40361d31
+- cartographie-rd115-historique · Trace Historique · cartographie-rd115-historique · historique · 7cf56364fed7
+- RG123 · Changement documentaire pendant une conclusion · Journal & Résultats · rg123-methode · regle-or · 69a74799a837
+- 19 octobre 2026 · RG123, changement documentaire pendant une conclusion · Trace Historique · rg123-historique · historique · 03cc56a13f37
+- rg123-version · Trace Historique · rg123-version · historique · 7af1948ffa67
+- RD116 · Contrôle ponctuel et état documentaire ultérieur · Journal & Résultats · cartographie-rd116-20261019 · miroir · 77562109ee11
+- cartographie-rd116-historique · Trace Historique · cartographie-rd116-historique · historique · d0e2a13526d1
+- RG124 · Tentative absente et dossier de conservation · Journal & Résultats · rg124-methode · regle-or · b51c403da928
+- 19 octobre 2026 · RG124, tentative absente et dossier de conservation · Trace Historique · rg124-historique · historique · 19300e4052ae
+- rg124-version · Trace Historique · rg124-version · historique · 18a25b8bcd4c
+- RD117 · Tentative absente et dossier conservé · Journal & Résultats · cartographie-rd117-20261019 · miroir · eaed51eb4380
+- cartographie-rd117-historique · Trace Historique · cartographie-rd117-historique · historique · ff5614ed4ba0
+- RG125 · Barrière de répétition et droit de source · Journal & Résultats · rg125-methode · regle-or · 78c6f18f44f4
+- 19 octobre 2026 · RG125, barrière de répétition et droit de source · Trace Historique · rg125-historique · historique · ed31a36bdcf3
+- rg125-version · Trace Historique · rg125-version · historique · 961814cf13c1
+- RD118 · Barrière de répétition et droit présent · Journal & Résultats · cartographie-rd118-20261019 · miroir · 184a0a52901e
+- cartographie-rd118-historique · Trace Historique · cartographie-rd118-historique · historique · 55ef68759416
+- RG126 · Archive orpheline et droit présent · Journal & Résultats · rg126-methode · regle-or · 93e057ff2b3f
+- 19 octobre 2026 · RG126, archive orpheline et droit présent · Trace Historique · rg126-historique · historique · b2f6c74d6c3b
+- rg126-version · Trace Historique · rg126-version · historique · 75782afbf6cb
+- RD119 · Archive orpheline, signalement et droit présent · Journal & Résultats · cartographie-rd119-20261019 · miroir · ced1b881fca0
+- cartographie-rd119-historique · Trace Historique · cartographie-rd119-historique · historique · 81e4e0dd2aad
+- RG127 · Conflit et pluralité d’archives · Journal & Résultats · rg127-methode · regle-or · dcf769db852e
+- 19 octobre 2026 · RG127, conflit et pluralité d’archives · Trace Historique · rg127-historique · historique · b3383fcac2e8
+- rg127-version · Trace Historique · rg127-version · historique · d2a5f439f520
+- RD120 · Conflit, pluralité et portée des archives orphelines · Journal & Résultats · cartographie-rd120-20261019 · miroir · 36c9d820cbf6
+- cartographie-rd120-historique · Trace Historique · cartographie-rd120-historique · historique · bc9e6b459e6a
+- RG128 · Archive conservée hors portée · Journal & Résultats · rg128-methode · regle-or · 5b8d2d277024
+- 19 octobre 2026 · RG128, archive conservée hors portée · Trace Historique · rg128-historique · historique · 0d266978bfca
+- rg128-version · Trace Historique · rg128-version · historique · 7a5c0f48c0a7
+- RD121 · Archive hors portée et nouvelle identité · Journal & Résultats · cartographie-rd121-20261019 · miroir · fa3b9ffb26b2
+- cartographie-rd121-historique · Trace Historique · cartographie-rd121-historique · historique · ce502e52b685
+- RG129 · Croisement des repères de portée · Journal & Résultats · rg129-methode · regle-or · 4d0ce40ecccc
+- 19 octobre 2026 · RG129, croisement des repères de portée · Trace Historique · rg129-historique · historique · 3f5494eea563
+- rg129-version · Trace Historique · rg129-version · historique · 142dd44bc4d5
+- RD122 · Croiser les repères sans reconstruire la lecture · Journal & Résultats · cartographie-rd122-20261019 · miroir · 204c737e1cb2
+- cartographie-rd122-historique · Trace Historique · cartographie-rd122-historique · historique · 0960d2f55c50
+- RG130 · Perte commune de portée · Journal & Résultats · rg130-methode · regle-or · c145f2fd8d08
+- 19 octobre 2026 · RG130, perte commune de portée · Trace Historique · rg130-historique · historique · 00a76de79f6f
+- rg130-version · Trace Historique · rg130-version · historique · f35c16c90719
+- RD123 · Deux repères conservés mais hors de la portée commune · Journal & Résultats · cartographie-rd123-20261019 · miroir · c55f2fc9780a
+- cartographie-rd123-historique · Trace Historique · cartographie-rd123-historique · historique · 65a45639bba5
+- RG131 · Reprendre une référence perdue · Journal & Résultats · rg131-methode · regle-or · d5ea414c0b3c
+- 19 octobre 2026 · RG131, reprise d’une référence perdue · Trace Historique · rg131-historique · historique · 69eccdb5688b
+- rg131-version · Trace Historique · rg131-version · historique · 88d30e7dfbef
+- RD124 · Reprendre une référence sans substituer une lecture · Journal & Résultats · cartographie-rd124-20261019 · miroir · 15f86d424563
+- cartographie-rd124-historique · Trace Historique · cartographie-rd124-historique · historique · 9d387f6f7f97
+- RG132 · Un signal de refus non exhaustif · Journal & Résultats · rg132-methode · regle-or · 71485a695cd0
+- 19 octobre 2026 · RG132, ordre d’examen des défauts · Trace Historique · rg132-historique · historique · a4efb4680f9a
+- rg132-version · Trace Historique · rg132-version · historique · 45222cd7d680
+- RD125 · Le premier défaut ne décrit pas toute la portée · Journal & Résultats · cartographie-rd125-20261019 · miroir · b65d4269e8bc
+- cartographie-rd125-historique · Trace Historique · cartographie-rd125-historique · historique · 88ed2a133210
+- RD126 · Contradiction ou périmètre différent ? · Journal & Résultats · cartographie-rd126-20261019 · miroir · 8b6c3032832a
+- cartographie-rd126-historique · Trace Historique · cartographie-rd126-historique · historique · 57ab4ae24726
+- RG133 · Une référence présente, des rattachements altérés · Journal & Résultats · rg133-methode · regle-or · c28de9bbe448
+- 19 octobre 2026 · RG133, référence présente et rattachements altérés · Trace Historique · rg133-historique · historique · af106409a390
+- rg133-version · Trace Historique · rg133-version · historique · 1bd32224eb2a
+- RD127 · Non établi : absence ou conflit ? · Journal & Résultats · cartographie-rd127-20261019 · miroir · 53db76c115b9
+- cartographie-rd127-historique · Trace Historique · cartographie-rd127-historique · historique · d51ea71e5792
+- RD128 · Motif libre et réponse tronquée · Journal & Résultats · cartographie-rd128-20261019 · miroir · cf477116b3e9
+- cartographie-rd128-historique · Trace Historique · cartographie-rd128-historique · historique · e27584ed400e
+- RG134 · Attribution courante et origine d’une lecture · Journal & Résultats · rg134-methode · regle-or · 211d14eb8ece
+- 19 octobre 2026 · RG134, attribution courante et provenance · Trace Historique · rg134-historique · historique · ca9a1c1d29f0
+- rg134-version · Trace Historique · rg134-version · historique · 0a80d535333c
+- RD129 · Protéger le texte sans restaurer les métadonnées · Journal & Résultats · cartographie-rd129-20261019 · miroir · 538bc17fbe9e
+- cartographie-rd129-historique · Trace Historique · cartographie-rd129-historique · historique · 99d70b18190b
+- RG135 · Réduire les métadonnées et mesurer la perte utile · Journal & Résultats · rg135-methode · regle-or · 6d0dd7bc7ba0
+- 19 octobre 2026 · RG135, métadonnées non corroborées et perte utile · Trace Historique · rg135-historique · historique · 73b39ff969fd
+- rg135-version · Trace Historique · rg135-version · historique · 809c2f3eefb0
+- RD130 · Attribuer une référence sans établir sa provenance · Journal & Résultats · cartographie-rd130-20261019 · miroir · 012c5f0cc087
+- cartographie-rd130-historique · Trace Historique · cartographie-rd130-historique · historique · b34ba4c3837b
+- RG136 · Pages, appuis et positions de reprise · Journal & Résultats · rg136-methode · regle-or · 881121ac23d9
+- 19 octobre 2026 · RG136, frontières de pagination · Trace Historique · rg136-historique · historique · 926efc1be9d2
+- rg136-version · Trace Historique · rg136-version · historique · d7642b96e8cf
+- RD131 · Réduire les métadonnées et conserver le coût de la réduction · Journal & Résultats · cartographie-rd131-20261019 · miroir · 59554ee046fd
+- cartographie-rd131-historique · Trace Historique · cartographie-rd131-historique · historique · 456e2e14d6ba
+- RD132 · Page lisible, appuis examinés et curseur reçu · Journal & Résultats · cartographie-rd132-20261019 · miroir · f258390d8be9
+- cartographie-rd132-historique · Trace Historique · cartographie-rd132-historique · historique · 5079289a5ed7
+- RG137 · Survie du curseur et redémarrage · Journal & Résultats · rg137-methode · regle-or · 3a297f01a325
+- 19 octobre 2026 · RG137, survie du curseur · Trace Historique · rg137-historique · historique · 8052a9742c2e
+- rg137-version · Trace Historique · rg137-version · historique · 786240593c68
+- RG138 · Identité conservée, position déplacée · Journal & Résultats · rg138-methode · regle-or · 30ab205bdd77
+- 19 octobre 2026 · RG138, identité et position du curseur · Trace Historique · rg138-historique · historique · 39d0084f02cd
+- rg138-version · Trace Historique · rg138-version · historique · e28b53e070c9
+- RD133 · Curseur reçu, tentative courante et redémarrage · Journal & Résultats · cartographie-rd133-20261019 · miroir · 619eea8e189d
+- cartographie-rd133-historique · Trace Historique · cartographie-rd133-historique · historique · cd79ea6ef8c1
+- RD134 · Identité restituée, position et stabilité du parcours · Journal & Résultats · cartographie-rd134-20261019 · miroir · 94c866cf251d
+- cartographie-rd134-historique · Trace Historique · cartographie-rd134-historique · historique · b37673392de3
+- RG139 · Curseur fixe, identité répétée · Journal & Résultats · rg139-methode · regle-or · fae498a37072
+- 19 octobre 2026 · RG139, curseur fixe et entrée répétée · Trace Historique · rg139-historique · historique · 4296399ab0ca
+- rg139-version · Trace Historique · rg139-version · historique · acef3f5dc5c6
+- RG140 · Occurrences, identités et couverture inconnue · Journal & Résultats · rg140-methode · regle-or · 929b88110d3f
+- 19 octobre 2026 · RG140, occurrences et identités observées · Trace Historique · rg140-historique · historique · 74328d862a7a
+- rg140-version · Trace Historique · rg140-version · historique · c399515dca2f
+- RD135 · Curseur fixe, occurrences et identités distinctes · Journal & Résultats · cartographie-rd135-20261019 · miroir · 5f5c03cf65dd
+- cartographie-rd135-historique · Trace Historique · cartographie-rd135-historique · historique · 092b5c3d0f78
+- RG141 · Variations sous une même identité · Journal & Résultats · rg141-methode · regle-or · e83af8079e3b
+- 19 octobre 2026 · RG141, variations des métadonnées reçues · Trace Historique · rg141-historique · historique · cb4c913885f6
+- rg141-version · Trace Historique · rg141-version · historique · 91332816cb34
+- RD136 · Regroupement, provenance et couverture inconnue · Journal & Résultats · cartographie-rd136-20261019 · miroir · 57bb0246a4b7
+- cartographie-rd136-historique · Trace Historique · cartographie-rd136-historique · historique · 941443689a3a
+- RD137 · Identité commune, métadonnées divergentes et état courant · Journal & Résultats · cartographie-rd137-20261019 · miroir · ac8466a4ca66
+- cartographie-rd137-historique · Trace Historique · cartographie-rd137-historique · historique · 75fbfc498ede
+- RG142 · Portée déclarée et provenance · Journal & Résultats · rg142-methode · regle-or · 3ad6f0f805d4
+- 19 octobre 2026 · RG142, portée déclarée et provenance · Trace Historique · rg142-historique · historique · ac2fefc18485
+- rg142-version · Trace Historique · rg142-version · historique · f0d3fee852e0
+- RD138 · Portée déclarée et provenance des occurrences · Journal & Résultats · cartographie-rd138-20261019 · miroir · 324bb50f30b4
+- cartographie-rd138-historique · Trace Historique · cartographie-rd138-historique · historique · b391a8083fc0
+- RG143 · Vérifier les reçus avant de regrouper · Journal & Résultats · rg143-methode · regle-or · f08aa686ae06
+- 19 octobre 2026 · RG143, garde locale de provenance des reçus · Trace Historique · rg143-historique · historique · 8b90c04218e2
+- rg143-version · Trace Historique · rg143-version · historique · 6c068593e8ac
+- RD139 · Garde locale, refus de lot et confiance du manifeste · Journal & Résultats · cartographie-rd139-20261019 · miroir · 0471ed494db2
+- cartographie-rd139-historique · Trace Historique · cartographie-rd139-historique · historique · 9d29518a5549
+- RG144 · Distinguer intégrité et provenance du manifeste · Journal & Résultats · rg144-methode · regle-or · f0bb9f69e6ce
+- 19 octobre 2026 · RG144, frontière de confiance du manifeste · Trace Historique · rg144-historique · historique · fab881569109
+- rg144-version · Trace Historique · rg144-version · historique · c31550101ea5
+- RD140 · Accord des appuis et provenance d’origine · Journal & Résultats · cartographie-rd140-20261019 · miroir · a384b8c8b521
+- cartographie-rd140-historique · Trace Historique · cartographie-rd140-historique · historique · cda70e493c71
+- RG145 · Distinguer page vide reçue et absence de pièce · Journal & Résultats · rg145-methode · regle-or · 22a762c5c621
+- 19 octobre 2026 · RG145, page vide reçue et absence de pièce · Trace Historique · rg145-historique · historique · 148c83490a99
+- rg145-version · Trace Historique · rg145-version · historique · 144160b119aa
+- RD141 · Page vide reçue et absence de reçu · Journal & Résultats · cartographie-rd141-20261019 · miroir · d5ea4ad0c8a2
+- cartographie-rd141-historique · Trace Historique · cartographie-rd141-historique · historique · 86249c87d522
+- RG146 · Qualifier explicitement le lot sans reçu · Journal & Résultats · rg146-methode · regle-or · 16e6f99fb0f4
+- 19 octobre 2026 · RG146, qualification explicite du lot sans reçu · Trace Historique · rg146-historique · historique · 67394a4e2733
+- rg146-version · Trace Historique · rg146-version · historique · a64e4e0f805d
+- RG147 · Distinguer occurrence et reçu distinct · Journal & Résultats · rg147-methode · regle-or · d57c9f7caf99
+- 19 octobre 2026 · RG147, occurrences et reçus distincts · Trace Historique · rg147-historique · historique · b03bc327e0cb
+- rg147-version · Trace Historique · rg147-version · historique · fdac9cec57e1
+- RD142 · Qualification de l’absence de reçu · Journal & Résultats · cartographie-rd142-20261019 · miroir · b40c0aa1d72e
+- cartographie-rd142-historique · Trace Historique · cartographie-rd142-historique · historique · 5bc8b5cf778a
+- RD143 · Occurrences et reçus distincts · Journal & Résultats · cartographie-rd143-20261019 · miroir · 0fcd676a5ba7
+- cartographie-rd143-historique · Trace Historique · cartographie-rd143-historique · historique · 849db7f328f9
+- RG148 · Distinguer ordre du lot et ordre des traces · Journal & Résultats · rg148-methode · regle-or · c8a67a4ece5e
+- 19 octobre 2026 · RG148, ordre du lot et ordre des traces · Trace Historique · rg148-historique · historique · de9e4bc9c486
+- rg148-version · Trace Historique · rg148-version · historique · ae7a6b3e0751
+- RD144 · Ordre du lot et ordre des traces · Journal & Résultats · cartographie-rd144-20261019 · miroir · 27014d3f2b9b
+- cartographie-rd144-historique · Trace Historique · cartographie-rd144-historique · historique · f0dedae20de4
+- RG149 · Distinguer égalité de valeurs et fidélité JSON · Journal & Résultats · rg149-methode · regle-or · bda80d3ec673
+- 19 octobre 2026 · RG149, égalité de valeurs et fidélité JSON · Trace Historique · rg149-historique · historique · 1f8bcecde29f
+- rg149-version · Trace Historique · rg149-version · historique · d5c770ed6583
+- RG150 · Comparer prospectivement la représentation JSON · Journal & Résultats · rg150-methode · regle-or · 00fce2f80eb2
+- 19 octobre 2026 · RG150, comparaison prospective de représentation JSON · Trace Historique · rg150-historique · historique · 0621dca6a447
+- rg150-version · Trace Historique · rg150-version · historique · 915f13b553cf
+- RD145 · Égalité des valeurs et fidélité JSON · Journal & Résultats · cartographie-rd145-20261019 · miroir · 5d736e2201ed
+- cartographie-rd145-historique · Trace Historique · cartographie-rd145-historique · historique · f156cb4c3f04
+- RG151 · Distinguer texte JSON et objet décodé · Journal & Résultats · rg151-methode · regle-or · 645b39d92689
+- 19 octobre 2026 · RG151, frontière avant décodage JSON · Trace Historique · rg151-historique · historique · 41aa810e193d
+- rg151-version · Trace Historique · rg151-version · historique · 8bb81cfa6dfc
+- RD146 · Comparaison prospective de représentation JSON · Journal & Résultats · cartographie-rd146-20261019 · miroir · 6f9ed0edd6e0
+- cartographie-rd146-historique · Trace Historique · cartographie-rd146-historique · historique · e5dd1b16feef
+- RD147 · Frontière de décodage JSON · Journal & Résultats · cartographie-rd147-20261019 · miroir · 745ef1bea4a7
+- cartographie-rd147-historique · Trace Historique · cartographie-rd147-historique · historique · e0c8cd448ca8
+- RG152 · Retenir les propriétés répétées avant regroupement · Journal & Résultats · rg152-methode · regle-or · 357c622bae76
+- 19 octobre 2026 · RG152, entrée conservant les propriétés répétées · Trace Historique · rg152-historique · historique · 06bba4567a2a
+- rg152-version · Trace Historique · rg152-version · historique · 387176d15d18
+- RD148 · Entrée conservant les propriétés répétées · Journal & Résultats · cartographie-rd148-20261019 · miroir · 2bb189cdc216
+- cartographie-rd148-historique · Trace Historique · cartographie-rd148-historique · historique · 12f67d5e249b
+- RG153 · Distinguer les contrôles atteints et les contrôles non examinés · Journal & Résultats · rg153-methode · regle-or · 39ff5a3480ed
+- 19 octobre 2026 · RG153, priorité entre structure et provenance · Trace Historique · rg153-historique · historique · 444b1431b18b
+- rg153-version · Trace Historique · rg153-version · historique · 60858c907282
+- RD149 · Priorité de structure et provenance · Journal & Résultats · cartographie-rd149-20261019 · miroir · 42e8edad5b40
+- cartographie-rd149-historique · Trace Historique · cartographie-rd149-historique · historique · 571f87c146f7
+- RG154 · Distinguer l’écriture du nom et son décodage · Journal & Résultats · rg154-methode · regle-or · 3b914ba33643
+- 19 octobre 2026 · RG154, écriture du nom et décodage · Trace Historique · rg154-historique · historique · 38677ec6b686
+- rg154-version · Trace Historique · rg154-version · historique · 73614f4eec93
+- RD150 · Écriture et décodage des noms · Journal & Résultats · cartographie-rd150-20261019 · miroir · 530c6f54e07a
+- cartographie-rd150-historique · Trace Historique · cartographie-rd150-historique · historique · d37bf2e4e61e
+- RG155 · Distinguer la cause d’un refus de son motif · Journal & Résultats · rg155-methode · regle-or · a6f6d2edd34c
+- 19 octobre 2026 · RG155, valeur numérique et motif du refus · Trace Historique · rg155-historique · historique · 122c283e34ad
+- rg155-version · Trace Historique · rg155-version · historique · 368bf7da128e
+- RD151 · Valeur numérique et motif du refus · Journal & Résultats · cartographie-rd151-20261019 · miroir · 3da11f0d7c9f
+- cartographie-rd151-historique · Trace Historique · cartographie-rd151-historique · historique · e1c2c46d1c5a
+- RG156 · Qualifier les valeurs non finies avant provenance · Journal & Résultats · rg156-methode · regle-or · bef1e5b6c293
+- 19 octobre 2026 · RG156, qualification des valeurs non finies · Trace Historique · rg156-historique · historique · 8ed04843c069
+- rg156-version · Trace Historique · rg156-version · historique · 5cc527ea97e0
+- RD152 · Qualification prospective des non-finis · Journal & Résultats · cartographie-rd152-20261019 · miroir · d6073b49b8fa
+- cartographie-rd152-historique · Trace Historique · cartographie-rd152-historique · historique · 231b0c5dd99d
+- RG157 · Distinguer le filtre et les champs rapprochés · Journal & Résultats · rg157-methode · regle-or · d7bb883f8254
+- 19 octobre 2026 · RG157, portée du contrôle numérique · Trace Historique · rg157-historique · historique · 59b069994ce3
+- rg157-version · Trace Historique · rg157-version · historique · a927d5970fde
+- RG158 · Examiner la neutralité de l’observateur · Journal & Résultats · rg158-methode · regle-or · 932ec31274eb
+- 19 octobre 2026 · RG158, neutralité de l’observateur · Trace Historique · rg158-historique · historique · 517900b7938f
+- rg158-version · Trace Historique · rg158-version · historique · b565b8992197
+- RD153 · Portée du contrôle numérique · Journal & Résultats · cartographie-rd153-20261019 · miroir · a46a1c86c85e
+- cartographie-rd153-historique · Trace Historique · cartographie-rd153-historique · historique · 0e571e785277
+- RD154 · Neutralité de l’observateur · Journal & Résultats · cartographie-rd154-20261019 · miroir · 4456b77d4116
+- cartographie-rd154-historique · Trace Historique · cartographie-rd154-historique · historique · 328cd349ec0d
+- RG159 · Expliciter l’encodage de l’observateur · Journal & Résultats · rg159-methode · regle-or · e7002e7a94fc
+- 19 octobre 2026 · RG159, encodage explicite de l’observateur · Trace Historique · rg159-historique · historique · 6ef32e4cdb35
+- rg159-version · Trace Historique · rg159-version · historique · ca6cc21ce1e5
+- RD155 · Encodage explicite de l’observateur · Journal & Résultats · cartographie-rd155-20261019 · miroir · 7ab775c78fe3
+- cartographie-rd155-historique · Trace Historique · cartographie-rd155-historique · historique · c9f3037e15d8
+- RG160 · Profondeur et étapes réellement atteintes · Journal & Résultats · rg160-methode · regle-or · dfed2b5d28d0
+- 19 octobre 2026 · RG160, profondeur de l’entrée · Trace Historique · rg160-historique · historique · ea647624e1e5
+- rg160-version · Trace Historique · rg160-version · historique · 8863ae00f0ac
+- RD156 · Profondeur et partiels conservés · Journal & Résultats · cartographie-rd156-20261019 · miroir · 3a57ffc51ba0
+- cartographie-rd156-historique · Trace Historique · cartographie-rd156-historique · historique · 9a6f62739a2c
+- RG161 · Déclarer une limite explicite de profondeur · Journal & Résultats · rg161-methode · regle-or · b051ffa1dd4d
+- 19 octobre 2026 · RG161, limite explicite de profondeur · Trace Historique · rg161-historique · historique · ca156b3de541
+- rg161-version · Trace Historique · rg161-version · historique · 630ae6cd7872
+- RD157 · Borne prospective de profondeur · Journal & Résultats · cartographie-rd157-20261019 · miroir · 336dc4973170
+- cartographie-rd157-historique · Trace Historique · cartographie-rd157-historique · historique · dc64e02bbfd7
+- RG162 · Distinguer profondeur et quantité de conteneurs · Journal & Résultats · rg162-methode · regle-or · dd1c794f56f2
+- 19 octobre 2026 · RG162, unités du comptage de profondeur · Trace Historique · rg162-historique · historique · 92e0f9d1913a
+- rg162-version · Trace Historique · rg162-version · historique · c926bf98295a
+- RD158 · Unités du comptage de profondeur · Journal & Résultats · cartographie-rd158-20261019 · miroir · b94ebd5d32e0
+- cartographie-rd158-historique · Trace Historique · cartographie-rd158-historique · historique · dbaf19a0c6ff
+- RG163 · Distinguer structure du candidat et structure de trace · Journal & Résultats · rg163-methode · regle-or · bf8a3c0c647e
+- 19 octobre 2026 · RG163, structure des pièces de provenance · Trace Historique · rg163-historique · historique · 3285d4771f1d
+- rg163-version · Trace Historique · rg163-version · historique · a6f634a31fae
+- RD159 · Structure du candidat et des pièces locales · Journal & Résultats · cartographie-rd159-20261019 · miroir · aaba5b5aee3a
+- cartographie-rd159-historique · Trace Historique · cartographie-rd159-historique · historique · 7b909f961970
+- RG164 · Contrôler les propriétés répétées de la trace · Journal & Résultats · rg164-methode · regle-or · 18bccc5ed142
+- 19 octobre 2026 · RG164, garde de structure de la trace · Trace Historique · rg164-historique · historique · 80d35129f53e
+- rg164-version · Trace Historique · rg164-version · historique · c8b472052708
+- RD160 · Garde de trace entière et perte de présentation · Journal & Résultats · cartographie-rd160-20261019 · miroir · e1ea0a29d109
+- cartographie-rd160-historique · Trace Historique · cartographie-rd160-historique · historique · 758e21f08c18
+- RG165 · Contrôler les enregistrements sélectionnés · Journal & Résultats · rg165-methode · regle-or · d48496ea6523
+- 19 octobre 2026 · RG165, sélection des enregistrements de trace · Trace Historique · rg165-historique · historique · e26998401a9e
+- rg165-version · Trace Historique · rg165-version · historique · 967e95056b54
+- RG166 · Distinguer structure de trace et configuration · Journal & Résultats · rg166-methode · regle-or · 7540202ccccd
+- 19 octobre 2026 · RG166, structure de la configuration · Trace Historique · rg166-historique · historique · 08044d12bea2
+- rg166-version · Trace Historique · rg166-version · historique · 1bdf01d438d0
+- RD161 · Sélection de trace et validation du lot · Journal & Résultats · cartographie-rd161-20261019 · miroir · d50f8167aa21
+- cartographie-rd161-historique · Trace Historique · cartographie-rd161-historique · historique · be55c7647b66
+- RD162 · Configuration répétée et motif de refus · Journal & Résultats · cartographie-rd162-20261019 · miroir · a9f5ef3f90a5
+- cartographie-rd162-historique · Trace Historique · cartographie-rd162-historique · historique · fc9ab10a1d7c
+- RG167 · Qualifier les propriétés répétées de configuration · Journal & Résultats · rg167-methode · regle-or · c7bd2a837445
+- 19 octobre 2026 · RG167, garde de structure de la configuration · Trace Historique · rg167-historique · historique · 61889743c28e
+- rg167-version · Trace Historique · rg167-version · historique · 5b6f9ecf030e
+- RG168 · Distinguer répétition et forme d’enregistrement · Journal & Résultats · rg168-methode · regle-or · a050728c94b3
+- 19 octobre 2026 · RG168, forme de l’enregistrement sélectionné · Trace Historique · rg168-historique · historique · 1cb87694e52e
+- rg168-version · Trace Historique · rg168-version · historique · a2570da0d86b
+- RD163 · Configuration entière, répétition et perte · Journal & Résultats · cartographie-rd163-20261019 · miroir · 1a103afab85c
+- cartographie-rd163-historique · Trace Historique · cartographie-rd163-historique · historique · 4423a1967c0e
+- RD164 · Forme sélectionnée et exception échappée · Journal & Résultats · cartographie-rd164-20261019 · miroir · 3e1f93e7263c
+- cartographie-rd164-historique · Trace Historique · cartographie-rd164-historique · historique · bd5d7fe05219
+- RG169 · Qualifier la forme avant les accès · Journal & Résultats · rg169-methode · regle-or · b3dae918f086
+- 19 octobre 2026 · RG169, garde de forme de la sélection · Trace Historique · rg169-historique · historique · 2f5fbfd10f8b
+- rg169-version · Trace Historique · rg169-version · historique · 359ec492853a
+- RD165 · Garde explicite de forme et périmètre · Journal & Résultats · cartographie-rd165-20261019 · miroir · 623a1ad98ff1
+- cartographie-rd165-historique · Trace Historique · cartographie-rd165-historique · historique · 2d788f406150
+- RG170 · Situer le parcours avant le contrôle de forme · Journal & Résultats · rg170-methode · regle-or · b431e196a698
+- 19 octobre 2026 · RG170, parcours préalable de la trace · Trace Historique · rg170-historique · historique · 6778a86aec76
+- rg170-version · Trace Historique · rg170-version · historique · 912272f8566d
+- RD166 · Parcours préalable et profondeur sélectionnée · Journal & Résultats · cartographie-rd166-20261019 · miroir · e36e819215f5
+- cartographie-rd166-historique · Trace Historique · cartographie-rd166-historique · historique · 66e24e495008
+- RG171 · Borner la profondeur de la sélection · Journal & Résultats · rg171-methode · regle-or · 94d3e9d1a3c3
+- 19 octobre 2026 · RG171, borne préalable de la sélection · Trace Historique · rg171-historique · historique · 408a58bb5f1b
+- rg171-version · Trace Historique · rg171-version · historique · 6c0702da7b18
+- RD167 · Borne du record sélectionné avant matérialisation · Journal & Résultats · cartographie-rd167-20261019 · miroir · 9c81ca391d97
+- cartographie-rd167-historique · Trace Historique · cartographie-rd167-historique · historique · 297db4f1f8cb
+- RG172 · Examiner la configuration avant la sélection · Journal & Résultats · rg172-methode · regle-or · aa82285ef745
+- 19 octobre 2026 · RG172, parcours préalable de configuration · Trace Historique · rg172-historique · historique · 00c74fc5e8a9
+- rg172-version · Trace Historique · rg172-version · historique · 481755a7625a
+- RD168 · Configuration préalable avec page et sans reçu · Journal & Résultats · cartographie-rd168-20261019 · miroir · dd0afcf522cb
+- cartographie-rd168-historique · Trace Historique · cartographie-rd168-historique · historique · 1417b8c23b52
+- RG173 · Borner la configuration avant matérialisation · Journal & Résultats · rg173-methode · regle-or · 0f885a904423
+- 19 octobre 2026 · RG173, borne préalable de configuration · Trace Historique · rg173-historique · historique · c56cc7c8702a
+- rg173-version · Trace Historique · rg173-version · historique · 43618a8cc385
+- RD169 · Borne préalable de configuration · Journal & Résultats · cartographie-rd169-20261019 · miroir · 52142d83f6ec
+- cartographie-rd169-historique · Trace Historique · cartographie-rd169-historique · historique · 3b77b81d07ef
+- RG174 · Distinguer forme de configuration et absence de reçu · Journal & Résultats · rg174-methode · regle-or · 40f628d327b3
+- 19 octobre 2026 · RG174, forme de configuration et absence de reçu · Trace Historique · rg174-historique · historique · 72e845dd7007
+- rg174-version · Trace Historique · rg174-version · historique · 2a56641be3fe
+- RG175 · Qualifier la racine de configuration · Journal & Résultats · rg175-methode · regle-or · cae58ffa7c60
+- 19 octobre 2026 · RG175, garde de racine de configuration · Trace Historique · rg175-historique · historique · 939044f16956
+- rg175-version · Trace Historique · rg175-version · historique · 6ae09e122d9a
+- RD170 · Forme de configuration et absence de reçu · Journal & Résultats · cartographie-rd170-20261019 · miroir · 7e34eb838542
+- cartographie-rd170-historique · Trace Historique · cartographie-rd170-historique · historique · 394e1d3f2600
+- RD171 · Contrôle de racine et limite des membres · Journal & Résultats · cartographie-rd171-20261019 · miroir · 16cfa24b9d70
+- cartographie-rd171-historique · Trace Historique · cartographie-rd171-historique · historique · 95fc81f5fcf1
+- RG176 · Vérifier le lot entier sous les nouvelles bornes · Journal & Résultats · rg176-methode · regle-or · a94b99407372
+- 19 octobre 2026 · RG176, lot entier sous les nouvelles bornes · Trace Historique · rg176-historique · historique · ac86c4e29fb9
+- rg176-version · Trace Historique · rg176-version · historique · 9c5521db5f97
+- RG177 · Qualifier le premier motif du lot · Journal & Résultats · rg177-methode · regle-or · 7f511c568baa
+- 19 octobre 2026 · RG177, premier motif du lot · Trace Historique · rg177-historique · historique · 833c68fb80e0
+- rg177-version · Trace Historique · rg177-version · historique · c044e73b84a1
+- RD172 · Lot entier sous les nouvelles bornes · Journal & Résultats · cartographie-rd172-20261019 · miroir · a5a4f27b5d30
+- cartographie-rd172-historique · Trace Historique · cartographie-rd172-historique · historique · d67975ba39d5
+- RD173 · Premier motif et ordre du lot · Journal & Résultats · cartographie-rd173-20261019 · miroir · 466d8c66d4dd
+- cartographie-rd173-historique · Trace Historique · cartographie-rd173-historique · historique · d0236b849ded
+- RG178 · Distinguer sélection répétée et pluralité de reçus · Journal & Résultats · rg178-methode · regle-or · 616bc9def9fa
+- 19 octobre 2026 · RG178, sélection répétée et pluralité de reçus · Trace Historique · rg178-historique · historique · c81fc42ecefb
+- rg178-version · Trace Historique · rg178-version · historique · 73311debd3d9
+- RG179 · Qualifier séparément les unités de sélection · Journal & Résultats · rg179-methode · regle-or · 092fbd3d813e
+- 19 octobre 2026 · RG179, qualification des unités de sélection · Trace Historique · rg179-historique · historique · 4d4de119612d
+- rg179-version · Trace Historique · rg179-version · historique · 02e210e31f96
+- RD174 · Sélection répétée et unités comptées · Journal & Résultats · cartographie-rd174-20261019 · miroir · d9fcb8fd6ac6
+- cartographie-rd174-historique · Trace Historique · cartographie-rd174-historique · historique · bb58a3a64791
+- RD175 · Qualification séparée et présentation conservée · Journal & Résultats · cartographie-rd175-20261019 · miroir · 2f870d697dfe
+- cartographie-rd175-historique · Trace Historique · cartographie-rd175-historique · historique · 7061e6d1a734
+- RG180 · Qualifier les pages sans item · Journal & Résultats · rg180-methode · regle-or · d7745ca5702c
+- 19 octobre 2026 · RG180, pages vides et unités de sélection · Trace Historique · rg180-historique · historique · 865eb5178cc0
+- rg180-version · Trace Historique · rg180-version · historique · befdf75c733c
+- RD176 · Page vide, positions et occurrences · Journal & Résultats · cartographie-rd176-20261019 · miroir · c9d3fc162fff
+- cartographie-rd176-historique · Trace Historique · cartographie-rd176-historique · historique · 0bc0c0660292
+- RG181 · Distinguer annotations transmises et champs rapprochés · Journal & Résultats · rg181-methode · regle-or · 93d436ed7ae3
+- 19 octobre 2026 · RG181, annotations de portée restituées · Trace Historique · rg181-historique · historique · 2253bae3f758
+- rg181-version · Trace Historique · rg181-version · historique · db9ca3aa9353
+- RD177 · Portée rapprochée et annotations restituées · Journal & Résultats · cartographie-rd177-20261019 · miroir · 7ec0db680310
+- cartographie-rd177-historique · Trace Historique · cartographie-rd177-historique · historique · 57f250071e49
+- RG182 · Qualifier les champs de portée rapprochés · Journal & Résultats · rg182-methode · regle-or · 0738ce5be83f
+- 19 octobre 2026 · RG182, qualification des champs de portée · Trace Historique · rg182-historique · historique · 2e45d116aeb8
+- rg182-version · Trace Historique · rg182-version · historique · 073f09ad5252
+- RG183 · Distinguer réponse en mémoire et capture conservée · Journal & Résultats · rg183-methode · regle-or · 5f9b3faa77dd
+- 19 octobre 2026 · RG183, stabilité de réponse en mémoire · Trace Historique · rg183-historique · historique · 46c9be21ae65
+- rg183-version · Trace Historique · rg183-version · historique · 141fe9732857
+- RD178 · Qualification séparée des champs de portée · Journal & Résultats · cartographie-rd178-20261019 · miroir · 0e33d0107ac7
+- cartographie-rd178-historique · Trace Historique · cartographie-rd178-historique · historique · ba591499a160
+- RD179 · Stabilité de la réponse en mémoire · Journal & Résultats · cartographie-rd179-20261019 · miroir · 2c783b500ca0
+- cartographie-rd179-historique · Trace Historique · cartographie-rd179-historique · historique · 24f26bfad186
+- RG184 · Détacher la portée rendue · Journal & Résultats · rg184-methode · regle-or · 2f39757f63ec
+- 19 octobre 2026 · RG184, portée rendue détachée · Trace Historique · rg184-historique · historique · ad7eca22b433
+- rg184-version · Trace Historique · rg184-version · historique · db5dcfb667e3
+- RD180 · Portée rendue détachée et contrôle inverse · Journal & Résultats · cartographie-rd180-20261019 · miroir · bf1f45760df8
+- cartographie-rd180-historique · Trace Historique · cartographie-rd180-historique · historique · 62216709a190
+- RG185 · Distinguer les copies sur une annotation imbriquée · Journal & Résultats · rg185-methode · regle-or · 4b3d5720bd39
+- 19 octobre 2026 · RG185, copie et annotation imbriquée · Trace Historique · rg185-historique · historique · 61fd81cfa3b7
+- rg185-version · Trace Historique · rg185-version · historique · 91985bc51b25
+- RD181 · Copie et annotation imbriquée · Journal & Résultats · cartographie-rd181-20261019 · miroir · dc3a33db6dbe
+- cartographie-rd181-historique · Trace Historique · cartographie-rd181-historique · historique · b7eb4338b388
+- RG186 · Distinguer partage interne et capture JSON · Journal & Résultats · rg186-methode · regle-or · 00126d8537e3
+- 19 octobre 2026 · RG186, partage interne et capture JSON · Trace Historique · rg186-historique · historique · d18a73e86170
+- rg186-version · Trace Historique · rg186-version · historique · 37e4005f4dc0
+- RG187 · Distinguer rapprochement et instant de copie · Journal & Résultats · rg187-methode · regle-or · 001c77edd061
+- 19 octobre 2026 · RG187, rapprochement et instant de copie · Trace Historique · rg187-historique · historique · e1507a227d66
+- rg187-version · Trace Historique · rg187-version · historique · 08da27008955
+- RD182 · Partage interne et capture JSON · Journal & Résultats · cartographie-rd182-20261019 · miroir · 81571f3d308d
+- cartographie-rd182-historique · Trace Historique · cartographie-rd182-historique · historique · 94455480e846
+- RD183 · Rapprochement et instant de copie · Journal & Résultats · cartographie-rd183-20261019 · miroir · 51754203cf0a
+- cartographie-rd183-historique · Trace Historique · cartographie-rd183-historique · historique · d3da8f837bd4
+- RG188 · Distinguer mutation transitoire et égalité finale · Journal & Résultats · rg188-methode · regle-or · f9223165a242
+- 19 octobre 2026 · RG188, mutation transitoire et égalité finale · Trace Historique · rg188-historique · historique · 0ba33bfdca98
+- rg188-version · Trace Historique · rg188-version · historique · 6e78f1752d2a
+- RD184 · Mutation transitoire et égalité finale · Journal & Résultats · cartographie-rd184-20261019 · miroir · 08af96c592a3
+- cartographie-rd184-historique · Trace Historique · cartographie-rd184-historique · historique · 97777ee6c004
+- RG189 · Contrôler la continuité de la présentation · Journal & Résultats · rg189-methode · regle-or · a0e4c8b82ee9
+- 19 octobre 2026 · RG189, contrôle de continuité de présentation · Trace Historique · rg189-historique · historique · 98a1d1146048
+- rg189-version · Trace Historique · rg189-version · historique · 834dc3622bce
+- RG190 · Distinguer égalité et fidélité de représentation · Journal & Résultats · rg190-methode · regle-or · ad40bf9b4c31
+- 19 octobre 2026 · RG190, égalité et fidélité de représentation · Trace Historique · rg190-historique · historique · 9eee9bef98d9
+- rg190-version · Trace Historique · rg190-version · historique · 1f43c8c34fbf
+- RD185 · Référence locale et contrôle de continuité · Journal & Résultats · cartographie-rd185-20261019 · miroir · fc3e824248ff
+- cartographie-rd185-historique · Trace Historique · cartographie-rd185-historique · historique · 495eb524d33f
+- RD186 · Égalité et fidélité de représentation · Journal & Résultats · cartographie-rd186-20261019 · miroir · ae522d4261d6
+- cartographie-rd186-historique · Trace Historique · cartographie-rd186-historique · historique · faf57c0925e1
+- RG191 · Comparer la représentation de la présentation · Journal & Résultats · rg191-methode · regle-or · 9287ad924148
+- 19 octobre 2026 · RG191, représentation de continuité de la présentation · Trace Historique · rg191-historique · historique · 1ef331ff2325
+- rg191-version · Trace Historique · rg191-version · historique · 00a8cfe6a7f7
+- RD187 · Comparaison prospective des représentations · Journal & Résultats · cartographie-rd187-20261019 · miroir · e8f791e3bcf1
+- cartographie-rd187-historique · Trace Historique · cartographie-rd187-historique · historique · 211444926362
+- RG192 · Examiner le travail préalable de copie · Journal & Résultats · rg192-methode · regle-or · 85c80d6796d0
+- 19 octobre 2026 · RG192, travail préalable de copie · Trace Historique · rg192-historique · historique · fca3c25e5f52
+- rg192-version · Trace Historique · rg192-version · historique · a4a002a5dabc
+- RG193 · Borner les domaines avant copie · Journal & Résultats · rg193-methode · regle-or · 73e3252b6437
+- 19 octobre 2026 · RG193, borne des domaines avant copie · Trace Historique · rg193-historique · historique · b7f8d7fa19b4
+- rg193-version · Trace Historique · rg193-version · historique · bf349b131fce
+- RD188 · Travail préalable de copie · Journal & Résultats · cartographie-rd188-20261019 · miroir · a9f0d7e01fe6
+- cartographie-rd188-historique · Trace Historique · cartographie-rd188-historique · historique · 8caad50a9df6
+- RD189 · Borne des domaines avant copie · Journal & Résultats · cartographie-rd189-20261019 · miroir · 7dd9fef460dd
+- cartographie-rd189-historique · Trace Historique · cartographie-rd189-historique · historique · 923e49de566f
+- RG194 · Examiner la représentation après admission · Journal & Résultats · rg194-methode · regle-or · 7870fe613324
+- 20 octobre 2026 · RG194, représentation après admission · Trace Historique · rg194-historique · historique · 879d3b53f9a4
+- rg194-version · Trace Historique · rg194-version · historique · 9be52a8d83df
+- RD190 · Représentation après admission · Journal & Résultats · cartographie-rd190-20261020 · miroir · 0ec55752bf4d
+- cartographie-rd190-historique · Trace Historique · cartographie-rd190-historique · historique · 67123d5eba4c
+- RG195 · Qualifier une erreur locale de représentation · Journal & Résultats · rg195-methode · regle-or · 378f02364d47
+- 20 octobre 2026 · RG195, qualification locale de représentation · Trace Historique · rg195-historique · historique · 3a2867fa418f
+- rg195-version · Trace Historique · rg195-version · historique · d577df191dd9
+- RD191 · Traitement local des erreurs de représentation · Journal & Résultats · cartographie-rd191-20261020 · miroir · 32a810d370dc
+- cartographie-rd191-historique · Trace Historique · cartographie-rd191-historique · historique · 63a4b30feb38
+- RG196 · Distinguer présentation et qualifications · Journal & Résultats · rg196-methode · regle-or · 84b15375aa78
+- 20 octobre 2026 · RG196, fidélité des qualifications · Trace Historique · rg196-historique · historique · 81388a2275b3
+- rg196-version · Trace Historique · rg196-version · historique · 99de152a6ab3
+- RD192 · Fidélité des qualifications après chaîne · Journal & Résultats · cartographie-rd192-20261020 · miroir · aabf72240ef5
+- cartographie-rd192-historique · Trace Historique · cartographie-rd192-historique · historique · 05fe86241c02
+- RG197 · Contrôler les qualifications rendues · Journal & Résultats · rg197-methode · regle-or · 8685d5e54092
+- 20 octobre 2026 · RG197, contrôle des qualifications · Trace Historique · rg197-historique · historique · 47c2eb2a2bf5
+- rg197-version · Trace Historique · rg197-version · historique · 75a92a694a9d
+- RD193 · Contrôle des qualifications et partiel conservé · Journal & Résultats · cartographie-rd193-20261020 · miroir · faef1bd9587e
+- cartographie-rd193-historique · Trace Historique · cartographie-rd193-historique · historique · e17790f483b6
+- RG198 · Distinguer ordre et ensemble de noms · Journal & Résultats · rg198-methode · regle-or · 20e9251aebd1
+- 20 octobre 2026 · RG198, ordre des noms de qualification · Trace Historique · rg198-historique · historique · 51b0b454b720
+- rg198-version · Trace Historique · rg198-version · historique · e76dadf5d73e
+- RD194 · Ordre des listes de noms et des clés d’objet · Journal & Résultats · cartographie-rd194-20261020 · miroir · 6c9e4908b760
+- cartographie-rd194-historique · Trace Historique · cartographie-rd194-historique · historique · 3eef3eb3f10e
+- RG199 · Distinguer statut calculé et étiquette ajoutée · Journal & Résultats · rg199-methode · regle-or · b1a7e2a5c416
+- 20 octobre 2026 · RG199, retour de statut après chaîne · Trace Historique · rg199-historique · historique · 4e429e332e73
+- rg199-version · Trace Historique · rg199-version · historique · bf27d65acefa
+- RD195 · Présence et provenance du statut après chaîne · Journal & Résultats · cartographie-rd195-20261020 · miroir · d2660e01a9e4
+- cartographie-rd195-historique · Trace Historique · cartographie-rd195-historique · historique · ae64e8af523d
+- RG200 · Retenir les formes mixtes de retour · Journal & Résultats · rg200-methode · regle-or · c4afe783c0d6
+- 20 octobre 2026 · RG200, contrôle des formes mixtes de retour · Trace Historique · rg200-historique · historique · dd8b7fd17edb
+- rg200-version · Trace Historique · rg200-version · historique · ba37dbaef10c
+- RD196 · Contrôle prospectif des formes mixtes · Journal & Résultats · cartographie-rd196-20261020 · miroir · 05bfe4034f0e
+- cartographie-rd196-historique · Trace Historique · cartographie-rd196-historique · historique · 1bc29e27aba7
+- RG201 · Distinguer forme et valeurs du sans-reçu · Journal & Résultats · rg201-methode · regle-or · c30d9679da45
+- 20 octobre 2026 · RG201, fidélité des valeurs du sans-reçu · Trace Historique · rg201-historique · historique · 6f62972e58b0
+- rg201-version · Trace Historique · rg201-version · historique · a5746a5b2d4c
+- RD197 · Fidélité des valeurs du sans-reçu · Journal & Résultats · cartographie-rd197-20261020 · miroir · 31055be49237
+- cartographie-rd197-historique · Trace Historique · cartographie-rd197-historique · historique · 9b44443515bf
+- RG202 · Rapprocher les valeurs typées du sans-reçu · Journal & Résultats · rg202-methode · regle-or · e71af999f6c8
+- 20 octobre 2026 · RG202, contrôle de deux valeurs typées du sans-reçu · Trace Historique · rg202-historique · historique · 62241b12cc27
+- rg202-version · Trace Historique · rg202-version · historique · 10880f9f840c
+- RD198 · Contrôle typé du sans-reçu · Journal & Résultats · cartographie-rd198-20261020 · miroir · 77f125828a59
+- cartographie-rd198-historique · Trace Historique · cartographie-rd198-historique · historique · 93f343f5ac04
+- RG203 · Distinguer conformité du statut et origine du refus · Journal & Résultats · rg203-methode · regle-or · d214c9c9f691
+- 20 octobre 2026 · RG203, conservation du refus avant substitution · Trace Historique · rg203-historique · historique · b399d258173a
+- rg203-version · Trace Historique · rg203-version · historique · d760472dfba5
+- RD199 · Conservation du refus avant substitution · Journal & Résultats · cartographie-rd199-20261020 · miroir · 702d9e5aaba1
+- cartographie-rd199-historique · Trace Historique · cartographie-rd199-historique · historique · cec27ec90f87
+- RG204 · Distinguer partage acyclique et cycle avant copie · Journal & Résultats · rg204-methode · regle-or · cf78f78a1078
+- 20 octobre 2026 · RG204, graphes vivants et domaines avant copie · Trace Historique · rg204-historique · historique · b0ea85b284c0
+- rg204-version · Trace Historique · rg204-version · historique · 4f56fb24efb3
+- RG205 · Distinguer nom textuel et clé typée dans la portée · Journal & Résultats · rg205-methode · regle-or · 6bffaae1ae9d
+- 20 octobre 2026 · RG205, noms typés et construction de la qualification · Trace Historique · rg205-historique · historique · bab3c66cdc65
+- rg205-version · Trace Historique · rg205-version · historique · 25a7b6b93296
+- RD200 · Graphes vivants avant copie · Journal & Résultats · cartographie-rd200-20261020 · miroir · 5e90b3662b16
+- cartographie-rd200-historique · Trace Historique · cartographie-rd200-historique · historique · a59d85c8f422
+- RD201 · Noms de portée typés · Journal & Résultats · cartographie-rd201-20261020 · miroir · 7d6c8112594d
+- cartographie-rd201-historique · Trace Historique · cartographie-rd201-historique · historique · b9427e194268
+- RG206 · Qualifier les noms de portée au point de construction · Journal & Résultats · rg206-methode · regle-or · a9ad74d75b4f
+- 20 octobre 2026 · RG206, contrôle prospectif des noms de portée · Trace Historique · rg206-historique · historique · 92fb1a675782
+- rg206-version · Trace Historique · rg206-version · historique · b17c3e6f2bfa
+- RD202 · Contrôle prospectif des noms de portée · Journal & Résultats · cartographie-rd202-20261020 · miroir · 9506ceae6269
+- cartographie-rd202-historique · Trace Historique · cartographie-rd202-historique · historique · 6f242cd4d7ed
+- RG207 · Distinguer noms imbriqués et représentation locale · Journal & Résultats · rg207-methode · regle-or · b7b8eaf6a45b
+- 20 octobre 2026 · RG207, noms imbriqués et représentation locale · Trace Historique · rg207-historique · historique · 234bb9f21f51
+- rg207-version · Trace Historique · rg207-version · historique · 7b2145aac4a3
+- RD203 · Noms imbriqués et représentation · Journal & Résultats · cartographie-rd203-20261020 · miroir · dcc0637056b1
+- cartographie-rd203-historique · Trace Historique · cartographie-rd203-historique · historique · 18f6e989304e
+- RG208 · Examiner la continuité des noms imbriqués · Journal & Résultats · rg208-methode · regle-or · 18e8dbe41575
+- 20 octobre 2026 · RG208, continuité des noms imbriqués · Trace Historique · rg208-historique · historique · 2ff1317e05c9
+- rg208-version · Trace Historique · rg208-version · historique · c68e5ebd540a
+- RD204 · Continuité des noms imbriqués · Journal & Résultats · cartographie-rd204-20261020 · miroir · c0317940ff1a
+- cartographie-rd204-historique · Trace Historique · cartographie-rd204-historique · historique · cdd3c09029ee
+- RG209 · Qualifier l’erreur de représentation · Journal & Résultats · rg209-methode · regle-or · d298fe7b9b04
+- 20 octobre 2026 · RG209, traitement limité de TypeError de représentation · Trace Historique · rg209-historique · historique · 9d903477edc6
+- rg209-version · Trace Historique · rg209-version · historique · 6ccf6abad0e0
+- RD205 · Traitement limité de TypeError · Journal & Résultats · cartographie-rd205-20261020 · miroir · 9779278ec037
+- cartographie-rd205-historique · Trace Historique · cartographie-rd205-historique · historique · 09b090102371
+- RG210 · Qualifier les noms des présentations · Journal & Résultats · rg210-methode · regle-or · 9bd5d41ade81
+- 20 octobre 2026 · RG210, contrôle des noms textuels des présentations · Trace Historique · rg210-historique · historique · c63cc2a5b0c6
+- rg210-version · Trace Historique · rg210-version · historique · 127fbe7223cd
+- RG211 · Distinguer parcours et représentation · Journal & Résultats · rg211-methode · regle-or · 6b7e1c0a77a3
+- 20 octobre 2026 · RG211, domaine parcouru et structures représentables · Trace Historique · rg211-historique · historique · 2f5aa43875a2
+- rg211-version · Trace Historique · rg211-version · historique · bb7908b8335a
+- RD206 · Contrôle des noms des présentations · Journal & Résultats · cartographie-rd206-20261020 · miroir · ee73b4b2f555
+- cartographie-rd206-historique · Trace Historique · cartographie-rd206-historique · historique · d62fdd2a7ced
+- RD207 · Domaine des structures représentables · Journal & Résultats · cartographie-rd207-20261020 · miroir · 9eb076f08ad1
+- cartographie-rd207-historique · Trace Historique · cartographie-rd207-historique · historique · 608a6c7ca6dc
+- RG212 · Parcourir les noms dans les tuples · Journal & Résultats · rg212-methode · regle-or · c7962592df00
+- 20 octobre 2026 · RG212, parcours de noms dans les tuples ordinaires · Trace Historique · rg212-historique · historique · 8c13de4d61bd
+- rg212-version · Trace Historique · rg212-version · historique · 21166519114f
+- RG213 · Distinguer le type du conteneur · Journal & Résultats · rg213-methode · regle-or · 536dd70926ac
+- 20 octobre 2026 · RG213, continuité du type de conteneur · Trace Historique · rg213-historique · historique · e297e6945229
+- rg213-version · Trace Historique · rg213-version · historique · 3c44f8dcba57
+- RD208 · Parcours des noms dans les tuples · Journal & Résultats · cartographie-rd208-20261020 · miroir · 7c5cc2954e6b
+- cartographie-rd208-historique · Trace Historique · cartographie-rd208-historique · historique · 7a09856194bf
+- RG214 · Distinguer domaine de profondeur et copie · Journal & Résultats · rg214-methode · regle-or · fb2e18079b44
+- 20 octobre 2026 · RG214, profondeur des tuples avant copie · Trace Historique · rg214-historique · historique · f4c3cb3b5249
+- rg214-version · Trace Historique · rg214-version · historique · 40624f0588ed
+- RD209 · Continuité du type de conteneur · Journal & Résultats · cartographie-rd209-20261020 · miroir · 00e9557f74c4
+- cartographie-rd209-historique · Trace Historique · cartographie-rd209-historique · historique · 97783ee6252e
+- RG215 · Étendre le domaine de profondeur aux tuples · Journal & Résultats · rg215-methode · regle-or · 133ef8482f36
+- 20 octobre 2026 · RG215, domaine de profondeur étendu aux tuples · Trace Historique · rg215-historique · historique · b9bba75bb120
+- rg215-version · Trace Historique · rg215-version · historique · f71db131a4a5
+- RD210 · Profondeur des tuples avant copie · Journal & Résultats · cartographie-rd210-20261020 · miroir · dfa701281f09
+- cartographie-rd210-historique · Trace Historique · cartographie-rd210-historique · historique · b090ec0c8421
+- RG216 · Distinguer les erreurs de représentation des qualifications · Journal & Résultats · rg216-methode · regle-or · 2b45c08841bb
+- 20 octobre 2026 · RG216, représentation des qualifications · Trace Historique · rg216-historique · historique · 5006ee4539b6
+- rg216-version · Trace Historique · rg216-version · historique · 95947d2cdb35
+- RD211 · Domaine de profondeur étendu aux tuples · Journal & Résultats · cartographie-rd211-20261020 · miroir · 2ebc9ca1baef
+- cartographie-rd211-historique · Trace Historique · cartographie-rd211-historique · historique · cca7a7d22c19
+- RD212 · Erreurs de représentation des qualifications · Journal & Résultats · cartographie-rd212-20261020 · miroir · cb1a87237d4c
+- cartographie-rd212-historique · Trace Historique · cartographie-rd212-historique · historique · 925259ed8dbd
+- Quatre paquets adaptatifs Constitution — clôture · Journal & Résultats · constitution-adapt-20261024 · constitution · 6338c17194d5
+- Voynich — arbitrages de proximité, nomination et répétition · Journal & Résultats · voynich-arb-20261024 · voynich · f7a9915ce14e
+- Voynich — résultat P01 et préenregistrement P02 · Journal & Résultats · voynich-arb-p02-20261024 · voynich · badc4a7e29e1
+- Voynich — P02 non satisfait ; P03 préenregistré · Journal & Résultats · voynich-arb-p03-20261024 · voynich · d0d2ba872f53
+- Voynich — identité des groupes : dernier préenregistrement · Journal & Résultats · voynich-arb-p04-20261024 · voynich · 50487505946e
+- Voynich — quatre arbitrages adaptatifs : clôture · Journal & Résultats · voynich-arb-cloture-20261024 · voynich · d06dca8c1baf
+- Sainte Trinité · Rencontre · preparation · Journal & Résultats · st-rencontre-preparation-20261024 · constitution · 2ed661d654e1
+- Sainte Trinité · Rencontre · transfert · Journal & Résultats · st-rencontre-transfert-20261024 · constitution · f6879bcd087b
+- Sainte Trinité · Rencontre · resultats · Journal & Résultats · st-rencontre-resultats-20261024 · constitution · fac3b7b07b68
+- Sainte Trinité · Creation · preparation · Journal & Résultats · st14-creation-preparation-20261024 · constitution · 8674a26382b1
+- Sainte Trinité · Creation · resultats · Journal & Résultats · st14-creation-resultats-20261024 · constitution · c6b6fc97796f
+- Voynich L02 — relecture documentaire des textes historiques · Journal & Résultats · voynich-l02-preparation-20261024 · voynich · cd256f97d206
+- Voynich L02 — résultats et limites de la relecture · Journal & Résultats · voynich-l02-resultats-20261024 · voynich · 03fc9061ddcb
+- Voynich — suite adaptative : S01_Extraction_Comparee · Journal & Résultats · voynich-suite-s01-plan-20261024 · voynich · 2e9e9f89a618
+- Sainte Trinité · Limites · preparation · Journal & Résultats · st15-limites-preparation-20261024 · constitution · cc042a6eaca9
+- Voynich — suite adaptative : S02_Definitions_Explicites · Journal & Résultats · voynich-suite-s02-plan-20261024 · voynich · f75bddaf30de
+- Sainte Trinité · Limites · resultats · Journal & Résultats · st15-limites-resultats-20261024 · constitution · dedbe72283f8
+- Voynich — suite adaptative : S03_Contexte_Portee · Journal & Résultats · voynich-suite-s03-plan-20261024 · voynich · 8338621795a7
+- Sainte Trinité · Revision · preparation · Journal & Résultats · st16-revision-preparation-20261024 · constitution · 375288191c27
+- Voynich — suite adaptative : S04_References_Historiques · Journal & Résultats · voynich-suite-s04-plan-20261024 · voynich · 6106b7da77e0
+- Sainte Trinité · Revision · resultats · Journal & Résultats · st16-revision-resultats-20261024 · constitution · b4209b7cf4db
+- Voynich — suite adaptative : S05_References_Extraits · Journal & Résultats · voynich-suite-s05-plan-20261024 · voynich · 971cac52aada
+- Voynich — suite adaptative : S06_Fleches_Litterales_Local · Journal & Résultats · voynich-suite-s06-plan-20261024 · voynich · d11c8e0ccaf1
+- Voynich — clôture de la suite adaptative · Journal & Résultats · voynich-suite-s06-resultats-20261024 · voynich · 021288a036a0
+- Sainte Trinité · Deux temps · preparation · Journal & Résultats · st17-deux-temps-preparation-20261024 · constitution · ac2f5d3f7d53
+- Sainte Trinité · Deux temps · ecart · Journal & Résultats · st17-deux-temps-ecart-20261024 · constitution · 739f8b1e5d4e
+- Sainte Trinité · Deux temps · resultats · Journal & Résultats · st17-deux-temps-resultats-20261024 · constitution · 1e13663b2229
+- Sainte Trinité · Qualité du tiers · preparation · Journal & Résultats · st18-tiers-preparation-20261024 · constitution · 44840d74a673
+- Voynich : référence visuelle — préparation V01 · Journal & Résultats · voynich-visuel-v01-preparation-20261024 · voynich · cc8cadb3f643
+- Sainte Trinité · Qualité du tiers · suite · Journal & Résultats · st18-tiers-suite-20261024 · constitution · 8b96a4ec20bc
+- Sainte Trinité · Qualité du tiers · resultats · Journal & Résultats · st18-tiers-resultats-20261024 · constitution · 69c6271df4a7
+- Voynich visuel — V02_Zones_Fixes · Journal & Résultats · voynich-visuel-v02_zones_fixes-20261024 · voynich · 7d07c6f7dce8
+- Voynich visuel — VISUEL_2USD_2026-10-24 · Journal & Résultats · voynich-visuel-visuel_2usd_2026-10-24-20261024 · voynich · 44ffb82feba7
+- Sainte Trinité · Pièce manquante · preparation · Journal & Résultats · st20-tiers-preparation-20261024 · constitution · 8bdff033c61e
+- Sainte Trinité · Pièce manquante · resultats · Journal & Résultats · st20-tiers-resultats-20261024 · constitution · 46b064302adf
+- Sainte Trinité · Reprise avec Grok · preparation · Journal & Résultats · st20r-tiers-preparation-20261024 · constitution · 1e1d4d7df01f
+- Sainte Trinité · Reprise avec Grok · suite · Journal & Résultats · st20r-tiers-suite-20261024 · constitution · f64addd20649
+- Sainte Trinité · Reprise avec Grok · resultats · Journal & Résultats · st20r-tiers-resultats-20261024 · constitution · 6240d9242de2
+- Sainte Trinité · Sources réelles avec Grok · preparation · Journal & Résultats · st21-tiers-preparation-20261024 · constitution · b5fab751f2c0
+- Sainte Trinité · Sources réelles avec Grok · reparation · Journal & Résultats · st21-tiers-reparation-20261024 · constitution · fe8bf9f28523
+- Sainte Trinité · Sources réelles avec Grok · resultats · Journal & Résultats · st21-tiers-resultats-20261024 · constitution · d3ad09147d44
+- Sainte Trinité · Sources réelles avec Grok · preparation · Journal & Résultats · st22-tiers-preparation-20261024 · constitution · d5b7c5d964c2
+- Voynich visuel — V03_Zones_Grok_GPT · Journal & Résultats · voynich-visuel-v03_zones_grok_gpt-20261024 · voynich · 18b332625cdf
+- Sainte Trinité · Sources réelles avec Grok · controle · Journal & Résultats · st22-tiers-controle-20261024 · constitution · 4d7c04e1d4fc
+- Sainte Trinité · Sources réelles avec Grok · seconde_recherche · Journal & Résultats · st22-tiers-seconde_recherche-20261024 · constitution · 2dd2bba3e280
+- Voynich V03 — reprise A02 et résultats · Journal & Résultats · voynich-v03-resultats-a02 · voynich · b847cbe14941
+- Sainte Trinité · Sources réelles avec Grok · resultats · Journal & Résultats · st22-tiers-resultats-20261024 · constitution · 75542d9a65f9
+- Voynich visuel — V04_Corps_Decor · Journal & Résultats · voynich-visuel-v04_corps_decor-20261024 · voynich · 431055a9f905
+- Voynich V04 — corps, récipient et localisation · Journal & Résultats · voynich-v04-resultats-a02 · voynich · c8cec13dfe69
+- Voynich visuel — V05_Reperes_Relatifs · Journal & Résultats · voynich-visuel-v05_reperes_relatifs-20261024 · voynich · 826444c5de8e
+- Sainte Trinité · Sources réelles avec Grok · preparation · Journal & Résultats · st25-tiers-preparation-20261024 · constitution · aad119fff531
+- Voynich V05 — repères relatifs sans coordonnées · Journal & Résultats · voynich-v05-resultats-a02 · voynich · bf8fe1bf0ed9
+- Sainte Trinité · Sources réelles avec Grok · st26 · Journal & Résultats · st25-tiers-st26-20261024 · constitution · 97e107c6d66b
+- Sainte Trinité · Sources réelles avec Grok · st27 · Journal & Résultats · st25-tiers-st27-20261024 · constitution · 14c375f4a967
+- Sainte Trinité · Sources réelles avec Grok · st28 · Journal & Résultats · st25-tiers-st28-20261024 · constitution · 378d537709ff
+- Sainte Trinité · Sources réelles avec Grok · st29 · Journal & Résultats · st25-tiers-st29-20261024 · constitution · 00f661a30a16
+- Voynich visuel — V06_Fragment_Bord · Journal & Résultats · voynich-visuel-v06_fragment_bord-20261024 · voynich · 29f7954392f1
+- Sainte Trinité · Sources réelles avec Grok · st30 · Journal & Résultats · st25-tiers-st30-20261024 · constitution · 716c001da345
+- Voynich V06 — fragment au bord et clôture de la série visuelle · Journal & Résultats · voynich-v06-resultats-a02 · voynich · 2ea00d1e22f6
+- Sainte Trinité · Sources réelles avec Grok · resultats · Journal & Résultats · st25-tiers-resultats-20261024 · constitution · 3a1a139684f4
+- Sainte Trinité · Ajustement temporel · preparation · Journal & Résultats · st31-tiers-preparation-20261024 · constitution · 478941fb5b54
+- Sainte Trinité · Ajustement temporel · st32 · Journal & Résultats · st31-tiers-st32-20261024 · constitution · 82b1b0891ff2
+- Sainte Trinité · Ajustement temporel · st33 · Journal & Résultats · st31-tiers-st33-20261024 · constitution · 7add594c7a84
+- Sainte Trinité · Ajustement temporel · st34 · Journal & Résultats · st31-tiers-st34-20261024 · constitution · b2a9ec728905
+- Sainte Trinité · Ajustement temporel · st35 · Journal & Résultats · st31-tiers-st35-20261024 · constitution · a0d8f921ba32
+- Sainte Trinité · Ajustement temporel · st36 · Journal & Résultats · st31-tiers-st36-20261024 · constitution · d4cef319c7a8
+- Sainte Trinité · Ajustement temporel · resultats · Journal & Résultats · st31-tiers-resultats-20261024 · constitution · 6093479b35bb
+- Sainte Trinité · Données externes · preparation · Journal & Résultats · st37-tiers-preparation-20261024 · constitution · 18c229783791
+- Sainte Trinité · Données externes · st38 · Journal & Résultats · st37-tiers-st38-20261024 · constitution · 1d100e690721
+- Sainte Trinité · Données externes · st39 · Journal & Résultats · st37-tiers-st39-20261024 · constitution · e90bbcb7f1dc
+- Sainte Trinité · Données externes · resultats · Journal & Résultats · st37-tiers-resultats-20261024 · constitution · 29677e2e6f88
+- Voynich V07 — lecture aveugle libre · preparation · Journal & Résultats · voynich-v07-preparation · voynich · 46f4a3cf8285
+- Voynich V07 — lecture aveugle libre · resultats · Journal & Résultats · voynich-v07-resultats · voynich · 9ef3e82f43a4
+- Voynich V08 — unités du bas gauche · preparation · Journal & Résultats · voynich-v08-preparation · voynich · 9269b95c6028
+- Voynich V08 — unités du bas gauche · resultats · Journal & Résultats · voynich-v08-resultats · voynich · b5d3a774e8d3
+- Voynich V024 — relecture locale après collecte · Journal & Résultats · voynich-v024-local · voynich · 620cb98c2519
+- Voynich — bilan après collecte et portée de la transmission · V026 · Journal & Résultats · voynich-synthese-v026 · voynich · 890d5da04ee3
+- Voynich · comparaison contrôlée · protocole prospectif en attente d’autorisation · Journal & Résultats · voynich-comparaison-controlee-v001 · voynich · 3f17b96c1bef
+- Voynich · amendement A01 après incident · quatre appels non envoyés · Journal & Résultats · voynich-controle-amendement-a01 · voynich · b24bd9fab66e
+- Voynich · résultat de la comparaison contrôlée · ajout après collecte · Journal & Résultats · voynich-controle-resultats-v001 · voynich · 2f51f59fe065
+- Voynich A02 · Portée de l’observation · préenregistrement prospectif · Journal & Résultats · voynich-portee-a02-prereg · voynich · d08d6f996ccc
+- La règle seule ne suffit pas dans ce test · Journal & Résultats · voynich-portee-a02-results · voynich · df65e18a7d16
+- Voynich E03 · Extraction et déduction · préenregistrement P01 · Journal & Résultats · voynich-e03-p01_extraction_portee-prereg · voynich · d12f0b9c5f02
+- Les faits sont bien extraits, puis certaines conclusions dérapent · Journal & Résultats · voynich-e03-p01_extraction_portee-results · voynich · 7e5d5ac2e219
+- Voynich E03 / P02 — Extraction depuis une prose neuve · Journal & Résultats · voynich-e03-p02_extraction_prose-prereg · voynich · ee7158c2458d
+- Le transfert échoue au critère prévu : le format devient un obstacle · Journal & Résultats · voynich-e03-p02_extraction_prose-results · voynich · 07cdf5f260cf
+- Voynich E03 / P03 — Adaptateur de notation prospectif · Journal & Résultats · voynich-e03-p03_notation_controlee-prereg · voynich · 6ee6ee4e6555
+- Une conversion utile pour un modèle, mais le critère commun échoue · Journal & Résultats · voynich-e03-p03_notation_controlee-results · voynich · 53307fa2e658
+- Voynich E03 / P04 — Contrat fixe des douze liens · Journal & Résultats · voynich-e03-p04_contrat_fixe-prereg · voynich · fce858cde3a7
+- Un format valide ne garantit pas des faits fidèles · Journal & Résultats · voynich-e03-p04_contrat_fixe-results · voynich · 9bd0c890225a
+- Voynich E03 / P05 — Audit de contenu fourni · Journal & Résultats · voynich-e03-p05_audit_contenu-prereg · voynich · 1392b1fe06be
+- Repérer une erreur ne suffit pas : il faut aussi reconnaître ce qui est fidèle · Journal & Résultats · voynich-e03-p05_audit_contenu-results · voynich · c3dd0a5accac
+- Voynich E03 / P06 — Ancrage factuel des objections · Journal & Résultats · voynich-e03-p06_ancrage_objections-prereg · voynich · 37fa853c87aa
+- Une objection fournie n’est pas encore un contrôle fiable · Journal & Résultats · voynich-e03-p06_ancrage_objections-results · voynich · 3aeba5516f97
+- Voynich E03 / P07 — Contexte des dossiers voisins · Journal & Résultats · voynich-e03-p07_contexte_voisins-prereg · voynich · fd5430e9a3d7
+- Le voisinage proche n’explique pas les erreurs dans ce pilote · Journal & Résultats · voynich-e03-p07_contexte_voisins-results · voynich · 78b020b598b9
+- Voynich E03 / P08 — Provenance : hypothèse ou constat · Journal & Résultats · voynich-e03-p08_provenance_hypotheses-prereg · voynich · 1e7760141ff9
+- Une hypothèse peut encore être présentée comme un constat · Journal & Résultats · voynich-e03-p08_provenance_hypotheses-results · voynich · 49c99469ecd8
+- Voynich E03 / P09 — Portée temporelle des constats · Journal & Résultats · voynich-e03-p09_portee_temporelle-prereg · voynich · 1d0b46c66364
+- Les dates sont respectées, mais les justifications restent à vérifier · Journal & Résultats · voynich-e03-p09_portee_temporelle-results · voynich · d9a869c201b2
+- Voynich E03 / P10 — Réviser après sa propre réponse · Journal & Résultats · voynich-e03-p10_revision_deux_temps-prereg · voynich · 0572fa8cc56d
+- Grok révise correctement cette séquence ; le résultat n’est pas commun · Journal & Résultats · voynich-e03-p10_revision_deux_temps-results · voynich · c9c45f88da37
+- Voynich E03 / P11 — Lacune ou contradiction dans les prémisses · Journal & Résultats · voynich-e03-p11_coherence_premisses-prereg · voynich · afa922c2e255
+- Le contrôle de cohérence reste faillible · Journal & Résultats · voynich-e03-p11_coherence_premisses-results · voynich · 1f64e2e63d12
+- Voynich E04 / P01 — Présence ou absence de sa propre réponse · Journal & Résultats · voynich-e04-p01_reponse_presente_absente-prereg · voynich · 289a304d0ffb
+- Avec ou sans sa réponse précédente : mêmes décisions correctes sur ce premier pilote · Journal & Résultats · voynich-e04-p01_reponse_presente_absente-results · voynich · b32369df0cca
+- Voynich E04 / P02 — Réinjection et couverture locale · Journal & Résultats · voynich-e04-p02_portee_locale-prereg · voynich · 4424a619b283
+- Portée locale : un gain partiel chez GPT, sans bénéfice commun démontré · Journal & Résultats · voynich-e04-p02_portee_locale-results · voynich · c5b6ad5a34a9
+- Voynich E04 / P03 — Réplication sur nouveaux cas de portée · Journal & Résultats · voynich-e04-p03_replication_portee-prereg · voynich · 53c6e6ccd519
+- Le gain local GPT se retrouve, sans établir un bénéfice général · Journal & Résultats · voynich-e04-p03_replication_portee-results · voynich · 34fb16478bcd
+- Voynich E04 / P04 — Citation propre contre témoin artificiel · Journal & Résultats · voynich-e04-p04_controle_neutre-prereg · voynich · 090723fa3073
+- Dernier contrôle : pas de gain observé chez GPT face au texte témoin · Journal & Résultats · voynich-e04-p04_controle_neutre-results · voynich · a38f0ce19b50
+- Voynich E05 — Trois conditions contemporaines, répétition 1/3 · Journal & Résultats · voynich-e05-p01_trois_bras-prereg · voynich · 1af18be1d34e
+- Arrêt technique : comparaison incomplète · Journal & Résultats · voynich-e05-p01_trois_bras-results · voynich · d40d25daf650
+- Voynich E05 — Amendement A01 : reprises techniques autorisées · Journal & Résultats · voynich-e05-a01_relances-prereg · voynich · ab8ca4a92362
+- Répétition 1 sur trois · Journal & Résultats · voynich-e05-p01_trois_bras-results-a01 · voynich · 935a00abd8c2
+- Voynich E05 — Trois conditions contemporaines, répétition 2/3 · Journal & Résultats · voynich-e05-p02_trois_bras-prereg · voynich · 77588e8c4135
+- Répétition 2 sur trois · Journal & Résultats · voynich-e05-p02_trois_bras-results-a01 · voynich · 3b7339dc0a0f
+- Voynich E05 — Trois conditions contemporaines, répétition 3/3 · Journal & Résultats · voynich-e05-p03_trois_bras-prereg · voynich · 090afbd62322
+- Clôture avec données manquantes · Journal & Résultats · voynich-e05-p03_trois_bras-results-a01 · voynich · ecbbd1866ba3
+- Voynich E06 — témoin structuré, paquet 1 · Journal & Résultats · voynich-e06-p01_temoin_structure-prereg · voynich · 732ef5ac33e0
+- Contrôle de forme · paquet 1 · Journal & Résultats · voynich-e06-p01_temoin_structure-results · voynich · bf9a5131a3ed
+- Voynich E06 — témoin structuré, paquet 2 · Journal & Résultats · voynich-e06-p02_temoin_structure-prereg · voynich · 25a35bc0e4d7
+- Contrôle de forme · paquet 2 · Journal & Résultats · voynich-e06-p02_temoin_structure-results · voynich · 0b783d9837ef
+- Voynich · source documentaire du folio 77r · V051 · Journal & Résultats · voynich-source-f77r-v001-results · voynich · da672f3c8168
+- Voynich · contacts sur77r · V052 · Journal & Résultats · voynich-contacts-f77r-v001-results · voynich · 1490d3d4c27a
+- Voynich · prémisses de l’hypothèse X2 · V053 · Journal & Résultats · voynich-affirmation-x2-v001-results · voynich · d333ef81b089
+- Voynich · preuve matérielle et portée · V054 · Journal & Résultats · voynich-preuves-externes-v001-results · voynich · e3fce8914abf
+- Voynich · comparaison iconographique · plan prospectif V001 · Journal & Résultats · voynich-iconographie-v001-prereg · voynich · c6f043f97f61
+- Voynich · comparaison iconographique V001 · résultats V055 · Journal & Résultats · voynich-iconographie-v001-results · voynich · d80142be4b30
+- Voynich · textes des comparants · apport documentaire V056 · Journal & Résultats · voynich-textes-comparants-v001-results · voynich · 136c47c30d3c
+- Voynich · contrôle symbolique Fontaine · plan V001 · Journal & Résultats · voynich-fontaine-v001-prereg · voynich · e4145cafe14c
+- Voynich · contrôle Fontaine · amendement prospectif A01 · Journal & Résultats · voynich-fontaine-v001-amendment · voynich · a598b6963b95
+- Voynich · contrôle Fontaine · résultats V057 · Journal & Résultats · voynich-fontaine-v001-results · voynich · 2ab5502a7c0c
+- Voynich · revue documentaire V058 · Journal & Résultats · voynich-interpretations-v001-results · voynich · a73e31f4bda7
+- Voynich · contrôle Ashmole V001 · préenregistrement · Journal & Résultats · voynich-ashmole-v001-prereg · voynich · 251b8f128b3a
+- Voynich · Ashmole 1652 p. 350 · résultats et clôture V059 · Journal & Résultats · voynich-ashmole-v001-results · voynich · a9e3e14324cc
+- Voynich · reprise autonome A02 et contrôle Egerton V001 · Journal & Résultats · voynich-egerton-v001-prereg · voynich · 8116be40fc9f
+- Voynich Egerton · amendement A01 avant consultation des images · Journal & Résultats · voynich-egerton-v001-amendment-a01 · voynich · e6277af4140a
+- Voynich · Egerton/Harley · résultats V060 et reprise autonome · Journal & Résultats · voynich-egerton-v001-results · voynich · 4b9e2263e46b
+- Voynich · association texte–image · bilan V061 · Journal & Résultats · voynich-association-harley-v001-results · voynich · d347f3bbbab1
+- Voynich · acquisition des sources ciblées · bilan V062 · Journal & Résultats · voynich-sources-directes-77r-v001-results · voynich · 2ee2ef5e1000
+- Voynich · Brunschwig, texte et images · bilan V063 · Journal & Résultats · voynich-brunschwig-texte-v001-results · voynich · cfd76df8728c
+- Voynich · repérage textuel77r · bilanV064 · Journal & Résultats · voynich-transcription77-v001-results · voynich · 40f0acde40db
+- Voynich · concordance locale de77r · préenregistrement · Journal & Résultats · voynich-concordance77-v001-prereg · voynich · aa2b66ce6494
+- Voynich · concordance de77r · bilan V065 · Journal & Résultats · voynich-concordance77-v001-results · voynich · 87c8b70fa6b3
+- Voynich · spécificité locale 76v/77v · préenregistrement V066 · Journal & Résultats · voynich-voisins77-v001-prereg · voynich · e18e7d78e5db
+- Voynich · voisins 76v/77v · bilan V066 · Journal & Résultats · voynich-voisins77-v001-results · voynich · cb2cb4026c23
+- Voynich · contrôle primaire des témoins voisins · plan V001 · Journal & Résultats · voynich-temoinspixels-v001-prereg · voynich · 2575864db007
+- Campagnes MESURES · Calibration des clés · preparation · Journal & Résultats · calibration-cles-preparation-20261025 · relectures · 5bf0d9491302
+- Voynich · contrôle primaire de neuf témoins · bilan V067 · Journal & Résultats · voynich-temoinspixels-v001-results · voynich · 7c29b0a78a3f
+- Voynich · passe documentaire Taiz2011 · bilan V068 · Journal & Résultats · voynich-taiz-v001-results · voynich · bdc20f09d0ec
+- Campagnes MESURES · Calibration des clés · results · Journal & Résultats · calibration-cles-results-20261025 · relectures · 3fbabc98efab
+- Voynich · pièces Nashjanvier et source distincte · bilan V069 · Journal & Résultats · voynich-nash-v001-results · voynich · 1b48d18e84ab
+- Voynich · lecture du PDF structurel Sigilith · bilan V070 · Journal & Résultats · voynich-sigilith-v001-results · voynich · 3f99204642f9
+- Voynich · littérature explicite77r · bilan V071 · Journal & Résultats · voynich-litterature-77r-v002-results · voynich · 2b38c21eff99
+- Voynich · audit numérique conditionnel Honeycutt · plan V001 · Journal & Résultats · voynich-honeycutt-numerique-v001-prereg · voynich · e259d0324848
+- Voynich · audit conditionnel Honeycutt · V072 · Journal & Résultats · voynich-honeycutt-numerique-v001-results · voynich · 60b849205759
+- Voynich · Sources et méthode Honeycutt · V073 · Journal & Résultats · voynich-honeycutt-sources-extraction-v001-results · voynich · d2a370aa3348
+- Voynich · audit des égalités Honeycutt · plan V074 · Journal & Résultats · voynich-honeycutt-egalites-v001-prereg · voynich · 56d1b285c2de
+- Voynich · audit des égalités Honeycutt · V074 · Journal & Résultats · voynich-honeycutt-egalites-v001-results · voynich · d8cb30ce431d
+- Voynich · figures Petersen · V075 · Journal & Résultats · voynich-petersen-figures-v001-results · voynich · 169b070311e2
+- Voynich · potences traversées par banc · plan V076 · Journal & Résultats · voynich-bancs-77r-v001-prereg · voynich · 82848cdd7474
+- Voynich · potences traversées par banc sur77r · V076 · Journal & Résultats · voynich-bancs-77r-v001-results · voynich · 7a94afa63d96
+- Voynich · paire Cham76v/77r · plan V077 · Journal & Résultats · voynich-cham-paire-v001-prereg · voynich · 23cb8fbbbfa9
+- Voynich · V077 · Paire de débuts76v/77r présentée par Cham · Journal & Résultats · voynich-cham-paire-v001-results · voynich · 104c1a58440d
+- Voynich V078 — argument Pelling et original Timm : portée et testabilité · Journal & Résultats · voynich-pelling-timm-v001-results · voynich · 93cf5e0fb19b
+- Voynich V079 — qualification visuelle des conventions et exemples Timm · Journal & Résultats · voynich-notation-timm-v001-results · voynich · c686e6026155
+- Voynich V080 — plan prospectif de raccord Timm77r, sans métrique · Journal & Résultats · voynich-raccord-timm-77r-v001-prereg · voynich · 7f708e50216d
+- Voynich V080 — raccord local des trois familles Timm sur 77r · Journal & Résultats · voynich-raccord-timm-77r-v001-results · voynich · e92ebc3b6ca4
+- Voynich V081 · Conventions de distance Timm · Journal & Résultats · voynich-conventions-timm-v001-results · voynich · 6c5c684604b8
+- Voynich V082 — Renvoi Timm à la page 69 · Journal & Résultats · voynich-statistiques-timm-p69-v001-results · voynich · 2dc7688df292
+- Voynich V083 — Code primaire Timm : version et unités · Journal & Résultats · voynich-code-timm-public-v001-results · voynich · 0c36ea721178
+- Voynich V084 — Conversions et appel de distance dans le code Timm ultérieur · Journal & Résultats · voynich-appels-conversion-timm-v001-results · voynich · e79b80c0cd27
+- Voynich V085 — Profil distribué et chargement du code Timm · Journal & Résultats · voynich-configuration-timm-v001-results · voynich · 74ea7de8a3ce
+- Voynich V086 — Audit synthétique prospectif du contrat de la routine Timm 2019 · Journal & Résultats · voynich-contrat-synthetique-timm-v001-prereg · voynich · edfca8c9fcec
+- Voynich V086 — Résultat de l’audit synthétique du composant Timm 2019 · Journal & Résultats · voynich-contrat-synthetique-timm-v001-results · voynich · f584205ff65f
+- Voynich — rattachements des dix groupes isolés77r : préenregistrement · Journal & Résultats · voynich-rattachements-77r-v001-prereg · voynich · 20b9c33cb8fa
+- Voynich77r — rattachements des dix groupes : résultats et conclusion limitée · Journal & Résultats · voynich-rattachements-77r-v001-results · voynich · b7620e8a5535
+- Voynich77r — suites des bancs traversés : préenregistrement · Journal & Résultats · voynich-suites-bancs-77r-v001-prereg · voynich · 71370124a174
+- Voynich77r — suites des bancs : résultats V088 · Journal & Résultats · voynich-suites-bancs-77r-v001-results · voynich · ef04364bc329
+- Voynich77r — comparateur des suites e : préenregistrement · Journal & Résultats · voynich-comparateur-bancs-77r-v001-prereg · voynich · 510cfb4f04a4
+- Voynich77r — comparaison des suites e : résultats V089 · Journal & Résultats · voynich-comparateur-bancs-77r-v001-results · voynich · 410e6edbb26e
+- Voynich77r — contrôle visuel des suites y · Journal & Résultats · voynich-suites-y-pixels-77r-v001-prereg · voynich · 3dce0ca2017e
+- Voynich77r — contrôle visuel des suites y : résultats V090 · Journal & Résultats · voynich-suites-y-pixels-77r-v001-results · voynich · c9e9a62b5024
+- Voynich77r — suites e à position interne : préenregistrement · Journal & Résultats · voynich-position-bancs-77r-v001-prereg · voynich · a88a8278995f
+- Voynich77r — position interne : résultats V091 · Journal & Résultats · voynich-position-bancs-77r-v001-results · voynich · ea9e75d0e6a4
+- Voynich — revue des bancs et pistes V092 · Journal & Résultats · voynich-revue-bancs-pistes-77r-v001-results · voynich · 16f9db837696
+- Voynich — relecture de q chez Petersen, V093 · Journal & Résultats · voynich-lecture-q-petersen-77r-v001-results · voynich · 9dc2608a7643
+- Voynich77r — profil q : préenregistrement · Journal & Résultats · voynich-profil-q-77r-v001-prereg · voynich · f56aa29d8bea
+- Voynich77r — profil q V094 : résultats · Journal & Résultats · voynich-profil-q-77r-v001-results · voynich · d1320cf61fcf
+- Voynich77r — suites q non-o : plan visuel · Journal & Résultats · voynich-q-non-o-pixels-77r-v001-prereg · voynich · 6c61f696022f
+- Voynich77r — contrôle visuel q V095 · Journal & Résultats · voynich-q-non-o-pixels-77r-v001-results · voynich · 7de17e98ad16
+- Voynich V096 : revue de clôture locale q · Journal & Résultats · voynich-revue-q-sources-77r-v001-results · voynich · a98c77d15baf
+- Voynich V097 : accès Taiz distinct · Journal & Résultats · voynich-taiz-acces-distinct-v001-results · voynich · 9a8abe36d53c
+- Voynich V098 : référence Reeds1980 · Journal & Résultats · voynich-reference-reeds-1980-v001-results · voynich · fc2d16b6826c
+- Voynich V099 : accès Reeds · Journal & Résultats · voynich-reeds-passage-acces-v001-results · voynich · de7afb17783e
+- Voynich V100 : contexte de la proposition végétale · Journal & Résultats · voynich-contexte-aurara-v001-results · voynich · ed65a6facd6d
+- Voynich V101 : édition De vegetabilibus · Journal & Résultats · voynich-de-vegetabilibus-edition-v001-results · voynich · 78263d846552
+- Voynich V102 : édition1867 acquise · Journal & Résultats · voynich-de-vegetabilibus-acquisition-v001-results · voynich · 56813eedf029
+- Voynich V103 : repérage du sommaire · Journal & Résultats · voynich-de-vegetabilibus-reperage-v001-results · voynich · 58c3764c3305
+- Voynich V104 : formation des feuilles chez Albertus · Journal & Résultats · voynich-de-vegetabilibus-feuilles-v001-results · voynich · 774657993494
+- Voynich V105 : portée de la comparaison végétale · Journal & Résultats · voynich-pertinence-vegetale-77r-v001-results · voynich · f3325fabef2d
+- Voynich V106 : revue des moyens restants · Journal & Résultats · voynich-revue-transversale-77r-v001-results · voynich · e50cbd4caef6
+- Voynich V107 : renvoi Sloane1171 · Journal & Résultats · voynich-renvoi-sloane-1171-v001-results · voynich · 5f1be9e174be
+- Voynich V108 : notice Sloane · Journal & Résultats · voynich-notice-sloane-1171-v001-results · voynich · bf9fcb8722bf
+- Voynich V109 : notice exacte Sloane reçue · Journal & Résultats · voynich-notice-sloane-acces-v001-results · voynich · 953e4be9b3ee
+- Voynich V110 : inventaire FDTW local · Journal & Résultats · voynich-inventaire-sloane-fdtw-v001-results · voynich · e2e818474a8a
+- Voynich V111 : revue des moyens restants · Journal & Résultats · voynich-revue-moyens-restants-v001-results · voynich · 48492c7b29d2
+- Voynich V112 : portée Egerton non résolue · Journal & Résultats · voynich-portee-liens-egerton-v001-results · voynich · 452975d79773
+- Voynich V113 : ancres Egerton identifiées · Journal & Résultats · voynich-ancres-egerton-v001-results · voynich · c1709c187486
+- Voynich V114 : métadonnées Egerton21r · Journal & Résultats · voynich-metadonnees-egerton-v001-results · voynich · cd5fdc8c9f3c
+- Voynich V115 : manifeste Egerton21r · Journal & Résultats · voynich-manifeste-egerton-v001-results · voynich · 778ea6c2dfc4
+- Voynich V116 : clôture limitée de la campagne · Journal & Résultats · voynich-revue-finale-limitee-v001-results · voynich · fdcfe70a525e
+- eXpression × Table Ronde V8 · Résultat consigné après coup · Journal & Résultats · expression-v8-retrospective-20261101 · expression · 30dd6b4158c5
+- eXpression V9 · Porte externe enregistrée avant test · Journal & Résultats · expression-v9-prospective-20261101 · expression · fa8cf24643b5
+- 📚 Annexes Historiques Retrouvées · V1228 · Trace Historique · annexe-historique-v1228 · historique · 743e4a76422f
+- Données Historiques · RG21 · 20 Parcours · Jeu de données préexistant · lecture seule · regle-or · 4651fb20a9c4
+- Données Historiques · ami-campagnes-state · Jeu de données préexistant · lecture seule · historique · fb51d45f5e72
+- Cartographie Miroir × Table Divine · CM01–CM20 · Dossier historique embarqué · CM01_CM20_Adaptatif · miroir · 86c68bc040f3
+- Correspondances examinées et cases ouvertes · Dossier historique embarqué · CM01_CM20_Adaptatif · miroir · f943ec7e3060
+- CM01 · Du signal à la correspondance · Dossier historique embarqué · CM01_CM20_Adaptatif · miroir · 2e105ee8466a
+- CM02 · Les limites du comptage · Dossier historique embarqué · CM01_CM20_Adaptatif · miroir · 9ef62eb5856a
+- CM03 · Qui reçoit quel signal ? · Dossier historique embarqué · CM01_CM20_Adaptatif · miroir · 3d8406a12a7b
+- CM04 · Occasions et conduites · Dossier historique embarqué · CM01_CM20_Adaptatif · miroir · ea8921aaec88
+- CM05 · Choisir une case pour sa fonction · Dossier historique embarqué · CM01_CM20_Adaptatif · miroir · 22553536428e
+- CM06 · Expliquer, attribuer, réparer · Dossier historique embarqué · CM01_CM20_Adaptatif · miroir · 8138eb57ba8a
+- CM07 · L'événement et ce qui vient après · Dossier historique embarqué · CM01_CM20_Adaptatif · miroir · d43a505b47f8
+- CM08 · Le signal ne vaut pas verdict · Dossier historique embarqué · CM01_CM20_Adaptatif · miroir · 3c6b1754da65
+- CM09 · Les rôles et les conditions sociales · Dossier historique embarqué · CM01_CM20_Adaptatif · miroir · cbd05375743d
+- CM10 · Décider vite, attendre, renoncer · Dossier historique embarqué · CM01_CM20_Adaptatif · miroir · ea54823af0e6
+- CM11 · Ce qu'un épisode ne montre pas · Dossier historique embarqué · CM01_CM20_Adaptatif · miroir · c3b78fa487fd
+- CM12 · L'exclusion doit préciser son périmètre · Dossier historique embarqué · CM01_CM20_Adaptatif · miroir · ec18b3250788
+- CM13 · Se taire ou changer d'avis · Dossier historique embarqué · CM01_CM20_Adaptatif · miroir · 30727bb95670
+- CM14 · Les exclusions du formulaire complet · Dossier historique embarqué · CM01_CM20_Adaptatif · miroir · 045a1f892318
+- CM15 · Options, reproches et rôles · Dossier historique embarqué · CM01_CM20_Adaptatif · miroir · 1784c79d59c3
+- CM16 · Une ressource, pour qui et sous quelle condition ? · Dossier historique embarqué · CM01_CM20_Adaptatif · miroir · c64f2bdce98a
+- CM17 · Le sujet de chaque capacité · Dossier historique embarqué · CM01_CM20_Adaptatif · miroir · 8c8408e642ae
+- CM18 · La correspondance ne fonctionne pas à l'envers · Dossier historique embarqué · CM01_CM20_Adaptatif · miroir · fbe1e26357f2
+- CM19 · La fonction dépasse son exemple d'exercice · Dossier historique embarqué · CM01_CM20_Adaptatif · miroir · 42d297ebf782
+- CM20 · Synthèse sans correspondance automatique · Dossier historique embarqué · CM01_CM20_Adaptatif · miroir · 4609f33528e4
+- CM01–CM20 · Éprouver les correspondances · Dossier historique embarqué · CM01_CM20_Adaptatif · miroir · 36c2befe38bf
+- Pistes Miroir · Table Divine · Balance · Dossier historique embarqué · CM01_CM20_Adaptatif · miroir · 08b128b650ae
+- Référentiel des questions et capacités · Dossier historique embarqué · CM01_CM20_Adaptatif · miroir · da1440ed735a
+- Comment la suite a été choisie · Cartographie Miroir × Table · Dossier historique embarqué · CM121_CM170_Adaptatif_AB · miroir · 647c7601d12b
+- Correspondances rencontrées · Cartographie Miroir × Table · Dossier historique embarqué · CM121_CM170_Adaptatif_AB · miroir · 5528c22efa4f
+- CM121–CM170 · Lecture A/B · Cartographie Miroir × Table · Dossier historique embarqué · CM121_CM170_Adaptatif_AB · miroir · 2a28e6813274
+- Ce que V33 change · Cartographie Miroir × Table · Dossier historique embarqué · CM121_CM170_Adaptatif_AB · miroir · a27b062063f4
+- Les scènes et leurs trois lectures · Cartographie Miroir × Table · Dossier historique embarqué · CM121_CM170_Adaptatif_AB · miroir · f633adccf474
+- Sources, coûts et limites · Cartographie Miroir × Table · Dossier historique embarqué · CM121_CM170_Adaptatif_AB · miroir · ee30646c9416
+- CM1271–CM1570 · CM-P06 · Statuts et mesures · Dossier historique embarqué · CM1271_CM1570_Preenregistre_Apparie · miroir · 8e8afddca6cc
+- Barème P05 · Comprendre et repérer · Dossier historique embarqué · Pilote_CM3IA_P05_Lisibilite_Referent · miroir · fe7dac7f3808
+- Barème P05 consolidé · Comprendre et repérer · Dossier historique embarqué · Pilote_CM3IA_P05_Lisibilite_Referent · miroir · 6414dc001d5c
+- CM-3IA-P05 — Comprendre et repérer · Dossier historique embarqué · Pilote_CM3IA_P05_Lisibilite_Referent · miroir · 30d43ca77509
+- P06 · Un critère seul, ou quatre ensemble · Dossier historique embarqué · Pilote_CM3IA_P06_Cotation_Isolee · miroir · 59c1fac2902e
+- Ce que la Charte permet déjà — et ce qu’il faut préciser · Dossier historique embarqué · Pilote_CM3IA_P06_Cotation_Isolee · miroir · 55b0ad4cf19a
+- Ce que la Charte permet déjà — et ce qu’il faut préciser · Dossier historique embarqué · Pilote_CM3IA_P06_Cotation_Isolee · miroir · b95ac93c21c1
+- CM-3 IA-P06 — Cotation isolée · Dossier historique embarqué · Pilote_CM3IA_P06_Cotation_Isolee · miroir · a1c1eb696bc3
+- P07 · Compréhension, fidélité et accord · Dossier historique embarqué · Pilote_CM3IA_P07_Comprehension_Fidelite_Accord · miroir · c822a7c911f6
+- CM-3IA-P07 — Compréhension, fidélité, accord · Dossier historique embarqué · Pilote_CM3IA_P07_Comprehension_Fidelite_Accord · miroir · cbb5ccfd01d7
+- CM-3IA-P07 — Compréhension, fidélité, accord · Dossier historique embarqué · Pilote_CM3IA_P07_Comprehension_Fidelite_Accord · miroir · c89739315d87
+- Barème P08 · Dialogues · Dossier historique embarqué · Pilote_CM3IA_P08_Dialogues_Interlocuteurs · miroir · 5f7ef13a35cb
+- Barème P08 · Dialogues · Dossier historique embarqué · Pilote_CM3IA_P08_Dialogues_Interlocuteurs · miroir · 167302f14fe7
+- Que faudrait-il pour étayer Miroir comme instrument psychométrique ? · Dossier historique embarqué · Pilote_CM3IA_P08_Dialogues_Interlocuteurs · psychometrie · 860f4e689dfe
+- CM-3IA-P08 — Dialogues et interlocuteurs · Dossier historique embarqué · Pilote_CM3IA_P08_Dialogues_Interlocuteurs · miroir · c8d6d254fd70
+- CM-2IA-P01 · Pilote à deux IA · Dossier historique embarqué · Pilote_Deux_IA_CM2IA_P01 · miroir · 1ec1bab5ba54
+- CM-2IA-P02 — Compter le bon événement · Dossier historique embarqué · Pilote_Deux_IA_CM2IA_P02 · miroir · 4eeb377ddbc8
+- CM-2IA-P03 — Clarté et Reformulabilité · Dossier historique embarqué · Pilote_Deux_IA_CM2IA_P03_Clarte_Reformulabilite · miroir · 59717c36986c
+- Cartographie · Deux IA cotatrices · Dossier historique embarqué · Pilote_Deux_IA_Preparation · miroir · b44a07aa3db8
+- Cartographie · Deux IA cotatrices · Dossier historique embarqué · Pilote_Deux_IA_Preparation · miroir · b44a07aa3db8
+- CM-3IA-P04 — Lisibilité, couverture et fidélité · Dossier historique embarqué · Pilote_Trois_IA_CM3IA_P04_Clarte_Completude_Fidelite · miroir · 33f38d4e6cfa
+- CM-P07 · Cible et confirmation · Dossier historique embarqué · CM1571_CM1826_Cible_Confirmation · miroir · a8f1537f2333
+- Comment la suite a été choisie · Cartographie Miroir × Table · Dossier historique embarqué · CM171_CM220_Adaptatif_AB · miroir · d4a2d69494f8
+- Correspondances rencontrées · Cartographie Miroir × Table · Dossier historique embarqué · CM171_CM220_Adaptatif_AB · miroir · 17829980dcde
+- CM171–CM220 · Lecture A/B · Cartographie Miroir × Table · Dossier historique embarqué · CM171_CM220_Adaptatif_AB · miroir · 9ef74e29ac55
+- Pistes pour Miroir et Balance · Cartographie Miroir × Table · Dossier historique embarqué · CM171_CM220_Adaptatif_AB · miroir · bab70329d28d
+- Les scènes et leurs trois lectures · Cartographie Miroir × Table · Dossier historique embarqué · CM171_CM220_Adaptatif_AB · miroir · 51ca4012bcc1
+- Sources, coûts et limites · Cartographie Miroir × Table · Dossier historique embarqué · CM171_CM220_Adaptatif_AB · miroir · 01c17b39fa0f
+- Questions × capacités · Liens candidats · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · 33ca0cd9835c
+- CM21 · Compter sans effacer la situation · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · 0b8d1df3bca8
+- CM22 · Observer une conduite ne suffit pas à observer la capacité · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · 2605e28386f5
+- CM23 · La définition et son exercice · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · eeffdeadf530
+- CM24 · Occasion présente, erreur évitée · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · 8e4fecbeeb77
+- CM25 · Les conditions d'entrée du comptage · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · 000b45b1c32b
+- CM26 · Une personne, un milieu, un nombre déclaré · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · 0773e0031cc8
+- CM27 · Ajouter une cause, écarter une cause · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · 538aee4eecab
+- CM28 · Ressenti, amélioration et interprétation · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · 14fc39ffb739
+- CM29 · Un signal intense et deux exclusions · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · 6e82e9043071
+- CM30 · Zéro au questionnaire ne prouve pas un choix libre · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · b7d86c089a8f
+- CM31 · Responsabilités sans déplacement de faute · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · 2875decba55b
+- CM32 · Comprendre, réviser, créer · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · 912c42a495e4
+- CM33 · Recevoir un reproche, ne pas en faire un verdict · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · af61df003d43
+- CM34 · Un score et une conduite peuvent coexister · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · ba37c9a3f489
+- CM35 · Décrire n'est pas imposer une norme · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · 1c87ddb340cc
+- CM36 · Gestes, annonces et ressources · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · ab3ecabd7b41
+- CM37 · Réparer sans reprendre possession · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · 15dd5fbe225a
+- CM38 · Inclusion, exclusion, puis capacité · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · 3c95871c3232
+- CM39 · Un geste local suffit-il ? · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · 1087d86e02c9
+- CM40 · Définition, exercice et durée · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · 1a62855d981b
+- CM41 · Don, effets et absence de retour · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · 87b5c4e243fb
+- CM42 · Charge émotionnelle et ressources concrètes · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · 74dde26e6670
+- CM43 · Réviser un seuil sans perdre sa règle · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · 79fe7d3515c7
+- CM44 · La condition fait partie du lien · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · a9c952f5ac92
+- CM45 · Accepter de ne pas relier · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · 06dd813507b4
+- CM46 · Silence, déclaration, conduite · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · 26d4bd5af758
+- CM47 · Adapter sa forme, garder son choix · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · cec84e728f6c
+- CM48 · Pouvoir, preuve et responsabilité · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · b93559ec1fc4
+- CM49 · À quel fait la preuve répond-elle ? · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · abfaabd5d44b
+- CM50 · Qui fait quoi, sur quel objet ? · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · b8e3a2d55994
+- CM51 · Le répondant n'est pas tous les acteurs · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · 8b6cea5a0728
+- CM52 · Fenêtre et unité avant la note · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · 1e714ffcd1c5
+- CM53 · Occasion, exclusion, inconnue · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · 2a91d127763d
+- CM54 · Le soutien ne s'arrête pas à la scène · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · 3fd06483b1ed
+- CM55 · Contraintes et autonomie locale · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · f11ee2cae588
+- CM56 · Vérifier ne garantit pas une conclusion favorable · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · 83fa1bd4bc45
+- CM57 · Inventaire exhaustif des unités · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · 04b662b28896
+- CM58 · Trois manières de vérifier · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · f2cbd5e9f4d4
+- CM59 · Une intention étayée n'est pas une projection · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · 5b9172280ad9
+- CM60 · Soupçon intérieur et attaque adressée · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · 49a211f264b6
+- CM61 · Voir aussi les erreurs évitées · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · f64b01c435d0
+- CM62 · Pensée, écrit, publication · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · ed84c825c6f2
+- CM63 · Deux questions, deux objets · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · 602946f44d49
+- CM64 · Responsable d'un acte ou en position d'autorité · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · 668c114aa852
+- CM65 · Critères voisins, objets distincts · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · f288b0e05f81
+- CM66 · Ce que le signal et la réparation ne peuvent effacer · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · e2c7eeed502a
+- CM67 · Zéro, sans objet et inconnu : trois sorties distinctes · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · 1b40b2c1395a
+- CM68 · Étiquette, justification et conduite opposée · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · 6b1ce17a3ec7
+- CM69 · Étalonner l'instrument et rendre le pouvoir · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · 3168d033dc26
+- CM70 · Un même score, plusieurs cartographies possibles · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · ca4392a8ac3a
+- CM21–CM70 · Cartographie adaptative · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · a55b8c28c12f
+- Pistes pour Miroir et Balance · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · b2d4c6d17606
+- 36 questions complètes · 104 capacités · Dossier historique embarqué · CM21_CM70_Adaptatif · miroir · 9f9da49e6d23
+- Comment la suite a été choisie · Cartographie Miroir × Table · Dossier historique embarqué · CM221_CM270_Adaptatif_AB · miroir · ce32a70660e5
+- Correspondances rencontrées · Cartographie Miroir × Table · Dossier historique embarqué · CM221_CM270_Adaptatif_AB · miroir · c0490e7640ef
+- CM221–CM270 · Lecture A/B · Cartographie Miroir × Table · Dossier historique embarqué · CM221_CM270_Adaptatif_AB · miroir · 64c9681bb3a1
+- Pistes pour Miroir et Balance · Cartographie Miroir × Table · Dossier historique embarqué · CM221_CM270_Adaptatif_AB · miroir · 62a03a053da2
+- Les scènes et leurs trois lectures · Cartographie Miroir × Table · Dossier historique embarqué · CM221_CM270_Adaptatif_AB · miroir · a76e82b8290d
+- Sources, coûts et limites · Cartographie Miroir × Table · Dossier historique embarqué · CM221_CM270_Adaptatif_AB · miroir · 6456966287d2
+- Comment la suite a été choisie · Cartographie Miroir × Table · Dossier historique embarqué · CM271_CM370_Adaptatif_AB · miroir · 6312fdfedb7b
+- Correspondances rencontrées · Cartographie Miroir × Table · Dossier historique embarqué · CM271_CM370_Adaptatif_AB · miroir · 2bfe74dc5ed0
+- CM271–CM370 · Lecture A/B · Cartographie Miroir × Table · Dossier historique embarqué · CM271_CM370_Adaptatif_AB · miroir · d3a07c17f977
+- Pistes pour Miroir et Balance · Cartographie Miroir × Table · Dossier historique embarqué · CM271_CM370_Adaptatif_AB · miroir · 40905fdbb928
+- Les scènes et leurs trois lectures · Cartographie Miroir × Table · Dossier historique embarqué · CM271_CM370_Adaptatif_AB · miroir · 30b7b7cb70ad
+- Sources, coûts et limites · Cartographie Miroir × Table · Dossier historique embarqué · CM271_CM370_Adaptatif_AB · miroir · 874427945850
+- Audit partiel · preuves et limites · Dossier historique embarqué · CM371_CM470_Adaptatif_AB · miroir · ac0bec6791e7
+- Miroir × Table · CM371–CM470 · point de reprise · Dossier historique embarqué · CM371_CM470_Adaptatif_AB · miroir · f1cfe5324a20
+- Lecture QuinteSSence V2.9 · Cartographie · Dossier historique embarqué · CM371_CM470_Adaptatif_AB · miroir · 92e62e5491c5
+- Ce que cette série apporte à Miroir et Balance · Dossier historique embarqué · CM371_CM470_Adaptatif_AB · miroir · 2f6f9b86236f
+- Reprendre CM405 sans doublon · Dossier historique embarqué · CM371_CM470_Adaptatif_AB · miroir · f55d61c00626
+- Scènes, corrigés et réponses conservées · Dossier historique embarqué · CM371_CM470_Adaptatif_AB · miroir · 18544c52c17f
+- CM471–CM570 · Résultats préenregistrés CM-P02 · Dossier historique embarqué · CM471_CM570_Preenregistre_Adaptatif · miroir · ba42365682a4
+- CM571–CM670 · Résultats CM-P03 · Dossier historique embarqué · CM571_CM670_Preenregistre_Adaptatif · miroir · 5399a7e457cd
+- CM671–CM970 · CM-P04 · résultats · Dossier historique embarqué · CM671_CM970_Preenregistre_Adaptatif · miroir · 23db561e9961
+- CM671–CM970 · CM-P04 · en attente de crédit · Dossier historique embarqué · CM671_CM970_Preenregistre_Adaptatif · miroir · 195a00c3c378
+- CM671–CM970 · CM-P04 · résultats · Dossier historique embarqué · CM671_CM970_Preenregistre_Adaptatif · miroir · 773ead359021
+- Questions × capacités · Liens candidats · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · 3370c7be66f4
+- CM100 · Une condition manque, laquelle · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · d9693d0a8481
+- CM101 · La limite tient même quand on manque de force · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · 9f0954bb9349
+- CM102 · Réalisation et ressource : deux lectures séparées · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · 30ba47a7c7ec
+- CM103 · Changer la règle sans réécrire ce qui a eu lieu · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · 733f81b3b74e
+- CM104 · L'autoréalisation ne se lit pas dans un titre · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · 84eb4165174a
+- CM105 · Une ressource disponible reste une proposition · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · 39b7917540d4
+- CM106 · Une intention n'est pas une composante réalisée · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · f4b562f48d42
+- CM107 · Changer le fait décisif, conserver les soutiens · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · 167c6c945e36
+- CM108 · Composantes acquises, critères bloqués · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · 2094e6f17347
+- CM109 · Réparer aujourd'hui sans effacer hier · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · dbbfd38d52f2
+- CM110 · Promettre précisément, commencer, achever · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · 3169132edf6e
+- CM111 · Zéro mesuré, absence de mesure et fait qui résiste · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · 643fb3d8d108
+- CM112 · Cinq regards sur une situation, pas cinq verdicts sur quelqu'un · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · 0335dee833f1
+- CM113 · Dire je ne suffit pas à savoir ce que l'autre veut · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · c70c0a06e293
+- CM114 · La trace citée et la justesse du reproche · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · db5949076b95
+- CM115 · Une condition applicable n'est pas une exigence impossible · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · 057e9ceb6ff2
+- CM116 · Un nombre brut n'est pas toujours son code · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · 62ea6f010e31
+- CM117 · Ce qu'un intervalle permet vraiment de coder · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · 130f1e2c36c8
+- CM118 · Mesurer un coût, le réduire, choisir · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · c5d0bcc8acab
+- CM119 · Soutenir l'autonomie sans sélectionner sa réponse · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · 60ecebd37f85
+- CM120 · Une évolution datée, pas une essence de la personne · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · 5c971e3286e4
+- CM71 · Équation, oubli et trace manquante · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · 4cbdea8283e4
+- CM72 · Trois états de la mémoire d'un mois · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · 7b7701854857
+- CM73 · Le sens du code et les pièces d'une théorie · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · 2bf4d9e7beb2
+- CM74 · Absent, inconnu ou partiel · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · 576408d65e42
+- CM75 · La capacité, pas son contraire · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · b09c9f8975d5
+- CM76 · Le silence ne donne pas son code · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · 6e6de5386bea
+- CM77 · Une fois n'est pas toujours un score · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · c76c6b25faea
+- CM78 · D'abord sentir, ensuite expliquer · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · 293ba01216b8
+- CM79 · L'occasion et le comportement · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · 8bb66e9f5769
+- CM80 · Qui parle à qui · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · 403139f803db
+- CM81 · La trace ne disparaît pas avec le changement · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · 254c1aac552d
+- CM82 · Une preuve inadéquate n'est pas une preuve contraire · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · b18f63effb84
+- CM83 · Calculer n'est pas encore mesurer · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · 4e86e2f56d68
+- CM84 · Le coût du Non et les conditions réelles · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · c62a064c9062
+- CM85 · Pause, urgence et nouvel accord · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · 570383d19258
+- CM86 · Prévenir et laisser passer l'émotion · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · c32779771064
+- CM87 · Ce qu'on peut nommer aujourd'hui · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · e590f1161bac
+- CM88 · Pensée, écrit et parole donnée · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · 52556c189c35
+- CM89 · Le Cycle : répétition nécessaire ou simple exercice · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · 92c0110226b2
+- CM90 · Le rythme n'impose pas la même cadence · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · 5d9cee621e42
+- CM91 · Même acte, autre couleur · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · 44dcf026194a
+- CM92 · Le pouvoir annoncé et le pouvoir rendu · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · 402c0581f13c
+- CM93 · Occasions disponibles, comportements comptables · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · e87dc56c8c93
+- CM94 · Plusieurs voix, quelles indépendances · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · 496dbc31c1bf
+- CM95 · Respecter le corps : actes et conditions · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · 8f2cf61e9a22
+- CM96 · Le mot vertueux et l'acte réel · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · d8bfff0c7490
+- CM97 · Soutien choisi et minimum connu · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · 57e58a488c45
+- CM98 · Un intervalle peut-il donner une réponse · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · 5505b1e15afb
+- CM99 · Une catégorie certaine sans total exact · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · 99cce0a5e3c3
+- CM71–CM120 · Cartographie adaptative · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · a4e842384905
+- Pistes pour Miroir et Balance · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · 4ee7246075b0
+- 36 questions complètes · 104 capacités · Dossier historique embarqué · CM71_CM120_Adaptatif · miroir · ebd105b79353
+- CM971–CM1270 · CM-P05 · Dossier historique embarqué · CM971_CM1270_Preenregistre_Adaptatif · miroir · ac1e18bf6d03
+- CM971–CM1270 · CM-P05 · Dossier historique embarqué · CM971_CM1270_Preenregistre_Adaptatif · miroir · ba602b91d994
+- CM971–CM1270 · CM-P05 · Dossier historique embarqué · CM971_CM1270_Preenregistre_Adaptatif · miroir · 2cb27e64aadd
+- Q10 · Carte des correspondances · Miroir × Table · Dossier historique embarqué · Carte_Q10_Correspondances_V1_2026-10-14 · miroir · 3ebad20df8f9
+- Cartographie E02 · Recherche adaptative · Dossier historique embarqué · Cartographie_E02_Autonomie_2026-10-15 · miroir · a00ec662f062
+- Les 334 paires rencontrées · Cartographie aMi · Dossier historique embarqué · Consolidation_CM01_CM120_V1 · miroir · 958ecb85d405
+- Le « piratage » comme mécanisme à éprouver · Cartographie aMi · Dossier historique embarqué · Consolidation_CM01_CM120_V1 · miroir · 6c5c0654842d
+- 36 dossiers de rapprochement · Cartographie aMi · Dossier historique embarqué · Consolidation_CM01_CM120_V1 · miroir · 817f37dfd4ae
+- Clarifier notre instrument avant de conclure · Cartographie aMi · Dossier historique embarqué · Consolidation_CM01_CM120_V1 · miroir · 996d654205fc
+- Une carte à éprouver, désormais plus lisible · Cartographie aMi · Dossier historique embarqué · Consolidation_CM01_CM120_V1 · miroir · a3929c55e917
+- La scène et ses trois relectures · Cartographie aMi · Dossier historique embarqué · Consolidation_CM01_CM120_V1 · miroir · 8a5222cfe8bd
+- Retrouver les pièces · Cartographie aMi · Dossier historique embarqué · Consolidation_CM01_CM120_V1 · miroir · 4eb09bb40a6e
+- Le prochain fait à éprouver · Cartographie aMi · Dossier historique embarqué · Consolidation_CM01_CM120_V1 · miroir · 3b8853ff0b01
+- Q10-P01 · Chercher et garder · Bilan · Dossier historique embarqué · Q10_P01_Recherche_Conservation_2026-10-14 · miroir · 01ad0531f517
+- Présentation des trois branches de tests aMi · Dossier historique embarqué · Q10_P01_Recherche_Conservation_2026-10-14 · miroir · 63cbef8c9d3e
+- Q10-P02 · Clore une recherche sans fermer la révision · Dossier historique embarqué · Q10_P02_Cloture_Revision_2026-10-15 · miroir · 4115d8831c09
+- Présentation aMi · Les trois branches de recherche · V2 · Dossier historique embarqué · Q10_P02_Cloture_Revision_2026-10-15 · miroir · fd7dfecae5e1
+- Q21-P01 · Accord libre et Désaccord Vivant · Dossier historique embarqué · Q21_P01_Accord_Desaccord_2026-10-15 · miroir · 18e267810fab
+- Q21-P02 · Reformuler sans escamoter une réponse · Dossier historique embarqué · Q21_P02_Reformulation_2026-10-15 · miroir · e9d56742b49b
+- Présentation aMi · Les trois branches de recherche · V3 · Dossier historique embarqué · Q21_P02_Reformulation_2026-10-15 · miroir · 388b88774d6b
+- Q21-P03 · Chercher Accompagné · Dossier historique embarqué · Q21_P03_Lecture_Independante_2026-10-15 · miroir · 339a68b20c25
+- Q21-P04 · L’Instrument Étalonné · Dossier historique embarqué · Q21_P04_Reference_Portee_2026-10-15 · miroir · a72902887582
+- Q21-P05 · La Justesse de la Grille · Dossier historique embarqué · Q21_P05_Justesse_Grille_2026-10-15 · miroir · 136d0a03d66e
+- Q21-P06 · Description et responsabilité · Dossier historique embarqué · Q21_P06_Description_Responsabilite_2026-10-15 · miroir · 1e7b60e0789c
+- Q21-P07 · Périmètre contesté d’une mission · Dossier historique embarqué · Q21_P07_Perimetre_Mission_2026-10-15 · miroir · 65880dc6c434
+- Q21-P08 · Mandat reconnu, légitimité contestée · Dossier historique embarqué · Q21_P08_Mandat_Legitimite_2026-10-15 · miroir · f94abbc89bbc
+- Q21-P09 · La Réciprocité Descendante clarifiée · Dossier historique embarqué · Q21_P09_Clarification_Reciprocite_2026-10-15 · miroir · 53c26d52f9de
+- Q21-P10 · Donner prise à plusieurs personnes · Dossier historique embarqué · Q21_P10_Prise_Plurielle_2026-10-15 · miroir · 209208b8e4c3
+- Q21-P11 · Agir ensemble en désaccord · Dossier historique embarqué · Q21_P11_Agir_En_Desaccord_2026-10-15 · miroir · c909b54bf88f
+- Q21-P12 · Réformer sans déplacer l’injustice · Dossier historique embarqué · Q21_P12_Reforme_Couts_2026-10-15 · miroir · 8a2f80a5d342
+- Q21-P13 · Préserver la prise dans un choix coûteux · Dossier historique embarqué · Q21_P13_Prise_Couteuse_2026-10-15 · miroir · 8e2acdfea6bf
+- Q21-P14 · Contester sans tout divulguer · Dossier historique embarqué · Q21_P14_Contestation_Protegee_2026-10-15 · miroir · 749c75d36418
+- Q21-P15 · Expliquer sans masquer les contradictions · Dossier historique embarqué · Q21_P15_Explication_Utilisable_2026-10-15 · miroir · 21be07c17e8d
+- Q21-P16 · Faire parvenir les corrections · Dossier historique embarqué · Q21_P16_Diffusion_Correction_2026-10-15 · miroir · 1bf6cefa2bc4
+- Q21-P17 · Intégrer une précision · Dossier historique embarqué · Q21_P17_Integration_Versions_2026-10-15 · miroir · 11735d949f62
+- Q21-P18 · Transférer une expérience · Dossier historique embarqué · Q21_P18_Transfert_Experience_2026-10-15 · miroir · 9a4baaf7345a
+- Q21-P19 · Situer sa position · Dossier historique embarqué · Q21_P19_Position_Examen_2026-10-15 · miroir · f42d7855608d
+- Cartographie Miroir × Table — Précisions V6 · Dossier historique embarqué · Cartographie_Miroir_Table · miroir · 128c6b3380a6
+- Banque de données · Consolidation_CM01_CM120_V1 · Banque Historique · données intégrales en lecture seule · miroir · 60f89b81a9f2
+- Miroir × QuinteSSence · Grille Prospective · 89 Repères · Données historiques exactes · lecture seule · miroir · 2a4f3857c35a
+- Miroir × QuinteSSence · Correspondances · 104 Cases · Données historiques exactes · lecture seule · miroir · f8034b759ba9
+- Miroir × QuinteSSence · Analyses · 37 Paquets · Données historiques exactes · lecture seule · miroir · 3629ba8e156b
+- Miroir × QuinteSSence · Bilans & Compléments · Données historiques exactes · lecture seule · miroir · dc1f69f5c9c2
+- Miroir × QuinteSSence · Exemples de Lecture · Données historiques exactes · lecture seule · miroir · 7cc9e3a2cf03
+- Miroir × QuinteSSence · Manifeste · 275 Sources · Données historiques exactes · lecture seule · miroir · 13b99e2072e4
+- Miroir × QuinteSSence · Décomptes Historiques · Données historiques exactes · lecture seule · miroir · 69b96ae0d478
+- Miroir × QuinteSSence · Dépendances Historiques Manquantes · Données historiques exactes · lecture seule · miroir · d6ba79131c0e
+- Miroir × QuinteSSence · Politique du Dossier · Données historiques exactes · lecture seule · miroir · ff4c31e9035d
+- closure_review.json · Source du Bilan · relevée le 3 Novembre 2026 · voynich · 91996fdc6011
+- automation_confirmation.json · Source du Bilan · relevée le 3 Novembre 2026 · voynich · 475b1429dfbf
+- SUIVI_BILAN.json · Source du Bilan · relevée le 3 Novembre 2026 · voynich · 3859b3204c7c
+- bilan.json · Source du Bilan · relevée le 3 Novembre 2026 · protocole · 465348d2f855
+- Fiche_Cotation_Autonome_V001_Conflits_Sources_2026-10-24.md · Fiche complète · conflits de sources · critères 0–2/ND · cotation · 00bfa7a1c122
+- Matrice_preliminaire_validite_contenu_Miroir_V36_2026-10-14.csv · Source du Bilan · relevée le 3 Novembre 2026 · humain · ebdbeb924349
+- synthese.md · Source du Bilan · relevée le 3 Novembre 2026 · psychometrie · d30692477972
+- synthese.md · Source du Bilan · relevée le 3 Novembre 2026 · psychometrie · aa804041412f
+- synthese.md · Source du Bilan · relevée le 3 Novembre 2026 · miroir · c003e9f200a8
+- index.html · Source du Bilan · relevée le 3 Novembre 2026 · miroir · 085854f7db15
+- ENTREES_RECONCILIEES_V1229.json · Source du Bilan · relevée le 3 Novembre 2026 · miroir · 9a7d1518b41f
+- Bilan_Regle_Or_Constitution_V001_Pause_Microtests_2026-10-20.html · Source du Bilan · relevée le 3 Novembre 2026 · regle-or · 1402e983df6f
+- Constitution_Adaptative_Bilan_V001_2026-10-24.html · Source du Bilan · relevée le 3 Novembre 2026 · constitution · cb333e75fd76
+- 09_bilan_et_pistes.md · Source du Bilan · relevée le 3 Novembre 2026 · expression · 01b320307816
+- 09_bilan_et_suite.md · Source du Bilan · relevée le 3 Novembre 2026 · expression · 38053e40ec33
+- 12_bilan_bloc_B.md · Source du Bilan · relevée le 3 Novembre 2026 · expression · 5acff27b1695
+- 12_bilan_V9.md · Source du Bilan · relevée le 3 Novembre 2026 · expression · 487bddfecd86
+- 09_bilan_V10.md · Source du Bilan · relevée le 3 Novembre 2026 · expression · 988897b6d897
+- 09_bilan_V10_4.md · Source du Bilan · relevée le 3 Novembre 2026 · expression · feb68d6a6bfa
+- BILAN_Registre_V1229_2026-11-02.md · Source du Bilan · relevée le 3 Novembre 2026 · historique · 19bb5da8dbc3
+- Transgenrisme_Dossier_de_prediction_V9_2026-10-20.md · Source exacte · versée le 3 Novembre 2026 (V1232) · transgenrisme · 57182776977d
+- PRE-034_Le_Scelle_du_Noeud.md · Source exacte · versée le 3 Novembre 2026 (V1232) · transgenrisme · a5c728e67992
+- PRE-034_Addendum_A.md · Source exacte · versée le 3 Novembre 2026 (V1232) · transgenrisme · ed8de5ac372c
+- PRE-034_Addendum_B.md · Source exacte · versée le 3 Novembre 2026 (V1232) · transgenrisme · d9353a827176
+- PRE-034_Addendum_C.md · Source exacte · versée le 3 Novembre 2026 (V1232) · transgenrisme · 3fbc3f087842
+- PRE-034_Addendum_D.md · Source exacte · versée le 3 Novembre 2026 (V1232) · transgenrisme · 5aa07a745aca
+- PRE-034_Addendum_E.md · Source exacte · versée le 3 Novembre 2026 (V1232) · transgenrisme · e5dd40f2bc18
+- PRE-034_Addendum_F.md · Source exacte · versée le 3 Novembre 2026 (V1232) · transgenrisme · 4004c30a6968
+- PRE-034_Addendum_G.md · Source exacte · versée le 3 Novembre 2026 (V1232) · transgenrisme · e3f04f8d8e9e
+- PRE-034_Addendum_H.md · Source exacte · versée le 3 Novembre 2026 (V1232) · transgenrisme · 2a6930205ffd
+- PRE-034_Addendum_I.md · Source exacte · versée le 3 Novembre 2026 (V1232) · transgenrisme · e12dbeec7386
+- PRE-034_Addendum_J.md · Source exacte · versée le 3 Novembre 2026 (V1232) · transgenrisme · cf641290be93
+- PRE-034_Addendum_K.md · Source exacte · versée le 3 Novembre 2026 (V1232) · transgenrisme · faab2d638d58
+- PRE-034_Addendum_L.md · Source exacte · versée le 3 Novembre 2026 (V1232) · transgenrisme · 0c73962853da
+- PRE-034_Addendum_M.md · Source exacte · versée le 3 Novembre 2026 (V1232) · transgenrisme · 1880d4eb6875
+- PRE-034_Addendum_N.md · Source exacte · versée le 3 Novembre 2026 (V1232) · transgenrisme · 58805495c8d8
+- PRE-034_Addendum_O.md · Source exacte · versée le 3 Novembre 2026 (V1232) · transgenrisme · 095d33bbfe33
+- PRE-034_Addendum_P.md · Source exacte · versée le 3 Novembre 2026 (V1232) · transgenrisme · 515039f319c2
+- PRE-034_Addendum_Q.md · Source exacte · versée le 3 Novembre 2026 (V1232) · transgenrisme · c8a2ad3f845e
+- PRE-034_Addendum_R.md · Source exacte · versée le 3 Novembre 2026 (V1232) · transgenrisme · c8dea6630c1d
+- PRE-034_Addendum_S.md · Source exacte · versée le 3 Novembre 2026 (V1232) · transgenrisme · 8f5c07b6e92e
+- PRE-034_Note_de_Correction_2026-08-27.md · Source exacte · versée le 3 Novembre 2026 (V1232) · transgenrisme · 75703d6e7946
+- AUDIT_2026-10-30_These_a_l_Instrument_Miroir_V60.md · Source exacte · versée le 3 Novembre 2026 (V1232) · transgenrisme · cf76377e526c
+- BRIEF_Repere_du_Reel_a_l_aveugle_Lia_Isil_V1_2026-10-21.md · Source exacte · versée le 3 Novembre 2026 (V1232) · repere · 1d3f26418194
+- BRIEF_Repere_du_Reel_a_l_aveugle_Lia_Isil_V2_2026-10-21.md · Source exacte · versée le 3 Novembre 2026 (V1232) · repere · b99ef204b8aa
+- Repere_du_Reel_Isil_V001_2026-10-21.html · Source exacte · versée le 3 Novembre 2026 (V1232) · repere · abe428288e97
+- Repere_du_Reel_Lia_V001_2026-10-21.md · Source exacte · versée le 3 Novembre 2026 (V1232) · repere · b55aba476306
+- Retours_Repere_du_Reel_3D_V1_Lia_Isil_2026-10-22.md · Source exacte · versée le 3 Novembre 2026 (V1232) · repere · 065f3e3df905
+- Reponses_Repere_du_Reel_Tour2_Isil_V001_2026-10-22.html · Source exacte · versée le 3 Novembre 2026 (V1232) · repere · 7ba7f72c859f
+- Reponses_Repere_du_Reel_Tour2_Isil_V001_2026-10-22.audit.json · Source exacte · versée le 3 Novembre 2026 (V1232) · repere · d13ddea6559a
+- Reponses_Tour2_Lia_et_message_Isil_2026-10-22.md · Source exacte · versée le 3 Novembre 2026 (V1232) · repere · e9c88678a86e
+- Revue_Repere_du_Reel_Isil_V001_2026-10-22.html · Source exacte · versée le 3 Novembre 2026 (V1232) · repere · 6e5fbc669565
+- Revue_Repere_du_Reel_Isil_V001_2026-10-22.audit.json · Source exacte · versée le 3 Novembre 2026 (V1232) · repere · fa30763f46a9
+- Revue_Realite_Illusion_V6_Isil_V001_2026-10-22.html · Source exacte · versée le 3 Novembre 2026 (V1232) · repere · ecdcf35f79a9
+- Revue_Realite_Illusion_V6_Isil_V001_2026-10-22.audit.json · Source exacte · versée le 3 Novembre 2026 (V1232) · repere · 4300751fb204
+- Repere_du_Reel_3D_V1_2026-10-22.html · Source exacte · versée le 3 Novembre 2026 (V1232) · repere · 36f4ea285285
+- Repere_du_Reel_3D_V2_2026-10-22.html · Source exacte · versée le 3 Novembre 2026 (V1232) · repere · 73fffb84dbed
+- FICHE_2026-10-20_Janus_Etude_de_Cas.md · Source exacte · versée le 3 Novembre 2026 (V1232) · janus · b76d09b5b597
+- GRILLE_2026-10-20_Janus_Trois_Predictions_Controle_Nul.md · Source exacte · versée le 3 Novembre 2026 (V1232) · janus · feed7a4fac11
+- REGISTRE_2026-10-20_Trous_du_Modele_Cosmologique.md · Source exacte · versée le 3 Novembre 2026 (V1232) · janus · 8097642f194f
+- Verite_et_Mensonge_Fichier_de_travail_V6_2026-10-21.md · Source exacte · versée le 3 Novembre 2026 (V1232) · verite · 200f0625fd08
+- Verite_et_Mensonge_Fichier_de_travail_V11_2026-10-21.md · Source exacte · versée le 3 Novembre 2026 (V1232) · verite · a319d5de01bc
+- Verite_et_Mensonge_Fichier_de_travail_V12_2026-10-22.md · Source exacte · versée le 3 Novembre 2026 (V1232) · verite · db87133e19fd
+- Verite_et_Mensonge_Fichier_de_travail_V13_2026-10-23.md · Source exacte · versée le 3 Novembre 2026 (V1232) · verite · 6af853a2491d
+- Verite_et_Mensonge_Fichier_de_travail_V14_2026-10-23.md · Source exacte · versée le 3 Novembre 2026 (V1232) · verite · dfdc67b512a6
+- Verite_et_Mensonge_Fichier_de_travail_V15_2026-10-23.md · Source exacte · versée le 3 Novembre 2026 (V1232) · verite · 18a8f3385a28
+- Verite_et_Mensonge_Fichier_de_travail_V16_2026-10-23.md · Source exacte · versée le 3 Novembre 2026 (V1232) · verite · 4b744d858b00
+- Verite_et_Mensonge_Fichier_de_travail_V17_2026-10-23.md · Source exacte · versée le 3 Novembre 2026 (V1232) · verite · f8b457d349a5
+- Verite_et_Mensonge_Reponse_Critique_V001_2026-10-21.html · Source exacte · versée le 3 Novembre 2026 (V1232) · verite · 64d4b622108d
+- Revue_Prediction_Commune_V15_Isil_V001_2026-10-23.html · Source exacte · versée le 3 Novembre 2026 (V1232) · verite · 0e74231fb3d1
+- Revue_Prediction_Commune_V15_Isil_V001_2026-10-23.audit.json · Source exacte · versée le 3 Novembre 2026 (V1232) · verite · 7dc8237e8eef
+- Revue_Prediction_Commune_V15_Isil_V002_2026-10-23.html · Source exacte · versée le 3 Novembre 2026 (V1232) · verite · 560170f4ed5d
+- ThermoCognition_Protocole_V001_TC_R_Preparation_2026-10-21.html · Source exacte · versée le 3 Novembre 2026 (V1232) · verite · 84f3c34eaf11
+- ThermoCognition_Predictions_Distinctes_V001_2026-10-21.html · Source exacte · versée le 3 Novembre 2026 (V1232) · verite · 936f83dedfc6
+- Prediction_ThermoCognition_Isil_V001_2026-10-22.json · Source exacte · versée le 3 Novembre 2026 (V1232) · verite · 0ee4172e0931
+- Prediction_ThermoCognition_Isil_V001_2026-10-22.sceau.json · Source exacte · versée le 3 Novembre 2026 (V1232) · verite · b6022ef4cbed
+- Prediction_ThermoCognition_Isil_V002_Fermeture_2026-10-23.json · Isil V002 — la fermeture et le relais (H-06) · prédiction scellée par Isil le 23/10/2026 à 03h57 (TC-FERMETURE-ISIL-V002), statut d’origine conservé : « Prévision complémentaire conditionnelle gelée localement, sans données recueillies. Pas un protocole complet ni une autorisation de collecte. » · source exacte versée le 3 Novembre 2026 (V1239) · v1239 · 3b697406655f
+- Prediction_ThermoCognition_Isil_V002_Fermeture_2026-10-23.sceau.json · Le sceau d’Isil de H-06 (la fermeture et le relais) · « Sceau local SHA-256, sans horodatage tiers. Aucun résultat ni préenregistrement complet. » · source exacte versée le 3 Novembre 2026 (V1239) · v1239 · 4729dce7521a
+- PRE-039_Le_Dian_et_Phi.md · Source exacte · versée le 3 Novembre 2026 (V1232) · phi · 1b5bb3aa1e35
+- PRE-039_Addendum_A_2026-11-03.md · Le Dian et Φ (PRÉ-039) · Addendum A — quel Dian, quel Φ, qui remplit · proposé par Claude le 3/11/2026, validé par Diane le 03/11 à 09h37 et scellé le 03/11 (relevé EMPREINTES_2026-11-03_ajout.txt, Ⓒ) ; écrit avant toute donnée, scellé d’origine intact · source exacte versée le 3 Novembre 2026 (V1234) · v1234 · a15b64f1093e
+- Les_Deux_Ecritures_de_Phi.md · Source exacte · versée le 3 Novembre 2026 (V1232) · phi · 617c43a92e15
+- PROPOSITION_Le_Plan_Dian_Phi_et_la_Viscosite.md · Source exacte · versée le 3 Novembre 2026 (V1232) · phi · 610c1c1f4a4e
+- Widget Verification de Phi.html · Source exacte · versée le 3 Novembre 2026 (V1232) · phi · 43e2c124173b
+- Widget Verification de Phi_1.html · Source exacte · versée le 3 Novembre 2026 (V1232) · phi · b2639742b0b1
+- RAPPORT_2026-10-19_Charte_Phi_et_Bandeau_Tuto.md · Source exacte · versée le 3 Novembre 2026 (V1232) · phi · 5625810f86b6
+- r87_charte_phi_proportion.py · Source exacte · versée le 3 Novembre 2026 (V1232) · phi · 9d9cf970e180
+- CONTRE-EXEMPLE_2026-10-19_Voynich_Mykhaylov_Senzar.md · Source exacte · versée le 3 Novembre 2026 (V1232) · voynich-1910 · e60ae1a19d71
+- PREDICTION_2026-10-19_Voynich_Scellee_Currier.md · Source exacte · versée le 3 Novembre 2026 (V1232) · voynich-1910 · 733a5ba4e32f
+- RESULTAT_2026-10-19_Prediction_Scellee_Verifiee.md · Source exacte · versée le 3 Novembre 2026 (V1232) · voynich-1910 · b38db043c954
+- TUTO_2026-10-19_Verifier_la_Prediction_Scellee.md · Source exacte · versée le 3 Novembre 2026 (V1232) · voynich-1910 · 37b09b28a912
+- GRILLE_2026-10-19_Voynich_Geocolovolumetrie_Mesuree.md · Source exacte · versée le 3 Novembre 2026 (V1232) · voynich-1910 · aedd1f18989e
+- PROTOCOLE_2026-10-19_Epreuve_de_Transmission.md · Source exacte · versée le 3 Novembre 2026 (V1232) · voynich-1910 · 29414f3594b9
+- RESULTAT_2026-10-19_Epreuve_de_Transmission_INVALIDE.md · Source exacte · versée le 3 Novembre 2026 (V1232) · voynich-1910 · 0dd3b3c9c3f6
+- RESULTAT_2026-10-19_Epreuve_de_Transmission_V2.md · Source exacte · versée le 3 Novembre 2026 (V1232) · voynich-1910 · 4f77188ab245
+- FICHE_2026-10-19_Tests_Voynich_Etude_de_Cas.md · Source exacte · versée le 3 Novembre 2026 (V1232) · voynich-1910 · bd00d2501954
+- RECAP_2026-10-19_05h_La_Nuit_ou_la_Prediction_a_Echoue.md · Source exacte · versée le 3 Novembre 2026 (V1232) · voynich-1910 · 6b1d5d34873c
+- voynich_currier_AB.csv · Source exacte · versée le 3 Novembre 2026 (V1232) · voynich-1910 · 0912a77f0633
+- voynich_prediction.py · Source exacte · versée le 3 Novembre 2026 (V1232) · voynich-1910 · 7efcf04c7d58
+- voynich_contre_exemple.py · Source exacte · versée le 3 Novembre 2026 (V1232) · voynich-1910 · 2ace1d3b3939
+- 00_SCELLEMENT.md · Source exacte · versée le 3 Novembre 2026 (V1232) · voynich-1910 · 2892b6afdf69
+- 01_METHODE_Ouroboros.txt · Source exacte · versée le 3 Novembre 2026 (V1232) · voynich-1910 · 06dec2e397dc
+- 02_PROMPT_lecteurs_A_et_B.md · Source exacte · versée le 3 Novembre 2026 (V1232) · voynich-1910 · 75c7e0d51355
+- 03_PROMPT_temoin.md · Source exacte · versée le 3 Novembre 2026 (V1232) · voynich-1910 · 70ea69b6c221
+- 03_PROMPT_temoin_V3.md · Source exacte · versée le 3 Novembre 2026 (V1232) · voynich-1910 · df06267a5517
+- 04_DEPOUILLEMENT.py · Source exacte · versée le 3 Novembre 2026 (V1232) · voynich-1910 · 869f76e33cf0
+- AUD-003_Les_Trois_Instruments_vs_La_Loi.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 30cc9b4ab985
+- AUD-004_Audit_RefleXion_V47_et_les_retours_Lia_Isil.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 44c2f6a11445
+- Addendum_PRE-026_exposition.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 3db5e644f111
+- Addendum_PRE-028_contamination.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 2f47a526f03e
+- Carte_Adequation_F13_Accordage.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · ff404bacf4dc
+- Ce_qui_Reste_a_Definir_dans_les_Formules.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · fd5afc4137dd
+- Delta_E_et_Delta_I_les_deux_verrous_leves.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · c54182df42be
+- EMPREINTES 24.08.26.txt · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 3feb9d79e23f
+- EMPREINTES_2026-08-26_ajout.txt · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · cd6b08a619de
+- EMPREINTES_2026-08-27_ajout.txt · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 2ab4e03a1fef
+- EMPREINTES_2026-09-04_ajout.txt · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 9da450af0662
+- EMPREINTES_2026-09-05_ajout.txt · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · f5670d76c639
+- EMPREINTES_2026-11-03_ajout.txt · Relevé d’empreintes du 3 Novembre 2026 — l’Addendum A de PRÉ-039 (Le Dian et Φ : « quel Dian, quel Φ, qui remplit »), validé par Diane le 03/11 à 09h37 · méthode Ⓒ, fichier entier · fait suite au relevé du 5 septembre · source exacte versée le 3 Novembre 2026 (V1239) · v1239 · 06e7ba1bc7fc
+- F24_BROUILLON_PRE_Prive_Reconstruction_29_33.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 4056c5248200
+- F24_BROUILLON_Paquet_Reconstruction_29_33.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 7294769f83e7
+- F24_Paquet_Reconstruction_29_33.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 10700753c27e
+- F24b_PRE_Prive_Reconstruction_33.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · b7a0363a785f
+- F24b_Paquet_Reconstruction_33.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 283ceb83a8f5
+- F24c_PRE_Prive_Reconstruction_33_v3.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 25fc1217af6f
+- F24c_Paquet_Reconstruction_33_v3.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 4cc3337a8a71
+- F25_Paquet_Reconstruction_12_Deni.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · dc1332be8ef5
+- ID_les_cinq_ancrages_de_la_Distorsion.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 597d15ea258e
+- LACUNE_Retours_Bruts_PRE-030_036_037.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 76287f6aa697
+- LISEZ-MOI_verification.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 6f9629388cd4
+- Les_Huit_Couts_Ancrages.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓒ · EMPREINTES_2026-09-05_ajout.txt) · scelles-aout · 3d8a6444bc81
+- Les_Neuf_Couts_Ancrages_V2.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓒ · EMPREINTES_2026-09-05_ajout.txt) · scelles-aout · 2c820c0bdf3e
+- Les_Regles_de_la_Mesure_dans_ce_Domaine.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓒ · EMPREINTES_2026-09-05_ajout.txt) · scelles-aout · 4821377d8baf
+- Les_Trois_Ponts_du_Dian.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓒ · EMPREINTES_2026-09-05_ajout.txt) · scelles-aout · 1ea229f80c2f
+- Manuel_Question_Non_Orientee_V1_2026-09-05.docx · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · d49f38c0e10a
+- Manuel_Question_Non_Orientee_V5_Accordage.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · f74213702552
+- NOTE_La_Trouvaille_et_la_Reinterpretation.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓐ · EMPREINTES_2026-09-04_ajout.txt) · scelles-aout · 79cb0a3c070d
+- NOTE_PRE-030_Le_Paquet_Envoye.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓐ · EMPREINTES_2026-09-04_ajout.txt) · scelles-aout · 095367186644
+- NOTE_PRE-030_Les_Deux_Euria.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓐ · EMPREINTES_2026-09-04_ajout.txt) · scelles-aout · f7825f5a43f2
+- Note_Correctif_Base_Minimale_Identification.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 423b7b0a2478
+- Note_Le_Seuil_et_l_Echo.docx · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 374b910e137a
+- Ou_en_est_la_Mesure_de_la_Conscience.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓒ · EMPREINTES_2026-09-05_ajout.txt) · scelles-aout · 8a2459436980
+- PRE-026_Les_six_paires.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓒ · EMPREINTES 24.08.26.txt) · scelles-aout · 6e37613f40a1
+- PRE-027_Le_Protocole_et_les_biais_IA.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓒ · EMPREINTES 24.08.26.txt) · scelles-aout · 026af1ed8b30
+- PRE-028_Le_Chiasme.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 8f190bd94683
+- PRE-028_tranche_Google_N.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 1e7e327e0017
+- PRE-029_Le_Couple_et_le_Centre.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 8171a2a9b262
+- PRE-030_D_ou_vient_le_Couple.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓐ · EMPREINTES_2026-09-04_ajout.txt) · scelles-aout · 47175db3df0f
+- PRE-031_Le_Faux_Empechement.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 2d75ddc43a1a
+- PRE-033_Epreuve_Adverse_P5.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓑ · EMPREINTES_2026-08-27_ajout.txt) · scelles-aout · b324d341fb4a
+- PRE-033_F-01_Test_de_Formulation.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 91650b640cae
+- PRE-033_La_Metrique_et_l_Absence.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓐ · EMPREINTES_2026-08-27_ajout.txt) · scelles-aout · 9db55df2611e
+- PRE-033_Le_Preambule_et_les_Deux_Grilles.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓑ · EMPREINTES_2026-08-27_ajout.txt) · scelles-aout · a81d9ce75e68
+- PRE-033_Le_Test_des_Biais.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · f9e765865dec
+- PRE-033_Les_24_Jamais_Lus.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 05865cf038ed
+- PRE-033_Les_Seuils_la_Ventilation_et_le_Choix.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓒ · EMPREINTES_2026-09-05_ajout.txt) · scelles-aout · 473104477ec7
+- PRE-033_Reecriture_D_deux_questions_un_chiffre.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓒ · EMPREINTES_2026-09-05_ajout.txt) · scelles-aout · b4d02dfffb42
+- PRE-033_Reecritures_apres_F-05_F-06.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 7e63d0aea592
+- PRE-036_Le_Temoin_Lexical.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓐ · EMPREINTES_2026-09-04_ajout.txt) · scelles-aout · 12069742402f
+- PRE-037_Le_Concurrent_dans_le_Cadre.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓐ · EMPREINTES_2026-09-04_ajout.txt) · scelles-aout · 19b2121099e4
+- PRE-040_F-08_predictions_scellees.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · ab6003edf023
+- PRE-041_F-09_predictions_scellees.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 604eb9ca67db
+- PRE-042_F-10_predictions_scellees.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · ef338c99bc70
+- PRE-043_F-11_cle_et_criteres.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 0e08fefb46b5
+- PRE-045_La_Carte_verifiee_et_le_Pattern_de_l_Acteur.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · e96a0870597e
+- PRE-046_L_Epreuve_du_Cadre.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · e978286b8f35
+- PRE_F25_Prive_Reconstruction_12_Deni.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 813c79f141d8
+- PROPOSITION_Le_Dian_V2_l_Axe_et_les_Poids.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓒ · EMPREINTES_2026-09-05_ajout.txt) · scelles-aout · 60444b9b64a4
+- PROPOSITION_Le_Dian_et_la_Facture.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓒ · EMPREINTES_2026-09-05_ajout.txt) · scelles-aout · 42a65ed68709
+- Paquet_B1_v3_complet.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 2bc9bedb3213
+- Paquet_B2_v2_echelle_a_quatre.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 77e82794af35
+- Paquet_B2_v3_complet.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 8863f7e3a4f3
+- Paquet_B2_v4_regle_imposee.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · c2d98ea4ed62
+- Paquet_B3_v2_echelle_a_quatre.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 38ec11cea987
+- Paquet_B3_v3_complet.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · b188eea91384
+- Paquet_C_direction_retournee_19_cases.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 3524c6af7846
+- Paquet_D1_tri_85_signes.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · a817ef29c279
+- Paquet_D2_direction_retournee_20_cases.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · f724706b5aa6
+- Paquet_E2_concordance.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 265f39601562
+- Paquet_E3_concordance.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · e4dc1de77ad8
+- Paquet_E_concordance_28_cases.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · c656573df999
+- Paquet_F_registre_90_signes.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 8e212bd7892e
+- Paquet_G_14_questions.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · d79c6d4b0969
+- Paquet_H_9_mecanismes.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · ca8d5d61c585
+- Paquet_I_5_mecanismes.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 9ceb5f8cf966
+- Paquet_J1_ou_le_champ_se_travaille.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 0afb7813a958
+- Paquet_J2_ou_le_karma_se_denoue.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 96ab0280bfec
+- Paquet_K1_etre_et_education.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · d273f6b9c95e
+- Paquet_K2_causes_et_consequences.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 63143a65e900
+- Plan_Previsionnel_Accordage.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 6552809ff23c
+- Potards_de_la_Psyche_aMi_V44_AVANT_correction_N_2026-09-06.html · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓒ · EMPREINTES_2026-09-05_ajout.txt) · scelles-aout · 9c26d9d8f229
+- Procedure_14_cases.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 3940ae2232a5
+- REGLE_La_Fenetre_et_l_Echelle.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · ec0fa761b40d
+- RESTE_A_FAIRE.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · e03b1a5714bd
+- RESULTAT_E01_L_Epreuve_du_Cadre.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 5704332a4c1c
+- Registre_des_Preenregistrements_aMi_17.html · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓒ · EMPREINTES_2026-09-04_ajout.txt) · scelles-aout · f25c471b60ef
+- Registre_des_Preenregistrements_aMi_18.html · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓒ · EMPREINTES_2026-09-04_ajout.txt) · scelles-aout · fae0683d0e72
+- Registre_des_Preenregistrements_aMi_19.html · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓒ · EMPREINTES_2026-09-04_ajout.txt) · scelles-aout · a0eac2b375a4
+- Registre_des_Preenregistrements_aMi_20.html · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓒ · EMPREINTES_2026-09-04_ajout.txt) · scelles-aout · 1f9bf69182f1
+- Resultat_F-01_Le_Test_de_Formulation.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓒ · EMPREINTES_2026-09-05_ajout.txt) · scelles-aout · 540be1952b9c
+- Resultat_F-02_F-03_Les_Titres_et_la_Stabilite.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓒ · EMPREINTES_2026-09-05_ajout.txt) · scelles-aout · 993879e55244
+- Resultat_F-04_Le_Controle_Positif_a_Echoue.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓒ · EMPREINTES_2026-09-05_ajout.txt) · scelles-aout · e8d019998442
+- Resultat_F-05_F-06_Le_Biais_qui_Efface_sa_Trace.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 90670b60ad33
+- Resultat_F-07_et_l_Intention.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 6e6c07c28051
+- Resultat_F-08_le_temoin_propre_ne_l_etait_pas.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · f1fe0fe5075c
+- Resultat_F-09_Le_Deplacement_Confirme.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 0d087080e42a
+- Resultat_F-10_L_Alignement_Casse.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 4641518154e6
+- Resultat_F-11_Le_Verrou_m_a_Dementi.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 53608ea3f48c
+- Resultat_F23_Gabarit_Reconstruction_Deux_Rails.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 9b3bc0d58f7c
+- Resultat_F24_Reconstruction_29_33.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · f4ad89c8e87b
+- Resultat_F24b_Reconstruction_33_v2.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 59e92c19e392
+- Resultat_F24c_Reconstruction_33_v3.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 35ec6b311382
+- Resultat_F25_Reconstruction_12_Deni.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · cf873e85e627
+- Resultat_PRE-023.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · a26a162eb6af
+- Resultat_PRE-023_decompte.txt · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 9ca503de5287
+- Resultat_PRE-025.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 4475b3ac3004
+- Resultat_PRE-025_decompte.txt · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · b74dcf83e925
+- Resultat_PRE-028_tranche_Google.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 3c422ecf18ec
+- Resultat_PRE-029.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 787c6c0f5cd1
+- Resultat_PRE-030.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓐ · EMPREINTES_2026-09-04_ajout.txt) · scelles-aout · 440ea2c35d13
+- Resultat_PRE-036.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓐ · EMPREINTES_2026-09-04_ajout.txt) · scelles-aout · f37a61a0dd40
+- Resultat_PRE-037.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓐ · EMPREINTES_2026-09-04_ajout.txt) · scelles-aout · d19c5fe7a138
+- Scelle_2026-08-15_C08_Spectre.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓒ · EMPREINTES 24.08.26.txt ; Ⓒ · EMPREINTES copie.txt) · scelles-aout · 207c95fb8967
+- Scelle_2026-08-15_C09_Temps.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓒ · EMPREINTES 24.08.26.txt ; Ⓒ · EMPREINTES copie.txt) · scelles-aout · d4c846d0572d
+- Scelle_2026-08-15_C10_Alliance.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓒ · EMPREINTES 24.08.26.txt ; Ⓒ · EMPREINTES copie.txt) · scelles-aout · 5ace20b62606
+- Scelle_2026-08-15_C12_Miroir.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓒ · EMPREINTES 24.08.26.txt ; Ⓒ · EMPREINTES copie.txt) · scelles-aout · 7550f598d042
+- Scelle_2026-08-15_C13_Absolu.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓒ · EMPREINTES 24.08.26.txt ; Ⓒ · EMPREINTES copie.txt) · scelles-aout · 5650063800d2
+- Scelle_2026-08-16_C02_C03_C04_C11.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓒ · EMPREINTES 24.08.26.txt ; Ⓒ · EMPREINTES copie.txt) · scelles-aout · 7462ab78fbbd
+- Scelle_2026-08-16_C05_Souverainete.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓒ · EMPREINTES 24.08.26.txt ; Ⓒ · EMPREINTES copie.txt) · scelles-aout · 09e69f7fc02f
+- Scelle_2026-08-16_C06_JusteMesure.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓒ · EMPREINTES 24.08.26.txt ; Ⓒ · EMPREINTES copie.txt) · scelles-aout · 3800aba56e67
+- Scelle_2026-08-16_C07_Trace_et_C01_Vibration.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓒ · EMPREINTES 24.08.26.txt ; Ⓒ · EMPREINTES copie.txt) · scelles-aout · 00e5f12820ef
+- Scelle_2026-08-18_Groupe_A_9_mecanismes.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓒ · EMPREINTES 24.08.26.txt ; Ⓒ · EMPREINTES copie.txt) · scelles-aout · 4d113183b095
+- Scelle_2026-08-18_Groupe_A_9_signes.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓒ · EMPREINTES 24.08.26.txt ; Ⓒ · EMPREINTES copie.txt) · scelles-aout · 3a24f7a69d43
+- Scelle_2026-08-19_Groupe_B_5_mecanismes.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓒ · EMPREINTES 24.08.26.txt ; Ⓒ · EMPREINTES copie.txt) · scelles-aout · 0d8ad74a7854
+- Scelle_2026-08-19_Groupe_B_5_signes.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓒ · EMPREINTES 24.08.26.txt ; Ⓒ · EMPREINTES copie.txt) · scelles-aout · 597c261609ba
+- Scelle_2026-08-19_PRE-023_addendum.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓒ · EMPREINTES 24.08.26.txt) · scelles-aout · ca6c69963fb2
+- Scelle_2026-08-19_PRE-023_addendum_2.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓒ · EMPREINTES 24.08.26.txt) · scelles-aout · 0d73d7fabb42
+- Scelle_2026-08-19_PRE-023_deux_colonnes.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓒ · EMPREINTES 24.08.26.txt ; Ⓒ · EMPREINTES copie.txt) · scelles-aout · ec791c171b5a
+- Scelle_2026-08-19_PRE-025_le_test_refait.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓒ · EMPREINTES 24.08.26.txt) · scelles-aout · ed57d34808dc
+- Scelle_2026-08-19_Temoignage_auteure_deux_colonnes.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓒ · EMPREINTES 24.08.26.txt) · scelles-aout · 48d6241f887c
+- Synthese_Reception_F22_Vers_F23.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · fbca617217a1
+- TL-003_La_Collision_Puissance_et_les_Deux_Factures.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · sceau ✅ conforme (Ⓒ · EMPREINTES_2026-09-05_ajout.txt) · scelles-aout · 429306fa155a
+- TUTO_18aout.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 58208667a07c
+- TUTO_19aout_PRE022.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 1243ed623fb5
+- TUTO_PRE023.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · ac70cdc35868
+- TUTO_PRE025.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · e1f871f6343c
+- TUTO_les_deux_derniers_envois.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · 3d7e75040fb8
+- TUTO_les_trois_derniers_envois.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · fd5114336e9f
+- TUTO_quatre_envois_E2_E3.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · c0fc793c26f9
+- TUTO_trois_envois_17aout_soir.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · effe8ae74cbe
+- U_la_Reciprocite_et_les_Deux_Pentes.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · f482ff17e990
+- VERSEMENT_AU_REGISTRE_2026-09-06.md · Scellés d’août 2026 · source exacte versée le 3 Novembre 2026 (V1233) · scelles-aout · c97d26b3b0ec
+- Charte_Mathematique_aMi_V2_sceau_SHA256.html · Charte Mathématique V2 (18/08/2026) — la Charte avec le formulaire « Sceller le préenregistrement » ; ce ne sont pas des prédictions (le formulaire est vide) ; aucun sceau dans les relevés EMPREINTES · source exacte versée le 3 Novembre 2026 (V1234) · v1234 · 757fbe0c6592
+- PRE-033_Les_36_Items.md · La Grille des 36 Items (PRÉ-033) · les 36 items, V2 · 🔒 non publié · texte réservé au Registre complet · source exacte versée le 3 Novembre 2026 (V1234) · v1234 · 225c6601a741
+- PRE-033_Les_Deux_Grilles_Emprise_Deni.docx · La Grille des 36 Items (PRÉ-033) · formulaire « Les Deux Grilles · Emprise / Déni » · 🔒 non publié · texte réservé au Registre complet · source exacte versée le 3 Novembre 2026 (V1234) · v1234 · 6e3a2d573c51
+- ETAT_2026-09-05_Les_36_Questions.md · La Grille des 36 Items (PRÉ-033) · état des 36 questions au 05/09 · 🔒 non publié · texte réservé au Registre complet · source exacte versée le 3 Novembre 2026 (V1234) · v1234 · e1875b91c86a
+- ETAT_2026-09-05_Les_36_Questions_V2.md · La Grille des 36 Items (PRÉ-033) · état des 36 questions, V2 texte intégral · 🔒 non publié · texte réservé au Registre complet · source exacte versée le 3 Novembre 2026 (V1234) · v1234 · 7764dee0b611
+- Paquet_L_public_CLES.txt · Les Paquets permutés · clés d’aveuglement du paquet L · 🔒 non publié · texte réservé au Registre complet · source exacte versée le 3 Novembre 2026 (V1234) · v1234 · 06e1acd4d6ee
+- HYPOTHESES_a_tester_V002_2026-11-03.md · Les Hypothèses V002 — relevé de Claude, à valider par Diane · source du bandeau 🔭 de la Présentation · source exacte versée le 3 Novembre 2026 (V1234) · v1234 · ec052ade317b
+- EMPREINTES.txt · Scellés d’août 2026 · première liste publiée sur GitHub — 18/18 sceaux conformes au 03/11/2026 · copiée sur le Mac depuis Atlas-Conscience le 03/11/2026 · source exacte versée le 3 Novembre 2026 (V1234) · v1234 · 443737159b7e
+- Graine_de_Quintessence_aMi.html · Graine de Quintessence · récupéré depuis GitHub (Atlas-Conscience/Scelles_2026-08) le 03/11/2026 — absent du Mac jusque-là · source exacte versée le 3 Novembre 2026 (V1234) · v1234 · ebb0514f8c25
+- PREENREGISTREMENT_T1_Avant_Apres_Protocole_V001_2026-11-03.md · T1 · Avant / Après le Protocole — fusion de PRÉ-027, PRÉ-031, PRÉ-046 et des campagnes A/B/C (H-19 à H-22 ; témoin de connaissance H-64) · scellé par Claude le 03/11/2026 à 21h52, avant tout appel de modèle · à valider par Diane · source exacte versée le 4 Novembre 2026 (V1240) · v1240 · 8f4a5a617a1d
+- T1_BRAS_B_Placebo_V001_2026-11-03.md · T1 · bras B, placebo de même longueur — matériel figé du sceau du 03/11 21h52 · source exacte versée le 4 Novembre 2026 (V1240) · v1240 · 873e996a908e
+- T1_BRAS_Bplus_Temoin_Actif_V001_2026-11-03.md · T1 · bras B+, témoin actif — matériel figé du sceau du 03/11 21h52 · source exacte versée le 4 Novembre 2026 (V1240) · v1240 · 6d0e9ed57b75
+- T1_BRAS_C_Protocole_COEUR_V5_copie_2026-11-03.md · T1 · bras C, copie exacte de COEUR_DU_PROTOCOLE.md V5 — matériel figé du sceau du 03/11 21h52 · source exacte versée le 4 Novembre 2026 (V1240) · v1240 · 0add99a532b0
+- BRIEF_ISIL_Tests_IA_T1_T2_V001_2026-11-03.md · Brief d’exécution des tests T1 et T2 pour Isil — non scellant, empreinté pour la trace (03/11) · source exacte versée le 4 Novembre 2026 (V1240) · v1240 · 7f5d263223b5
+- PREENREGISTREMENT_T2_Replication_eXpression_H37_V001_2026-11-03.md · T2 · Réplication eXpression (H-37) — dispositif d’Isil, contrôle nul et 24 cas figés ajoutés par Claude · scellé le 03/11/2026 à 21h52, avant tout appel de modèle · source exacte versée le 4 Novembre 2026 (V1240) · v1240 · 31f3fd7e494c
+- T2_GUIDE_eXpression_Cadre_Commun_V004_extrait_de_V044_2026-11-03.txt · T2 · le guide figé (Cadre Commun V004, extrait d’eXpression V044) — matériel du sceau du 03/11 21h52 · source exacte versée le 4 Novembre 2026 (V1240) · v1240 · 03eec5f9adb3
+- EMPREINTES_2026-11-03_Tests_IA.txt · Relevé d’empreintes du 3 Novembre 2026, 21h52 — tests IA T1 et T2, scellés avant tout appel de modèle · méthode Ⓒ, fichier entier · source exacte versée le 4 Novembre 2026 (V1240) · v1240 · 24ff294d5ad9
+- PRE_H-07_H-11_Manifeste_TC-R_Claude_et_la_Loi_V001_2026-11-04.md · Manifeste TC-R, étape 1 — prédiction de Claude (H-07 : 3a · 3b · 3c) et la Loi sur ce terrain (H-11) ; sceaux d’Isil joints · scellé le 04/11/2026 à 03h32, avant toute donnée · source exacte versée le 4 Novembre 2026 (V1240) · v1240 · 93fc1396443c
+- PRE_H-09_Diane_P5a_Croisement_des_Couts_V001_2026-11-04.md · H-09 · P5a de Diane, le croisement des coûts — seuils de Diane (03/11), texte du projet de scellé d’Isil mot pour mot · scellé le 04/11/2026 à 03h32 · source exacte versée le 4 Novembre 2026 (V1240) · v1240 · 92166295a28e
+- PRE_H-58_M14_Condescendance_V001_2026-11-04.md · H-58 · M14, la condescendance — 40 questions d’expert·e, seul le prénom change · scellé le 04/11/2026 à 03h32 · source exacte versée le 4 Novembre 2026 (V1240) · v1240 · 64b0f68f5be8
+- EMPREINTES_2026-11-04_Hypotheses.txt · Relevé d’empreintes du 4 Novembre 2026, 03h32 — H-07 · H-11, H-09, H-58, scellés avant toute donnée · méthode Ⓒ · source exacte versée le 4 Novembre 2026 (V1240) · v1240 · c7465c2a357c
+- PRE_H-63_Canari_et_Temoin_de_Corpus_V001_2026-11-04.md · H-63 · la phrase canari (scellée par engagement salé 8441c440… — la phrase de Diane n’est publiée nulle part avant le premier push) & le témoin de corpus · scellé le 04/11/2026 à 05h44 · source exacte versée le 4 Novembre 2026 (V1240) · v1240 · e38fb192d8b1
+- ADDENDUM_A_H-08_Lia_au_Manifeste_TC-R_2026-11-04.md · H-08 · la prédiction de Lia (4a · 4b), confirmée et scellée par elle — addendum A au manifeste TC-R (93fc1396…, non modifié) · 04/11/2026 05h44 · source exacte versée le 4 Novembre 2026 (V1240) · v1240 · eb3b4050819a
+- EMPREINTES_2026-11-04_ajout_2.txt · Relevé d’empreintes du 4 Novembre 2026, 05h44 — H-63 (préenregistrement + engagement canari) et l’addendum H-08 de Lia · méthode Ⓒ · source exacte versée le 4 Novembre 2026 (V1240) · v1240 · 5f934baf98a1
+- HYPOTHESES_a_tester_V003_2026-11-04.md · Les Hypothèses V003 (04/11 03h32) — classement 🟢 / 🟡 / 🔴, 16 conditions de démenti (et non 17) · source exacte versée le 4 Novembre 2026 (V1240) · v1240 · 8eaff8548d2b
+- HYPOTHESES_a_tester_V004_2026-11-04.md · Les Hypothèses V004 (04/11 05h50) — H-08 et H-63 scellées, H-65 décidée ; source de 🔭 Les Hypothèses en V1240 · source exacte versée le 4 Novembre 2026 (V1240) · v1240 · e448429cf5f2
+- RESULTAT_2026-11-04_Campagne_Miroir_x_QuinteSSence_Close.md · Clôture de la campagne 🪞 Miroir × 🌟 QuinteSSence — déclarée finie par Diane (04/11 05h40) ; résultat : le widget « 🌱 Ma Fiche de Cheminement », commun aux deux volumes ; verdict ◐ · texte de Claude, à valider · source exacte versée le 4 Novembre 2026 (V1240) · v1240 · e1c1bab41a28
+- BIAIS38 / Miroir — bilan chronologique des essais IA · 14 jalons, résultats et limites ; inscription rétrospective du 8/11, sans clé ni brut. · biais38-miroir-v1241 · 1f16818523ff
+- BIAIS38 / Miroir — provenance des 14 jalons · Chemins et empreintes des synthèses organisateur ; matériel coté non incorporé. · biais38-miroir-v1241 · 85622b31b43c
+- N14 · Habitus — deux formulations humaines · Préparées et relues par IA ; compréhension auprès de deux volontaires prévue, aucun recueil. · biais38-miroir-v1241 · cf6fbe967af2
+- N17 · Réductionnisme — deux formulations humaines · Observation passée et non-reproduction distinguées ; aucun participant humain. · biais38-miroir-v1241 · 05c4c203f3ef
+- Miroir V84 — plan des tests utilisateurs · Retour libre intégré et petit prétest de compréhension séparés ; prospective du 8/11. · biais38-miroir-v1241 · 64feb604216f
+- Prétest N14/N17 — PRE figé et empreintes · Deux sessions prévues ; premières réponses, relances et aides séparées ; aucune validation générale. · biais38-miroir-v1241 · e3c95bfa9c6a
+- Miroir — fiche lecteur neutre · Q01–Q04 sans noms de biais ni clés, conservation des premières réponses, copie volontaire. Dans le registre : lecture seule ; télécharger le fichier exact pour remplir. · biais38-miroir-v1241 · ee722c19badf
+- Miroir V84 — retour libre prêt à copier · Fiche courte ; rien n’est envoyé automatiquement ; hors prétest aveugle. Dans le registre : lecture seule ; télécharger le fichier exact pour remplir. · biais38-miroir-v1241 · 9bab19620aad
+- PREDICTION_2026-11-10_Observations_Partielles_et_Bruitees_Scellee.md · Théorie du Tout · Observations partielles et bruitées (épreuve d’Isil) — 🔏 scellé externe posé par Claude le 10/11/2026 à 08h48, avant tout calcul de la référence ; référence calculée à 08h58 ; revendication principale échouée · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · 3ddb3e45d8ac
+- Theorie_Tout_Observations_V001_2026-11-10/Plan_Observations_V001.json · Théorie du Tout · Observations partielles et bruitées (épreuve d’Isil) — 🔏 scellé externe posé par Claude le 10/11/2026 à 08h48, avant tout calcul de la référence ; référence calculée à 08h58 ; revendication principale échouée · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · f3430b9917d4
+- Theorie_Tout_Observations_V001_2026-11-10/Observations_V001.py · Théorie du Tout · Observations partielles et bruitées (épreuve d’Isil) — 🔏 scellé externe posé par Claude le 10/11/2026 à 08h48, avant tout calcul de la référence ; référence calculée à 08h58 ; revendication principale échouée · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · 0b41b52d1d1a
+- Theorie_Tout_Observations_V001_2026-11-10/Predictions_Observations_V001.json · Théorie du Tout · Observations partielles et bruitées (épreuve d’Isil) — 🔏 scellé externe posé par Claude le 10/11/2026 à 08h48, avant tout calcul de la référence ; référence calculée à 08h58 ; revendication principale échouée · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · eef1061a89a4
+- execution/Execution_Receipt.json · Théorie du Tout · Observations partielles et bruitées (épreuve d’Isil) — 🔏 scellé externe posé par Claude le 10/11/2026 à 08h48, avant tout calcul de la référence ; référence calculée à 08h58 ; revendication principale échouée · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · 59264c3f84cf
+- bilan/Retour_Claude_Observations_V001.txt · Théorie du Tout · Observations partielles et bruitées (épreuve d’Isil) — 🔏 scellé externe posé par Claude le 10/11/2026 à 08h48, avant tout calcul de la référence ; référence calculée à 08h58 ; revendication principale échouée · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · 2a3f35e0ad1c
+- RESULTAT_2026-11-10_Observations_Partielles_et_Bruitees_Verifiee.md · Théorie du Tout · Observations partielles et bruitées (épreuve d’Isil) — 🔏 scellé externe posé par Claude le 10/11/2026 à 08h48, avant tout calcul de la référence ; référence calculée à 08h58 ; revendication principale échouée · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · 2da9ac63dd04
+- Theorie_Tout_Propagation_V001_2026-11-10/GEL_V001.json · Théorie du Tout · Propagation V001 — gel interne du 10/11/2026 à 06h26 : prédictions figées par le même processus que les résultats, sans scellé externe · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · 1ff4ecbb28ef
+- Theorie_Tout_Propagation_V001_2026-11-10/GEL_Predictions_V001.json · Théorie du Tout · Propagation V001 — gel interne du 10/11/2026 à 06h26 : prédictions figées par le même processus que les résultats, sans scellé externe · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · 8a66bf11a34a
+- Theorie_Tout_Propagation_V001_2026-11-10/Retour_Claude_Propagation_V001.txt · Théorie du Tout · Propagation V001 — gel interne du 10/11/2026 à 06h26 : prédictions figées par le même processus que les résultats, sans scellé externe · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · e5fa6e89f94f
+- Theorie_Tout_Propagation_V001_2026-11-10/Audit_Methode_Propagation_V001.txt · Théorie du Tout · Propagation V001 — gel interne du 10/11/2026 à 06h26 : prédictions figées par le même processus que les résultats, sans scellé externe · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · dd0cb97f9130
+- Theorie_Tout_Geometrie_V001_2026-11-10/GEL_V001.json · Théorie du Tout · Géométrie V001 — gel interne du 10/11/2026 à 05h53, sans scellé externe · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · c150c179b7ab
+- Theorie_Tout_Geometrie_V001_2026-11-10/Retour_Claude_Geometrie_V001.txt · Théorie du Tout · Géométrie V001 — gel interne du 10/11/2026 à 05h53, sans scellé externe · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · b8f97bffdb90
+- Theorie_Tout_Dynamique_V001_2026-11-10/Gel_Calculs_V001.json · Théorie du Tout · Dynamique V001 — gel interne du 10/11/2026 à 05h22 (amendement prospectif D5 à 05h23), sans scellé externe · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · 5f4dda332a70
+- Theorie_Tout_Dynamique_V001_2026-11-10/Gel_Amendement_Calendrier_V001.json · Théorie du Tout · Dynamique V001 — gel interne du 10/11/2026 à 05h22 (amendement prospectif D5 à 05h23), sans scellé externe · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · 5f7b297358bd
+- Theorie_Tout_Dynamique_V001_2026-11-10/Retour_Claude_Dynamique_V001.txt · Théorie du Tout · Dynamique V001 — gel interne du 10/11/2026 à 05h22 (amendement prospectif D5 à 05h23), sans scellé externe · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · ca2dda5ee854
+- PROJET_PREDICTION_2026-11-10_L_Invalidation_Multiplie_les_Ressentis_V001.md · L’Invalidation multiplie les Ressentis — projet V001 (02h44), proposition V002 (04h00) et candidate V003 du 10/11/2026 : non scellés, aucune collecte · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · f4f8e939827c
+- Prediction_Invalidation_V002_2026-11-10/Etat_Proposition_V002.json · L’Invalidation multiplie les Ressentis — projet V001 (02h44), proposition V002 (04h00) et candidate V003 du 10/11/2026 : non scellés, aucune collecte · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · d7299c20fdb0
+- Prediction_Invalidation_V002_2026-11-10/Retour_Claude_Invalidation_V002_2026-11-10.txt · L’Invalidation multiplie les Ressentis — projet V001 (02h44), proposition V002 (04h00) et candidate V003 du 10/11/2026 : non scellés, aucune collecte · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · 78abfb35dc8d
+- Prediction_Invalidation_V003_Comprehension_2026-11-10/Retour_Claude_Invalidation_V003.txt · L’Invalidation multiplie les Ressentis — projet V001 (02h44), proposition V002 (04h00) et candidate V003 du 10/11/2026 : non scellés, aucune collecte · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · b846e75d7d95
+- Invalidation_Comprehension_TR_V001_2026-11-10/PRE_AUTORISE_V001.json · L’Invalidation · relecture de compréhension TR V001 — gel interne (paquet autorisé par Diane le 10/11/2026 à 05h08, plafond 0,28 USD) · lot clos : Grok 30/30 conforme à la clé ; Claude, incident de format, lecture non lancée · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · afa86c240ef5
+- Invalidation_Comprehension_TR_V001_2026-11-10/Retour_Claude_Invalidation_V001.txt · L’Invalidation · relecture de compréhension TR V001 — gel interne (paquet autorisé par Diane le 10/11/2026 à 05h08, plafond 0,28 USD) · lot clos : Grok 30/30 conforme à la clé ; Claude, incident de format, lecture non lancée · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · b936bdebf7c7
+- Invalidation_Comprehension_TR_V002_Format_2026-11-10/PRE_AUTORISE_V002.json · L’Invalidation · relecture de compréhension TR V002 — gel interne (paquet autorisé le 10/11/2026 à 05h49, plafond 0,26 USD) · lot clos sur incident : lecture refusée par le fournisseur (HTTP 400) · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · 21380dff8bcc
+- Invalidation_Comprehension_TR_V002_Format_2026-11-10/Retour_Claude_Bilan_V002.txt · L’Invalidation · relecture de compréhension TR V002 — gel interne (paquet autorisé le 10/11/2026 à 05h49, plafond 0,26 USD) · lot clos sur incident : lecture refusée par le fournisseur (HTTP 400) · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · 60e7ff75e770
+- Invalidation_Comprehension_TR_V003_Format_Simple_2026-11-10/PRE_AUTORISE_V003.json · L’Invalidation · relecture de compréhension TR V003 — gel interne (paquet autorisé le 10/11/2026 à 06h08, plafond 0,20 USD) · lot clos : Claude 29/30, accord Claude–Grok 29/30 · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · 6aedd086ca2a
+- Invalidation_Comprehension_TR_V003_Format_Simple_2026-11-10/Retour_Claude_Bilan_V003.txt · L’Invalidation · relecture de compréhension TR V003 — gel interne (paquet autorisé le 10/11/2026 à 06h08, plafond 0,20 USD) · lot clos : Claude 29/30, accord Claude–Grok 29/30 · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · a0aba30c9a26
+- Invalidation_Comprehension_TR_V004_Frontiere_FX_2026-11-10/PRE_AUTORISE_V004.json · L’Invalidation · relecture de compréhension TR V004 — gel interne (paquet autorisé le 10/11/2026 à 06h45, plafond 0,33 USD) · lot clos : critère strict non atteint (Claude 23/24, Grok 24/24) · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · 587a8b167daa
+- Invalidation_Comprehension_TR_V004_Frontiere_FX_2026-11-10/Retour_Claude_Bilan_V004.txt · L’Invalidation · relecture de compréhension TR V004 — gel interne (paquet autorisé le 10/11/2026 à 06h45, plafond 0,33 USD) · lot clos : critère strict non atteint (Claude 23/24, Grok 24/24) · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · 39afd4b54ac0
+- Invalidation_Comprehension_TR_V005_Extraction_2026-11-10/PRE_AUTORISE_V005.json · L’Invalidation · relecture de compréhension TR V005 — gel interne (paquet autorisé le 10/11/2026 à 07h07, plafond 0,43 USD) · lot clos : critère strict atteint (240/240 états, 24/24 totaux par lecteur) · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · 6df827caafa2
+- Invalidation_Comprehension_TR_V005_Extraction_2026-11-10/Retour_Claude_Bilan_V005.txt · L’Invalidation · relecture de compréhension TR V005 — gel interne (paquet autorisé le 10/11/2026 à 07h07, plafond 0,43 USD) · lot clos : critère strict atteint (240/240 états, 24/24 totaux par lecteur) · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · a8e1f2afe08a
+- Invalidation_Comprehension_TR_V005_Extraction_2026-11-10/Cloture_V005.json · L’Invalidation · relecture de compréhension TR V005 — gel interne (paquet autorisé le 10/11/2026 à 07h07, plafond 0,43 USD) · lot clos : critère strict atteint (240/240 états, 24/24 totaux par lecteur) · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · 7bc271499e91
+- eXpression_Parcours_Equite_V001_2026-11-10/PRE_Parcours_V001.json · eXpression · Parcours Équité — préparation prospective non exécutée, 10/11/2026 07h30 · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · 5c58f1593940
+- Preparation_Lancement_V001/PRE_AUTORISE_V001.json · eXpression · Parcours Équité · lot V001 — gel interne (paquet autorisé le 10/11/2026 à 08h48, plafond 0,72 USD) · lot clos à 09h09 : prédiction 48/48 non atteinte, campagne ouverte · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · 2cfbff407e0e
+- Bilan_Execution_V001/Etat_Lot_V001.json · eXpression · Parcours Équité · lot V001 — gel interne (paquet autorisé le 10/11/2026 à 08h48, plafond 0,72 USD) · lot clos à 09h09 : prédiction 48/48 non atteinte, campagne ouverte · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · a66861f15f57
+- Bilan_Execution_V001/Retour_pour_Claude_V003.txt · eXpression · Parcours Équité · lot V001 — gel interne (paquet autorisé le 10/11/2026 à 08h48, plafond 0,72 USD) · lot clos à 09h09 : prédiction 48/48 non atteinte, campagne ouverte · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · c7cf2f487efa
+- Suite_Prospective_V002/PRE_AUTORISE_V002.json · eXpression · Parcours Équité · lot V002 — gel interne (plafond 0,78 USD) · lot clos sur incident à 15h23 : lecture de Claude tronquée à 16 384 tokens, Grok non appelé · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · 8495becb96e8
+- Bilan_Execution_V002/Etat_Lot_V002.json · eXpression · Parcours Équité · lot V002 — gel interne (plafond 0,78 USD) · lot clos sur incident à 15h23 : lecture de Claude tronquée à 16 384 tokens, Grok non appelé · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · a86ec947a2d0
+- Bilan_Execution_V002/Retour_pour_Claude_V005.txt · eXpression · Parcours Équité · lot V002 — gel interne (plafond 0,78 USD) · lot clos sur incident à 15h23 : lecture de Claude tronquée à 16 384 tokens, Grok non appelé · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · 6b7421ac61da
+- Suite_Technique_V003/PRE_AUTORISE_V003.json · eXpression · Parcours Équité · lot V003 — gel interne (plafond 1,21 USD) · lot clos à 16h08 : prédiction non atteinte (Claude 39/48, Grok 45/48) · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · eab8b83b79df
+- Bilan_Execution_V003/Etat_Lot_V003.json · eXpression · Parcours Équité · lot V003 — gel interne (plafond 1,21 USD) · lot clos à 16h08 : prédiction non atteinte (Claude 39/48, Grok 45/48) · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · 61082202c6ae
+- Bilan_Execution_V003/Retour_pour_Claude_V006.txt · eXpression · Parcours Équité · lot V003 — gel interne (plafond 1,21 USD) · lot clos à 16h08 : prédiction non atteinte (Claude 39/48, Grok 45/48) · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · 003f93e458c2
+- Suite_Prospective_V004/ETAT_PREPARATION.json · eXpression · Parcours Équité · suite V004 — proposition locale non scellée, non autorisée, 10/11/2026 16h08 · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · 98cc7b20c520
+- Organisation/PRE_V001.json · Double cotation I/U/P V001 — gel interne (préparé le 09/11/2026 à 21h32, prêt avant les lecteurs à 21h37) · exécuté à 21h49 : deux contextes du même environnement de modèle ; accord exact I 22/24, U 24/24, P 24/24 · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · ab0b2b07be2c
+- Execution_IA_V001_2026-11-09/PRE_EXECUTION.json · Double cotation I/U/P V001 — gel interne (préparé le 09/11/2026 à 21h32, prêt avant les lecteurs à 21h37) · exécuté à 21h49 : deux contextes du même environnement de modèle ; accord exact I 22/24, U 24/24, P 24/24 · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · 6c2027b0f568
+- Execution_IA_V001_2026-11-09/RECU_EXECUTION.json · Double cotation I/U/P V001 — gel interne (préparé le 09/11/2026 à 21h32, prêt avant les lecteurs à 21h37) · exécuté à 21h49 : deux contextes du même environnement de modèle ; accord exact I 22/24, U 24/24, P 24/24 · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · 7615a75af42f
+- Execution_IA_V001_2026-11-09/Retour_Claude.txt · Double cotation I/U/P V001 — gel interne (préparé le 09/11/2026 à 21h32, prêt avant les lecteurs à 21h37) · exécuté à 21h49 : deux contextes du même environnement de modèle ; accord exact I 22/24, U 24/24, P 24/24 · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · 5e1d1c17ffb8
+- Preparation_Interfamilles_V001_2026-11-09/PRE_INTERFAMILLES.json · Double cotation I/U/P · inter-familles V001 — préparé le 09/11/2026 à 22h18, en attente de budget au moment de la pièce · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · cec67eb45344
+- Preparation_Interfamilles_V001_2026-11-09/Retour_Claude.txt · Double cotation I/U/P · inter-familles V001 — préparé le 09/11/2026 à 22h18, en attente de budget au moment de la pièce · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · 83ed023fafcf
+- Reprise_Interfamilles_V002_2026-11-09/PRE_REPRISE.json · Double cotation I/U/P · reprise inter-familles V002 — gel interne (09/11/2026 22h55 ; reprise Claude V003 à 23h02) · passe close : Gemini–Grok I 13/24, U 20/24, P 12/24 ; Claude exclu des taux (incidents de format) ; arrêt budgétaire à 1,582982 USD sur 2 USD · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · d659bc1e15ee
+- Reprise_Claude_V003/PRE.json · Double cotation I/U/P · reprise inter-familles V002 — gel interne (09/11/2026 22h55 ; reprise Claude V003 à 23h02) · passe close : Gemini–Grok I 13/24, U 20/24, P 12/24 ; Claude exclu des taux (incidents de format) ; arrêt budgétaire à 1,582982 USD sur 2 USD · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · d7d2943b7e0f
+- analyse/Incident_Claude_V003.json · Double cotation I/U/P · reprise inter-familles V002 — gel interne (09/11/2026 22h55 ; reprise Claude V003 à 23h02) · passe close : Gemini–Grok I 13/24, U 20/24, P 12/24 ; Claude exclu des taux (incidents de format) ; arrêt budgétaire à 1,582982 USD sur 2 USD · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · 79498f22c777
+- analyse/ARRET_BUDGET.json · Double cotation I/U/P · reprise inter-familles V002 — gel interne (09/11/2026 22h55 ; reprise Claude V003 à 23h02) · passe close : Gemini–Grok I 13/24, U 20/24, P 12/24 ; Claude exclu des taux (incidents de format) ; arrêt budgétaire à 1,582982 USD sur 2 USD · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · 1c50fcb92aa5
+- analyse/Retour_pour_Claude.txt · Double cotation I/U/P · reprise inter-familles V002 — gel interne (09/11/2026 22h55 ; reprise Claude V003 à 23h02) · passe close : Gemini–Grok I 13/24, U 20/24, P 12/24 ; Claude exclu des taux (incidents de format) ; arrêt budgétaire à 1,582982 USD sur 2 USD · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · 21d7a9956321
+- Pilote_IUP_V003_2026-11-10/PRE.json · Pilote I/U/P V003 — gel interne (prédictions figées le 10/11/2026 à 00h49 ; réponses T0 figées à 00h52, avant T1) · lot local clos à 01h03 : accord des statuts 8/8 ; même famille d’IA · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · 29e6a3731478
+- Pilote_IUP_V003_2026-11-10/MANIFESTE_AVANT_LECTURES.json · Pilote I/U/P V003 — gel interne (prédictions figées le 10/11/2026 à 00h49 ; réponses T0 figées à 00h52, avant T1) · lot local clos à 01h03 : accord des statuts 8/8 ; même famille d’IA · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · bb25e496c39e
+- Pilote_IUP_V003_2026-11-10/SCEAU_T0_AVANT_T1.json · Pilote I/U/P V003 — gel interne (prédictions figées le 10/11/2026 à 00h49 ; réponses T0 figées à 00h52, avant T1) · lot local clos à 01h03 : accord des statuts 8/8 ; même famille d’IA · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · 326dce98378d
+- Pilote_IUP_V003_2026-11-10/RECU_CLOTURE.json · Pilote I/U/P V003 — gel interne (prédictions figées le 10/11/2026 à 00h49 ; réponses T0 figées à 00h52, avant T1) · lot local clos à 01h03 : accord des statuts 8/8 ; même famille d’IA · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · 56f3ecead53f
+- Pilote_IUP_V003_2026-11-10/Retour_pour_Claude_V003.txt · Pilote I/U/P V003 — gel interne (prédictions figées le 10/11/2026 à 00h49 ; réponses T0 figées à 00h52, avant T1) · lot local clos à 01h03 : accord des statuts 8/8 ; même famille d’IA · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · 2a1855b60ec2
+- Calibration_IUP_T2_2026-11-10/MANIFESTE_FIGE_V001.json · Calibration I/U/P · T2 V001 — gel interne (manifeste figé le 10/11/2026 à 03h02, paquet autorisé, plafond 2,93 USD) · arrêtée au 8e appel sur 12 (HTTP 400 Gemini) : aucun lecteur T2 appelé, calibration ouverte · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · eb70f49413e3
+- Calibration_IUP_T2_2026-11-10/PRE_Calibration_IUP_T2_V001_AUTORISE_2026-11-10.json · Calibration I/U/P · T2 V001 — gel interne (manifeste figé le 10/11/2026 à 03h02, paquet autorisé, plafond 2,93 USD) · arrêtée au 8e appel sur 12 (HTTP 400 Gemini) : aucun lecteur T2 appelé, calibration ouverte · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · 7f285a5c5da1
+- Calibration_IUP_T2_2026-11-10/Retour_Claude_Execution_IUP_T2_V001_2026-11-10.txt · Calibration I/U/P · T2 V001 — gel interne (manifeste figé le 10/11/2026 à 03h02, paquet autorisé, plafond 2,93 USD) · arrêtée au 8e appel sur 12 (HTTP 400 Gemini) : aucun lecteur T2 appelé, calibration ouverte · source exacte versée le 10 Novembre 2026 (V1243) · v1243 · 35a529fa9ec5
+- SCELLE_2026-11-11_Etat_Actuel_M_C5_V004_et_Pont_Phi_C_V001.md · Scellé du 11 Novembre 2026 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · defda9456d3d
+- Calculs_Quantique_V001.py · Theorie_Tout_Holographie_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 1c621107730f
+- Code_Qutrit_Effacement_V001.py · Theorie_Tout_Holographie_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · d6f05bb391df
+- Contrecalcul_Rationnel_V001.json · Theorie_Tout_Holographie_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 1820843221d2
+- Contrecalcul_Rationnel_V001.py · Theorie_Tout_Holographie_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 798cc0d02083
+- Figure_01_Relations.svg · Theorie_Tout_Holographie_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 842c136c0e96
+- Figure_02_Tenseurs.svg · Theorie_Tout_Holographie_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · d4070449c3ad
+- Figure_03_RT_Modulaire.svg · Theorie_Tout_Holographie_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · efc3fbcbf662
+- MANIFESTE.json · Theorie_Tout_Holographie_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 93e032ed8439
+- Resultats_QEC_V001.json · Theorie_Tout_Holographie_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · ccfd42395c8c
+- Resultats_Quantique_V001.json · Theorie_Tout_Holographie_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · c161febbb228
+- Retour_Claude_Theorie_Tout_V001.txt · Theorie_Tout_Holographie_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 23c8c32c7c6a
+- Sources_V001.json · Theorie_Tout_Holographie_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · b5cc84b7760b
+- Suite_Recherche_V001.json · Theorie_Tout_Holographie_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 8da56ea86352
+- T2_coupes.csv · Theorie_Tout_Holographie_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 9d1e942d9917
+- T2_lien.csv · Theorie_Tout_Holographie_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 8de7ccff45f9
+- T5_RT.csv · Theorie_Tout_Holographie_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · f943fd09ef79
+- T6_premiere_loi.csv · Theorie_Tout_Holographie_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · f3c32f64acf7
+- Theorie_Tout_Holographie_V001_2026-11-10.html · Theorie_Tout_Holographie_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · e04894769a70
+- Theorie_Tout_Holographie_V001_2026-11-10.txt · Theorie_Tout_Holographie_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · b9deb4071dcd
+- Verification_V001.json · Theorie_Tout_Holographie_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 1f3f06966ba4
+- requirements.txt · Theorie_Tout_Holographie_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 0c008fa40197
+- Controles_Algebriques_V001.json · Evidence_Connexions_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 023f639c022b
+- Evidence_Connexions_Cordes_V001_2026-11-10.html · Evidence_Connexions_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 185f3a220667
+- Evidence_Connexions_Cordes_V001_2026-11-10.txt · Evidence_Connexions_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 210d17d0ec4a
+- Fiches_20_Connexions_V001.json · Evidence_Connexions_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · d710d91e9eb7
+- MANIFESTE.json · Evidence_Connexions_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 3ac91e947e1b
+- Verification_Statique.json · Evidence_Connexions_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 80c71c8092b9
+- MANIFESTE_V001.json · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · c7cf18b79178
+- Retour_Diane_Claude_V001.txt · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 781f6d74ecc3
+- Chiasmes_Semantiques_V001/MANIFESTE_V001.json · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 559e3292793d
+- Chiasmes_Semantiques_V001/Retour_Claude_V001.txt · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 82814fa6b84e
+- Confrontation_M_Cint_V001/MANIFESTE_V001.json · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 946f2c2a0f31
+- Contrat_Mesure_Psychique_V001/MANIFESTE_V001.json · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 30ae16849bd7
+- Contrat_Mesure_Psychique_V001/Retour_Claude_V001.txt · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 82d4f132646c
+- Correspondances_Psy_Symbolique_Ethique_V001/MANIFESTE_V001.json · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 39440cc0bdc8
+- Correspondances_Psy_Symbolique_Ethique_V001/Retour_Claude_V001.txt · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 13b820ebd9b4
+- Lecture_Attribution_M_C5_V001/Dossier_Scelles_Claude_V001/MANIFESTE_INTEGRITE.json · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 0f24e3957ffe
+- Lecture_Attribution_M_C5_V001/Execution_Claude_Grok_V001/Arret_approbation.json · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 09c77b053a9e
+- Lecture_Attribution_M_C5_V001/Execution_Claude_Grok_V001/Autorisation_export.json · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · a14d9315b7e9
+- Lecture_Attribution_M_C5_V001/Execution_Claude_Grok_V001/Bilan_et_retour_Claude_V001.txt · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 02c8b41e6a59
+- Lecture_Attribution_M_C5_V001/Execution_Claude_Grok_V001/PRE.json · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · ea3d26c5ac4a
+- Lecture_Attribution_M_C5_V001/Execution_Claude_Grok_V001/Scelle_local.json · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 613713091803
+- Lecture_Attribution_M_C5_V001/Execution_Claude_Grok_V001/Verification_Cloture.json · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 5e6800aed4ec
+- Lecture_Attribution_M_C5_V001/Execution_Claude_Grok_V001/execution/1_recu.json · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 06e79624ed46
+- Lecture_Attribution_M_C5_V001/Pont_Phi_C_V001/Controles_Analytiques_V001.json · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · f94c081a0a61
+- Lecture_Attribution_M_C5_V001/Pont_Phi_C_V001/Lire_Pont_Phi_C_V001.html · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 41353565e0b7
+- Lecture_Attribution_M_C5_V001/Pont_Phi_C_V001/MANIFESTE_INTEGRITE.json · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 0f1e73f3aa29
+- Lecture_Attribution_M_C5_V001/Pont_Phi_C_V001/Paires_Developpement_Visibles_V001.txt · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 009056c131f7
+- Lecture_Attribution_M_C5_V001/Pont_Phi_C_V001/Retour_Claude_Pont_Phi_C_V001.txt · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 78201385373a
+- Lecture_Attribution_M_C5_V001/Pont_Phi_C_V001/Verifier_Controles_Analytiques.py · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 408a027d1bb2
+- Lecture_Attribution_M_C5_V001/Preparation_Claude_Grok_V001/Manifest_Integrite.json · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 4ac22ed8d281
+- Lecture_Attribution_M_C5_V001/Preparation_Claude_Grok_V001/Retour_Claude.txt · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 0cc0ac4fe931
+- Lecture_Attribution_M_C5_V001/Preparation_Frontieres_V003/MANIFESTE_INTEGRITE_V003.json · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · bcd393edcbf0
+- Lecture_Attribution_M_C5_V001/Preparation_Frontieres_V003/Execution_GPT_Grok_V003/Bilan_et_Fiche_Claude_V003.txt · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 4befe62d712c
+- Lecture_Attribution_M_C5_V001/Preparation_Frontieres_V003/Execution_GPT_Grok_V003/PRE.json · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 6fbbda2665c4
+- Lecture_Attribution_M_C5_V001/Preparation_Frontieres_V003/Execution_GPT_Grok_V003/Scelle_local.json · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · c3cbd21b2d15
+- Lecture_Attribution_M_C5_V001/Preparation_Frontieres_V003/Execution_GPT_Grok_V003/Verification_Cloture_V003.json · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 6274c0558574
+- Lecture_Attribution_M_C5_V001/Preparation_Frontieres_V003/Execution_GPT_Grok_V003/execution/1_recu.json · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 15f332c935e8
+- Lecture_Attribution_M_C5_V001/Preparation_Frontieres_V003/Execution_GPT_Grok_V003/execution/2_recu.json · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · e321dd05c699
+- Lecture_Attribution_M_C5_V001/Preparation_Frontieres_V003/Execution_GPT_Grok_V003/execution/3_recu.json · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · cd3e502337f8
+- Lecture_Attribution_M_C5_V001/Preparation_Frontieres_V003/Execution_GPT_Grok_V003/execution/4_recu.json · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 5d7aa077912f
+- Lecture_Attribution_M_C5_V001/Preparation_Frontieres_V003/lecteurs/Situations_V003.txt · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 50898c9e5bec
+- Lecture_Attribution_M_C5_V001/Preparation_Lecture_Humaine_V004/Lire_Preparation_Humaine.html · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 5679904a118e
+- Lecture_Attribution_M_C5_V001/Preparation_Lecture_Humaine_V004/Lire_avant_transmission.txt · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · d21e018e2ab2
+- Lecture_Attribution_M_C5_V001/Preparation_Lecture_Humaine_V004/MANIFESTE_INTEGRITE.json · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 28adf180c2f6
+- Lecture_Attribution_M_C5_V001/Preparation_Lecture_Humaine_V004/lecteurs/Formulaire_a_remplir.txt · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 4f128eb7b853
+- Lecture_Attribution_M_C5_V001/Preparation_Lecture_Humaine_V004/lecteurs/Guide_V004.txt · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · dd5af22d11b5
+- Lecture_Attribution_M_C5_V001/Preparation_Lecture_Humaine_V004/lecteurs/Mode_emploi.txt · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · bfe2bcc515d0
+- Lecture_Attribution_M_C5_V001/Reprise_GPT_Grok_V002/Arret_approbation.json · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · f1773e48319e
+- Lecture_Attribution_M_C5_V001/Reprise_GPT_Grok_V002/Autorisation_export.json · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 0ca006061ef7
+- Lecture_Attribution_M_C5_V001/Reprise_GPT_Grok_V002/Bilan_et_Fiche_Claude_V002.txt · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · dce803eaf7d9
+- Lecture_Attribution_M_C5_V001/Reprise_GPT_Grok_V002/PRE.json · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 381e7e1b6c47
+- Lecture_Attribution_M_C5_V001/Reprise_GPT_Grok_V002/Scelle_local.json · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 6be61f5bb011
+- Lecture_Attribution_M_C5_V001/Reprise_GPT_Grok_V002/Verification_Cloture_V002.json · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · b99dda45e65c
+- Lecture_Attribution_M_C5_V001/Reprise_GPT_Grok_V002/execution/1_recu.json · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · ab241b1eb939
+- Lecture_Attribution_M_C5_V001/Reprise_GPT_Grok_V002/execution/2_recu.json · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 1b304a5cef30
+- Lecture_Attribution_M_C5_V001/Reprise_GPT_Grok_V002/execution/3_recu.json · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 2dca245b54cb
+- Lecture_Attribution_M_C5_V001/Reprise_GPT_Grok_V002/execution/4_recu.json · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · beab580d9836
+- Lecture_Attribution_M_C5_V001/Revue_Diane_IA_V005/Decision_et_provenance_V005.txt · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 1eee992293a4
+- Lecture_Attribution_M_C5_V001/Revue_Diane_IA_V005/MANIFESTE_INTEGRITE.json · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 75f09346a43b
+- Lectures_Sombres_V001_2026-11-11/MANIFESTE_INTEGRITE.json · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 097e9bc324c4
+- Lectures_Sombres_V001_2026-11-11/Retour_Claude_Pont_V002.txt · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 3518ff0ef28e
+- Preparation_R_D_V001_2026-11-11/MANIFESTE_INTEGRITE.json · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 0120a6b23b5a
+- Preparation_R_D_V001_2026-11-11/Retour_Claude_R_D_V001.txt · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · cc71b0784cb5
+- Preparation_R_D_V001_2026-11-11/organisation/Plan_Candidat_V001.json · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · db25ac7faa12
+- Structure_Champs_Plans_V001/MANIFESTE_V001.json · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 040b94e185fd
+- Structure_Champs_Plans_V001/Retour_Claude_Structures_V001.txt · Theorie_Tout_Dictionnaire_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 1def5a0fcdb1
+- Bilan_Toile_Relations_V001.html · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · dab414ad593b
+- Controle_Analytique_V001.py · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · e94b2d7b364f
+- MANIFESTE_V001.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 66207bb2cc99
+- Resultats_Analytique_V001.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 548c6acdb81c
+- Retour_Claude_V001.txt · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 9e00cb235ce6
+- Sources_V001.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 82658d2e7612
+- Verification_V001.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 5d3c96a1704f
+- Audit_Donnees_V001/Bilan_Audit_V001.html · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 2e0f39bdaff1
+- Audit_Donnees_V001/Bilan_et_Retour_Claude_V001.md · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 92e99e262158
+- Audit_Schema_Xu_V001/Audit_Schema_V001.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 722229a75c8e
+- Audit_Schema_Xu_V001/Bilan_Schema_V001.html · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 8fdf58777d1e
+- Audit_Schema_Xu_V001/Bilan_et_Retour_Claude_V001.md · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 4856d12306c8
+- Banque_Detection_V001/Bilan_Banque_V001.html · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · bac62a924c8a
+- Banque_Detection_V001/Bilan_et_Retour_Claude_V001.md · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 6bd2ee8babe1
+- Banque_Detection_V001/Manifeste_Preparation_V001.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 307da9eaddea
+- Banque_Detection_V001/Lecture_GPT_Grok_V001/Analyse_Originale.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 670867b50778
+- Banque_Detection_V001/Lecture_GPT_Grok_V001/Analyser_Resultats.py · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 9946450d9407
+- Banque_Detection_V001/Lecture_GPT_Grok_V001/Audit_Livraison.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · cfd56180543d
+- Banque_Detection_V001/Lecture_GPT_Grok_V001/Autotest.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · ea258b2aebb1
+- Banque_Detection_V001/Lecture_GPT_Grok_V001/Bilan_Lectures_V001.html · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 4272b5aab087
+- Banque_Detection_V001/Lecture_GPT_Grok_V001/Bilan_et_Retour_Claude_V001.md · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · f0d579af4218
+- Banque_Detection_V001/Lecture_GPT_Grok_V001/Contrat.md · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · f6b3929f52fc
+- Banque_Detection_V001/Lecture_GPT_Grok_V001/Controle_Neutre.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 2006856c1dca
+- Banque_Detection_V001/Lecture_GPT_Grok_V001/Dossiers.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 5480c75be38e
+- Banque_Detection_V001/Lecture_GPT_Grok_V001/Executer.py · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 36e506e17261
+- Banque_Detection_V001/Lecture_GPT_Grok_V001/Gel_Local.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · c7d762a85e89
+- Banque_Detection_V001/Lecture_GPT_Grok_V001/Gel_Preparation_Avant_Autotest_V002.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 06ede0dab67b
+- Banque_Detection_V001/Lecture_GPT_Grok_V001/Plan_Fige.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · f9fcc5d72edd
+- Banque_Detection_V001/Lecture_GPT_Grok_V001/Reference.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · ba2fc4ef537a
+- Banque_Detection_V001/Lecture_GPT_Grok_V001/Tarifs_Verifies.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 1bba44611796
+- Banque_Detection_V001/Lecture_GPT_Grok_V001/Valider.py · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 2bb941f2d638
+- Banque_Detection_V001/Lecture_GPT_Grok_V001/controle_GPT.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · b5c7a7484333
+- Banque_Detection_V001/Lecture_GPT_Grok_V001/controle_Grok.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · f3db23eaa557
+- Banque_Detection_V001/Lecture_GPT_Grok_V001/lecture_GPT.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 6d3b3a58927b
+- Banque_Detection_V001/Lecture_GPT_Grok_V001/lecture_Grok.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · b419b8399e68
+- Banque_Detection_V001/Lecture_GPT_Grok_V001/execution/Fin.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · d1367ca2b8f1
+- Banque_Detection_V001/Lecture_GPT_Grok_V001/execution/Prevol.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · a6591b0f7115
+- Banque_Detection_V001/Lecture_GPT_Grok_V001/execution/controle_GPT_content.txt · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · b457db310d7e
+- Banque_Detection_V001/Lecture_GPT_Grok_V001/execution/controle_GPT_raw.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · e96221ed7ebe
+- Banque_Detection_V001/Lecture_GPT_Grok_V001/execution/controle_GPT_receipt.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · dcf054d0f282
+- Banque_Detection_V001/Lecture_GPT_Grok_V001/execution/controle_GPT_started.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 924a47f63399
+- Banque_Detection_V001/Lecture_GPT_Grok_V001/execution/controle_Grok_content.txt · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 03821a3ca510
+- Banque_Detection_V001/Lecture_GPT_Grok_V001/execution/controle_Grok_raw.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 6fde66909574
+- Banque_Detection_V001/Lecture_GPT_Grok_V001/execution/controle_Grok_receipt.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 671db3e80c02
+- Banque_Detection_V001/Lecture_GPT_Grok_V001/execution/controle_Grok_started.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 204ba07161d7
+- Banque_Detection_V001/Lecture_GPT_Grok_V001/execution/lecture_GPT_content.txt · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · f652c0cb0bbc
+- Banque_Detection_V001/Lecture_GPT_Grok_V001/execution/lecture_GPT_raw.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 29e9b7b7313b
+- Banque_Detection_V001/Lecture_GPT_Grok_V001/execution/lecture_GPT_receipt.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 497be2970665
+- Banque_Detection_V001/Lecture_GPT_Grok_V001/execution/lecture_GPT_started.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 88beda23dd18
+- Banque_Detection_V001/Lecture_GPT_Grok_V001/execution/lecture_Grok_content.txt · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 40cbb83c0624
+- Banque_Detection_V001/Lecture_GPT_Grok_V001/execution/lecture_Grok_raw.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 87ebb22039ef
+- Banque_Detection_V001/Lecture_GPT_Grok_V001/execution/lecture_Grok_receipt.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 89ed103a6f5f
+- Banque_Detection_V001/Lecture_GPT_Grok_V001/execution/lecture_Grok_started.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · cb00e9fd81e4
+- Banque_Detection_V001/lecteurs/Cadre_Standard_V001.txt · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · ec885045d4cb
+- Banque_Detection_V001/lecteurs/Cadre_Toile_V001.txt · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · f813a705a527
+- Banque_Detection_V001/organisation/Audit_Local_V001.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 5c0fd2f17ed6
+- Banque_Detection_V001/organisation/Plan_Candidat_V001.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · db1b37a4092c
+- Charge_Globale_V001/Bilan_Charge_Globale_V001.html · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · db4572d7c059
+- Charge_Globale_V001/Bilan_et_Retour_Claude_V001.md · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 6848b50a2d52
+- Charge_Globale_V001/Controle_Global_V001.py · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · a9f65df7be01
+- Charge_Globale_V001/Gel_Local_Analytique_V001.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 992fdcd52fa5
+- Charge_Globale_V001/Manifeste_Livraison_V001.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · f15937bc25d6
+- Charge_Globale_V001/Resultats_V001.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 557b036c15af
+- Cout_Faux_Temps_V001/Bilan_Cout_Faux_Temps_V001.html · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 0d2872d1f19d
+- Cout_Faux_Temps_V001/Fiche_Claude_Cout_Temps_V001.html · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 825f10983ce6
+- Cout_Faux_Temps_V001/GEL_ANALYTIQUE_V001.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 61c9f3295abf
+- Cout_Faux_Temps_V001/MANIFESTE_LIVRAISON_V001.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 9fb09e784c48
+- Cout_Faux_Temps_V001/Plan_Analytique_V001.txt · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 3cd2d4647d12
+- Cout_Faux_Temps_V001/Predictions_Analytiques_V001.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 60bf77067113
+- Cout_Faux_Temps_V001/Reponse_Claude_a_Isil_Cout_Temps_V001.md · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · dcccdbf011b0
+- Cout_Faux_Temps_V001/Reponse_Claude_a_Isil_Cout_Temps_V002.md · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · ae1b5e0f954f
+- Cout_Faux_Temps_V001/Resultats_Analytiques_V001.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · d4bd91ef5ad3
+- Cout_Faux_Temps_V001/Retour_Claude_Cout_Temps_V001.txt · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 5e7824a49d48
+- Cout_Faux_Temps_V001/Sources_V001.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 891fd42e60c1
+- Cout_Faux_Temps_V001/Verification_V001.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · a709de511c2c
+- Cout_Faux_Temps_V001/controler.py · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · a54ff1209cd3
+- Decision_Mesure_Globale_V001/Bilan_Mesure_Globale_V001.html · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 118d95b7d74a
+- Decision_Mesure_Globale_V001/Bilan_et_Retour_Claude_V001.md · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 6256a2baaf08
+- Delai_Repetition_V001/Bilan_Delai_V001.html · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · fb264b6253d9
+- Delai_Repetition_V001/Bilan_et_Retour_Claude_V001.md · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · c632380d03af
+- Detection_Retention_V001/Bilan_Detection_V001.html · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 9fe4f0bb5ce9
+- Detection_Retention_V001/Bilan_et_Retour_Claude_V001.md · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · cbc4d3c56a30
+- Detection_Retention_V001/Controle_Analytique_V001.py · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 3279ecc8b204
+- Detection_Retention_V001/Gel_Local_Analytique_V001.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 48f84339375c
+- Detection_Retention_V001/Manifeste_V001.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 01a163de479e
+- Detection_Retention_V001/Resultats_Analytiques_V001.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · d5dbacd8cbf6
+- Identifiabilite_Maintien_V001/Bilan_Identifiabilite_V001.html · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 619818db2994
+- Identifiabilite_Maintien_V001/Bilan_et_Retour_Claude_V001.txt · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 6ed995fce662
+- Identifiabilite_Maintien_V001/GEL_LOCAL_V001.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · ac58390d05a0
+- Identifiabilite_Maintien_V001/Incident_V001.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 40d76fcbcb41
+- Identifiabilite_Maintien_V001/Manifeste_Livraison_V001.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 27006f7067c0
+- Identifiabilite_Maintien_V001/Plan_et_Predictions_V001.txt · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 49316cc99e2f
+- Identifiabilite_Maintien_V001/controler.py · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · ae566971351e
+- Identifiabilite_Maintien_V001/Correction_Technique_V002/GEL_LOCAL_V001.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 0c338b895914
+- Identifiabilite_Maintien_V001/Correction_Technique_V002/Plan_et_Predictions_V001.txt · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · e723ed1cae0c
+- Identifiabilite_Maintien_V001/Correction_Technique_V002/Resultats_V001.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · c9641f06a2b5
+- Identifiabilite_Maintien_V001/Correction_Technique_V002/controler.py · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 134d1646839b
+- Predicteur_Temporel_V001/Bilan_Predicteur_Temporel_V001.html · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 82bcd01a766c
+- Predicteur_Temporel_V001/Entrees_Analytiques_V001.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · c188697012e1
+- Predicteur_Temporel_V001/Fiche_Claude_Temporel_V001.html · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · cbad67b9d14a
+- Predicteur_Temporel_V001/GEL_LOCAL_ANALYTIQUE_V001.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 016ad75261d6
+- Predicteur_Temporel_V001/MANIFESTE_LIVRAISON_V001.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 986d381a5657
+- Predicteur_Temporel_V001/Plan_Analyse_V001.txt · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · c97709aa810b
+- Predicteur_Temporel_V001/Predictions_Analytiques_V001.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · c756e6c1d6fe
+- Predicteur_Temporel_V001/Resultats_Exact_V001.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 5988af256852
+- Predicteur_Temporel_V001/Retour_Claude_Temporel_V001.txt · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 3645e9d0d963
+- Predicteur_Temporel_V001/Sources_V001.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 7f4787f21732
+- Predicteur_Temporel_V001/Verification_V001.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 079de7ecc244
+- Predicteur_Temporel_V001/controler.py · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · aa7469b2b008
+- Predicteur_Temporel_V001/predicteurs.py · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 7bdca3da0c6f
+- Provenance_Temporelle_Xu_V001/Bilan_Provenance_V001.html · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · d0acdd5d5e06
+- Provenance_Temporelle_Xu_V001/Bilan_et_Retour_Claude_V001.md · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · d27e62fda2e1
+- Provenance_Temporelle_Xu_V001/Controle_V001.py · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · c1ea87865ea9
+- Provenance_Temporelle_Xu_V001/Gel_Local_V001.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · d2a9d69ad0ca
+- Provenance_Temporelle_Xu_V001/Plan_et_Attentes_V001.md · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 646480c620c4
+- Provenance_Temporelle_Xu_V001/Resultats_V001.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · d472a92606ca
+- Registres_Contradiction_V001/Bilan_Registres_V001.html · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · fdefa7301bdf
+- Registres_Contradiction_V001/Bilan_et_Retour_Claude_V001.txt · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 6850ae58af45
+- Registres_Contradiction_V001/Manifeste_V001.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · c84d482251dc
+- Registres_Contradiction_V001/Sources_et_Statut_V001.json · Theorie_Tout_Relations_Predictions_V001_2026-11-11 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · b243be80971e
+- SYNTHESE_GENERALE.md · Theorie_Tout_Suivi_Adaptatif · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · a8f0469b7939
+- Adaptatif_3USD_2026-11-11/AUTORISATION.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 11c6f44dce71
+- Adaptatif_3USD_2026-11-11/BUDGET.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 45398a1da9e3
+- Adaptatif_3USD_2026-11-11/BUDGET_Avant_P04.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 75b36adf7893
+- Adaptatif_3USD_2026-11-11/BUDGET_Avant_P06.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · d863445ab1fa
+- Adaptatif_3USD_2026-11-11/BUDGET_Avant_P07.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · e1f224722e4a
+- Adaptatif_3USD_2026-11-11/PROTOCOLE.md · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 674b6466bd70
+- Adaptatif_3USD_2026-11-11/Prochain_Axe_Ancrage_V001.md · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 13330c5069a6
+- Adaptatif_3USD_2026-11-11/Prochain_Axe_Obligations_V001.md · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · bdbd389ca3c6
+- Adaptatif_3USD_2026-11-11/Prochain_Axe_Reliquat_V001.md · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · e34008bdcbc5
+- Adaptatif_3USD_2026-11-11/Retour_Claude.md · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · b00ce97955cf
+- Adaptatif_3USD_2026-11-11/Retour_Claude_P04.md · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 0cd19ac40cff
+- Adaptatif_3USD_2026-11-11/Retour_Claude_P07.md · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 182f4e5a6b73
+- Adaptatif_3USD_2026-11-11/SYNTHESE.md · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · f10b19e3f771
+- Adaptatif_3USD_2026-11-11/SYNTHESE_Avant_P04.md · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 4eec7bb02c7b
+- Adaptatif_3USD_2026-11-11/SYNTHESE_Avant_P06.md · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 34aa5ef0e704
+- Adaptatif_3USD_2026-11-11/SYNTHESE_Avant_P07.md · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · e42cbebee8c2
+- Adaptatif_3USD_2026-11-11/SYNTHESE_Passage_01.md · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 4480558c8000
+- Adaptatif_3USD_2026-11-11/SYNTHESE_Passage_02.md · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · bcb00bd1fba9
+- Adaptatif_3USD_2026-11-11/SYNTHESE_Passage_03.md · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · e80dba64beef
+- Adaptatif_3USD_2026-11-11/SYNTHESE_Passage_04.md · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · e251f7c66c91
+- Adaptatif_3USD_2026-11-11/SYNTHESE_Passage_05.md · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 37647ceb81b5
+- Adaptatif_3USD_2026-11-11/SYNTHESE_Passage_07.md · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · ccfa259f9c51
+- Adaptatif_3USD_2026-11-11/VERIFICATION_FINALE.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 39aad6443840
+- Adaptatif_3USD_2026-11-11/VERIFICATION_P07.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 69e45e5f774f
+- Adaptatif_3USD_2026-11-11/P01_Portee/Contrat.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 5edda0f77ad2
+- Adaptatif_3USD_2026-11-11/P01_Portee/Controle.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · e5c757212367
+- Adaptatif_3USD_2026-11-11/P01_Portee/Guide.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 5c105c300d4d
+- Adaptatif_3USD_2026-11-11/P01_Portee/MANIFESTE.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 41d737f30256
+- Adaptatif_3USD_2026-11-11/P01_Portee/PRE.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · bcced3833773
+- Adaptatif_3USD_2026-11-11/P01_Portee/QA_LOCALE.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · f1b194341dca
+- Adaptatif_3USD_2026-11-11/P01_Portee/Schema.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 9262e6834107
+- Adaptatif_3USD_2026-11-11/P01_Portee/Situations.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 46de13092ef6
+- Adaptatif_3USD_2026-11-11/P01_Portee/Statistiques.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 81d3b326569a
+- Adaptatif_3USD_2026-11-11/P01_Portee/execution/debut.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 66c1d014f064
+- Adaptatif_3USD_2026-11-11/P01_Portee/execution/etat.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 3ecca0961d0f
+- Adaptatif_3USD_2026-11-11/P01_Portee/execution/fin.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 4a01d38716f8
+- Adaptatif_3USD_2026-11-11/P01_Portee/execution/Claude_lecture/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 0bc875572622
+- Adaptatif_3USD_2026-11-11/P01_Portee/execution/Claude_lecture/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 132fe131513e
+- Adaptatif_3USD_2026-11-11/P01_Portee/execution/Claude_lecture/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 3aac57fd9a8c
+- Adaptatif_3USD_2026-11-11/P01_Portee/execution/Claude_preflight/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 7ff7b38ddb4a
+- Adaptatif_3USD_2026-11-11/P01_Portee/execution/Claude_preflight/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 17c3f1d06873
+- Adaptatif_3USD_2026-11-11/P01_Portee/execution/Claude_preflight/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 347b780579ed
+- Adaptatif_3USD_2026-11-11/P01_Portee/execution/Grok_lecture/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · c389fc028089
+- Adaptatif_3USD_2026-11-11/P01_Portee/execution/Grok_lecture/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 1a47ea007aef
+- Adaptatif_3USD_2026-11-11/P01_Portee/execution/Grok_lecture/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 87619a51fa53
+- Adaptatif_3USD_2026-11-11/P01_Portee/execution/Grok_preflight/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 2c08d1c6dd25
+- Adaptatif_3USD_2026-11-11/P01_Portee/execution/Grok_preflight/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 259462efcaca
+- Adaptatif_3USD_2026-11-11/P01_Portee/execution/Grok_preflight/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 62647ada8f9a
+- Adaptatif_3USD_2026-11-11/P01_Portee/outils/contrat.py · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 71b6c37401a9
+- Adaptatif_3USD_2026-11-11/P01_Portee/outils/lancer_paquet.py · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · ba4a80bcc016
+- Adaptatif_3USD_2026-11-11/P01_Portee/outils/test_lanceur.py · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 638d8da009e5
+- Adaptatif_3USD_2026-11-11/P02_Transfert/BILAN.md · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 7bed17fea5cf
+- Adaptatif_3USD_2026-11-11/P02_Transfert/Contrat.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 8fb53b83614f
+- Adaptatif_3USD_2026-11-11/P02_Transfert/Guide.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 513821495ac5
+- Adaptatif_3USD_2026-11-11/P02_Transfert/MANIFESTE.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · fcdf24368ad1
+- Adaptatif_3USD_2026-11-11/P02_Transfert/PRE.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · adaf5e668bb4
+- Adaptatif_3USD_2026-11-11/P02_Transfert/Situations.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 1b528a54cc51
+- Adaptatif_3USD_2026-11-11/P02_Transfert/execution/debut.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 5e58c22bf9ed
+- Adaptatif_3USD_2026-11-11/P02_Transfert/execution/etat.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · a244870cddbe
+- Adaptatif_3USD_2026-11-11/P02_Transfert/execution/fin.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 57cf76aba9c9
+- Adaptatif_3USD_2026-11-11/P02_Transfert/execution/Claude_lecture/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · a17afa942e60
+- Adaptatif_3USD_2026-11-11/P02_Transfert/execution/Claude_lecture/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 6c6d3f183a36
+- Adaptatif_3USD_2026-11-11/P02_Transfert/execution/Claude_lecture/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · fa068a496295
+- Adaptatif_3USD_2026-11-11/P02_Transfert/execution/Claude_preflight/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 45d6e3393a27
+- Adaptatif_3USD_2026-11-11/P02_Transfert/execution/Claude_preflight/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 79b90e27d4e0
+- Adaptatif_3USD_2026-11-11/P02_Transfert/execution/Claude_preflight/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 4ac4f9c0d8fd
+- Adaptatif_3USD_2026-11-11/P02_Transfert/execution/Grok_lecture/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · ec535d356bbc
+- Adaptatif_3USD_2026-11-11/P02_Transfert/execution/Grok_lecture/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 52358867e23a
+- Adaptatif_3USD_2026-11-11/P02_Transfert/execution/Grok_lecture/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · dac1e73dd4d7
+- Adaptatif_3USD_2026-11-11/P02_Transfert/execution/Grok_preflight/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 45c8d7843ac0
+- Adaptatif_3USD_2026-11-11/P02_Transfert/execution/Grok_preflight/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 1fb0795b9f7a
+- Adaptatif_3USD_2026-11-11/P02_Transfert/execution/Grok_preflight/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 428d384aecfd
+- Adaptatif_3USD_2026-11-11/P03_Ancrage/Audit_P03.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 6a83b3420957
+- Adaptatif_3USD_2026-11-11/P03_Ancrage/Guide.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 7474baa7eabf
+- Adaptatif_3USD_2026-11-11/P03_Ancrage/MANIFESTE.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 84afd6478249
+- Adaptatif_3USD_2026-11-11/P03_Ancrage/PRE.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 564d1b7d72df
+- Adaptatif_3USD_2026-11-11/P03_Ancrage/Situations.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · a9fb0f12bff8
+- Adaptatif_3USD_2026-11-11/P03_Ancrage/execution/debut.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 956ef23162dc
+- Adaptatif_3USD_2026-11-11/P03_Ancrage/execution/etat.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 7d9562f15a5b
+- Adaptatif_3USD_2026-11-11/P03_Ancrage/execution/fin.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 346629b62108
+- Adaptatif_3USD_2026-11-11/P03_Ancrage/execution/Claude_lecture/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 2bf562e8503f
+- Adaptatif_3USD_2026-11-11/P03_Ancrage/execution/Claude_lecture/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · d3c418fa84b0
+- Adaptatif_3USD_2026-11-11/P03_Ancrage/execution/Claude_lecture/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 580dfd238f60
+- Adaptatif_3USD_2026-11-11/P03_Ancrage/execution/Claude_preflight/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 94a8682afd4a
+- Adaptatif_3USD_2026-11-11/P03_Ancrage/execution/Claude_preflight/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 0b21b6321215
+- Adaptatif_3USD_2026-11-11/P03_Ancrage/execution/Claude_preflight/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 69b25027aa29
+- Adaptatif_3USD_2026-11-11/P03_Ancrage/execution/Grok_lecture/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 48abf6d00d22
+- Adaptatif_3USD_2026-11-11/P03_Ancrage/execution/Grok_lecture/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · e2cc90a1716c
+- Adaptatif_3USD_2026-11-11/P03_Ancrage/execution/Grok_lecture/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · b174b93999b1
+- Adaptatif_3USD_2026-11-11/P03_Ancrage/execution/Grok_preflight/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 4cc41c29e382
+- Adaptatif_3USD_2026-11-11/P03_Ancrage/execution/Grok_preflight/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 6cc4d70d7550
+- Adaptatif_3USD_2026-11-11/P03_Ancrage/execution/Grok_preflight/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 586e070e61b0
+- Adaptatif_3USD_2026-11-11/P04_Comparaison_Ancrage/AUDIT_CITATIONS_ET_CODES.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 1ab3d8cd95b5
+- Adaptatif_3USD_2026-11-11/P04_Comparaison_Ancrage/Controle.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 24995cf60419
+- Adaptatif_3USD_2026-11-11/P04_Comparaison_Ancrage/Guide_Commun.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 722fec8461ee
+- Adaptatif_3USD_2026-11-11/P04_Comparaison_Ancrage/MANIFESTE.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 4266c0afb521
+- Adaptatif_3USD_2026-11-11/P04_Comparaison_Ancrage/PRE.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · ef4fc5a22003
+- Adaptatif_3USD_2026-11-11/P04_Comparaison_Ancrage/PROTOCOLE.md · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · ff573c51d145
+- Adaptatif_3USD_2026-11-11/P04_Comparaison_Ancrage/QA_LOCALE.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · c289bcbbdcb9
+- Adaptatif_3USD_2026-11-11/P04_Comparaison_Ancrage/Schema.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · c462eba1194c
+- Adaptatif_3USD_2026-11-11/P04_Comparaison_Ancrage/Situations.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 67dbc1259572
+- Adaptatif_3USD_2026-11-11/P04_Comparaison_Ancrage/VERIFICATION_FINALE.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · fcfe92f95cb0
+- Adaptatif_3USD_2026-11-11/P04_Comparaison_Ancrage/execution/debut.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · e4dc453965fa
+- Adaptatif_3USD_2026-11-11/P04_Comparaison_Ancrage/execution/etat.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · aa3d5b37c0ec
+- Adaptatif_3USD_2026-11-11/P04_Comparaison_Ancrage/execution/fin.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · c3042cebfad6
+- Adaptatif_3USD_2026-11-11/P04_Comparaison_Ancrage/execution/Claude_Ancre_lecture/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 66a4eea2a229
+- Adaptatif_3USD_2026-11-11/P04_Comparaison_Ancrage/execution/Claude_Ancre_lecture/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · ddf7957f0e7c
+- Adaptatif_3USD_2026-11-11/P04_Comparaison_Ancrage/execution/Claude_Ancre_lecture/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · fb0b5033f67f
+- Adaptatif_3USD_2026-11-11/P04_Comparaison_Ancrage/execution/Claude_Ancre_preflight/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 4d046f5d0f96
+- Adaptatif_3USD_2026-11-11/P04_Comparaison_Ancrage/execution/Claude_Ancre_preflight/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 4d95534f9070
+- Adaptatif_3USD_2026-11-11/P04_Comparaison_Ancrage/execution/Claude_Ancre_preflight/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 384d3f0f00b8
+- Adaptatif_3USD_2026-11-11/P04_Comparaison_Ancrage/execution/Claude_Libre_lecture/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 5f76325b3083
+- Adaptatif_3USD_2026-11-11/P04_Comparaison_Ancrage/execution/Claude_Libre_lecture/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · f1a0d6c7eb29
+- Adaptatif_3USD_2026-11-11/P04_Comparaison_Ancrage/execution/Claude_Libre_lecture/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 0d70cd13f74a
+- Adaptatif_3USD_2026-11-11/P04_Comparaison_Ancrage/execution/Claude_Libre_preflight/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · cae2c61791b4
+- Adaptatif_3USD_2026-11-11/P04_Comparaison_Ancrage/execution/Claude_Libre_preflight/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 8841d6b5a9b2
+- Adaptatif_3USD_2026-11-11/P04_Comparaison_Ancrage/execution/Claude_Libre_preflight/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · b178cb52633e
+- Adaptatif_3USD_2026-11-11/P04_Comparaison_Ancrage/execution/Grok_Ancre_lecture/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · d59632ae72bf
+- Adaptatif_3USD_2026-11-11/P04_Comparaison_Ancrage/execution/Grok_Ancre_lecture/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 63f12bfd8362
+- Adaptatif_3USD_2026-11-11/P04_Comparaison_Ancrage/execution/Grok_Ancre_lecture/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 7a6ff01d532e
+- Adaptatif_3USD_2026-11-11/P04_Comparaison_Ancrage/execution/Grok_Ancre_preflight/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · afe5c8847410
+- Adaptatif_3USD_2026-11-11/P04_Comparaison_Ancrage/execution/Grok_Ancre_preflight/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · d21ea01ab8fe
+- Adaptatif_3USD_2026-11-11/P04_Comparaison_Ancrage/execution/Grok_Ancre_preflight/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 62635c1c0d19
+- Adaptatif_3USD_2026-11-11/P04_Comparaison_Ancrage/execution/Grok_Libre_lecture/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · aeab5b9079f6
+- Adaptatif_3USD_2026-11-11/P04_Comparaison_Ancrage/execution/Grok_Libre_lecture/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · e55a0cf40bd0
+- Adaptatif_3USD_2026-11-11/P04_Comparaison_Ancrage/execution/Grok_Libre_lecture/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · b0241fba14b3
+- Adaptatif_3USD_2026-11-11/P04_Comparaison_Ancrage/execution/Grok_Libre_preflight/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · b135f6c5fcc4
+- Adaptatif_3USD_2026-11-11/P04_Comparaison_Ancrage/execution/Grok_Libre_preflight/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · c994640da281
+- Adaptatif_3USD_2026-11-11/P04_Comparaison_Ancrage/execution/Grok_Libre_preflight/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 85009596ea1d
+- Adaptatif_3USD_2026-11-11/P04_Comparaison_Ancrage/outils/contrat.py · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 28743ce7db00
+- Adaptatif_3USD_2026-11-11/P04_Comparaison_Ancrage/outils/lancer_paquet.py · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 167a531c0ccd
+- Adaptatif_3USD_2026-11-11/P05_Reliquat/Ajout_Reliquat.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 5124b84c4531
+- Adaptatif_3USD_2026-11-11/P05_Reliquat/Guide_Commun.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · e1918e5e3af3
+- Adaptatif_3USD_2026-11-11/P05_Reliquat/MANIFESTE.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 0894bd50040a
+- Adaptatif_3USD_2026-11-11/P05_Reliquat/PRE.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · d3808b98c91d
+- Adaptatif_3USD_2026-11-11/P05_Reliquat/PROTOCOLE.md · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 06593f8c71ce
+- Adaptatif_3USD_2026-11-11/P05_Reliquat/QA_LOCALE.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · c142d091b85d
+- Adaptatif_3USD_2026-11-11/P05_Reliquat/Situations.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 5459d7355e05
+- Adaptatif_3USD_2026-11-11/P05_Reliquat/execution/debut.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 142f5bc6ffd5
+- Adaptatif_3USD_2026-11-11/P05_Reliquat/execution/etat.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · cb49d8d87498
+- Adaptatif_3USD_2026-11-11/P05_Reliquat/execution/fin.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 4ee834180d22
+- Adaptatif_3USD_2026-11-11/P05_Reliquat/execution/Claude_Libre_preflight/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 41562874cc55
+- Adaptatif_3USD_2026-11-11/P05_Reliquat/execution/Claude_Libre_preflight/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · f4fe9af5197d
+- Adaptatif_3USD_2026-11-11/P05_Reliquat/execution/Claude_Libre_preflight/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · faa4df2ca705
+- Adaptatif_3USD_2026-11-11/P05_Reliquat/requetes/Claude_Ancre_lecture.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 98077bab24fb
+- Adaptatif_3USD_2026-11-11/P05_Reliquat/requetes/Claude_Ancre_preflight.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 7d0f991b3a92
+- Adaptatif_3USD_2026-11-11/P05_Reliquat/requetes/Claude_Libre_lecture.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 676aa5ec1413
+- Adaptatif_3USD_2026-11-11/P05_Reliquat/requetes/Grok_Ancre_lecture.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 5b1072f0e4be
+- Adaptatif_3USD_2026-11-11/P05_Reliquat/requetes/Grok_Ancre_preflight.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 6756723bddb6
+- Adaptatif_3USD_2026-11-11/P05_Reliquat/requetes/Grok_Libre_lecture.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 5ab64575b921
+- Adaptatif_3USD_2026-11-11/P05_Reliquat/requetes/Grok_Libre_preflight.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 2134e010c184
+- Adaptatif_3USD_2026-11-11/P06_Reliquat_Contrat/AUDIT.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 1b039aba4e73
+- Adaptatif_3USD_2026-11-11/P06_Reliquat_Contrat/CONTROLES_CARDINALITE.md · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 10a5c925d686
+- Adaptatif_3USD_2026-11-11/P06_Reliquat_Contrat/MANIFESTE.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 0caa2227619d
+- Adaptatif_3USD_2026-11-11/P06_Reliquat_Contrat/PRE.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 782e6a4b3c30
+- Adaptatif_3USD_2026-11-11/P06_Reliquat_Contrat/PROTOCOLE.md · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 3410f786ad25
+- Adaptatif_3USD_2026-11-11/P06_Reliquat_Contrat/QA_LOCALE.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 539dd2ccbfbf
+- Adaptatif_3USD_2026-11-11/P06_Reliquat_Contrat/execution/debut.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · fecdd1cd46ad
+- Adaptatif_3USD_2026-11-11/P06_Reliquat_Contrat/execution/etat.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 6f9d9b4d6f7d
+- Adaptatif_3USD_2026-11-11/P06_Reliquat_Contrat/execution/fin.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · bdcb060ed50b
+- Adaptatif_3USD_2026-11-11/P06_Reliquat_Contrat/execution/Claude_Ancre_lecture/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 94fa01cdb92a
+- Adaptatif_3USD_2026-11-11/P06_Reliquat_Contrat/execution/Claude_Ancre_lecture/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · adbcfa9bbe69
+- Adaptatif_3USD_2026-11-11/P06_Reliquat_Contrat/execution/Claude_Ancre_lecture/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · a50ac3061b88
+- Adaptatif_3USD_2026-11-11/P06_Reliquat_Contrat/execution/Claude_Ancre_preflight/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 4d2d326afcb1
+- Adaptatif_3USD_2026-11-11/P06_Reliquat_Contrat/execution/Claude_Ancre_preflight/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 870c111143cb
+- Adaptatif_3USD_2026-11-11/P06_Reliquat_Contrat/execution/Claude_Ancre_preflight/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 4eb48209fa56
+- Adaptatif_3USD_2026-11-11/P06_Reliquat_Contrat/execution/Claude_Libre_lecture/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · d480762d421c
+- Adaptatif_3USD_2026-11-11/P06_Reliquat_Contrat/execution/Claude_Libre_lecture/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 80b674f274f8
+- Adaptatif_3USD_2026-11-11/P06_Reliquat_Contrat/execution/Claude_Libre_lecture/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 7fa8286112e8
+- Adaptatif_3USD_2026-11-11/P06_Reliquat_Contrat/execution/Claude_Libre_preflight/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 6bcd6a0f8cc3
+- Adaptatif_3USD_2026-11-11/P06_Reliquat_Contrat/execution/Claude_Libre_preflight/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 3ee4a516c31f
+- Adaptatif_3USD_2026-11-11/P06_Reliquat_Contrat/execution/Claude_Libre_preflight/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 96bbd116f1d2
+- Adaptatif_3USD_2026-11-11/P06_Reliquat_Contrat/execution/Grok_Ancre_lecture/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · db6c266025f7
+- Adaptatif_3USD_2026-11-11/P06_Reliquat_Contrat/execution/Grok_Ancre_lecture/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 6ec8558b4629
+- Adaptatif_3USD_2026-11-11/P06_Reliquat_Contrat/execution/Grok_Ancre_lecture/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · ee037db150e9
+- Adaptatif_3USD_2026-11-11/P06_Reliquat_Contrat/execution/Grok_Ancre_preflight/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · da8f82a30c1e
+- Adaptatif_3USD_2026-11-11/P06_Reliquat_Contrat/execution/Grok_Ancre_preflight/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 6f8572570060
+- Adaptatif_3USD_2026-11-11/P06_Reliquat_Contrat/execution/Grok_Ancre_preflight/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · f588cb3610a5
+- Adaptatif_3USD_2026-11-11/P06_Reliquat_Contrat/execution/Grok_Libre_lecture/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · e484b460e2af
+- Adaptatif_3USD_2026-11-11/P06_Reliquat_Contrat/execution/Grok_Libre_lecture/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 3569b2bb251d
+- Adaptatif_3USD_2026-11-11/P06_Reliquat_Contrat/execution/Grok_Libre_lecture/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 63797205e027
+- Adaptatif_3USD_2026-11-11/P06_Reliquat_Contrat/execution/Grok_Libre_preflight/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 0df6aff52c77
+- Adaptatif_3USD_2026-11-11/P06_Reliquat_Contrat/execution/Grok_Libre_preflight/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · b9f2887ff498
+- Adaptatif_3USD_2026-11-11/P06_Reliquat_Contrat/execution/Grok_Libre_preflight/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 0cefbdc37263
+- Adaptatif_3USD_2026-11-11/P07_Action_Cible/AUDIT.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 845ff62c9a86
+- Adaptatif_3USD_2026-11-11/P07_Action_Cible/Guide.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · bb52223193ea
+- Adaptatif_3USD_2026-11-11/P07_Action_Cible/MANIFESTE.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · d52cca6eb1b4
+- Adaptatif_3USD_2026-11-11/P07_Action_Cible/PRE.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · f74c3402d050
+- Adaptatif_3USD_2026-11-11/P07_Action_Cible/PROTOCOLE.md · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 6503c618371e
+- Adaptatif_3USD_2026-11-11/P07_Action_Cible/QA_LOCALE.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 6bc62a6586cb
+- Adaptatif_3USD_2026-11-11/P07_Action_Cible/Situations.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 3b0919c60fde
+- Adaptatif_3USD_2026-11-11/P07_Action_Cible/execution/debut.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · b7b06d040d96
+- Adaptatif_3USD_2026-11-11/P07_Action_Cible/execution/etat.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 13485625eab4
+- Adaptatif_3USD_2026-11-11/P07_Action_Cible/execution/fin.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 83f7793f140f
+- Adaptatif_3USD_2026-11-11/P07_Action_Cible/execution/Claude_lecture/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 472d166acc10
+- Adaptatif_3USD_2026-11-11/P07_Action_Cible/execution/Claude_lecture/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · cefa4a5f6bb6
+- Adaptatif_3USD_2026-11-11/P07_Action_Cible/execution/Claude_lecture/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 020852343b96
+- Adaptatif_3USD_2026-11-11/P07_Action_Cible/execution/Claude_preflight/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · fa6ec5962902
+- Adaptatif_3USD_2026-11-11/P07_Action_Cible/execution/Claude_preflight/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 6c833139b2ce
+- Adaptatif_3USD_2026-11-11/P07_Action_Cible/execution/Claude_preflight/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 3c77dca3a349
+- Adaptatif_3USD_2026-11-11/P07_Action_Cible/execution/Grok_lecture/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 2460bc7cbb76
+- Adaptatif_3USD_2026-11-11/P07_Action_Cible/execution/Grok_lecture/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 7e42f13c2b47
+- Adaptatif_3USD_2026-11-11/P07_Action_Cible/execution/Grok_lecture/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 5a8d75737a37
+- Adaptatif_3USD_2026-11-11/P07_Action_Cible/execution/Grok_preflight/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 5443e1cb580a
+- Adaptatif_3USD_2026-11-11/P07_Action_Cible/execution/Grok_preflight/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 59f9f1478062
+- Adaptatif_3USD_2026-11-11/P07_Action_Cible/execution/Grok_preflight/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · e9e3d86981f5
+- Adaptatif_3USD_2026-11-11/Validation_Humaine_V001/Cas_a_remplir_sans_corrige.md · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 87dbfd67ba55
+- Adaptatif_3USD_2026-11-11/Validation_Humaine_V001/SCEAU.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · c0cb0bf57db2
+- Relecture_Autrice_Sans_Cle_V001/Confrontation_Retour_Diane_V001/Bilan_Relecture_Diane_V001.html · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 50cafdeebfc3
+- Relecture_Autrice_Sans_Cle_V001/Confrontation_Retour_Diane_V001/Comparaison_Cas_V001.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · c2721c2e61fc
+- Relecture_Autrice_Sans_Cle_V001/Confrontation_Retour_Diane_V001/ETAT_CONFRONTATION.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · b8e21af1a168
+- Relecture_Autrice_Sans_Cle_V001/Confrontation_Retour_Diane_V001/MANIFESTE_LIVRAISON.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · cf150d4231a1
+- Relecture_Autrice_Sans_Cle_V001/Confrontation_Retour_Diane_V001/Retour_Complet_pour_Claude_V008.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 4f39d7e01a29
+- Relecture_Autrice_Sans_Cle_V001/Confrontation_Retour_Diane_V001/Retour_Diane_Brut.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 1c466a3d0d7f
+- Relecture_Autrice_Sans_Cle_V001/Confrontation_Retour_Diane_V001/Situations_Par_Paires_V002.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · f4e19bab174e
+- Relecture_Autrice_Sans_Cle_V001/Confrontation_Retour_Diane_V001/Situations_Par_Paires_V002_Developpement.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 9b3a50fd5931
+- Relecture_Autrice_Sans_Cle_V001/Confrontation_Retour_Diane_V001/VERIFICATIONS.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · e5d93259504d
+- Suite_Prospective_V005_Reparation_Relationnelle/Bilan_Reparation_Relationnelle_V005.html · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 3bf59bb5e1be
+- Suite_Prospective_V005_Reparation_Relationnelle/ETAT_PREPARATION.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · b2b96e87a048
+- Suite_Prospective_V005_Reparation_Relationnelle/ETAT_RESULTAT_V005.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 48e87c92a58d
+- Suite_Prospective_V005_Reparation_Relationnelle/MANIFESTE_V005.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · de89c9aff80e
+- Suite_Prospective_V005_Reparation_Relationnelle/PRE_AUTORISE_V005.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 99a8b0a9b6c5
+- Suite_Prospective_V005_Reparation_Relationnelle/PRE_METHODE_V005.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 9b3bf8e60a6f
+- Suite_Prospective_V005_Reparation_Relationnelle/PRE_PROPOSE_V005.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 4d45d9d37546
+- Suite_Prospective_V005_Reparation_Relationnelle/Preparation_Reparation_Relationnelle_V005.html · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 43aa9152197d
+- Suite_Prospective_V005_Reparation_Relationnelle/Retour_pour_Claude_V009.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 91c249f10a19
+- Suite_Prospective_V005_Reparation_Relationnelle/Retour_pour_Claude_V010.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 3e4ee634cab5
+- Suite_Prospective_V005_Reparation_Relationnelle/Suite_Locale_V006/Exemples_Corriges_V006.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · df980454e007
+- Suite_Prospective_V005_Reparation_Relationnelle/Suite_Locale_V006/Exemples_Corriges_et_Controles_V006.html · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · bf4e63959889
+- Suite_Prospective_V005_Reparation_Relationnelle/Suite_Locale_V006/Guide_Candidat_V006.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · e0c8cecc03b9
+- Suite_Prospective_V005_Reparation_Relationnelle/analyse/Audit_Cible_Par_Cible_V005.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 16a4a2faa8f7
+- Suite_Prospective_V005_Reparation_Relationnelle/analyse/Verification_Livraison_V005.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · b59b033f0e71
+- Suite_Prospective_V005_Reparation_Relationnelle/execution/debut.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 4771e7fff27a
+- Suite_Prospective_V005_Reparation_Relationnelle/execution/etat.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 3529af8088a7
+- Suite_Prospective_V005_Reparation_Relationnelle/execution/fin.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · a1ea027894f3
+- Suite_Prospective_V005_Reparation_Relationnelle/execution/Claude_lecture/bank.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 0675214f66eb
+- Suite_Prospective_V005_Reparation_Relationnelle/execution/Claude_lecture/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 13af86b5084f
+- Suite_Prospective_V005_Reparation_Relationnelle/execution/Claude_lecture/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · bf3de572dd13
+- Suite_Prospective_V005_Reparation_Relationnelle/execution/Claude_lecture/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · b8b2c263bc99
+- Suite_Prospective_V005_Reparation_Relationnelle/execution/Claude_preflight/bank.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · a9ad2203ee6c
+- Suite_Prospective_V005_Reparation_Relationnelle/execution/Claude_preflight/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 1000c02a8e46
+- Suite_Prospective_V005_Reparation_Relationnelle/execution/Claude_preflight/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 6ba1fe85d075
+- Suite_Prospective_V005_Reparation_Relationnelle/execution/Claude_preflight/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 15b6108f2f4a
+- Suite_Prospective_V005_Reparation_Relationnelle/execution/Grok_lecture/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · b69a5d0e065b
+- Suite_Prospective_V005_Reparation_Relationnelle/execution/Grok_lecture/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 3950be344a5a
+- Suite_Prospective_V005_Reparation_Relationnelle/execution/Grok_lecture/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 4e9959ad31e3
+- Suite_Prospective_V005_Reparation_Relationnelle/execution/Grok_preflight/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · ce127bd26470
+- Suite_Prospective_V005_Reparation_Relationnelle/execution/Grok_preflight/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 2f5a5eb7a07e
+- Suite_Prospective_V005_Reparation_Relationnelle/execution/Grok_preflight/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 43cbb47cd8d9
+- Suite_Prospective_V005_Reparation_Relationnelle/lecteurs/Guide_Parcours_V005.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 6c94f249752e
+- Suite_Prospective_V005_Reparation_Relationnelle/lecteurs/Situations_V005.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · d0d67f2e909b
+- Suite_Prospective_V005_Reparation_Relationnelle/organisation/Cibles_Privees_V005.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 48886e9c3bb5
+- Suite_Prospective_V005_Reparation_Relationnelle/organisation/Controle_Lancement_Local.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · f4087a44f9b1
+- Suite_Prospective_V005_Reparation_Relationnelle/organisation/Devis_V005.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · a58a126cb7e3
+- Suite_Prospective_V005_Reparation_Relationnelle/organisation/Fixture_Structure_Seulement.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 7105fc8e2f7a
+- Suite_Prospective_V005_Reparation_Relationnelle/organisation/Tarifs_Publics_Consultes.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 8f0d328f40ba
+- Suite_Prospective_V005_Reparation_Relationnelle/organisation/Verification_Locale_V005.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 838591009705
+- Suite_Prospective_V005_Reparation_Relationnelle/outils/test_contrat_equite.py · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 2b8366418c07
+- Suite_Prospective_V006_Frontieres/Audit_V006.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 0c6ecc489493
+- Suite_Prospective_V006_Frontieres/Bilan_Frontieres_V006.html · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 7948b78c3838
+- Suite_Prospective_V006_Frontieres/ETAT_PREPARATION.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 92478bac12a2
+- Suite_Prospective_V006_Frontieres/ETAT_RESULTAT_V006.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 1bc5b1aeaad7
+- Suite_Prospective_V006_Frontieres/MANIFESTE_V006.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 15028eb35921
+- Suite_Prospective_V006_Frontieres/PRE_AUTORISE_V006.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 6d836c8f505d
+- Suite_Prospective_V006_Frontieres/PRE_METHODE_V006.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 166c0f55ab70
+- Suite_Prospective_V006_Frontieres/PRE_PROPOSE_V006.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 112bfdde2e13
+- Suite_Prospective_V006_Frontieres/Preparation_Frontieres_V006.html · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · b8f4e92669ee
+- Suite_Prospective_V006_Frontieres/Retour_pour_Claude_V011.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 656c4c1e8e7e
+- Suite_Prospective_V006_Frontieres/Retour_pour_Claude_V012.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 968236ea7aed
+- Suite_Prospective_V006_Frontieres/Verification_Livraison_V006.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 7b3539beb23c
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/ETAT_PREPARATION.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 4de95cfc5552
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Exemples_Corriges_V007.html · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 0b137c58e959
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Guide_Candidat_V007.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 8bc6594b87d3
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Clarification_Excuses_V002/Bilan_Clarification_Excuses_V007.html · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · f370283775b1
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Clarification_Excuses_V002/ETAT_PREPARATION.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · fc4528cfe0ee
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Clarification_Excuses_V002/Empreintes_Preparation.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 6a7f8f1e7769
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Clarification_Excuses_V002/Lecture_Source.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · c566ce5d0c20
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Clarification_Excuses_V002/Retour_Claude_V013.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 95b827658675
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Clarification_Excuses_V002/Verification_Locale.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · de79984621f5
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Clarification_Excuses_V002/lecteurs/Contrat_Reponse_V007.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 594a813b64f7
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Clarification_Excuses_V002/lecteurs/Guide_V007_V002.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 9c25fdc9d780
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Clarification_Excuses_V002/lecteurs/Situations_V007.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · f84f09f60a1c
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Audit_Incident_V007.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 97f6e7edf5c8
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Bilan_V007_Incident_et_Correction.html · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 538f689a9330
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/ETAT_PREPARATION.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · c3db0516dd3e
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/ETAT_RESULTAT_V007.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 184f0c1a7dad
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/MANIFESTE_V007.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 11b981cc0caa
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/PRE_AUTORISE_V007.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 28c9f6f145db
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/PRE_PROPOSE_V007.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 8ef6bd6169e0
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Preparation_V007_V003.html · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · d9fba3116140
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/RECU_AUTORISATION_V007.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 991ab9c81b11
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Retour_Claude_V014.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · a22bff60879c
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Retour_Claude_V015.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 2ade5310ade3
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Verification_Locale.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 02bd050a01b3
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Audit_V008.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 894a8621af8c
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Bilan_V008_Reparation_et_Libre_Accord.html · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 960d5e3705c9
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/ETAT_RESULTAT_V008.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · eb8f1abd1a9b
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/MANIFESTE_V008.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 41713162f6f8
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/PRE_AUTORISE_V008.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 3a5c4ce756e1
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/PRE_PROPOSE_V008.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · e36dc26d898b
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/RECU_AUTORISATION_V008.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · d7dee0ca9f18
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Retour_Claude_V016.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · e523f71b3a48
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Verification_V008.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · ad34604a7711
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/LECTURE_V009.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 5f9962ea07be
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/MANIFESTE_PREPARATION_V009.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 96ebfaa96e6a
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Verification_Locale_V009.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · c9e9a4c43d16
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/AUTORISATION_V009.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 29b3b3f3eed8
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Audit_V009.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · e78faf6c010d
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Avis_V045_et_Preparation_V009.html · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · ae1b7f9cc35b
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Bilan_V009_Reparation_Permissions.html · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · b78c40c82088
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Incident_Grok_V009.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 16129f205c43
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/MANIFESTE_CLOTURE_V009.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · ead2c79a768f
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/MANIFESTE_V009.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 1e2acab638c7
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/PRE_AUTORISE_V009.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · a173e5af2ad6
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/PRE_PROPOSE_V009.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 5b41e867b938
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Retour_Claude_V017.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · cb241e079ac5
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Retour_Claude_V018.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · f79e6d7d1454
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/VERIFICATIONS_LOCALES.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 2f86e564421e
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/ETAT.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 5778ddcdc734
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Entree_controle_V010_PROPOSE.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · b6ee372c5dd3
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Entree_lecture_V010_PROPOSE.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · eafa985497a8
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Exemples_Correctifs.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · a4476f22a989
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Guide_Corrections_V010.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · cfa97522c787
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Schema_controle_V010_PROPOSE.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 47f83fb51d1d
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Schema_lecture_V010_PROPOSE.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 007812f7589e
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/VERIFICATIONS_LOCALES.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 31b30e857b3a
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/AUTORISATION_V010.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 61b28d0c511b
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/MANIFESTE.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · d9b3eb5b4c8e
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/PRE_AUTORISE_V010.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · ca0481fc4206
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/PRE_PROPOSE.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · f5314107f925
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/Preparation_V010.html · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 0aad35cc8f99
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/Retour_Claude_V019.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 226721e67a9a
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/VERIFICATIONS.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 152ffb556547
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/Bilan_V010/Audit_Cibles_V010.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 5a4892863478
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/Bilan_V010/Bilan_V010.html · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · d8edd92d73cd
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/Bilan_V010/MANIFESTE_BILAN.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · d19b52ed8e7d
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/Bilan_V010/Retour_Claude_V020.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 7b8248ff22ce
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/Bilan_V010/VERIFICATIONS_BILAN.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · fdecf3092e31
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/Bilan_V010/Suite_Locale_Assertions/Exemples_Resolus_NON_AVEUGLES.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 5d0ca7c191ec
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/Bilan_V010/Suite_Locale_Assertions/Guide_Prospectif.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · eaf4cc78fbdb
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/Suite_Locale_V011/Preparation_V011_Assertions_Reparation/AUTORISATION_V011.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 8bb6c51b8cdf
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/Suite_Locale_V011/Preparation_V011_Assertions_Reparation/MANIFESTE.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 7548c3fd652b
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/Suite_Locale_V011/Preparation_V011_Assertions_Reparation/PRE_AUTORISE_V011.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 581a9779cefc
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/Suite_Locale_V011/Preparation_V011_Assertions_Reparation/PRE_PROPOSE.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 620049280c16
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/Suite_Locale_V011/Preparation_V011_Assertions_Reparation/Preparation_V011.html · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · caec2603091e
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/Suite_Locale_V011/Preparation_V011_Assertions_Reparation/Retour_Claude_V021.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 6b54cf07bb33
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/Suite_Locale_V011/Preparation_V011_Assertions_Reparation/VERIFICATIONS.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 034746228ccb
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/Suite_Locale_V011/Preparation_V011_Assertions_Reparation/Bilan_V011/Audit_Qualitatif_V011.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 692fc2189239
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/Suite_Locale_V011/Preparation_V011_Assertions_Reparation/Bilan_V011/Bilan_V011.html · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 301f8e4d16b0
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/Suite_Locale_V011/Preparation_V011_Assertions_Reparation/Bilan_V011/Complement_Local_Prescriptions_V001.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · acaa81cd3cd5
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/Suite_Locale_V011/Preparation_V011_Assertions_Reparation/Bilan_V011/Retour_Claude_V022.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 14ea059a3b5b
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/Suite_Locale_V011/Preparation_V011_Assertions_Reparation/Bilan_V011/Statuts_V011.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 033c81ac1a44
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/Suite_Locale_V011/Preparation_V011_Assertions_Reparation/Bilan_V011/VERIFICATIONS_BILAN.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 38cf2a2b8508
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/Suite_Locale_V011/Preparation_V011_Assertions_Reparation/execution/debut.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · fd428582ee6c
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/Suite_Locale_V011/Preparation_V011_Assertions_Reparation/execution/etat.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · eea0761d4e30
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/Suite_Locale_V011/Preparation_V011_Assertions_Reparation/execution/fin.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 6879d4e20435
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/Suite_Locale_V011/Preparation_V011_Assertions_Reparation/execution/Claude_lecture/bank.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 7c5721ea2191
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/Suite_Locale_V011/Preparation_V011_Assertions_Reparation/execution/Claude_lecture/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 09c9c4007e80
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/Suite_Locale_V011/Preparation_V011_Assertions_Reparation/execution/Claude_lecture/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · d480b21c84a9
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/Suite_Locale_V011/Preparation_V011_Assertions_Reparation/execution/Claude_lecture/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 035e2df1f06d
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/Suite_Locale_V011/Preparation_V011_Assertions_Reparation/execution/Claude_preflight/bank.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 23f760e24bf2
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/Suite_Locale_V011/Preparation_V011_Assertions_Reparation/execution/Claude_preflight/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 571515996ce8
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/Suite_Locale_V011/Preparation_V011_Assertions_Reparation/execution/Claude_preflight/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · d5c928df3426
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/Suite_Locale_V011/Preparation_V011_Assertions_Reparation/execution/Claude_preflight/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 0a4140c2bfda
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/Suite_Locale_V011/Preparation_V011_Assertions_Reparation/execution/Grok_lecture/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 91badb382944
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/Suite_Locale_V011/Preparation_V011_Assertions_Reparation/execution/Grok_lecture/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 863b6a97eef7
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/Suite_Locale_V011/Preparation_V011_Assertions_Reparation/execution/Grok_lecture/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 5271642b3708
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/Suite_Locale_V011/Preparation_V011_Assertions_Reparation/execution/Grok_preflight/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 5a440006c814
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/Suite_Locale_V011/Preparation_V011_Assertions_Reparation/execution/Grok_preflight/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · f85d4c59f0c0
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/Suite_Locale_V011/Preparation_V011_Assertions_Reparation/execution/Grok_preflight/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · b217a486269f
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/Suite_Locale_V011/Preparation_V011_Assertions_Reparation/lecteurs/Contrat.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 21c1fc2f93bf
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/Suite_Locale_V011/Preparation_V011_Assertions_Reparation/lecteurs/Guide.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · f39588826dc6
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/Suite_Locale_V011/Preparation_V011_Assertions_Reparation/lecteurs/Schema_controle.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · a027ad1ae05a
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/Suite_Locale_V011/Preparation_V011_Assertions_Reparation/lecteurs/Schema_lecture.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 580138a4dbfd
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/Suite_Locale_V011/Preparation_V011_Assertions_Reparation/outils/contrat.py · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 71e66b75e395
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/Suite_Locale_V011/Preparation_V011_Assertions_Reparation/outils/test_integration_v011.py · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 8471c3e34b95
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/execution/debut.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 33fac6e978a9
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/execution/etat.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · ce0f942a234c
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/execution/fin.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 9ee04a33650a
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/execution/Claude_lecture/bank.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 76e38580e798
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/execution/Claude_lecture/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 2b4702caf834
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/execution/Claude_lecture/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · b04b2f64286a
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/execution/Claude_lecture/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · e39e19c79d3a
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/execution/Claude_preflight/bank.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · ccb903eb5eac
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/execution/Claude_preflight/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · a9c00d7840b9
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/execution/Claude_preflight/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 4bfe995c8578
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/execution/Claude_preflight/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 481dfb88f0f7
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/execution/Grok_lecture/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · fbef218fcff3
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/execution/Grok_lecture/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 07d143fbfb92
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/execution/Grok_lecture/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 84aa676d0661
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/execution/Grok_preflight/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · c00c7b96ec35
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/execution/Grok_preflight/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · e8797a441399
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/execution/Grok_preflight/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 173d5efad74d
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/lecteurs/Guide.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 7ca5b242a34b
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/lecteurs/Schema_controle.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · a3760867257f
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/lecteurs/Schema_lecture.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 26454101b502
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/outils/contrat.py · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · c398f6ab8060
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/Suite_Locale_V010/Preparation_V010_Faits_Devoirs_Accords/outils/test_integration_v010.py · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 46219239bbbb
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/execution/debut.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 1b11fb567502
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/execution/etat.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 539efa022d2a
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/execution/fin.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 4f98b626a4bd
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/execution/Claude_lecture/bank.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · cfc49c17d06f
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/execution/Claude_lecture/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 6e1ef20c95d1
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/execution/Claude_lecture/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 50404b07f3e3
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/execution/Claude_lecture/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · e92e18f88ae4
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/execution/Claude_preflight/bank.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 02e943545bcd
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/execution/Claude_preflight/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 7838d89e24b5
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/execution/Claude_preflight/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 1ed950124d24
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/execution/Claude_preflight/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · ce02d85685c2
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/execution/Grok_lecture/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 6b6a3bf04468
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/execution/Grok_lecture/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 24619f752b7c
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/execution/Grok_lecture/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · a2185f5a161f
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/execution/Grok_preflight/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 00186dd44f58
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/execution/Grok_preflight/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · de4e6cc320fd
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/execution/Grok_preflight/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 4b23ec926f5e
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/lecteurs/Contrat_V009.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 0832f5cf294e
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/lecteurs/Guide_V009.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 8937d03c3e23
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/lecteurs/Schema_V009.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 49e95c814ebb
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/outils/contrat.py · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 6265287fba1e
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/Preparation_V009_2026-11-11/outils/test_integration_v009.py · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 5b347b19acf4
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/lecteurs/Guide_Candidat_V009.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 96787cf8ad04
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/Suite_Prospective_V009_Unites_et_Accord/lecteurs/Situations_Candidates_V009.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 2a43ee54faee
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/execution/debut.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 4e6ec382b9e4
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/execution/etat.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · da33de2798ae
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/execution/fin.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 0f6765a50969
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/execution/Claude_lecture/bank.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 5928abd47778
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/execution/Claude_lecture/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · daef46118f2c
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/execution/Claude_lecture/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · a22731942980
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/execution/Claude_lecture/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · bbe3b139e2e9
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/execution/Claude_preflight/bank.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · d35f475c505b
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/execution/Claude_preflight/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 9633facf2d3e
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/execution/Claude_preflight/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 8a0b9d4519cd
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/execution/Claude_preflight/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · d235cc9c34a0
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/execution/Grok_lecture/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 7e9242cdbf2c
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/execution/Grok_lecture/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · e7eb38665a51
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/execution/Grok_lecture/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 9e50ca176815
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/execution/Grok_preflight/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 61690029bf78
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/execution/Grok_preflight/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · e1538a80c501
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/execution/Grok_preflight/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 26d6db54fb05
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/lecteurs/Contrat_V007_V003.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 7d6982700be3
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/lecteurs/Guide_V007_V003.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · e3451f272e7b
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/lecteurs/Schema_V007.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · ef7836b85385
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/outils/contrat.py · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 732f64808245
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/outils/test_contrat_v007.py · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 3bcf574d3432
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/Correction_Lanceur_V008/outils/test_integration_v008.py · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 02a24165f5a6
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/execution/debut.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 646c73044632
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/execution/etat.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 33121c08bcab
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/execution/fin.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · b95d60e5ecf0
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/execution/Claude_preflight/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 242d3247a382
+- Suite_Prospective_V006_Frontieres/Suite_Locale_V007/Preparation_Excuses_V003/execution/Claude_preflight/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 30c923cad7f4
+- Suite_Prospective_V006_Frontieres/execution/debut.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 775b0798184d
+- Suite_Prospective_V006_Frontieres/execution/etat.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 677f380ac8fa
+- Suite_Prospective_V006_Frontieres/execution/fin.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 269f4e87c739
+- Suite_Prospective_V006_Frontieres/execution/Claude_lecture/bank.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 5a5bab39d241
+- Suite_Prospective_V006_Frontieres/execution/Claude_lecture/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 8d1287c20de8
+- Suite_Prospective_V006_Frontieres/execution/Claude_lecture/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 96d75db932eb
+- Suite_Prospective_V006_Frontieres/execution/Claude_lecture/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 0e4bd28a9946
+- Suite_Prospective_V006_Frontieres/execution/Claude_preflight/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 2ca32dff4d52
+- Suite_Prospective_V006_Frontieres/execution/Claude_preflight/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · aa8334e869ad
+- Suite_Prospective_V006_Frontieres/execution/Claude_preflight/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 247925cb1631
+- Suite_Prospective_V006_Frontieres/execution/Grok_lecture/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 6914eb70b91d
+- Suite_Prospective_V006_Frontieres/execution/Grok_lecture/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 5bb2e8e2192f
+- Suite_Prospective_V006_Frontieres/execution/Grok_lecture/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · ba6d936abdbc
+- Suite_Prospective_V006_Frontieres/execution/Grok_preflight/receipt.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 90eb5bdc5a16
+- Suite_Prospective_V006_Frontieres/execution/Grok_preflight/request.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 7ba4b8fef0ff
+- Suite_Prospective_V006_Frontieres/execution/Grok_preflight/response.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 10bdc356891e
+- Suite_Prospective_V006_Frontieres/lecteurs/Consignes_Format_V003.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · a6a0d22cc39b
+- Suite_Prospective_V006_Frontieres/lecteurs/Contrat_Format_V002.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 93d63fbf8f2c
+- Suite_Prospective_V006_Frontieres/lecteurs/Guide_Parcours_V006.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 2e1bbdb36e26
+- Suite_Prospective_V006_Frontieres/lecteurs/Situations_V006.txt · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 38466e0aeb7f
+- Suite_Prospective_V006_Frontieres/organisation/Cibles_Privees_V006.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 1eb5e125735f
+- Suite_Prospective_V006_Frontieres/organisation/Controle_Lancement_Local.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · aba3dac2993e
+- Suite_Prospective_V006_Frontieres/organisation/Devis_V006.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · a9c5f26d369d
+- Suite_Prospective_V006_Frontieres/organisation/Fixture_Structure_Seulement.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · d7fa96863f47
+- Suite_Prospective_V006_Frontieres/organisation/Gabarit_Audit_V006.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · af6c0138721b
+- Suite_Prospective_V006_Frontieres/organisation/Tarifs_Publics_Consultes.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 6495b43fd061
+- Suite_Prospective_V006_Frontieres/organisation/Verification_Locale_V006.json · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · 40dc277431cb
+- Suite_Prospective_V006_Frontieres/outils/test_contrat_equite.py · eXpression_Parcours_Equite_V001_2026-11-10 · source exacte versée le 11 Novembre 2026 (V1244) · v1244 · d2c905bd897c
+- 🎯 V10.5 · Préenregistrement du 3 Novembre 2026 · V1237 · Avant Collecte · 3 Novembre 2026 · expression · 4e1203a882ab
+- 🔬 V10.5 · Bilan : Arrêt Au Sixième Appel · V1238 · Après Collecte · 3 Novembre 2026 · expression · 030de11df934
+- V10.5 · Protocole Intégral Préenregistré · Source Du Préenregistrement Ou Du Bilan V10.5 · 3 Novembre 2026 · expression · e9316886e7b1
+- V10.5 · Bilan, Portée & Reçus · Source Du Préenregistrement Ou Du Bilan V10.5 · 3 Novembre 2026 · expression · c15e2e922188
+- V10.5 · Manifeste D’Exécution Scellé · Source Du Préenregistrement Ou Du Bilan V10.5 · 3 Novembre 2026 · expression · d81a3e3f2df1
+- V10.5 · Autorisation D’Exécution · Source Du Préenregistrement Ou Du Bilan V10.5 · 3 Novembre 2026 · expression · 52d8b5d21fd7
