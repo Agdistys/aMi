@@ -58,7 +58,7 @@ GitHub Pages génère ces fichiers à partir des éditions du dépôt. Le ZIP se
 | Annexes | 🪆 La MétaMatrice | [lire](annexes/MetaMatrice_aMi_V73_PUBLIC_2026-12-23.html) | [texte](annexes/MetaMatrice_aMi_V73_PUBLIC_2026-12-23.md) | `MetaMatrice_aMi_V71_PUBLIC_2026-12-07.xlsx` |
 | Annexes | Contrôle Qualité | [lire](annexes/CONTROLE_QUALITE_aMi_V30_2026-12-23.html) | [texte](annexes/CONTROLE_QUALITE_aMi_V30_2026-12-23.md) | `CONTROLE_QUALITE_aMi_V30_2026-12-23.html` |
 | Annexes | Mesures IA | [lire](annexes/Protocole_Campagnes_Mesure_V030_2026-12-23.html) | [texte](annexes/Protocole_Campagnes_Mesure_V030_2026-12-23.md) | `Protocole_Campagnes_Mesure_V030_2026-12-23.html` |
-| Annexes | Registre public | [lire](annexes/Registre_des_Preenregistrements_V1250_PUBLIC_V021_2026-12-23.html) | — | `Registre_des_Preenregistrements_V1250_PUBLIC_V021_2026-12-23.html` |
+| Annexes | Registre public | [lire](annexes/Registre_des_Preenregistrements_V1252_PUBLIC_V022_2026-12-23.html) | — | `Registre_des_Preenregistrements_V1252_PUBLIC_V022_2026-12-23.html` |
 | Annexes | Citer · Contester · Contribuer | [lire](annexes/Citer_Contester_Contribuer_aMi_V008_2026-12-06.html) | — | `Citer_Contester_Contribuer_aMi_V008_2026-12-06.html` |
 | Annexes | Tuto d’Esprit Critique | [lire](annexes/0.0.0_TUTO_ESPRIT_CRITIQUE_aMi_V060_WEBNODE_ASCII_2026-12-22.html) | [texte](annexes/0.0.0_TUTO_ESPRIT_CRITIQUE_aMi_V060_WEBNODE_ASCII_2026-12-22.md) | `0.0.0_TUTO_ESPRIT_CRITIQUE_aMi_V060_WEBNODE_ASCII_2026-12-22.html` |
 | Annexes | ⚧️ Le TransGenrisme · Dossier de Prédiction | [lire](annexes/TRANSGENRISME_PAGE_WEBNODE_V034_2026-12-23.html) | [texte](annexes/TRANSGENRISME_PAGE_WEBNODE_V034_2026-12-23.md) | `TRANSGENRISME_PAGE_WEBNODE_V034_2026-12-23.html` |

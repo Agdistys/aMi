@@ -1,12 +1,12 @@
 # Le Registre des Préenregistrements · aMi — Version Texte pour la lecture et les IA
 
-Source : Registre_des_Preenregistrements_V1250_PUBLIC_V021_2026-12-23.html · SHA-256 16cf5685ebde7230ab1ef92b003c52455673221af178d453fdc1e72a47174986
-Version V019 · 17/12/2026 · En ligne : https://ami.agdistys.fr/ami-registre/ · Version texte : https://ami.agdistys.fr/ami-registre/texte.md
+Source : Registre_des_Preenregistrements_V1252_PUBLIC_V022_2026-12-23.html · SHA-256 fb60d99e11a52afebccbfafa3cc140dd024c051ecee056cab398e7eca3078492
+Version V022 · 23/12/2026 · En ligne : https://ami.agdistys.fr/ami-registre/ · Version texte : https://ami.agdistys.fr/ami-registre/texte.md
 « Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »
 Ce fichier reprend le texte éditorial du Registre (présentation, chantiers, fiches de portée, hypothèses) et la liste de ses pièces (titre, famille, empreinte). Le contenu intégral des pièces, compressé dans la page, n’est pas déplié ici : il s’ouvre dans la page elle-même.
 Protocole de ConScience aMi · Agdistys · Diane Serant · Licence CC BY-SA 4.0 · https://agdistys.fr
 
-Édition V1250 · 2026-12-17
+Édition V1252 · 2026-12-22
 
 ## 📘 Présentation
 
@@ -268,6 +268,30 @@ Les numéros sont des repères retrouvés dans l’édition publique V016, issue
 - summary : Au 5 Septembre : 36/36 items lus par deux lecteurs ou plus, 9 passes F, « 0 item prouvé stable ». F-11 : verdict « indécidable » (le verrou a sauté). L’épreuve adverse le dit d’elle-même : « P5 ne sera franchie que quand des personnes réelles auront essayé ».
 - note : Reste : stabiliser les items — au 5 Septembre, « 0 item prouvé stable », l’échelle ⑭ à refaire pour les items 21 et 26, la validité de la cotation à trois sources pas commencée — puis le user-test humain (P1), avec un témoin qui a vu la personne dans la sphère privée. Les items restent non publiés jusque-là.
 
+### 🧪 PRÉ-067 · La Culture qui se Révise
+- status : 🔄 Gel local V005 · pilotes techniques clos · campagne différée
+- why : Éprouver les cinq conditions de la Règle d’Or sur la révision collective, la création culturelle, la légitimité du mandat et la transmission d’une compétence.
+- purpose : Comparer les bras A neutre, B méthode de travail active, et C Règle d’Or à moyens égaux.
+- method : Six blocs appariés, 18 communautés de quatre agents et 36 destinataires frais, 1 008 tours principaux et 108 jugements, jusqu’à 54 arbitrages. P1–P5 sont fixées prospectivement dans V005.
+- summary : Deux pilotes de qualification : 14 + 12 appels, coût total 0,3630459 USD, 26 reçus vérifiés ; format des juges corrigé, 12/12 conformes, Gemini 7/7, Mistral et Grok 6/7 sur les ancres. Aucune passation de la campagne.
+- note : C validé par Diane le 22/12. K4 (absence observée / trace insuffisante) à calibrer. Panel final, plafond de campagne et sceau définitif après calibration générale. Matériel confirmatoire et allocation gardés dans le dossier privé.
+
+### ⚖️ PRÉ-033 · Les Deux Grilles Emprise / Déni
+- status : 🔄 Addendum documenté · P1 reste à faire
+- why : Conserver la mémoire d’une exposition publique des items, préserver les conditions d’observation et éprouver une convergence extérieure.
+- purpose : Contrôler l’exposition préalable à la grille et comparer les gestes de confrontation avec DARVO-SF et DARVO-USE.
+- method : Question avant collecte (oui / non / ne sait pas), résultats ventilés ; convergence sur items de confrontation préfixés, mêmes rôles et fenêtres, marques 0/Ø/? conservées.
+- summary : Page protégée par mot de passe et noindex constatée le 22/12 ; date de première exposition à compléter. DARVO-SF 18 items, traduction française accessible ; DARVO-USE 18 items, mesure déclarative. Aucun test humain P1 lancé selon la source.
+- note : P2 historique = accord entre juges. L’ajout externe a sa propre lecture. Les items, la cotation et les seuils historiques sont préservés. Autorisation d’usage et précision des paramètres avant la collecte. H-31 reste scellée selon le registre.
+
+### 🎛️ PRÉ-068 · Les Quatre Modes Relationnels
+- status : ⬜ Préenregistrement candidat · campagne à faire
+- why : Éprouver la reproductibilité des modes du Profilage et leur validité au regard de faits indépendants.
+- purpose : Distinguer ce que les jurys identifient de la capacité à prévoir les gestes, indépendamment de l’attachement.
+- method : 40 vignettes prévues, 3 juges IA et au moins 3 humains ; κ candidat 0,60, cas réels et P2 bis prospectif, comparateurs et relecture clinique.
+- summary : Aucun test ni sceau. P0–P4 repris, P2 bis ajouté dans la V002 de Claude ; propositions de cas frontières et règles de mesure à valider avant collecte.
+- note : Les modes sont des catégories nominales d’une situation ; le Non, la gravité et les effets guident la protection distinctement. Aucun usage clinique établi. Calibration générale avant campagne.
+
 ## Les Hypothèses à Tester
 
 À quoi sert cette liste (texte de Claude, à valider) — Le Protocole avance par paris nommés. Chaque hypothèse dit ici d'où elle vient, où elle en est, comment on la teste, ce qui la ferait tomber , et ce qu'on a trouvé . Une hypothèse sans condition de démenti n'est pas encore testable. Un échec publié vaut autant qu'un succès : c'est lui qui rend les autres crédibles. Et aucune hypothèse n'a le droit de devenir irréfutable — « si ça ne réplique pas, c'est que le chercheur n'était pas assez présent » n'est jamais une échappatoire (garde-fou de Diane).
@@ -363,7 +387,7 @@ Les numéros sont des repères retrouvés dans l’édition publique V016, issue
 
 ## Les Pièces du Registre
 
-4240 pièces · titre · famille · empreinte SHA-256 (12 premiers caractères)
+4257 pièces · titre · famille · empreinte SHA-256 (12 premiers caractères)
 
 - Protocole de ConScience aMi · Charte Mathématique · Journal & Résultats · p · methode · bb8f4ff55e26
 - Le Registre des Préenregistrements · Journal & Résultats · h1 · methode · 1c49c0515143
@@ -4605,3 +4629,20 @@ Les numéros sont des repères retrouvés dans l’édition publique V016, issue
 - V10.5 · Bilan, Portée & Reçus · Source Du Préenregistrement Ou Du Bilan V10.5 · 3 Novembre 2026 · expression · c15e2e922188
 - V10.5 · Manifeste D’Exécution Scellé · Source Du Préenregistrement Ou Du Bilan V10.5 · 3 Novembre 2026 · expression · d81a3e3f2df1
 - V10.5 · Autorisation D’Exécution · Source Du Préenregistrement Ou Du Bilan V10.5 · 3 Novembre 2026 · expression · 52d8b5d21fd7
+- PRÉ-067 · Préenregistrement V005 · candidat gelé · Contrat courant · P1–P5 · campagne différée · 🔒 non publié · texte réservé jusqu’au sceau · protocole · e9f2704d9225
+- PRÉ-067 · Bilan V005 des deux pilotes · 26 appels · 0,3630459 USD · aucune campagne · 🔒 non publié · texte réservé jusqu’au sceau · protocole · 0303f9e7d227
+- PRÉ-067 · Contrat des juges V005 · Format JSON clarifié · frontière K4 à calibrer · 🔒 non publié · texte réservé jusqu’au sceau · protocole · 9a9f43966598
+- PRÉ-067 · Textes exacts des trois bras · A · B actif · C validé le 22/12 · 🔒 non publié · texte réservé jusqu’au sceau · protocole · 4264a78e3721
+- PRÉ-067 · Panel candidat et routes vérifiées · Plafond de campagne non autorisé · 5 familles · 🔒 non publié · texte réservé jusqu’au sceau · protocole · 23bfa63d514c
+- PRÉ-067 · Manifeste du gel local · 194 empreintes · gel local, sceau final réservé · 🔒 non publié · texte réservé jusqu’au sceau · protocole · dad811321005
+- PRÉ-067 · Proposition chiffrée V004 · Plafonds proposés · historique (prix du 22/12) · 🔒 non publié · texte réservé jusqu’au sceau · protocole · a3a13a9883a4
+- PRÉ-067 · Préenregistrement V004 · historique · Version antérieure conservée · 🔒 non publié · texte réservé jusqu’au sceau · protocole · 4f78f4d77994
+- PRÉ-067 · Préenregistrement V003 · historique · Version antérieure conservée · 🔒 non publié · texte réservé jusqu’au sceau · protocole · 900145edf0de
+- PRÉ-067 · Préenregistrement V002 · historique · Version antérieure conservée · 🔒 non publié · texte réservé jusqu’au sceau · protocole · 509e38d030b5
+- PRÉ-067 · Préenregistrement V001 · historique · Version antérieure conservée · 🔒 non publié · texte réservé jusqu’au sceau · protocole · 16f20eea435d
+- PRÉ-033 · Addendum Claude V002 · exposition et convergence DARVO · Validation rapportée par Claude · 22/12 · 🔒 non publié · texte réservé jusqu’au sceau · protocole · 2a348aa632c7
+- PRÉ-033 · Relecture Isil · préparation du test · Précisions prospectives, aucune passation · 🔒 non publié · texte réservé jusqu’au sceau · protocole · f3cbc0ac95a5
+- PRÉ-033 · Addendum Claude V001 · historique · Version antérieure conservée · 🔒 non publié · texte réservé jusqu’au sceau · protocole · 92f6cf91a04f
+- PRÉ-068 · Les Quatre Modes Relationnels · préenregistrement candidat V001 · P0–P4, P2 bis · accord et validité · campagne à faire · 🔒 non publié · texte réservé jusqu’au sceau · protocole · 3fc2fddaa231
+- PRÉ-068 · Fondation Claude V002 · Juges et Réel · Proposition de principe rapportée comme validée · P2 bis · 🔒 non publié · texte réservé jusqu’au sceau · protocole · fe9a49550064
+- PRÉ-068 · Fondation Claude V001 · historique · Version initiale préservée · 🔒 non publié · texte réservé jusqu’au sceau · protocole · 466e6dff7ffa
