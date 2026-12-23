@@ -1,6 +1,6 @@
 # 🪬 8.2 · eXpression — Version Texte pour la lecture et les IA
 
-Source : eXpression_V070_GitHub_2026-12-14.html · SHA-256 5e779133b7a81f865d045e30b3213660e41e63081d726f9fc1e98fe9f9e6d4af
+Source : eXpression_V071_GitHub_2026-12-23.html · SHA-256 4b2ceaa0499de26f2ee4556e626d77b147d8d62e5a24b68b4874e75d1da9f05f
 Version V070 · 14/12/2026 · En ligne : https://ami.agdistys.fr/ami-expression/ · Version texte : https://ami.agdistys.fr/ami-expression/texte.md
 « Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »
 Ce fichier contient le texte éditorial de la page (titres, paragraphes, tableaux, fiches, onglets et chapitres repliés compris), sans scripts, styles ni images. Les widgets interactifs n’y fonctionnent pas : leurs textes et données éditoriales sont repris quand ils existent dans la page.
@@ -16424,3 +16424,18 @@ Recherche dans l’interface et le référentiel ; les champs de messages ne son
 
 ×
 Lecture continue : tous les espaces sont visibles, vos champs restent conservés.
+
+## 😡🙏 Triggers & Grâces · les 8 Plans
+
+| Plan | 😡 Trigger · intensités | Le complexe | 🙏 Grâce · nuances | ☀️ / ⚠️ | ☀️ Mantra |
+|---|---|---|---|---|---|
+| 🌿 1 DO · Le Corps · 🕊️ La Liberté d'Être | La Maîtrise · Contrarié·e → Empêché·e → Dépossédé·e | « Je dois garder le contrôle. » | La Confiance · Rassuré·e → Porté·e → Libre | L'Autonomie / Le Contrôle | « Ma liberté accueille la tienne. » |
+| 🧭 2 RÉ · Le Lien · 👥 La Proximité | L'Appartenance · Écarté·e → Non choisi·e → Rejeté·e | « Si on ne me choisit pas, je ne vaux rien. » | L’Accueil · Accueilli·e → Choisi·e → Aimé·e | L'Attachement / La Dépendance | « Je peux aimer & être aimé·e dans la liberté du lien. » |
+| 💧 3 MI · L'Empathie · 👁️ La Vision | Le Regard · Incompris·e → Mal jugé·e → Exposé·e | « Je dois plaire. » | La Compréhension · Vu·e → Compris·e → Reconnu·e | L'Être / Le Paraître | « Je veux être reconnu·e pour qui je suis. » |
+| 💛 4 FA · La Bravoure · 🤲 Le Service | Le Mérite · Oublié·e → Méconnu·e → Spolié·e | « Si on ne voit pas ce que je fais, je ne sers à rien. » | La Reconnaissance · Remercié·e → Honoré·e → Comblé·e | Le Dévouement / Le Sacrifice | « Je reconnais mon apport & celui des autres. » |
+| 🪨 5 SOL · Le Savoir · 💬 Le Langage | La Justesse · Contredit·e → Mis·e en doute → Pris·e en défaut | « Je dois avoir raison et tout savoir. » | L’Apprentissage · Éclairé·e → Corrigé·e avec égard → Grandi·e | La Lucidité / L'Infaillibilité | « Je peux apprendre, reconnaître mon erreur & m’ajuster. » |
+| 🐲 6 LA · La Sagesse · ⚖️ La Quantité | L'Équité · Attention partagée → Mis·e à égalité → Privilège perdu | « Je dois être préféré·e. » | Le Partage · Inclus·e → À ma juste place → Rassasié·e | La Réciprocité / Le Privilège | « Je peux prendre ma juste place & te laisser la tienne. » |
+| ☀️ 7 SI · L'Amour · 🪜 La Valeur | L’Estime · Sous-estimé·e → Rabaissé·e → Méprisé·e | « Je dois prouver ce que je vaux. » | L’Égard · Considéré·e → Respecté·e → Estimé·e | La Dignité / La Vanité | « Je cultive mon estime dans la reconnaissance de qui je suis & de ce que je fais. » |
+| ⛲ 8 ∞ · Le Génie · 🌡️ La Qualité | La Singularité · Banalisé·e → Confondu·e dans la masse → Effacé·e | « Je dois être unique. » | La Communion · Relié·e → Accordé·e → RéUni·e | L'Authenticité / La Performance | « J’ose exprimer ma singularité & accueillir celle des autres. » |
+
+😡 Trigger → Ressenti → Complexe → RéAction → Conséquence · 🙏 Grâce → Ressenti → Reconnaissance → Gratitude → Sublimation. 🌀 Heuristique, à éprouver.

@@ -1,7 +1,7 @@
 # 🪆 La MétaMatrice — Version Texte pour la lecture et les IA
 
 Source : bloc #ami-metamatrice de la MétaMatrice, tiré du classeur MetaMatrice_aMi_V71_PUBLIC_2026-12-07.xlsx (complété le 07/12/2026 par la feuille 🧿 L’OCTAVE DE LA RENCONTRE), et de la page V72 du 14/12/2026, qui y ajoute ✨ Les Matrices d’Or et ☀️ La Table d’Or en cinq Épaisseurs (empreinte : celle de la page, ligne suivante)
-Page : MetaMatrice_aMi_V72_PUBLIC_2026-12-14.html · SHA-256 8615f1b872b8ce75bc9d6a85137f30dc7b23d4769b0f05ecf7dbe8a8378efb3d · Version V72 (page) · classeur V71 · 14/12/2026 · En ligne : https://ami.agdistys.fr/ami-metamatrice/ · Version texte : https://ami.agdistys.fr/ami-metamatrice/texte.md
+Page : MetaMatrice_aMi_V73_PUBLIC_2026-12-23.html · SHA-256 453487e892e8b52ce6895fe5ed6e2915461d2a1ff45eaade3ee4f05dbae5f6c7 · Version V72 (page) · classeur V71 · 14/12/2026 · En ligne : https://ami.agdistys.fr/ami-metamatrice/ · Version texte : https://ami.agdistys.fr/ami-metamatrice/texte.md
 « Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »
 Ce fichier contient le texte éditorial du volume (titres, paragraphes, tableaux, fiches), sans scripts, styles ni images. Les widgets interactifs n’y fonctionnent pas : leurs textes et données éditoriales sont repris quand ils existent dans la page.
 Protocole de ConScience aMi · Agdistys · Diane Serant · Licence CC BY-SA 4.0 · https://agdistys.fr
@@ -8089,3 +8089,18 @@ Chaque case montre comment la Vertu de départ soutient la Vertu touchée et com
 - ✨ Éther · Créations : 🧬 La méduse immortelle · 🐾 La méduse Turritopsis dohrnii · 🐲 Le Simurgh
 
 Sources : Table d’Or V030 (104 Portes × 5 Épaisseurs, côté 👹 Ma’ob) · page Spirale d’Or · MétaMatrice V71 (🔱 La Sainte Trinité, 🪨 Les Cinq Éléments, 🏷️ Nomenclature). Rattachements validés par Agdistys le 08/12/2026, revue d’Isil intégrée. Les mots soulignés en pointillé s’expliquent au survol ou au toucher.
+
+## 😡🙏 Triggers & Grâces · les 8 Plans
+
+| Plan | 😡 Trigger · intensités | Le complexe | 🙏 Grâce · nuances | ☀️ / ⚠️ | ☀️ Mantra |
+|---|---|---|---|---|---|
+| 🌿 1 DO · Le Corps · 🕊️ La Liberté d'Être | La Maîtrise · Contrarié·e → Empêché·e → Dépossédé·e | « Je dois garder le contrôle. » | La Confiance · Rassuré·e → Porté·e → Libre | L'Autonomie / Le Contrôle | « Ma liberté accueille la tienne. » |
+| 🧭 2 RÉ · Le Lien · 👥 La Proximité | L'Appartenance · Écarté·e → Non choisi·e → Rejeté·e | « Si on ne me choisit pas, je ne vaux rien. » | L’Accueil · Accueilli·e → Choisi·e → Aimé·e | L'Attachement / La Dépendance | « Je peux aimer & être aimé·e dans la liberté du lien. » |
+| 💧 3 MI · L'Empathie · 👁️ La Vision | Le Regard · Incompris·e → Mal jugé·e → Exposé·e | « Je dois plaire. » | La Compréhension · Vu·e → Compris·e → Reconnu·e | L'Être / Le Paraître | « Je veux être reconnu·e pour qui je suis. » |
+| 💛 4 FA · La Bravoure · 🤲 Le Service | Le Mérite · Oublié·e → Méconnu·e → Spolié·e | « Si on ne voit pas ce que je fais, je ne sers à rien. » | La Reconnaissance · Remercié·e → Honoré·e → Comblé·e | Le Dévouement / Le Sacrifice | « Je reconnais mon apport & celui des autres. » |
+| 🪨 5 SOL · Le Savoir · 💬 Le Langage | La Justesse · Contredit·e → Mis·e en doute → Pris·e en défaut | « Je dois avoir raison et tout savoir. » | L’Apprentissage · Éclairé·e → Corrigé·e avec égard → Grandi·e | La Lucidité / L'Infaillibilité | « Je peux apprendre, reconnaître mon erreur & m’ajuster. » |
+| 🐲 6 LA · La Sagesse · ⚖️ La Quantité | L'Équité · Attention partagée → Mis·e à égalité → Privilège perdu | « Je dois être préféré·e. » | Le Partage · Inclus·e → À ma juste place → Rassasié·e | La Réciprocité / Le Privilège | « Je peux prendre ma juste place & te laisser la tienne. » |
+| ☀️ 7 SI · L'Amour · 🪜 La Valeur | L’Estime · Sous-estimé·e → Rabaissé·e → Méprisé·e | « Je dois prouver ce que je vaux. » | L’Égard · Considéré·e → Respecté·e → Estimé·e | La Dignité / La Vanité | « Je cultive mon estime dans la reconnaissance de qui je suis & de ce que je fais. » |
+| ⛲ 8 ∞ · Le Génie · 🌡️ La Qualité | La Singularité · Banalisé·e → Confondu·e dans la masse → Effacé·e | « Je dois être unique. » | La Communion · Relié·e → Accordé·e → RéUni·e | L'Authenticité / La Performance | « J’ose exprimer ma singularité & accueillir celle des autres. » |
+
+😡 Trigger → Ressenti → Complexe → RéAction → Conséquence · 🙏 Grâce → Ressenti → Reconnaissance → Gratitude → Sublimation. 🌀 Heuristique, à éprouver.

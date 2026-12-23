@@ -1,6 +1,6 @@
 # De Maob à Agdistys · La Simulation du Lien · I100-T080b — Version Texte pour la lecture et les IA
 
-Source : L_UNITE_SIMULATEUR_DU_LIEN_I100_SPIRALE_V017_2026-12-23.html · SHA-256 6fc53197e9c62470524bfa2e7f25b14d2cf9cb80188cee3d3d74359cd9c5c2e8
+Source : L_UNITE_SIMULATEUR_DU_LIEN_I100_SPIRALE_V018_2026-12-23.html · SHA-256 bce0c70aeda0230a5ea453f0e71e253dc239773f5612aea67048ea2a7d3250d9
 Version V014 · 19/12/2026 · En ligne : https://ami.agdistys.fr/ami-simulateur-du-lien/ · Version texte : https://ami.agdistys.fr/ami-simulateur-du-lien/texte.md
 « Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »
 Ce fichier contient le texte éditorial de la page (titres, paragraphes, tableaux, fiches, onglets et chapitres repliés compris), sans scripts, styles ni images. Les widgets interactifs n’y fonctionnent pas : leurs textes et données éditoriales sont repris quand ils existent dans la page.
@@ -5901,3 +5901,18 @@ Chaque branche s’ouvre d’un geste. Une feuille de la Pousse ouvre sa case pl
 ### P13x8 ⛲ ∞ · Le Génie · La Juste Place
 ▲
 Sources : Table d’Or V030 (104 Portes × 5 Épaisseurs, côté 👹 Ma’ob) · page Spirale d’Or · MétaMatrice V71 (🔱 La Sainte Trinité, 🪨 Les Cinq Éléments, 🏷️ Nomenclature). Rattachements validés par Agdistys le 08/12/2026, revue d’Isil intégrée. Les mots soulignés en pointillé s’expliquent au survol ou au toucher.
+
+## 😡🙏 Triggers & Grâces · les 8 Plans
+
+| Plan | 😡 Trigger · intensités | Le complexe | 🙏 Grâce · nuances | ☀️ / ⚠️ | ☀️ Mantra | Mécanisme d’entrave |
+|---|---|---|---|---|---|---|
+| 🌿 1 DO · Le Corps · 🕊️ La Liberté d'Être | La Maîtrise · Contrarié·e → Empêché·e → Dépossédé·e | « Je dois garder le contrôle. » | La Confiance · Rassuré·e → Porté·e → Libre | L'Autonomie / Le Contrôle | « Ma liberté accueille la tienne. » | 🥊 Le Mépris et l’Intimidation |
+| 🧭 2 RÉ · Le Lien · 👥 La Proximité | L'Appartenance · Écarté·e → Non choisi·e → Rejeté·e | « Si on ne me choisit pas, je ne vaux rien. » | L’Accueil · Accueilli·e → Choisi·e → Aimé·e | L'Attachement / La Dépendance | « Je peux aimer & être aimé·e dans la liberté du lien. » | 🏃 La Question qui esquive |
+| 💧 3 MI · L'Empathie · 👁️ La Vision | Le Regard · Incompris·e → Mal jugé·e → Exposé·e | « Je dois plaire. » | La Compréhension · Vu·e → Compris·e → Reconnu·e | L'Être / Le Paraître | « Je veux être reconnu·e pour qui je suis. » | 🏃 Le Flou qui empêche de vérifier |
+| 💛 4 FA · La Bravoure · 🤲 Le Service | Le Mérite · Oublié·e → Méconnu·e → Spolié·e | « Si on ne voit pas ce que je fais, je ne sers à rien. » | La Reconnaissance · Remercié·e → Honoré·e → Comblé·e | Le Dévouement / Le Sacrifice | « Je reconnais mon apport & celui des autres. » | 🏃 La Diversion ou l’Étiquette qui remplace le fond |
+| 🪨 5 SOL · Le Savoir · 💬 Le Langage | La Justesse · Contredit·e → Mis·e en doute → Pris·e en défaut | « Je dois avoir raison et tout savoir. » | L’Apprentissage · Éclairé·e → Corrigé·e avec égard → Grandi·e | La Lucidité / L'Infaillibilité | « Je peux apprendre, reconnaître mon erreur & m’ajuster. » | 🏃 La Fuite qui coupe l’examen · l’Entrave à la sortie |
+| 🐲 6 LA · La Sagesse · ⚖️ La Quantité | L'Équité · Attention partagée → Mis·e à égalité → Privilège perdu | « Je dois être préféré·e. » | Le Partage · Inclus·e → À ma juste place → Rassasié·e | La Réciprocité / Le Privilège | « Je peux prendre ma juste place & te laisser la tienne. » | 🥊 Le Blâme qui Retourne Faits & Culpabilité |
+| ☀️ 7 SI · L'Amour · 🪜 La Valeur | L’Estime · Sous-estimé·e → Rabaissé·e → Méprisé·e | « Je dois prouver ce que je vaux. » | L’Égard · Considéré·e → Respecté·e → Estimé·e | La Dignité / La Vanité | « Je cultive mon estime dans la reconnaissance de qui je suis & de ce que je fais. » | 🥊 La Silenciation |
+| ⛲ 8 ∞ · Le Génie · 🌡️ La Qualité | La Singularité · Banalisé·e → Confondu·e dans la masse → Effacé·e | « Je dois être unique. » | La Communion · Relié·e → Accordé·e → RéUni·e | L'Authenticité / La Performance | « J’ose exprimer ma singularité & accueillir celle des autres. » | 🥊 La Déresponsabilisation (dont la posture de victime) |
+
+😡 Trigger → Ressenti → Complexe → RéAction → Conséquence · 🙏 Grâce → Ressenti → Reconnaissance → Gratitude → Sublimation. 🌀 Heuristique, à éprouver.
