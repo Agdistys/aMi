@@ -1,6 +1,6 @@
 # 💠 Le Diamant · La QuinteSSence · aMi — Version Texte pour la lecture et les IA
 
-Source : LE_DIAMANT_PAGE_WEBNODE_V031_2026-12-23.html · SHA-256 2bb0bd6b93e71b942744e24ae04b163c65466e347ef00147194a179c74d7a9ab
+Source : LE_DIAMANT_PAGE_WEBNODE_V032_2026-12-23.html · SHA-256 9bc4c4ef68cc83faed10c1bb94ceecf1cdca151ed4be8d098b144cdba334168b
 Version V026 · 19/12/2026 · En ligne : https://ami.agdistys.fr/ami-diamant/ · Version texte : https://ami.agdistys.fr/ami-diamant/texte.md
 « Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »
 Ce fichier contient le texte éditorial de la page (titres, paragraphes, tableaux, fiches, onglets et chapitres repliés compris), sans scripts, styles ni images. Les widgets interactifs n’y fonctionnent pas : leurs textes et données éditoriales sont repris quand ils existent dans la page.
@@ -147,6 +147,8 @@ Les Cinq Traités
 — Le Diamant d’Alignement, d’après les planches d’Agdistys · Diane Serant
 Cette page est l’étage 5 de la Spirale d’Or. Après la Trinité et la place du tiers, elle montre la forme qui tient l’ensemble : le Diamant d’Alignement, en volume et à plat, puis la QuinteSSence, la réunion des cinq Traités.
 Les liens entre les Champs, les Intrications, ont leur chapitre dans ☀️ La Table d’Or.
+
+🌟 La Règle d’Or du Phi Vivant → https://www.agdistys.fr/regle-dor/ — La forme qui tient l’ensemble a sa règle : un Oui ne vaut Consentement que si le Non reste Possible. Sa page la pose et la mesure.
 
 ## 💠 Le Diamant d’Alignement
 
