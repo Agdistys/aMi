@@ -1,6 +1,6 @@
 # Soin · Traité de SémioLogie · L’Équilibre du Sens de La Vie — Version Texte pour la lecture et les IA
 
-Source : SEMIOLOGIE_PAGE_WEBNODE_V088_2026-12-23.html · SHA-256 e1d2f2da8fb17846a30345600284a28a4d8e4f423c181e67a5688be77de8103a
+Source : SEMIOLOGIE_PAGE_WEBNODE_V089_2026-12-23.html · SHA-256 da89b9340672a746cd62119579fce77692ff3a7a17cea7d6bbcc17427503d609
 Version V084 · 14/12/2026 · En ligne : https://ami.agdistys.fr/ami-soin-semiologie/ · Version texte : https://ami.agdistys.fr/ami-soin-semiologie/texte.md
 « Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »
 Ce fichier contient le texte éditorial de la page (titres, paragraphes, tableaux, fiches, onglets et chapitres repliés compris), sans scripts, styles ni images. Les widgets interactifs n’y fonctionnent pas : leurs textes et données éditoriales sont repris quand ils existent dans la page.
@@ -2324,6 +2324,9 @@ Tous💧🔥 Eau ⟷ Feu💧🍃 Eau × Air🔥🪨 Feu × Terre🪨🍃 Terre �
 ▴ Tout replier
 
 ### 😨 Les 8 Grandes Peurs · le Tableau
+
+😡 Les Peurs et les Triggers, deux lectures gardées toutes les deux. La Peur se range au Plan dont elle est le vice-racine ; le Trigger, au Plan dont il touche la Paire. Sur MI, FA, SOL et ∞ elles coïncident ; sur les quatre autres, elles s’échangent en miroir (DO ⟷ SI, RÉ ⟷ LA) : la racine d’un Plan blesse le Plan en miroir. 🌀 Hypothèse à éprouver : dans une scène, plusieurs Peurs, ou aucune, peuvent rester ouvertes. Les Triggers et leurs Grâces : 🫀 La Matrice de L’eXpérience (https://www.agdistys.fr/le-ressenti/) · les questions, Plan par Plan : 🪞 Miroir · 🧭 Les Huit Parcours (https://ami.agdistys.fr/ami-miroir/).
+
 
 | Zone du Schéma | Famille · besoin | Besoin | Émotion | Peur | Stratégie | Défense (direction) | Hormone du Plan | Biais | Maladie | Plan |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
