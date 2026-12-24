@@ -63,28 +63,34 @@ class Links(HTMLParser):
 
 
 class MainContent(HTMLParser):
-    def __init__(self):
+    def __init__(self, include_tools=False):
         super().__init__(); self.in_main = False; self.found = False; self.skip = 0; self.parts = []; self.title = []; self.in_title = False
+        self.include_tools = include_tools; self.tool_depth = 0; self.tools = []
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
         if tag == 'title': self.in_title = True
         if tag == 'main': self.in_main = self.found = True
+        if self.in_main and self.include_tools and tag in {'script','style'}:
+            self.tool_depth += 1
+            self.tools.append(tag + ':' + a.get('src',''))
         if tag in {'script','style','nav','footer','noscript'}: self.skip += 1
         if self.in_main and not self.skip and tag in {'img','iframe','video','audio','source'}:
             for k in ('src','alt','title','poster'):
                 if a.get(k): self.parts.append(k + ':' + a[k])
     def handle_endtag(self, tag):
         if tag == 'title': self.in_title = False
+        if tag in {'script','style'}: self.tool_depth = max(0, self.tool_depth - 1)
         if tag == 'main': self.in_main = False
         if tag in {'script','style','nav','footer','noscript'}: self.skip = max(0, self.skip - 1)
     def handle_data(self, data):
         if self.in_title: self.title.append(data)
+        if self.in_main and self.tool_depth: self.tools.append(data)
         if self.in_main and not self.skip: self.parts.append(data)
     def result(self):
         text = ' '.join(' '.join(self.parts).split())
         if not self.found or len(text) < 20:
             raise ValueError('Contenu principal non reconnu')
-        return digest(text), ' '.join(' '.join(self.title).split())
+        return digest([text,self.tools]) if self.include_tools else digest(text), ' '.join(' '.join(self.title).split())
 
 
 def github(path):
@@ -227,11 +233,14 @@ def scan_pages(inventory, state, fetch, now, limit=20):
     for row in candidates[:limit]:
         prior = state['pages'][row['url']]
         try:
-            parser = MainContent(); parser.feed(fetch(row['url'])); fingerprint, title = parser.result()
-            if prior.get('fingerprint') and prior['fingerprint'] != fingerprint:
+            with_tools = row['category'] == 'Application'
+            mode = 'application-v1' if with_tools else 'text-v1'
+            parser = MainContent(include_tools=with_tools); parser.feed(fetch(row['url'])); fingerprint, title = parser.result()
+            if prior.get('fingerprint') and prior.get('fingerprint_mode','text-v1') == mode and prior['fingerprint'] != fingerprint:
                 prior['revision'] = prior.get('revision',0)+1
-                state['events'].append(changed_event(row, prior['revision'], now, 'page-update', 'Le texte ou les médias du contenu principal de cette page ont changé depuis le précédent relevé. Date de détection ; le site ne fournit pas la date de modification.'))
+                state['events'].append(changed_event(row, prior['revision'], now, 'page-update', 'Le contenu principal de cette page (texte, médias ou outil intégré) a changé depuis le précédent relevé. Date de détection ; le site ne fournit pas la date de modification.'))
             prior['fingerprint'] = fingerprint
+            prior['fingerprint_mode'] = mode
             # Only replace a URL-derived fallback with a real title.
             if row['title'] == (urlsplit(row['url']).path.strip('/') or 'Accueil') and title:
                 row['title'] = prior['title'] = title

@@ -90,4 +90,19 @@ class ProjectTests(unittest.TestCase):
         self.assertIsNone(ET.fromstring(xml).find('channel/item/pubDate'))
         self.assertIn('Sans date fournie',page)
 
+class EmbeddedApplicationTests(unittest.TestCase):
+    def test_application_code_revision_is_detected_without_text_change(self):
+        rows,state=merge_project([SITE+'la-table-ronde/'],[],[],{}, {},NOW)
+        first='<main><p>Une application intégrée suffisamment longue.</p><script>window.version=1;</script></main>'
+        scan_pages(rows,state,lambda u:first,NOW)
+        scan_pages(rows,state,lambda u:first.replace('version=1','version=2'),NOW)
+        self.assertEqual(len(state['events']),1)
+
+    def test_switching_comparison_mode_does_not_invent_an_update(self):
+        rows,state=merge_project([SITE+'la-table-ronde/'],[],[],{}, {},NOW)
+        state['pages'][rows[0]['url']]['fingerprint']='old-text-only-fingerprint'
+        scan_pages(rows,state,lambda u:'<main>Le texte suffisamment long de l’application.<script>run();</script></main>',NOW)
+        self.assertEqual(state['events'],[])
+        self.assertEqual(state['pages'][rows[0]['url']]['fingerprint_mode'],'application-v1')
+
 if __name__=='__main__':unittest.main()
