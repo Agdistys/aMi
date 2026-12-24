@@ -1,6 +1,6 @@
 # 💠 Le Diamant · La QuinteSSence · aMi — Version Texte pour la lecture et les IA
 
-Source : LE_DIAMANT_PAGE_WEBNODE_V032_2026-12-23.html · SHA-256 9bc4c4ef68cc83faed10c1bb94ceecf1cdca151ed4be8d098b144cdba334168b
+Source : LE_DIAMANT_PAGE_WEBNODE_V033_2026-12-24.html · SHA-256 ae812d2c6ff579e1546e6b7cfb8dd4e763e7e49cc66f95d7a660d0361adc6a24
 Version V026 · 19/12/2026 · En ligne : https://ami.agdistys.fr/ami-diamant/ · Version texte : https://ami.agdistys.fr/ami-diamant/texte.md
 « Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »
 Ce fichier contient le texte éditorial de la page (titres, paragraphes, tableaux, fiches, onglets et chapitres repliés compris), sans scripts, styles ni images. Les widgets interactifs n’y fonctionnent pas : leurs textes et données éditoriales sont repris quand ils existent dans la page.
@@ -401,6 +401,8 @@ Un octaèdre : 🍃 Air, 💧 Eau, 🪨 Terre et 🔥 Feu autour, ✨ l’Éther
 | ✨ Éther | **Condensat de Bose-Einstein** | Près du zéro absolu, les atomes occupent tous le même état et se comportent comme une seule entité (prédit en 1925, obtenu en 1995) | ⚠️ C'est l'image de l'**ombre** 🩸 **La Fusion** : tout s'unit en se confondant. La lumière ☀️ **La Communion** ressemble plutôt à l'**intrication** : un seul état, mais deux particules qui restent distinctes. *Tout Unir sans Rien Confondre.* |
 
 ## 🩻 Le Scanner des Perceptions · Plaisir & Douleur
+
+🙏 Grâces (Scanner V025) : après les Triggers, choisir un Plan pour une Grâce, deux pour une Grâce Croisée (28 paires), puis « Cette reconnaissance, l’ai-je vécue ? » (Pleinement · Partiellement · Pas ressentie · Pas encore vécu) ; la Grâce entre dans le relevé.
 
 *À remplir pour soi*
 

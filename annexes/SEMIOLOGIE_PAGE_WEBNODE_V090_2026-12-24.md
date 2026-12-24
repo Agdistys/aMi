@@ -1,6 +1,6 @@
 # Soin · Traité de SémioLogie · L’Équilibre du Sens de La Vie — Version Texte pour la lecture et les IA
 
-Source : SEMIOLOGIE_PAGE_WEBNODE_V089_2026-12-23.html · SHA-256 da89b9340672a746cd62119579fce77692ff3a7a17cea7d6bbcc17427503d609
+Source : SEMIOLOGIE_PAGE_WEBNODE_V090_2026-12-24.html · SHA-256 30c458727b272dce93b08d04b5ae0b2c3140de2fade10c84bd87d56fbacdb3e6
 Version V084 · 14/12/2026 · En ligne : https://ami.agdistys.fr/ami-soin-semiologie/ · Version texte : https://ami.agdistys.fr/ami-soin-semiologie/texte.md
 « Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »
 Ce fichier contient le texte éditorial de la page (titres, paragraphes, tableaux, fiches, onglets et chapitres repliés compris), sans scripts, styles ni images. Les widgets interactifs n’y fonctionnent pas : leurs textes et données éditoriales sont repris quand ils existent dans la page.
@@ -176,6 +176,8 @@ D’où le diagnostic souverain : nommer la cause, la violence, avant d’étiqu
 📍 La version qu’on peut éprouver · À génétique comparable, plus l’exposition à la violence est forte (vécue, et chez les parents), plus les troubles sont fréquents. Entre sociétés, on compare selon un gradient d’inégalité et de violence de genre. Ce qui la ferait tomber : aucun effet dose-réponse à génétique égale.
 
 ## 🩻 Le Scanner des Perceptions · Plaisir & Douleur
+
+🙏 Grâces (Scanner V025) : après les Triggers, choisir un Plan pour une Grâce, deux pour une Grâce Croisée (28 paires), puis « Cette reconnaissance, l’ai-je vécue ? » (Pleinement · Partiellement · Pas ressentie · Pas encore vécu) ; la Grâce entre dans le relevé.
 
 *À remplir pour soi*
 
