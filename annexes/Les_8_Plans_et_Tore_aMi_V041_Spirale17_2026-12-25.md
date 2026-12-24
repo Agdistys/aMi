@@ -1,6 +1,6 @@
 # L’Octave · Le Tore des 8 Plans de ConScience · aMi — Version Texte pour la lecture et les IA
 
-Source : Les_8_Plans_et_Tore_aMi_V040_Spirale17_2026-12-23.html · SHA-256 9ef7ac75b74abf6d2747d63e8acbdf32446417c74ce92feef32e51f30f5e803f
+Source : Les_8_Plans_et_Tore_aMi_V041_Spirale17_2026-12-25.html · SHA-256 c7477552cf3a9ebd0b2d5e12c096ef00066384a641760a30f098bfdb424a9c70
 Version V036 · 14/12/2026 · En ligne : https://ami.agdistys.fr/ami-octave/ · Version texte : https://ami.agdistys.fr/ami-octave/texte.md
 « Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »
 Ce fichier contient le texte éditorial de la page (titres, paragraphes, tableaux, fiches, onglets et chapitres repliés compris), sans scripts, styles ni images. Les widgets interactifs n’y fonctionnent pas : leurs textes et données éditoriales sont repris quand ils existent dans la page.
@@ -1540,3 +1540,5 @@ Une question par case. L'Élément dit comment on regarde, le Plan dit quoi.
 | ⛲ 8 ∞ · Le Génie · 🌡️ La Qualité | La Singularité · Banalisé·e → Confondu·e dans la masse → Effacé·e | « Je dois être unique. » | La Communion · Relié·e → Accordé·e → RéUni·e | L'Authenticité / La Performance | « J’ose exprimer ma singularité & accueillir celle des autres. » |
 
 😡 Trigger → Ressenti → Complexe → RéAction → Conséquence · 🙏 Grâce → Ressenti → Reconnaissance → Gratitude → Sublimation. 🌀 Heuristique, à éprouver.
+
+Mise à jour du 25/12/2026 : la Carte des Pratiques porte les noms des 8 Paires validés par Diane (Contrôle & Isolement, Voyeurisme & Exhibitionnisme, Servitude & Exigence, Stonewalling & Harcèlement, Manque & Promesses, Dévalorisation & Idéalisation), et pour chaque Plan sa Porte de L’Incorporation et sa posture de Grâce ; le chapitre Triggers & Grâces accueille les 28 Grâces Croisées.

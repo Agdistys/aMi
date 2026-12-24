@@ -1,7 +1,7 @@
 # 🪆 La MétaMatrice — Version Texte pour la lecture et les IA
 
 Source : bloc #ami-metamatrice de la MétaMatrice, tiré du classeur MetaMatrice_aMi_V71_PUBLIC_2026-12-07.xlsx (complété le 07/12/2026 par la feuille 🧿 L’OCTAVE DE LA RENCONTRE), et de la page V72 du 14/12/2026, qui y ajoute ✨ Les Matrices d’Or et ☀️ La Table d’Or en cinq Épaisseurs (empreinte : celle de la page, ligne suivante)
-Page : MetaMatrice_aMi_V73_PUBLIC_2026-12-23.html · SHA-256 453487e892e8b52ce6895fe5ed6e2915461d2a1ff45eaade3ee4f05dbae5f6c7 · Version V72 (page) · classeur V71 · 14/12/2026 · En ligne : https://ami.agdistys.fr/ami-metamatrice/ · Version texte : https://ami.agdistys.fr/ami-metamatrice/texte.md
+Page : MetaMatrice_aMi_V74_PUBLIC_2026-12-25.html · SHA-256 b008948c5a1c08e34910b3fd1b684e88803ce1f71c4803ec3e249db28376614a · Version V72 (page) · classeur V71 · 14/12/2026 · En ligne : https://ami.agdistys.fr/ami-metamatrice/ · Version texte : https://ami.agdistys.fr/ami-metamatrice/texte.md
 « Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »
 Ce fichier contient le texte éditorial du volume (titres, paragraphes, tableaux, fiches), sans scripts, styles ni images. Les widgets interactifs n’y fonctionnent pas : leurs textes et données éditoriales sont repris quand ils existent dans la page.
 Protocole de ConScience aMi · Agdistys · Diane Serant · Licence CC BY-SA 4.0 · https://agdistys.fr
@@ -8104,3 +8104,5 @@ Sources : Table d’Or V030 (104 Portes × 5 Épaisseurs, côté 👹 Ma’ob) �
 | ⛲ 8 ∞ · Le Génie · 🌡️ La Qualité | La Singularité · Banalisé·e → Confondu·e dans la masse → Effacé·e | « Je dois être unique. » | La Communion · Relié·e → Accordé·e → RéUni·e | L'Authenticité / La Performance | « J’ose exprimer ma singularité & accueillir celle des autres. » |
 
 😡 Trigger → Ressenti → Complexe → RéAction → Conséquence · 🙏 Grâce → Ressenti → Reconnaissance → Gratitude → Sublimation. 🌀 Heuristique, à éprouver.
+
+Mise à jour du 25/12/2026 : quatre feuilles dans 🩺 Diagnostic & Lien (🎭 Les 8 Paires des Dynamiques de Polarités · 🙏 Les 28 Grâces Croisées · 🧭 Le Repère Dynamique · 🃏 Les Cinq États) ; 📖 Les Définitions d’Ancrage : 🩸 L’Agression, 💥 L’Attaque, ⚖️ La V%lence et 👹 La Méchanceté selon les définitions de Diane du 24/12/2026.
