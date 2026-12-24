@@ -1,6 +1,6 @@
 # Soin · Traité de SémioLogie · L’Équilibre du Sens de La Vie — Version Texte pour la lecture et les IA
 
-Source : SEMIOLOGIE_PAGE_WEBNODE_V090_2026-12-24.html · SHA-256 30c458727b272dce93b08d04b5ae0b2c3140de2fade10c84bd87d56fbacdb3e6
+Source : SEMIOLOGIE_PAGE_WEBNODE_V091_2026-12-24.html · SHA-256 0976aca50833dc406994794db8bbd26679f1b652b48a637d2e2dc3fddf26ac7c
 Version V084 · 14/12/2026 · En ligne : https://ami.agdistys.fr/ami-soin-semiologie/ · Version texte : https://ami.agdistys.fr/ami-soin-semiologie/texte.md
 « Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »
 Ce fichier contient le texte éditorial de la page (titres, paragraphes, tableaux, fiches, onglets et chapitres repliés compris), sans scripts, styles ni images. Les widgets interactifs n’y fonctionnent pas : leurs textes et données éditoriales sont repris quand ils existent dans la page.
@@ -12081,3 +12081,4 @@ Version texte (.md), avec le texte des cinq modules en annexe · Pour demander u
 ⎙ Imprimer
 ↑☰
 ✕
+Scanner des Perceptions V026 (24/12/2026) : la réponse « l’ai-je vécue ? » reste attachée à sa Grâce.
