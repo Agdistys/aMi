@@ -1,7 +1,7 @@
 # 🪆 La MétaMatrice — Version Texte pour la lecture et les IA
 
 Source : bloc #ami-metamatrice de la MétaMatrice, tiré du classeur MetaMatrice_aMi_V71_PUBLIC_2026-12-07.xlsx (complété le 07/12/2026 par la feuille 🧿 L’OCTAVE DE LA RENCONTRE), et de la page V72 du 14/12/2026, qui y ajoute ✨ Les Matrices d’Or et ☀️ La Table d’Or en cinq Épaisseurs (empreinte : celle de la page, ligne suivante)
-Page : MetaMatrice_aMi_V74_PUBLIC_2026-12-25.html · SHA-256 b008948c5a1c08e34910b3fd1b684e88803ce1f71c4803ec3e249db28376614a · Version V72 (page) · classeur V71 · 14/12/2026 · En ligne : https://ami.agdistys.fr/ami-metamatrice/ · Version texte : https://ami.agdistys.fr/ami-metamatrice/texte.md
+Page : MetaMatrice_aMi_V75_PUBLIC_2026-12-25.html · SHA-256 980ce0159a383827ca5dad573d490e88e93f4aefd19fcb0346ff0a80e331f668 · Version V72 (page) · classeur V71 · 14/12/2026 · En ligne : https://ami.agdistys.fr/ami-metamatrice/ · Version texte : https://ami.agdistys.fr/ami-metamatrice/texte.md
 « Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »
 Ce fichier contient le texte éditorial du volume (titres, paragraphes, tableaux, fiches), sans scripts, styles ni images. Les widgets interactifs n’y fonctionnent pas : leurs textes et données éditoriales sont repris quand ils existent dans la page.
 Protocole de ConScience aMi · Agdistys · Diane Serant · Licence CC BY-SA 4.0 · https://agdistys.fr
@@ -8106,3 +8106,5 @@ Sources : Table d’Or V030 (104 Portes × 5 Épaisseurs, côté 👹 Ma’ob) �
 😡 Trigger → Ressenti → Complexe → RéAction → Conséquence · 🙏 Grâce → Ressenti → Reconnaissance → Gratitude → Sublimation. 🌀 Heuristique, à éprouver.
 
 Mise à jour du 25/12/2026 : quatre feuilles dans 🩺 Diagnostic & Lien (🎭 Les 8 Paires des Dynamiques de Polarités · 🙏 Les 28 Grâces Croisées · 🧭 Le Repère Dynamique · 🃏 Les Cinq États) ; 📖 Les Définitions d’Ancrage : 🩸 L’Agression, 💥 L’Attaque, ⚖️ La V%lence et 👹 La Méchanceté selon les définitions de Diane du 24/12/2026.
+
+Mise à jour du 25/12/2026 : 🙏 Les 28 Grâces Croisées (V002) rejoignent 😡🙏 Triggers & Grâces · les 8 Plans.

@@ -1,6 +1,6 @@
 # 🪬 8.2 · eXpression — Version Texte pour la lecture et les IA
 
-Source : eXpression_V071_GitHub_2026-12-23.html · SHA-256 4b2ceaa0499de26f2ee4556e626d77b147d8d62e5a24b68b4874e75d1da9f05f
+Source : eXpression_V072_GitHub_2026-12-25.html · SHA-256 71c4f2a1c01279c441fdad4be929496ee4c462cfeed584d320f9231c9d39062e
 Version V070 · 14/12/2026 · En ligne : https://ami.agdistys.fr/ami-expression/ · Version texte : https://ami.agdistys.fr/ami-expression/texte.md
 « Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »
 Ce fichier contient le texte éditorial de la page (titres, paragraphes, tableaux, fiches, onglets et chapitres repliés compris), sans scripts, styles ni images. Les widgets interactifs n’y fonctionnent pas : leurs textes et données éditoriales sont repris quand ils existent dans la page.
@@ -16439,3 +16439,5 @@ Lecture continue : tous les espaces sont visibles, vos champs restent conservés
 | ⛲ 8 ∞ · Le Génie · 🌡️ La Qualité | La Singularité · Banalisé·e → Confondu·e dans la masse → Effacé·e | « Je dois être unique. » | La Communion · Relié·e → Accordé·e → RéUni·e | L'Authenticité / La Performance | « J’ose exprimer ma singularité & accueillir celle des autres. » |
 
 😡 Trigger → Ressenti → Complexe → RéAction → Conséquence · 🙏 Grâce → Ressenti → Reconnaissance → Gratitude → Sublimation. 🌀 Heuristique, à éprouver.
+
+Mise à jour du 25/12/2026 : 🙏 Les 28 Grâces Croisées (V002) rejoignent 😡🙏 Triggers & Grâces · les 8 Plans.

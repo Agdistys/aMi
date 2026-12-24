@@ -2,7 +2,7 @@
 
 ☀️ 2.0 · La Table d’Or — Le Croisement Vivant 🕸️ · Vice & Vertu · Clé ou Entrave : chaque carte a son inverse (👹 Ma’ob - Démoniaque), à la même adresse — le recto-verso, dans la même fiche. Les pendants encore ouverts (les 8 Portes du 13, les cases 118 et 119) sont signalés « à établir ».
 
-Source : TABLE_D_OR_PAGE_WEBNODE_V037_2026-12-23.html · SHA-256 67e8f730cab1f1e7c4a047cd9b3e1f9576269acb0dd32dc45d9b34eaabf73534
+Source : TABLE_D_OR_PAGE_WEBNODE_V038_2026-12-25.html · SHA-256 2469a26985d4a1870ea2526bba084eab408c393998a628f3e7df3c092ca2e816
 Version V031 · 14/12/2026 · En ligne : https://ami.agdistys.fr/ami-table-d-or/ · Version texte : https://ami.agdistys.fr/ami-table-d-or/texte.md
 « Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »
 Ce fichier contient le texte éditorial de la page (titres, paragraphes, tableaux, fiches, onglets et chapitres repliés compris), sans scripts, styles ni images. Les widgets interactifs n’y fonctionnent pas : leurs textes et données éditoriales sont repris quand ils existent dans la page.
@@ -1824,3 +1824,5 @@ Deux vues, le même tableau : 🧠 Émotions (24 nuances de Plutchik, 8 familles
 | 🫥 Engourdissement | forte | Anesthésie | Protection (le corps coupe pour survivre) | Dissociation | Déshumanisation |
 | 🩹 Douleur | forte | Douleur vive | Alarme | Martyre | Torture |
 | 🫸 Pression | forte | Étau | Fermeté | Écrasement | Emprise |
+
+Mise à jour du 25/12/2026 : La Matrice de L’eXpérience passe en V031 (4e vue 😡🙏 Triggers & Grâces avec ses sous-volets, et les 28 Grâces Croisées).
