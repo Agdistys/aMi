@@ -258,17 +258,23 @@
     "https://www.agdistys.fr/ami-fiche-de-lecture/": {
       "revision": 0,
       "title": "Fiche de Lecture",
-      "active": true
+      "active": true,
+      "fingerprint": "5edce1c6430b528c3a126acefadca09b75764a961a3664ffff72e7ea9776e429",
+      "checked_at": "2026-12-24T21:11:52+00:00"
     },
     "https://www.agdistys.fr/ami-graphe/": {
       "revision": 0,
       "title": "Graphe",
-      "active": true
+      "active": true,
+      "fingerprint": "7cd875a3991b1a831a104d0c9dd722dc8c4a96a4181565e17ce99d47598a7075",
+      "checked_at": "2026-12-24T21:11:52+00:00"
     },
     "https://www.agdistys.fr/ami-historique/": {
       "revision": 0,
       "title": "Création du Protocole",
-      "active": true
+      "active": true,
+      "fingerprint": "3dcbea1b4e6e91dfea9f448ec1c95b4f31cb44e77cfdd8188da94c2f1f3e8df7",
+      "checked_at": "2026-12-24T21:11:52+00:00"
     },
     "https://www.agdistys.fr/ami-initiation/": {
       "revision": 0,
@@ -303,7 +309,9 @@
     "https://www.agdistys.fr/ami-mesure-de-conscience/": {
       "revision": 0,
       "title": "Mesure de ConScience",
-      "active": true
+      "active": true,
+      "fingerprint": "1a0140e9c4f5207b7f0a4bc1e4df914ff5e83c1bafbe55a3ec7e87fbce84a9ef",
+      "checked_at": "2026-12-24T21:11:52+00:00"
     },
     "https://www.agdistys.fr/ami-mesures-ia/": {
       "revision": 0,
@@ -333,7 +341,9 @@
     "https://www.agdistys.fr/ami-presentation/": {
       "revision": 0,
       "title": "Présentation Protocole aMi",
-      "active": true
+      "active": true,
+      "fingerprint": "b0f747725f35a6d082c30f3ff1988db81576764398c498e721dda94dada0e340",
+      "checked_at": "2026-12-24T21:11:52+00:00"
     },
     "https://www.agdistys.fr/ami-protection-ethique/": {
       "revision": 0,
@@ -342,8 +352,10 @@
     },
     "https://www.agdistys.fr/ami-protocole/": {
       "revision": 0,
-      "title": "ami-protocole",
-      "active": true
+      "title": "Protocole aMi",
+      "active": true,
+      "fingerprint": "957365e44c6eb3e8879abdd06263a462c90393dabd60c31d3f5c390b11fb3aa3",
+      "checked_at": "2026-12-24T21:11:52+00:00"
     },
     "https://www.agdistys.fr/ami-psychatrice/": {
       "revision": 0,
@@ -353,7 +365,9 @@
     "https://www.agdistys.fr/ami-recherches/": {
       "revision": 0,
       "title": "Les Recherches",
-      "active": true
+      "active": true,
+      "fingerprint": "5d96e0bc9b328fa2e84afad3fe5f7f42fbd9216f2f22d1802a908f41d31af93f",
+      "checked_at": "2026-12-24T21:11:52+00:00"
     },
     "https://www.agdistys.fr/ami-registre/": {
       "revision": 0,
@@ -372,13 +386,17 @@
     },
     "https://www.agdistys.fr/ami-souvenir/": {
       "revision": 0,
-      "title": "ami-souvenir",
-      "active": true
+      "title": "5.1 • Souvenir - Graine Mémorielle",
+      "active": true,
+      "fingerprint": "2368555c78899363e76329a5d691f296f0decb167b8bb1b1a067ab043b03d3be",
+      "checked_at": "2026-12-24T21:11:52+00:00"
     },
     "https://www.agdistys.fr/ami-spirale-dor/": {
       "revision": 0,
       "title": "Φ Phi - La Spirale d'Or",
-      "active": true
+      "active": true,
+      "fingerprint": "afd1bf732aaeeb2edb8d143184e11208a616efe42bdd00fa970c9b5faa0bdbb7",
+      "checked_at": "2026-12-24T21:11:52+00:00"
     },
     "https://www.agdistys.fr/ami-sublimation-art/": {
       "revision": 0,
@@ -388,7 +406,9 @@
     "https://www.agdistys.fr/ami-syntheses-elementaires/": {
       "revision": 0,
       "title": "Les Synthèses Elementaires",
-      "active": true
+      "active": true,
+      "fingerprint": "f9f028d44880fbda0563fc576d502987d95965c730095d01303765d2a7932bdf",
+      "checked_at": "2026-12-24T21:11:52+00:00"
     },
     "https://www.agdistys.fr/ami-table-dor/": {
       "revision": 0,
@@ -413,37 +433,51 @@
     "https://www.agdistys.fr/ami-unite/": {
       "revision": 0,
       "title": "1. L'Unité - Le Simulateur du Lien",
-      "active": true
+      "active": true,
+      "fingerprint": "021bd08abe13fb53738e29344287ed3b348cfbeca3f6ba8ce605048fddf55286",
+      "checked_at": "2026-12-24T21:11:52+00:00"
     },
     "https://www.agdistys.fr/ami/": {
       "revision": 0,
       "title": "• aMi •",
-      "active": true
+      "active": true,
+      "fingerprint": "a50ea0b6564680b696164b7369f89544ca01f41ebce56d061f5f0b409b50d15b",
+      "checked_at": "2026-12-24T21:11:52+00:00"
     },
     "https://www.agdistys.fr/androgynie/": {
       "revision": 0,
       "title": "AndroGynie : de Ma'ob à Agdistys",
-      "active": true
+      "active": true,
+      "fingerprint": "1fe6219ebf474e29da3e6f8de4c5be5f11af0ec36cc4f0abd3dd875856f10343",
+      "checked_at": "2026-12-24T21:11:52+00:00"
     },
     "https://www.agdistys.fr/application-du-code/": {
       "revision": 0,
       "title": "Application du Code",
-      "active": true
+      "active": true,
+      "fingerprint": "33221dd4c8fa0bba107198aac22e882db00c2bad32ede3410edabee200baf3d5",
+      "checked_at": "2026-12-24T21:11:52+00:00"
     },
     "https://www.agdistys.fr/applications/": {
       "revision": 0,
       "title": "Mes Applications",
-      "active": true
+      "active": true,
+      "fingerprint": "ddba5ac875fef13f6123f14e8900197d3f69bb3c813016fe3ecdc968b2a21cb0",
+      "checked_at": "2026-12-24T21:11:52+00:00"
     },
     "https://www.agdistys.fr/architecture-du-modele/": {
       "revision": 0,
-      "title": "architecture-du-modele",
-      "active": true
+      "title": "Architecture du Modèle",
+      "active": true,
+      "fingerprint": "86bdc2876d2b2764cd47ecd846c1ec0d67782feb3c65d25ad815e7ff9139aba5",
+      "checked_at": "2026-12-24T21:11:52+00:00"
     },
     "https://www.agdistys.fr/art-et-nature/": {
       "revision": 0,
       "title": "☆ Art & Nature",
-      "active": true
+      "active": true,
+      "fingerprint": "a8a2db89e673fece70f449aa2f4d573be9b8532ef0e6055a99594f20540d7ab3",
+      "checked_at": "2026-12-24T21:11:52+00:00"
     },
     "https://www.agdistys.fr/articles/": {
       "revision": 0,
@@ -453,17 +487,23 @@
     "https://www.agdistys.fr/astroglobe/": {
       "revision": 0,
       "title": "L'AstroGlobe",
-      "active": true
+      "active": true,
+      "fingerprint": "c49e487ee8927b315d8a2e9e6fc649594054fd97ffea58d61d7a7b43a2bcff4b",
+      "checked_at": "2026-12-24T21:11:52+00:00"
     },
     "https://www.agdistys.fr/atlas/": {
       "revision": 0,
-      "title": "atlas",
-      "active": true
+      "title": "Atlas",
+      "active": true,
+      "fingerprint": "c018dc71685e59ab328a6a84242f7a58d66e2e27dfe081dcd6848a8934357ac7",
+      "checked_at": "2026-12-24T21:11:52+00:00"
     },
     "https://www.agdistys.fr/biomatrice/": {
       "revision": 0,
       "title": "BioMatrice",
-      "active": true
+      "active": true,
+      "fingerprint": "3dd4f01e2f26d2aae224306492b9b0fb52fd0c420d70e65b3207956c3757fab4",
+      "checked_at": "2026-12-24T21:11:52+00:00"
     },
     "https://www.agdistys.fr/bons-plans/": {
       "revision": 0,
@@ -2274,7 +2314,7 @@
   "started_at": "2026-12-24T21:03:51+00:00",
   "last_scan": {
     "scanned": 20,
-    "baseline_ready": 20,
+    "baseline_ready": 40,
     "monitored": 260,
     "errors": []
   }
