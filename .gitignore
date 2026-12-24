@@ -10,3 +10,10 @@
 !/llms.txt
 .DS_Store
 __pycache__/
+
+# Sorties publiques du flux RSS, et elles seules.
+!/actualites/
+/actualites/*
+!/actualites/rss.xml
+!/actualites/index.html
+!/actualites/articles.json
