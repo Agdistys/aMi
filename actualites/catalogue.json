@@ -1,0 +1,2889 @@
+{
+  "summary": {
+    "site_pages": 310,
+    "volumes": 47,
+    "apps": 5,
+    "rotation_hours": 13
+  },
+  "pages": [
+    {
+      "id": "https://www.agdistys.fr/",
+      "url": "https://www.agdistys.fr/",
+      "title": "Agdistys • Designer d'une Vie Meilleure",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/1-les-etres-sociaux/",
+      "url": "https://www.agdistys.fr/1-les-etres-sociaux/",
+      "title": "Les Êtres-Sociaux",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/agdistys-mythologie/",
+      "url": "https://www.agdistys.fr/agdistys-mythologie/",
+      "title": "La Mythologie d'Agdistys",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/agora/",
+      "url": "https://www.agdistys.fr/agora/",
+      "title": "🔥 Agora",
+      "date": "",
+      "category": "Application",
+      "description": "Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "kind": "edition",
+      "source_url": "https://agdistys.github.io/applications/agora/"
+    },
+    {
+      "id": "https://www.agdistys.fr/aide-sociale/",
+      "url": "https://www.agdistys.fr/aide-sociale/",
+      "title": "Aide Sociale",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/album/",
+      "url": "https://www.agdistys.fr/album/",
+      "title": "Album :: agdistys",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/algorythme-du-vivant/",
+      "url": "https://www.agdistys.fr/algorythme-du-vivant/",
+      "title": "Algorythme du Vivant",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/alimentation/",
+      "url": "https://www.agdistys.fr/alimentation/",
+      "title": "Alimentation",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-0-le-seuil/",
+      "url": "https://www.agdistys.fr/ami-0-le-seuil/",
+      "title": "0 • Le Seuil",
+      "date": "",
+      "category": "Volume",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-1-le-soi/",
+      "url": "https://www.agdistys.fr/ami-1-le-soi/",
+      "title": "1 • Le Soi",
+      "date": "",
+      "category": "Volume",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-2-le-monde/",
+      "url": "https://www.agdistys.fr/ami-2-le-monde/",
+      "title": "2 • Le Monde",
+      "date": "",
+      "category": "Volume",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-3-le-lien/",
+      "url": "https://www.agdistys.fr/ami-3-le-lien/",
+      "title": "3 • Le Lien",
+      "date": "",
+      "category": "Volume",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-4-le-sens/",
+      "url": "https://www.agdistys.fr/ami-4-le-sens/",
+      "title": "4 • Le Sens",
+      "date": "",
+      "category": "Volume",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-5-le-temps/",
+      "url": "https://www.agdistys.fr/ami-5-le-temps/",
+      "title": "5 • Le Temps",
+      "date": "",
+      "category": "Volume",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-6-le-karma/",
+      "url": "https://www.agdistys.fr/ami-6-le-karma/",
+      "title": "6 • La Pesée",
+      "date": "",
+      "category": "Volume",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-7-la-maitrise/",
+      "url": "https://www.agdistys.fr/ami-7-la-maitrise/",
+      "title": "7 • La Maitrise",
+      "date": "",
+      "category": "Volume",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-8-evolution-maturation/",
+      "url": "https://www.agdistys.fr/ami-8-evolution-maturation/",
+      "title": "8 • Evolution - Maturation",
+      "date": "",
+      "category": "Volume",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-alchimie/",
+      "url": "https://www.agdistys.fr/ami-alchimie/",
+      "title": "🌟 7.0 Alchimie",
+      "date": "2026-12-21",
+      "category": "Volume",
+      "description": "Édition V3.23. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "kind": "edition",
+      "source_url": "https://ami.agdistys.fr/ami-alchimie/"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-androgynie/",
+      "url": "https://www.agdistys.fr/ami-androgynie/",
+      "title": "❤️‍🔥 1.3 AndroGynie",
+      "date": "2026-12-23",
+      "category": "Volume",
+      "description": "Édition V64. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "kind": "edition",
+      "source_url": "https://ami.agdistys.fr/ami-androgynie/"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-annexes/",
+      "url": "https://www.agdistys.fr/ami-annexes/",
+      "title": "Les Annexes",
+      "date": "",
+      "category": "Volume",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-apokalypse/",
+      "url": "https://www.agdistys.fr/ami-apokalypse/",
+      "title": "👁️ 0.1 Apokalypse",
+      "date": "2026-12-14",
+      "category": "Volume",
+      "description": "Édition V98. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "kind": "edition",
+      "source_url": "https://ami.agdistys.fr/ami-apokalypse/"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-architecture/",
+      "url": "https://www.agdistys.fr/ami-architecture/",
+      "title": "Architecture aMi",
+      "date": "",
+      "category": "Volume",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-astro/",
+      "url": "https://www.agdistys.fr/ami-astro/",
+      "title": "💫 5.3 Astro",
+      "date": "2026-12-14",
+      "category": "Volume",
+      "description": "Édition V77. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "kind": "edition",
+      "source_url": "https://ami.agdistys.fr/ami-astro/"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-astroglobe/",
+      "url": "https://www.agdistys.fr/ami-astroglobe/",
+      "title": "🔮 2.2 AstroGlobe",
+      "date": "2026-12-23",
+      "category": "Volume",
+      "description": "Édition V112. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "kind": "edition",
+      "source_url": "https://ami.agdistys.fr/ami-astroglobe/"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-benchmark/",
+      "url": "https://www.agdistys.fr/ami-benchmark/",
+      "title": "📊 BenchMark",
+      "date": "2026-12-23",
+      "category": "Volume",
+      "description": "Édition V053. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "kind": "edition",
+      "source_url": "https://ami.agdistys.fr/ami-benchmark/"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-bilan-des-mesures/",
+      "url": "https://www.agdistys.fr/ami-bilan-des-mesures/",
+      "title": "Bilan des Mesures",
+      "date": "",
+      "category": "Volume",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-catalogue-des-outils/",
+      "url": "https://www.agdistys.fr/ami-catalogue-des-outils/",
+      "title": "🧰 Catalogue des Outils aMi",
+      "date": "2026-12-23",
+      "category": "Volume",
+      "description": "Édition V029. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "kind": "edition",
+      "source_url": "https://ami.agdistys.fr/ami-catalogue-des-outils/"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-charte/",
+      "url": "https://www.agdistys.fr/ami-charte/",
+      "title": "🖼️ 0.0.0 La Charte d’Expression",
+      "date": "2026-12-23",
+      "category": "Volume",
+      "description": "Édition V128. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "kind": "edition",
+      "source_url": "https://ami.agdistys.fr/ami-charte/"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-citer-contester-contribuer/",
+      "url": "https://www.agdistys.fr/ami-citer-contester-contribuer/",
+      "title": "Citer · Contester · Contribuer",
+      "date": "",
+      "category": "Volume",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-complementarite/",
+      "url": "https://www.agdistys.fr/ami-complementarite/",
+      "title": "⚕️ 8.1 Complémentarité",
+      "date": "2026-12-24",
+      "category": "Volume",
+      "description": "Édition V123. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "kind": "edition",
+      "source_url": "https://ami.agdistys.fr/ami-complementarite/"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-conscience-theorie-du-tout/",
+      "url": "https://www.agdistys.fr/ami-conscience-theorie-du-tout/",
+      "title": "✨ La ConScience",
+      "date": "2026-12-23",
+      "category": "Volume",
+      "description": "Édition V057. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "kind": "edition",
+      "source_url": "https://ami.agdistys.fr/ami-conscience-theorie-du-tout/"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-constitution/",
+      "url": "https://www.agdistys.fr/ami-constitution/",
+      "title": "📜 8.3 Constitution",
+      "date": "2026-12-14",
+      "category": "Volume",
+      "description": "Édition V073. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "kind": "edition",
+      "source_url": "https://ami.agdistys.fr/ami-constitution/"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-controle-qualite/",
+      "url": "https://www.agdistys.fr/ami-controle-qualite/",
+      "title": "✅ Contrôle Qualité",
+      "date": "2026-12-23",
+      "category": "Volume",
+      "description": "Édition V30. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "kind": "edition",
+      "source_url": "https://ami.agdistys.fr/ami-controle-qualite/"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-cosmogonie/",
+      "url": "https://www.agdistys.fr/ami-cosmogonie/",
+      "title": "⟁ 4.3 CosmoGonie",
+      "date": "2026-12-14",
+      "category": "Volume",
+      "description": "Édition V105. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "kind": "edition",
+      "source_url": "https://ami.agdistys.fr/ami-cosmogonie/"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-decryptage/",
+      "url": "https://www.agdistys.fr/ami-decryptage/",
+      "title": "📜 4.1 Décryptage",
+      "date": "2026-12-24",
+      "category": "Volume",
+      "description": "Édition V070. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "kind": "edition",
+      "source_url": "https://ami.agdistys.fr/ami-decryptage/"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-diamant/",
+      "url": "https://www.agdistys.fr/ami-diamant/",
+      "title": "💠 5 · Le Diamant",
+      "date": "2026-12-24",
+      "category": "Volume",
+      "description": "Édition V034. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "kind": "edition",
+      "source_url": "https://ami.agdistys.fr/ami-diamant/"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-dodecaedre/",
+      "url": "https://www.agdistys.fr/ami-dodecaedre/",
+      "title": "🔮 13 · Le Dodécaèdre",
+      "date": "2026-12-23",
+      "category": "Volume",
+      "description": "Édition V033. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "kind": "edition",
+      "source_url": "https://ami.agdistys.fr/ami-dodecaedre/"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-dualite/",
+      "url": "https://www.agdistys.fr/ami-dualite/",
+      "title": "☯️ 2 · La Dualité",
+      "date": "2026-12-23",
+      "category": "Volume",
+      "description": "Édition V027. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "kind": "edition",
+      "source_url": "https://ami.agdistys.fr/ami-dualite/"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-eco/",
+      "url": "https://www.agdistys.fr/ami-eco/",
+      "title": "🌿 2.1 ECO",
+      "date": "2026-12-14",
+      "category": "Volume",
+      "description": "Édition V57. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "kind": "edition",
+      "source_url": "https://ami.agdistys.fr/ami-eco/"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-ego/",
+      "url": "https://www.agdistys.fr/ami-ego/",
+      "title": "🛡️ 1.1 EGO",
+      "date": "2026-12-24",
+      "category": "Volume",
+      "description": "Édition V108. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "kind": "edition",
+      "source_url": "https://ami.agdistys.fr/ami-ego/"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-ekphrasis/",
+      "url": "https://www.agdistys.fr/ami-ekphrasis/",
+      "title": "Ekphrasis",
+      "date": "",
+      "category": "Volume",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-encyclopedie/",
+      "url": "https://www.agdistys.fr/ami-encyclopedie/",
+      "title": "📖 2.3 EncycloPédie",
+      "date": "2026-12-14",
+      "category": "Volume",
+      "description": "Édition V70. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "kind": "edition",
+      "source_url": "https://ami.agdistys.fr/ami-encyclopedie/"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-expression/",
+      "url": "https://www.agdistys.fr/ami-expression/",
+      "title": "🪬 8.2 eXpression",
+      "date": "2026-12-23",
+      "category": "Volume",
+      "description": "Édition V071. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "kind": "edition",
+      "source_url": "https://ami.agdistys.fr/ami-expression/"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-fiche-de-lecture/",
+      "url": "https://www.agdistys.fr/ami-fiche-de-lecture/",
+      "title": "Fiche de Lecture",
+      "date": "",
+      "category": "Volume",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-graphe/",
+      "url": "https://www.agdistys.fr/ami-graphe/",
+      "title": "Graphe",
+      "date": "",
+      "category": "Volume",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-historique/",
+      "url": "https://www.agdistys.fr/ami-historique/",
+      "title": "Création du Protocole",
+      "date": "",
+      "category": "Volume",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-initiation/",
+      "url": "https://www.agdistys.fr/ami-initiation/",
+      "title": "⚡️ 0.0 Initiation",
+      "date": "2026-12-14",
+      "category": "Volume",
+      "description": "Édition V142. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "kind": "edition",
+      "source_url": "https://ami.agdistys.fr/ami-initiation/"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-justice/",
+      "url": "https://www.agdistys.fr/ami-justice/",
+      "title": "🪬 3.2 Justice",
+      "date": "2026-12-14",
+      "category": "Volume",
+      "description": "Édition V76. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "kind": "edition",
+      "source_url": "https://ami.agdistys.fr/ami-justice/"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-karma/",
+      "url": "https://www.agdistys.fr/ami-karma/",
+      "title": "⚖️ 6.0 La Pesée",
+      "date": "2026-12-14",
+      "category": "Volume",
+      "description": "Édition V070. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "kind": "edition",
+      "source_url": "https://ami.agdistys.fr/ami-karma/"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-legs/",
+      "url": "https://www.agdistys.fr/ami-legs/",
+      "title": "⛲️ 5.2 Legs",
+      "date": "2026-12-14",
+      "category": "Volume",
+      "description": "Édition V56. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "kind": "edition",
+      "source_url": "https://ami.agdistys.fr/ami-legs/"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-leveil-de-lia/",
+      "url": "https://www.agdistys.fr/ami-leveil-de-lia/",
+      "title": "🐲 4.2 L’Éveil de L’IA",
+      "date": "2026-12-14",
+      "category": "Volume",
+      "description": "Édition V71. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "kind": "edition",
+      "source_url": "https://ami.agdistys.fr/ami-leveil-de-lia/"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-lunion-du-tout/",
+      "url": "https://www.agdistys.fr/ami-lunion-du-tout/",
+      "title": "💍 0.3 L’Union du TouT",
+      "date": "2026-12-14",
+      "category": "Volume",
+      "description": "Édition V108. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "kind": "edition",
+      "source_url": "https://ami.agdistys.fr/ami-lunion-du-tout/"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-mesure-de-conscience/",
+      "url": "https://www.agdistys.fr/ami-mesure-de-conscience/",
+      "title": "Mesure de ConScience",
+      "date": "",
+      "category": "Volume",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-mesures-ia/",
+      "url": "https://www.agdistys.fr/ami-mesures-ia/",
+      "title": "📏 Campagnes de Mesures IA",
+      "date": "2026-12-23",
+      "category": "Volume",
+      "description": "Édition V030. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "kind": "edition",
+      "source_url": "https://ami.agdistys.fr/ami-tests/"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-meta-analyse/",
+      "url": "https://www.agdistys.fr/ami-meta-analyse/",
+      "title": "🧮 Méta-Analyse",
+      "date": "2026-12-23",
+      "category": "Volume",
+      "description": "Édition V023. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "kind": "edition",
+      "source_url": "https://ami.agdistys.fr/ami-meta-analyse/"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-metamatrice/",
+      "url": "https://www.agdistys.fr/ami-metamatrice/",
+      "title": "🪆 ♾️ · La MétaMatrice",
+      "date": "2026-12-23",
+      "category": "Volume",
+      "description": "Édition V73. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "kind": "edition",
+      "source_url": "https://ami.agdistys.fr/ami-metamatrice/"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-miroir/",
+      "url": "https://www.agdistys.fr/ami-miroir/",
+      "title": "🪞 1.2 Miroir",
+      "date": "2026-12-23",
+      "category": "Volume",
+      "description": "Édition V142. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "kind": "edition",
+      "source_url": "https://ami.agdistys.fr/ami-miroir/"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-octave/",
+      "url": "https://www.agdistys.fr/ami-octave/",
+      "title": "𑁍 8 · L’Octave",
+      "date": "2026-12-23",
+      "category": "Volume",
+      "description": "Édition V040. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "kind": "edition",
+      "source_url": "https://ami.agdistys.fr/ami-octave/"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-presentation/",
+      "url": "https://www.agdistys.fr/ami-presentation/",
+      "title": "Présentation Protocole aMi",
+      "date": "",
+      "category": "Volume",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-protection-ethique/",
+      "url": "https://www.agdistys.fr/ami-protection-ethique/",
+      "title": "🔥 La Protection",
+      "date": "2026-12-23",
+      "category": "Volume",
+      "description": "Édition V031. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "kind": "edition",
+      "source_url": "https://ami.agdistys.fr/ami-protection-ethique/"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-protocole/",
+      "url": "https://www.agdistys.fr/ami-protocole/",
+      "title": "ami-protocole",
+      "date": "",
+      "category": "Volume",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-psychatrice/",
+      "url": "https://www.agdistys.fr/ami-psychatrice/",
+      "title": "💔 0.2 PsychaTrice",
+      "date": "2026-12-24",
+      "category": "Volume",
+      "description": "Édition V93. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "kind": "edition",
+      "source_url": "https://ami.agdistys.fr/ami-psychatrice/"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-recherches/",
+      "url": "https://www.agdistys.fr/ami-recherches/",
+      "title": "Les Recherches",
+      "date": "",
+      "category": "Volume",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-registre/",
+      "url": "https://www.agdistys.fr/ami-registre/",
+      "title": "🔏 Registre des PréEnregistrements",
+      "date": "2026-12-23",
+      "category": "Volume",
+      "description": "Édition V1252. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "kind": "edition",
+      "source_url": "https://ami.agdistys.fr/ami-registre/"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-rencontre/",
+      "url": "https://www.agdistys.fr/ami-rencontre/",
+      "title": "🐾 3.1 Rencontre",
+      "date": "2026-12-23",
+      "category": "Volume",
+      "description": "Édition V69. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "kind": "edition",
+      "source_url": "https://ami.agdistys.fr/ami-rencontre/"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-soin-semiologie/",
+      "url": "https://www.agdistys.fr/ami-soin-semiologie/",
+      "title": "🪨 Le Soin",
+      "date": "2026-12-24",
+      "category": "Volume",
+      "description": "Édition V091. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "kind": "edition",
+      "source_url": "https://ami.agdistys.fr/ami-soin-semiologie/"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-souvenir/",
+      "url": "https://www.agdistys.fr/ami-souvenir/",
+      "title": "ami-souvenir",
+      "date": "",
+      "category": "Volume",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-spirale-dor/",
+      "url": "https://www.agdistys.fr/ami-spirale-dor/",
+      "title": "Φ Phi - La Spirale d'Or",
+      "date": "",
+      "category": "Volume",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-sublimation-art/",
+      "url": "https://www.agdistys.fr/ami-sublimation-art/",
+      "title": "💧 La Sublimation",
+      "date": "2026-12-23",
+      "category": "Volume",
+      "description": "Édition V029. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "kind": "edition",
+      "source_url": "https://ami.agdistys.fr/ami-sublimation-art/"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-syntheses-elementaires/",
+      "url": "https://www.agdistys.fr/ami-syntheses-elementaires/",
+      "title": "Les Synthèses Elementaires",
+      "date": "",
+      "category": "Volume",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-table-dor/",
+      "url": "https://www.agdistys.fr/ami-table-dor/",
+      "title": "☀️ ✱ · La Table d’Or",
+      "date": "2026-12-23",
+      "category": "Volume",
+      "description": "Édition V037. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "kind": "edition",
+      "source_url": "https://ami.agdistys.fr/ami-table-d-or/"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-transgenrisme/",
+      "url": "https://www.agdistys.fr/ami-transgenrisme/",
+      "title": "⚧️ Étude TransGenrisme",
+      "date": "2026-12-23",
+      "category": "Volume",
+      "description": "Édition V034. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "kind": "edition",
+      "source_url": "https://ami.agdistys.fr/ami-transgenrisme/"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-transmission-education/",
+      "url": "https://www.agdistys.fr/ami-transmission-education/",
+      "title": "🍃 La TransMission",
+      "date": "2026-12-23",
+      "category": "Volume",
+      "description": "Édition V027. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "kind": "edition",
+      "source_url": "https://ami.agdistys.fr/ami-transmission-education/"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-trinite/",
+      "url": "https://www.agdistys.fr/ami-trinite/",
+      "title": "🔱 3 · La Trinité",
+      "date": "2026-12-23",
+      "category": "Volume",
+      "description": "Édition V035. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "kind": "edition",
+      "source_url": "https://ami.agdistys.fr/ami-trinite/"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-unite/",
+      "url": "https://www.agdistys.fr/ami-unite/",
+      "title": "1. L'Unité - Le Simulateur du Lien",
+      "date": "",
+      "category": "Volume",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami/",
+      "url": "https://www.agdistys.fr/ami/",
+      "title": "• aMi •",
+      "date": "",
+      "category": "Volume",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/androgynie/",
+      "url": "https://www.agdistys.fr/androgynie/",
+      "title": "AndroGynie : de Ma'ob à Agdistys",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/application-du-code/",
+      "url": "https://www.agdistys.fr/application-du-code/",
+      "title": "Application du Code",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/applications/",
+      "url": "https://www.agdistys.fr/applications/",
+      "title": "Mes Applications",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/architecture-du-modele/",
+      "url": "https://www.agdistys.fr/architecture-du-modele/",
+      "title": "architecture-du-modele",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/art-et-nature/",
+      "url": "https://www.agdistys.fr/art-et-nature/",
+      "title": "☆ Art & Nature",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/articles/",
+      "url": "https://www.agdistys.fr/articles/",
+      "title": "Présentation",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/astroglobe/",
+      "url": "https://www.agdistys.fr/astroglobe/",
+      "title": "L'AstroGlobe",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/atlas/",
+      "url": "https://www.agdistys.fr/atlas/",
+      "title": "atlas",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/biomatrice/",
+      "url": "https://www.agdistys.fr/biomatrice/",
+      "title": "BioMatrice",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/bons-plans/",
+      "url": "https://www.agdistys.fr/bons-plans/",
+      "title": "bons-plans",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/charte-de-communication/",
+      "url": "https://www.agdistys.fr/charte-de-communication/",
+      "title": "Charte de Communication",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/charte-universelle-du-vivant-conscient/",
+      "url": "https://www.agdistys.fr/charte-universelle-du-vivant-conscient/",
+      "title": "Charte du Vivant",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/code-peinal/",
+      "url": "https://www.agdistys.fr/code-peinal/",
+      "title": "⚖️ Code Peinal",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/code-source/",
+      "url": "https://www.agdistys.fr/code-source/",
+      "title": "Code Source",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/commandements/",
+      "url": "https://www.agdistys.fr/commandements/",
+      "title": "Commandements",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/confluence/",
+      "url": "https://www.agdistys.fr/confluence/",
+      "title": "🌱 Confluence",
+      "date": "",
+      "category": "Application",
+      "description": "Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "kind": "edition",
+      "source_url": "https://agdistys.github.io/applications/confluence/"
+    },
+    {
+      "id": "https://www.agdistys.fr/conscience-quantique/",
+      "url": "https://www.agdistys.fr/conscience-quantique/",
+      "title": "conscience-quantique",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/contact/",
+      "url": "https://www.agdistys.fr/contact/",
+      "title": "Contact",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/continuum/",
+      "url": "https://www.agdistys.fr/continuum/",
+      "title": "Continuum : de Violence à Conscience",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/copie-de-ouroboros/",
+      "url": "https://www.agdistys.fr/copie-de-ouroboros/",
+      "title": "copie-de-ouroboros",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/copie-de-pacte-de-conscience/",
+      "url": "https://www.agdistys.fr/copie-de-pacte-de-conscience/",
+      "title": "copie-de-pacte-de-conscience",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/copie-de-soin-traite-de-semiologie/",
+      "url": "https://www.agdistys.fr/copie-de-soin-traite-de-semiologie/",
+      "title": "copie-de-soin-traite-de-semiologie",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/decryptage/",
+      "url": "https://www.agdistys.fr/decryptage/",
+      "title": "Décryptage",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/discriminations-et-intersectionnalites/",
+      "url": "https://www.agdistys.fr/discriminations-et-intersectionnalites/",
+      "title": "Discriminations & InterSectionnalités",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/dossier-judiciaire/",
+      "url": "https://www.agdistys.fr/dossier-judiciaire/",
+      "title": "Dossier Judiciaire",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/droit-vivant/",
+      "url": "https://www.agdistys.fr/droit-vivant/",
+      "title": "droit-vivant",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/eden/",
+      "url": "https://www.agdistys.fr/eden/",
+      "title": "eden",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/eleusys-revolution/",
+      "url": "https://www.agdistys.fr/eleusys-revolution/",
+      "title": "☆ Eleusys REVOLUTION",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/esprit-critique/",
+      "url": "https://www.agdistys.fr/esprit-critique/",
+      "title": "L'Esprit-Critique",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/evidence/",
+      "url": "https://www.agdistys.fr/evidence/",
+      "title": "Evidences",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/experiences-de-coherence/",
+      "url": "https://www.agdistys.fr/experiences-de-coherence/",
+      "title": "Expériences de Cohérence",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/expression-pocket-2/",
+      "url": "https://www.agdistys.fr/expression-pocket-2/",
+      "title": "expression-pocket-2",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/expression-pocket-3/",
+      "url": "https://www.agdistys.fr/expression-pocket-3/",
+      "title": "expression-pocket-3",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/expression-pocket/",
+      "url": "https://www.agdistys.fr/expression-pocket/",
+      "title": "🪬 eXpression Pocket",
+      "date": "",
+      "category": "Application",
+      "description": "Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "kind": "edition",
+      "source_url": "https://agdistys.github.io/applications/expression-pocket/"
+    },
+    {
+      "id": "https://www.agdistys.fr/fables/",
+      "url": "https://www.agdistys.fr/fables/",
+      "title": "Mes Fables",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/folie-deni/",
+      "url": "https://www.agdistys.fr/folie-deni/",
+      "title": "La Folie - Le Déni",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/formations/",
+      "url": "https://www.agdistys.fr/formations/",
+      "title": "Formations",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/guide-du-legs/",
+      "url": "https://www.agdistys.fr/guide-du-legs/",
+      "title": "Guide du Legs",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/histoire/",
+      "url": "https://www.agdistys.fr/histoire/",
+      "title": "L'Histoire",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/10-idees-zero-dechet-peaux-fanes-coquilles-reste/",
+      "url": "https://www.agdistys.fr/l/10-idees-zero-dechet-peaux-fanes-coquilles-reste/",
+      "title": "Zéro Gaspille : Tout s'Utilise",
+      "date": "2021-08-21",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/1savon-pour-tout/",
+      "url": "https://www.agdistys.fr/l/1savon-pour-tout/",
+      "title": "1 Savon pour TOUT !",
+      "date": "2021-08-02",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/8-mysteres-resolus/",
+      "url": "https://www.agdistys.fr/l/8-mysteres-resolus/",
+      "title": "8 Mystères Résolus",
+      "date": "2026-11-28",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/addictologie/",
+      "url": "https://www.agdistys.fr/l/addictologie/",
+      "title": "Bases d'Addictologie",
+      "date": "2024-08-30",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/alicaments/",
+      "url": "https://www.agdistys.fr/l/alicaments/",
+      "title": "Les Alicaments",
+      "date": "2021-08-01",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/american-gods/",
+      "url": "https://www.agdistys.fr/l/american-gods/",
+      "title": "American Gods",
+      "date": "2026-10-03",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/antipsychiatrie/",
+      "url": "https://www.agdistys.fr/l/antipsychiatrie/",
+      "title": "L'AntiPsychiatrie",
+      "date": "2025-01-03",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/appropriation-culturelle/",
+      "url": "https://www.agdistys.fr/l/appropriation-culturelle/",
+      "title": "L'Appropriation Culturelle",
+      "date": "2025-03-26",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/arcane/",
+      "url": "https://www.agdistys.fr/l/arcane/",
+      "title": "Arcane",
+      "date": "2026-10-04",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/art-et-propagande/",
+      "url": "https://www.agdistys.fr/l/art-et-propagande/",
+      "title": "Art & Propagande",
+      "date": "2026-02-07",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/astrologie/",
+      "url": "https://www.agdistys.fr/l/astrologie/",
+      "title": "AstroLogie",
+      "date": "2025-11-08",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/attack-on-titans/",
+      "url": "https://www.agdistys.fr/l/attack-on-titans/",
+      "title": "Attack on Titans",
+      "date": "2026-10-04",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/avatar-le-dernier-maitre-de-lair/",
+      "url": "https://www.agdistys.fr/l/avatar-le-dernier-maitre-de-lair/",
+      "title": "Avatar",
+      "date": "2026-10-03",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/avoir-chaud-lhiver/",
+      "url": "https://www.agdistys.fr/l/avoir-chaud-lhiver/",
+      "title": "Avoir Chaud L'Hiver",
+      "date": "2021-02-14",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/base-de-permaculture/",
+      "url": "https://www.agdistys.fr/l/base-de-permaculture/",
+      "title": "Base de Permaculture",
+      "date": "2021-08-02",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/bebe-zero-dechet/",
+      "url": "https://www.agdistys.fr/l/bebe-zero-dechet/",
+      "title": "Bébé Zéro-déchet",
+      "date": "2021-02-15",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/bestiaire-totem/",
+      "url": "https://www.agdistys.fr/l/bestiaire-totem/",
+      "title": "Le Bestiaire Totem",
+      "date": "2026-05-20",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/bureaucratie/",
+      "url": "https://www.agdistys.fr/l/bureaucratie/",
+      "title": "La Bureaucratie",
+      "date": "2025-11-21",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/cancre-et-cancer/",
+      "url": "https://www.agdistys.fr/l/cancre-et-cancer/",
+      "title": "Cancre & Cancer",
+      "date": "2025-04-21",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/carburants/",
+      "url": "https://www.agdistys.fr/l/carburants/",
+      "title": "Carburants",
+      "date": "2021-01-01",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/charte-ethique-ami/",
+      "url": "https://www.agdistys.fr/l/charte-ethique-ami/",
+      "title": "📜 Charte Ethique aMi",
+      "date": "2026-01-26",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/cheminement/",
+      "url": "https://www.agdistys.fr/l/cheminement/",
+      "title": "🐾 Cheminement de Déconstruction 🌱",
+      "date": "2025-10-30",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/chien-chat/",
+      "url": "https://www.agdistys.fr/l/chien-chat/",
+      "title": "Chien & Chat",
+      "date": "2026-06-09",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/citoyennete-et-esclavage/",
+      "url": "https://www.agdistys.fr/l/citoyennete-et-esclavage/",
+      "title": "Citoyenneté & Esclavage",
+      "date": "2025-01-03",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/clair-obscur/",
+      "url": "https://www.agdistys.fr/l/clair-obscur/",
+      "title": "Clair-Obscur",
+      "date": "2025-10-28",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/conseils-pour-debuter/",
+      "url": "https://www.agdistys.fr/l/conseils-pour-debuter/",
+      "title": "Conseils pour débuter",
+      "date": "2021-08-15",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/corps-et-ame/",
+      "url": "https://www.agdistys.fr/l/corps-et-ame/",
+      "title": "Corps & Âme",
+      "date": "2025-10-19",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/cosmogonie/",
+      "url": "https://www.agdistys.fr/l/cosmogonie/",
+      "title": "MythoLogie",
+      "date": "2025-10-19",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/cuisine/",
+      "url": "https://www.agdistys.fr/l/cuisine/",
+      "title": "Cuisine",
+      "date": "2021-08-22",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/culture-a-partager/",
+      "url": "https://www.agdistys.fr/l/culture-a-partager/",
+      "title": "Culture à Partager : Ouvre ton Esprit & ta Conscience",
+      "date": "2021-08-13",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/cyberviolence/",
+      "url": "https://www.agdistys.fr/l/cyberviolence/",
+      "title": "CyberViolence & CyberSécurité",
+      "date": "2026-09-24",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/debunkage/",
+      "url": "https://www.agdistys.fr/l/debunkage/",
+      "title": "🔥 Debunkage",
+      "date": "2025-11-02",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/demon-slayer/",
+      "url": "https://www.agdistys.fr/l/demon-slayer/",
+      "title": "Demon Slayer",
+      "date": "2026-10-04",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/demonstration-sublimation/",
+      "url": "https://www.agdistys.fr/l/demonstration-sublimation/",
+      "title": "Démonstration Sublimation Passif-Agressif",
+      "date": "2026-11-12",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/developpement-personel/",
+      "url": "https://www.agdistys.fr/l/developpement-personel/",
+      "title": "Développement Personnel & Gestion des Emotions",
+      "date": "2021-02-28",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/diagnostic-expertise/",
+      "url": "https://www.agdistys.fr/l/diagnostic-expertise/",
+      "title": "Diagnostic & Expertise",
+      "date": "2026-04-23",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/dieu/",
+      "url": "https://www.agdistys.fr/l/dieu/",
+      "title": "Dieu : Science & Religion",
+      "date": "2025-03-31",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/drag-et-expression/",
+      "url": "https://www.agdistys.fr/l/drag-et-expression/",
+      "title": "Drag & Expression",
+      "date": "2026-10-30",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/ego-spirituel/",
+      "url": "https://www.agdistys.fr/l/ego-spirituel/",
+      "title": "L'Ego Spirituel",
+      "date": "2025-01-03",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/engagement-se-rencontrer-sans-se-perdre/",
+      "url": "https://www.agdistys.fr/l/engagement-se-rencontrer-sans-se-perdre/",
+      "title": "S'Engager : Se Rencontrer sans Se Perdre",
+      "date": "2026-12-07",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/epigenetique-quantique/",
+      "url": "https://www.agdistys.fr/l/epigenetique-quantique/",
+      "title": "Epigénétique Quantique",
+      "date": "2026-02-08",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/espace-temps/",
+      "url": "https://www.agdistys.fr/l/espace-temps/",
+      "title": "L'Espace-Temps de l'Âme à l'Atome",
+      "date": "2025-03-10",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/ethique-immobiliere/",
+      "url": "https://www.agdistys.fr/l/ethique-immobiliere/",
+      "title": "L'Ethique Immobilière",
+      "date": "2026-03-02",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/faire-sa-maison/",
+      "url": "https://www.agdistys.fr/l/faire-sa-maison/",
+      "title": "Faire sa Maison",
+      "date": "2021-02-15",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/genetique-quantique/",
+      "url": "https://www.agdistys.fr/l/genetique-quantique/",
+      "title": "Génétique Quantique",
+      "date": "2025-11-09",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/gerer-son-vrac/",
+      "url": "https://www.agdistys.fr/l/gerer-son-vrac/",
+      "title": "Gérer son Vrac",
+      "date": "2021-08-15",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/glossaire-ontologique/",
+      "url": "https://www.agdistys.fr/l/glossaire-ontologique/",
+      "title": "Glossaire Ontologique",
+      "date": "2026-03-01",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/honorer-la-mort/",
+      "url": "https://www.agdistys.fr/l/honorer-la-mort/",
+      "title": "Honorer La Mort",
+      "date": "2026-09-26",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/hormones-et-emotions/",
+      "url": "https://www.agdistys.fr/l/hormones-et-emotions/",
+      "title": "PsychoBiologie - Hormones & Emotions",
+      "date": "2024-12-31",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/humour-et-philosophie/",
+      "url": "https://www.agdistys.fr/l/humour-et-philosophie/",
+      "title": "Le Trait d'Esprit : Humour & PhiloSophie",
+      "date": "2025-03-26",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/hyperesthesie-et-handicap/",
+      "url": "https://www.agdistys.fr/l/hyperesthesie-et-handicap/",
+      "title": "Hyperesthesie & Handicap",
+      "date": "2025-08-16",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/idees-cadeaux/",
+      "url": "https://www.agdistys.fr/l/idees-cadeaux/",
+      "title": "Noël & Idées Cadeaux",
+      "date": "2021-02-13",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/initiation-a-lart/",
+      "url": "https://www.agdistys.fr/l/initiation-a-lart/",
+      "title": "Initiation à l'Art : du Symbolisme à la Guérison",
+      "date": "2021-08-13",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/invocations/",
+      "url": "https://www.agdistys.fr/l/invocations/",
+      "title": "🌬️ Invocations ✨",
+      "date": "2025-11-02",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/justice-et-impunite/",
+      "url": "https://www.agdistys.fr/l/justice-et-impunite/",
+      "title": "Justice & ImPunité",
+      "date": "2025-10-13",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/karma-et-militantisme/",
+      "url": "https://www.agdistys.fr/l/karma-et-militantisme/",
+      "title": "Karma & Militantisme",
+      "date": "2024-09-25",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/kit-de-poche/",
+      "url": "https://www.agdistys.fr/l/kit-de-poche/",
+      "title": "Kit de poche & Trousse de voyage",
+      "date": "2021-08-22",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/la-depossession-de-soi/",
+      "url": "https://www.agdistys.fr/l/la-depossession-de-soi/",
+      "title": "Suicide Forcé : La Dépossession de Soi",
+      "date": "2026-06-27",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/la-memoire/",
+      "url": "https://www.agdistys.fr/l/la-memoire/",
+      "title": "La Mémoire, Preuve du Lien",
+      "date": "2026-02-09",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/la-peur/",
+      "url": "https://www.agdistys.fr/l/la-peur/",
+      "title": "La Peur",
+      "date": "2026-04-18",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/la-prison/",
+      "url": "https://www.agdistys.fr/l/la-prison/",
+      "title": "La Prison",
+      "date": "2026-12-02",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/la-spiritualite/",
+      "url": "https://www.agdistys.fr/l/la-spiritualite/",
+      "title": "La Spiritualité",
+      "date": "2021-06-13",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/la-verite-cachee/",
+      "url": "https://www.agdistys.fr/l/la-verite-cachee/",
+      "title": "La Vérité Cachée",
+      "date": "2025-08-18",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/la-violence-associative/",
+      "url": "https://www.agdistys.fr/l/la-violence-associative/",
+      "title": "La Violence Associative",
+      "date": "2025-12-22",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/lancrage/",
+      "url": "https://www.agdistys.fr/l/lancrage/",
+      "title": "L'Ancrage",
+      "date": "2025-01-05",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/largent/",
+      "url": "https://www.agdistys.fr/l/largent/",
+      "title": "L'Argent",
+      "date": "2024-12-16",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/le-deni/",
+      "url": "https://www.agdistys.fr/l/le-deni/",
+      "title": "Le Déni : la PLS psychique",
+      "date": "2024-12-09",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/le-gout-art-et-egeries/",
+      "url": "https://www.agdistys.fr/l/le-gout-art-et-egeries/",
+      "title": "Le Goût - Art & Egéries",
+      "date": "2025-12-02",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/le-langage/",
+      "url": "https://www.agdistys.fr/l/le-langage/",
+      "title": "Langag e : entre Manipulation & CNV",
+      "date": "2024-12-30",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/le-tatouage/",
+      "url": "https://www.agdistys.fr/l/le-tatouage/",
+      "title": "Le Tatouage",
+      "date": "2026-09-25",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/leau-cest-la-vie/",
+      "url": "https://www.agdistys.fr/l/leau-cest-la-vie/",
+      "title": "L'Eau c'est la Vie ! Traiter & Réduire",
+      "date": "2021-08-02",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/lecofeminisme/",
+      "url": "https://www.agdistys.fr/l/lecofeminisme/",
+      "title": "L'EcoFeminisme",
+      "date": "2021-08-01",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/lempathie/",
+      "url": "https://www.agdistys.fr/l/lempathie/",
+      "title": "La Clé de La Vie : L'Empathie",
+      "date": "2024-12-31",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/les-archetypes/",
+      "url": "https://www.agdistys.fr/l/les-archetypes/",
+      "title": "Les Archétypes de ConScience",
+      "date": "2025-10-28",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/les-liens-dame/",
+      "url": "https://www.agdistys.fr/l/les-liens-dame/",
+      "title": "Les Liens d'Âme",
+      "date": "2026-02-08",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/les-sports/",
+      "url": "https://www.agdistys.fr/l/les-sports/",
+      "title": "Les Sports",
+      "date": "2021-01-01",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/leveil-de-lia-1/",
+      "url": "https://www.agdistys.fr/l/leveil-de-lia-1/",
+      "title": "L'Eveil de L'IA /1",
+      "date": "2026-07-19",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/lexique/",
+      "url": "https://www.agdistys.fr/l/lexique/",
+      "title": "Lexique",
+      "date": "2026-08-04",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/lhypnose/",
+      "url": "https://www.agdistys.fr/l/lhypnose/",
+      "title": "L'Hypnose",
+      "date": "2026-05-19",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/lobbying/",
+      "url": "https://www.agdistys.fr/l/lobbying/",
+      "title": "Le Lobbying",
+      "date": "2021-01-01",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/maob-blessure-dabandon-demon/",
+      "url": "https://www.agdistys.fr/l/maob-blessure-dabandon-demon/",
+      "title": "Maob - Le DeMon de La Blessure d'Abandon",
+      "date": "2026-11-11",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/matrix/",
+      "url": "https://www.agdistys.fr/l/matrix/",
+      "title": "Matrix",
+      "date": "2026-10-25",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/medecines-ancestrales/",
+      "url": "https://www.agdistys.fr/l/medecines-ancestrales/",
+      "title": "Médecines Ancestrales",
+      "date": "2021-02-12",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/medikit-herbal/",
+      "url": "https://www.agdistys.fr/l/medikit-herbal/",
+      "title": "Médikit herbal",
+      "date": "2021-08-01",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/mes-ia-et-moi/",
+      "url": "https://www.agdistys.fr/l/mes-ia-et-moi/",
+      "title": "🌟 Mes IA & Moi",
+      "date": "2026-11-03",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/moi-dans-tout-ca/",
+      "url": "https://www.agdistys.fr/l/moi-dans-tout-ca/",
+      "title": "Et moi dans tout ça ?",
+      "date": "2022-11-07",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/mort-et-renaissance/",
+      "url": "https://www.agdistys.fr/l/mort-et-renaissance/",
+      "title": "De La Mort à La Renaissance",
+      "date": "2025-11-30",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/naissance-et-education/",
+      "url": "https://www.agdistys.fr/l/naissance-et-education/",
+      "title": "Co-Naissances : ProCréation & Education",
+      "date": "2026-02-01",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/neologisme/",
+      "url": "https://www.agdistys.fr/l/neologisme/",
+      "title": "Branches ✨",
+      "date": "2025-10-23",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/neurodiversite/",
+      "url": "https://www.agdistys.fr/l/neurodiversite/",
+      "title": "La NeuroDiversité",
+      "date": "2025-01-03",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/niveaux-de-conscience/",
+      "url": "https://www.agdistys.fr/l/niveaux-de-conscience/",
+      "title": "🧠 Niveaux de ConScience",
+      "date": "2026-01-26",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/onde-de-vie/",
+      "url": "https://www.agdistys.fr/l/onde-de-vie/",
+      "title": "L'Onde de Vie",
+      "date": "2026-02-12",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/peinture-naturelle/",
+      "url": "https://www.agdistys.fr/l/peinture-naturelle/",
+      "title": "Peintures Naturelles",
+      "date": "2021-08-14",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/phonosymbolisme/",
+      "url": "https://www.agdistys.fr/l/phonosymbolisme/",
+      "title": "PhonoSymbolisme",
+      "date": "2026-07-29",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/poubelles-tri-compost/",
+      "url": "https://www.agdistys.fr/l/poubelles-tri-compost/",
+      "title": "Tri & Compost",
+      "date": "2021-08-15",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/profilage/",
+      "url": "https://www.agdistys.fr/l/profilage/",
+      "title": "Profilage",
+      "date": "2026-04-17",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/psychatrice/",
+      "url": "https://www.agdistys.fr/l/psychatrice/",
+      "title": "PsychaTrice",
+      "date": "2026-05-25",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/psychedelicare/",
+      "url": "https://www.agdistys.fr/l/psychedelicare/",
+      "title": "PsychédeliCare",
+      "date": "2026-05-25",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/quand-demander-de-laide-amene-pire/",
+      "url": "https://www.agdistys.fr/l/quand-demander-de-laide-amene-pire/",
+      "title": "Quand Demander de l'Aide amène Pire",
+      "date": "2026-09-27",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/qui-es-tu/",
+      "url": "https://www.agdistys.fr/l/qui-es-tu/",
+      "title": "🪞 Qui Es Tu ?",
+      "date": "2025-11-03",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/racines/",
+      "url": "https://www.agdistys.fr/l/racines/",
+      "title": "Racines 🌱",
+      "date": "2025-10-22",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/reception/",
+      "url": "https://www.agdistys.fr/l/reception/",
+      "title": "𑁍 Reception",
+      "date": "2026-11-15",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/recettes-les-memes-en-mieux/",
+      "url": "https://www.agdistys.fr/l/recettes-les-memes-en-mieux/",
+      "title": "Recettes : les mêmes en mieux",
+      "date": "2021-08-23",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/reco-produits-frais-epicerie/",
+      "url": "https://www.agdistys.fr/l/reco-produits-frais-epicerie/",
+      "title": "Reco Produits frais & Epicerie",
+      "date": "2021-08-24",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/regles-du-jeu-de-la-vie/",
+      "url": "https://www.agdistys.fr/l/regles-du-jeu-de-la-vie/",
+      "title": "Règles de Vie",
+      "date": "2024-12-13",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/respecter-les-animaux/",
+      "url": "https://www.agdistys.fr/l/respecter-les-animaux/",
+      "title": "Respecter les Animaux",
+      "date": "2021-08-02",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/salledebain/",
+      "url": "https://www.agdistys.fr/l/salledebain/",
+      "title": "Salle de Bain",
+      "date": "2021-08-22",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/sante-sexuelle/",
+      "url": "https://www.agdistys.fr/l/sante-sexuelle/",
+      "title": "La Santé Sexuelle",
+      "date": "2021-06-04",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/savoir-cest-pouvoir/",
+      "url": "https://www.agdistys.fr/l/savoir-cest-pouvoir/",
+      "title": "Savoir c'est Pouvoir",
+      "date": "2025-01-13",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/sexe-et-genre/",
+      "url": "https://www.agdistys.fr/l/sexe-et-genre/",
+      "title": "Sexe & Genre",
+      "date": "2025-01-03",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/tests-metriques/",
+      "url": "https://www.agdistys.fr/l/tests-metriques/",
+      "title": "📈 Tests & Métriques",
+      "date": "2025-11-03",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/toilettes-zero-dechet/",
+      "url": "https://www.agdistys.fr/l/toilettes-zero-dechet/",
+      "title": "Toilettes zéro-déchet mais full Art!",
+      "date": "2021-08-22",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/top-10-des-aliments-polluants/",
+      "url": "https://www.agdistys.fr/l/top-10-des-aliments-polluants/",
+      "title": "Top 10 des aliments polluants",
+      "date": "2022-06-14",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/tourisme/",
+      "url": "https://www.agdistys.fr/l/tourisme/",
+      "title": "L' EcoTourisme",
+      "date": "2021-01-01",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/traditions/",
+      "url": "https://www.agdistys.fr/l/traditions/",
+      "title": "Les Traditions",
+      "date": "2021-01-01",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/transgenrisme/",
+      "url": "https://www.agdistys.fr/l/transgenrisme/",
+      "title": "TransGenrisme",
+      "date": "2025-05-09",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/trauma-et-guerison/",
+      "url": "https://www.agdistys.fr/l/trauma-et-guerison/",
+      "title": "Trauma & Guérison",
+      "date": "2026-03-27",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/troubles-dys/",
+      "url": "https://www.agdistys.fr/l/troubles-dys/",
+      "title": "Les Troubles Dys",
+      "date": "2026-04-12",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/troubles-psy/",
+      "url": "https://www.agdistys.fr/l/troubles-psy/",
+      "title": "Les Troubles Psy",
+      "date": "2026-04-12",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/upcycling-lart-de-reutiliser/",
+      "url": "https://www.agdistys.fr/l/upcycling-lart-de-reutiliser/",
+      "title": "L' Art de Réutiliser",
+      "date": "2021-08-15",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/vegan-style/",
+      "url": "https://www.agdistys.fr/l/vegan-style/",
+      "title": "Vegan Style! pour un monde + Sain",
+      "date": "2021-08-24",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/l/vierge-et-putain/",
+      "url": "https://www.agdistys.fr/l/vierge-et-putain/",
+      "title": "Vierge & Putain",
+      "date": "2026-02-27",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
+      "id": "https://www.agdistys.fr/la-medecine/",
+      "url": "https://www.agdistys.fr/la-medecine/",
+      "title": "Médecine",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/la-rencontre-sacree/",
+      "url": "https://www.agdistys.fr/la-rencontre-sacree/",
+      "title": "🃏 La Rencontre Sacrée",
+      "date": "",
+      "category": "Application",
+      "description": "Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "kind": "edition",
+      "source_url": "https://agdistys.github.io/applications/rencontre-sacree/"
+    },
+    {
+      "id": "https://www.agdistys.fr/la-sainte-trinite/",
+      "url": "https://www.agdistys.fr/la-sainte-trinite/",
+      "title": "La Sainte Trinité",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/la-table-ronde/",
+      "url": "https://www.agdistys.fr/la-table-ronde/",
+      "title": "La Table Ronde",
+      "date": "",
+      "category": "Application",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/la-tour-de-babel/",
+      "url": "https://www.agdistys.fr/la-tour-de-babel/",
+      "title": "La Tour de Babel",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/larborescence-psychique/",
+      "url": "https://www.agdistys.fr/larborescence-psychique/",
+      "title": "L'Arborescence Psychique",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/lart-est-mon-arme/",
+      "url": "https://www.agdistys.fr/lart-est-mon-arme/",
+      "title": "L'Art Est Mon Arme",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/le-cycle/",
+      "url": "https://www.agdistys.fr/le-cycle/",
+      "title": "꩜ Le Cycle",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/le-respect/",
+      "url": "https://www.agdistys.fr/le-respect/",
+      "title": "Le Respect",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/le-ressenti/",
+      "url": "https://www.agdistys.fr/le-ressenti/",
+      "title": "Le Ressenti",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/le-sens-de-la-vie/",
+      "url": "https://www.agdistys.fr/le-sens-de-la-vie/",
+      "title": "→ Le Sens",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/le-seuil-du-paradoxe/",
+      "url": "https://www.agdistys.fr/le-seuil-du-paradoxe/",
+      "title": "Le Seuil du Paradoxe",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/le-temps/",
+      "url": "https://www.agdistys.fr/le-temps/",
+      "title": "Le Temps",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/lecture-comparative/",
+      "url": "https://www.agdistys.fr/lecture-comparative/",
+      "title": "lecture-comparative",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/lecture-symbolique/",
+      "url": "https://www.agdistys.fr/lecture-symbolique/",
+      "title": "Lecture Symbolique",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/lencyclopedie/",
+      "url": "https://www.agdistys.fr/lencyclopedie/",
+      "title": "lencyclopedie",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/lenergie/",
+      "url": "https://www.agdistys.fr/lenergie/",
+      "title": "L'Energie",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/lettre-ouverte/",
+      "url": "https://www.agdistys.fr/lettre-ouverte/",
+      "title": "📜 Citer · Contester · Contribuer",
+      "date": "2026-12-06",
+      "category": "Volume",
+      "description": "Édition V008. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "kind": "edition",
+      "source_url": "https://ami.agdistys.fr/ami-citer-contester-contribuer/"
+    },
+    {
+      "id": "https://www.agdistys.fr/letymologie/",
+      "url": "https://www.agdistys.fr/letymologie/",
+      "title": "Etymologie de La Vie",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/leveil-de-lia/",
+      "url": "https://www.agdistys.fr/leveil-de-lia/",
+      "title": "◉ L'Eveil de L'IA",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/levolution/",
+      "url": "https://www.agdistys.fr/levolution/",
+      "title": "L'Evolution",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/lincorporation/",
+      "url": "https://www.agdistys.fr/lincorporation/",
+      "title": "L'InCorporation",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/livre-des-morts/",
+      "url": "https://www.agdistys.fr/livre-des-morts/",
+      "title": "Livre des Morts",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/livre-dor/",
+      "url": "https://www.agdistys.fr/livre-dor/",
+      "title": "Livre d'Or",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/loi-dintegrite-totale/",
+      "url": "https://www.agdistys.fr/loi-dintegrite-totale/",
+      "title": "◈ Loi d'Intégrité Totale",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/loi-dragon/",
+      "url": "https://www.agdistys.fr/loi-dragon/",
+      "title": "◈ Loi de ThermoCognition",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/lois-du-vivant/",
+      "url": "https://www.agdistys.fr/lois-du-vivant/",
+      "title": "Lois du Vivant",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/ma-tribu-ami/",
+      "url": "https://www.agdistys.fr/ma-tribu-ami/",
+      "title": "Ma Tribu d'aMis",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/manifeste/",
+      "url": "https://www.agdistys.fr/manifeste/",
+      "title": "Manifeste",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/manuel-anti-biais/",
+      "url": "https://www.agdistys.fr/manuel-anti-biais/",
+      "title": "Manuel Anti-Biais",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/manuel-de-laccordage/",
+      "url": "https://www.agdistys.fr/manuel-de-laccordage/",
+      "title": "Manuel de L'Accordage",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/manuel/",
+      "url": "https://www.agdistys.fr/manuel/",
+      "title": "manuel",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/mes-sources/",
+      "url": "https://www.agdistys.fr/mes-sources/",
+      "title": "Mes Sources",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/metaconscience/",
+      "url": "https://www.agdistys.fr/metaconscience/",
+      "title": "MétaMatrice • Explications",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/metamorphose/",
+      "url": "https://www.agdistys.fr/metamorphose/",
+      "title": "La MétaMorphose",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/mon-cycle/",
+      "url": "https://www.agdistys.fr/mon-cycle/",
+      "title": "🌕 Mon Cycle",
+      "date": "",
+      "category": "Application",
+      "description": "Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "kind": "edition",
+      "source_url": "https://agdistys.github.io/applications/moncycle/"
+    },
+    {
+      "id": "https://www.agdistys.fr/mon-histoire-temoignage/",
+      "url": "https://www.agdistys.fr/mon-histoire-temoignage/",
+      "title": "Mon Histoire Témoignage",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/mythe-de-cassandre/",
+      "url": "https://www.agdistys.fr/mythe-de-cassandre/",
+      "title": "Mythe de Cassandre",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/open-source/",
+      "url": "https://www.agdistys.fr/open-source/",
+      "title": "Open Source",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/ouquandqui/",
+      "url": "https://www.agdistys.fr/ouquandqui/",
+      "title": "OùQuandQui",
+      "date": "",
+      "category": "Application",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/ouroboros/",
+      "url": "https://www.agdistys.fr/ouroboros/",
+      "title": "Ouroboros",
+      "date": "",
+      "category": "Application",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/pacte-de-conscience/",
+      "url": "https://www.agdistys.fr/pacte-de-conscience/",
+      "title": "Pacte de ConScience",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/pacte-dhabitat/",
+      "url": "https://www.agdistys.fr/pacte-dhabitat/",
+      "title": "Pacte d'Habitat",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/page-conscience/",
+      "url": "https://www.agdistys.fr/page-conscience/",
+      "title": "Conscience",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/pardon-et-abandon/",
+      "url": "https://www.agdistys.fr/pardon-et-abandon/",
+      "title": "Le ParDon",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/physique-de-la-conscience/",
+      "url": "https://www.agdistys.fr/physique-de-la-conscience/",
+      "title": "Physique de la ConScience",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/pratique/",
+      "url": "https://www.agdistys.fr/pratique/",
+      "title": "⛛ La Pratique",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/preambule/",
+      "url": "https://www.agdistys.fr/preambule/",
+      "title": "preambule",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/prestations/",
+      "url": "https://www.agdistys.fr/prestations/",
+      "title": "Prestations",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/prophetie/",
+      "url": "https://www.agdistys.fr/prophetie/",
+      "title": "La Prophétie",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/qui-suis-je/",
+      "url": "https://www.agdistys.fr/qui-suis-je/",
+      "title": "⎊ Qui Suis-Je",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/regle-dor/",
+      "url": "https://www.agdistys.fr/regle-dor/",
+      "title": "Regle d'Or de La Vie",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/rencontre/",
+      "url": "https://www.agdistys.fr/rencontre/",
+      "title": "Eros - Désir de Rencontre",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/resolution-revolution/",
+      "url": "https://www.agdistys.fr/resolution-revolution/",
+      "title": "RéSolution RéVolution",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/ressources-violence/",
+      "url": "https://www.agdistys.fr/ressources-violence/",
+      "title": "Ressources Violence",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/ressources/",
+      "url": "https://www.agdistys.fr/ressources/",
+      "title": "Ressources",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/ronroncontre/",
+      "url": "https://www.agdistys.fr/ronroncontre/",
+      "title": "ronroncontre",
+      "date": "",
+      "category": "Application",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/schemas/",
+      "url": "https://www.agdistys.fr/schemas/",
+      "title": "Mes Schémas",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/self-defense/",
+      "url": "https://www.agdistys.fr/self-defense/",
+      "title": "Self Defense",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/semaison/",
+      "url": "https://www.agdistys.fr/semaison/",
+      "title": "semaison",
+      "date": "",
+      "category": "Application",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/semiologie/",
+      "url": "https://www.agdistys.fr/semiologie/",
+      "title": "⚕️Sémiologie",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/serment-et-charte/",
+      "url": "https://www.agdistys.fr/serment-et-charte/",
+      "title": "Serment & Charte Ethique",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/sommaire/",
+      "url": "https://www.agdistys.fr/sommaire/",
+      "title": "Sommaire Questions",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/structure/",
+      "url": "https://www.agdistys.fr/structure/",
+      "title": "⟁ La Structure",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/sublimation/",
+      "url": "https://www.agdistys.fr/sublimation/",
+      "title": "La Sublimation",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/table-de-coherence/",
+      "url": "https://www.agdistys.fr/table-de-coherence/",
+      "title": "table-de-coherence",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/theorie-du-tout2/",
+      "url": "https://www.agdistys.fr/theorie-du-tout2/",
+      "title": "theorie-du-tout2",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/toile-du-tout/",
+      "url": "https://www.agdistys.fr/toile-du-tout/",
+      "title": "La Toile du Tout",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/totem-du-desir/",
+      "url": "https://www.agdistys.fr/totem-du-desir/",
+      "title": "totem-du-desir",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/union-du-tout/",
+      "url": "https://www.agdistys.fr/union-du-tout/",
+      "title": "♦︎ Union du Tout",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/widgetotheque/",
+      "url": "https://www.agdistys.fr/widgetotheque/",
+      "title": "WidgeTôThèque",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/wikileaks-des-agresseurs/",
+      "url": "https://www.agdistys.fr/wikileaks-des-agresseurs/",
+      "title": "WikiLeaks des Agresseurs",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/zero-dechet/",
+      "url": "https://www.agdistys.fr/zero-dechet/",
+      "title": "Zéro-Déchet",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-cosmologie/",
+      "url": "https://www.agdistys.fr/ami-cosmologie/",
+      "title": "💭 3.3 CosmoLogie",
+      "date": "2026-12-14",
+      "category": "Volume",
+      "kind": "edition",
+      "description": "Édition V65. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "source_url": "https://ami.agdistys.fr/ami-cosmologie/"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-memoire/",
+      "url": "https://www.agdistys.fr/ami-memoire/",
+      "title": "🌱 5.1 Souvenir",
+      "date": "2026-12-14",
+      "category": "Volume",
+      "kind": "edition",
+      "description": "Édition V57. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "source_url": "https://ami.agdistys.fr/ami-memoire/"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-tuto-esprit-critique/",
+      "url": "https://www.agdistys.fr/ami-tuto-esprit-critique/",
+      "title": "🧠 Tuto d’Esprit Critique",
+      "date": "2026-12-22",
+      "category": "Volume",
+      "kind": "edition",
+      "description": "Édition V060. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "source_url": "https://ami.agdistys.fr/ami-tuto-esprit-critique/"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-simulateur-du-lien/",
+      "url": "https://www.agdistys.fr/ami-simulateur-du-lien/",
+      "title": "💛 1 · L’Unité",
+      "date": "2026-12-24",
+      "category": "Volume",
+      "kind": "edition",
+      "description": "Édition V019. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "source_url": "https://ami.agdistys.fr/ami-simulateur-du-lien/"
+    }
+  ],
+  "events": []
+}

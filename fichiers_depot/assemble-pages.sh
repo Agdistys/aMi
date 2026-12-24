@@ -55,7 +55,7 @@ python3 "$source_dir/fichiers_depot/page_404.py" "$source_dir" "$site_dir"
 
 # Flux RSS et page d’abonnement : seules les sorties publiques sont copiées.
 mkdir -p "$site_dir/actualites"
-cp "$source_dir/actualites/rss.xml" "$source_dir/actualites/index.html" "$source_dir/actualites/articles.json" "$site_dir/actualites/"
+cp "$source_dir/actualites/rss.xml" "$source_dir/actualites/index.html" "$source_dir/actualites/articles.json" "$source_dir/actualites/catalogue.json" "$site_dir/actualites/"
 
 # Mesure d’audience GoatCounter, sans cookie : un seul point d’injection, en dernier.
 python3 "$source_dir/fichiers_depot/mesure_audience.py" "$site_dir"

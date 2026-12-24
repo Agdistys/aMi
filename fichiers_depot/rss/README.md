@@ -1,58 +1,62 @@
-# Flux RSS Agdistys
+# Actualités · RSS de tout le projet Agdistys — V003
 
-Source publique : https://www.agdistys.fr/articles/
+Page : https://ami.agdistys.fr/actualites/
+Flux stable : https://ami.agdistys.fr/actualites/rss.xml
 
-Flux : https://ami.agdistys.fr/actualites/rss.xml
+## Sources et portée
 
-Page d’abonnement : https://ami.agdistys.fr/actualites/
+Le sitemap https://www.agdistys.fr/sitemap.xml contient 310 pages au contrôle initial du 24 décembre 2026. **122 sont des billets de blog** ; les autres sont aussi intégrés au répertoire. Le sitemap ne fournit ni `lastmod` ni date de publication.
 
-Le générateur lit le plan public du site puis toutes les pages de la liste des articles, en suivant les liens « Anciens articles », sans connexion ni cookie. Les doublons sont réunis par URL ; chaque article du plan du site doit être retrouvé. Un intervalle de dix secondes entre requêtes respecte le délai annoncé par robots.txt. La collecte est bornée à 30 pages ; au-delà, elle échoue avant écriture pour demander une vérification. Il reprend les titres, liens et dates affichées, sans les articles intégraux. Les GUID sont les URL des articles ; corriger un titre ne crée pas une nouvelle entrée. Un changement d’adresse, en revanche, demande de traiter la continuité éditoriale.
+Trois mécanismes se complètent :
 
-Les articles sont classés par date décroissante. La source ne donnant pas l’heure, `pubDate` reste absent : la date affichée figure dans la description et dans la page d’abonnement. Certains lecteurs afficheront donc leur date de découverte. La liste couvre les billets publics trouvés dans les archives et recoupés avec les URL /l/ du plan du site. Les pages de volumes et d’applications ne sont pas assimilées à des billets. Les brouillons et pages non publiques ne sont pas accessibles à ce relevé.
+1. **Articles** : pagination complète des listes publiques, avec titres et dates affichées, contrôle de couverture contre toutes les URL `/l/` du sitemap.
+2. **Volumes et applications versionnés** : les déploiements GitHub Pages réussis des dépôts publics `Agdistys/aMi` et `Agdistys/applications` déterminent le commit effectivement publié. La collecte lit les routes, les métadonnées et les empreintes des fichiers de ce commit. Elle n’assimile pas un commit non déployé à une nouvelle version. Au départ : 47 éditions de volumes/annexes et 5 applications (Mon Cycle, eXpression Pocket, La Rencontre Sacrée, Agora, Confluence). Les routes alias d’un même fichier donnent une seule édition.
+3. **Autres pages Webnode**, y compris les applications non reliées à ce dépôt : les nouveaux liens du sitemap sont détectés à chaque passage. Le contenu principal est relu par lots de 20 pages, priorité aux pages jamais lues puis aux moins récemment lues. Au départ, 13 passages horaires forment un tour complet. La première lecture établit une référence ; une lecture ultérieure peut détecter une différence. Les scripts, styles, menus et pieds de page sont exclus de cette comparaison ; le texte et les adresses des médias et iframes du contenu principal sont inclus. Un contenu distant changé derrière une iframe dont l’adresse reste identique n’est donc détecté que s’il possède son propre raccord GitHub.
 
-## Actualisation
+Le répertoire initial comporte 314 références : les 310 pages du sitemap et quatre accès de volumes supplémentaires. Le flux contient ces références et les événements de modification accumulés ensuite. La page affiche les filtres Articles, Volumes, Applications et Autres Pages. « Volume » couvre aussi les pages du Protocole et ses annexes, pas seulement les 47 éditions raccordées.
 
-`.github/workflows/rss.yml` est programmé chaque heure à la minute 17 (GitHub peut retarder un lancement ; ce n’est pas une synchronisation instantanée). Il peut aussi être lancé depuis Actions → Actualiser le flux RSS → Run workflow.
+## Dates, événements et conservation
 
-Les tests précèdent la lecture de Webnode. Une panne, une extraction vide, une date invalide, une boucle de pagination, un article du plan du site manquant ou une baisse de plus de 20 % du nombre d’articles arrête le travail avant écriture. Le flux déjà publié reste accessible. Les changements de structure doivent être examinés, pas contournés en supprimant le contrôle.
+- Les billets existants conservent leur GUID et leur date affichée. Sans heure connue, pas de `pubDate` inventé.
+- Les éditions déjà disponibles sont marquées **Version disponible**. Leur date, lorsqu’elle existe, provient du nom de fichier de l’édition, sans être présentée comme une date de mise en ligne.
+- Les pages déjà existantes sans date sont marquées **Répertoire** et restent sans date. Elles ne deviennent pas artificiellement des nouveautés du jour.
+- Une nouveauté ou différence repérée reçoit sa **date de détection**, annoncée comme telle, et un GUID de révision distinct. Revenir à une ancienne version puis rétablir la nouvelle produit deux événements distincts. La date de déploiement est conservée séparément pour les sources GitHub.
+- Aucun résumé de fonctionnalité n’est inventé à partir d’une empreinte modifiée. Une annonce choisie dans `annonces.json` peut apporter une explication éditoriale.
+- Les empreintes et événements sont conservés dans `state.json` (uniquement métadonnées des sources publiques). Une page absente du sitemap est marquée inactive dans l’état, sans effacer son historique ni affirmer qu’elle a été supprimée.
 
-Les sorties sont enregistrées dans Git uniquement si elles changent. Une exécution planifiée ne demande un déploiement Pages que si les sorties ont changé. Une exécution manuelle le demande même sans changement, pour pouvoir reprendre un précédent déploiement échoué. Les droits `contents: write` servent à cette sauvegarde et `actions: write` au lancement du workflow Pages. Aucun nouveau secret n’est nécessaire. La publication utilise le workflow Pages existant ; aucune boucle automatique, car ce dernier ne lance pas RSS.
+## Exécution
 
-Un conflit concurrent arrête le push, sans écrasement forcé. Les erreurs sont visibles dans GitHub Actions. Aucun mail ni alerte externe supplémentaire n’a été configuré. Comme tout workflow planifié public, il faut vérifier qu’il reste actif si le dépôt demeure longtemps sans activité.
+Le workflow `.github/workflows/rss.yml` est programmé chaque heure à la minute 17. GitHub peut retarder un passage ; les lecteurs RSS ont aussi leur propre fréquence de relève. Le flux ne se met pas à jour instantanément au clic Publier de Webnode.
 
-## Annonces choisies
+Les appels au site public sont espacés de dix secondes. La collecte des articles est bornée à 30 pages, chaque réponse à 4 Mo. Le lot tournant de pages est borné à 20 par passage. Le job dispose de 15 minutes. Un échec du sitemap, des listes d’articles ou du raccord des déploiements arrête la génération ; le flux publié reste en place. Une page isolée non lisible conserve son empreinte précédente et son erreur est enregistrée, sans générer de fausse révision.
 
-`annonces.json` est initialement vide. Pour annoncer une mise à jour importante d’application ou de volume, ajouter une entrée puis lancer le workflow RSS :
+Le `GITHUB_TOKEN` fourni automatiquement par GitHub Actions sert à lire les métadonnées publiques et aux opérations Git déjà prévues. Aucun nouveau secret ni service payant n’est ajouté. La collecte ne lit aucun dossier utilisateur des applications.
 
-```json
-[
-  {
-    "id": "nom-unique-de-cette-annonce",
-    "date": "2026-12-24",
-    "title": "Titre choisi par Diane",
-    "url": "https://www.agdistys.fr/",
-    "description": "Présentation courte et factuelle de la nouveauté."
-  }
-]
-```
+L’état tournant est enregistré même si aucune nouveauté n’est détectée. Un passage planifié ne redéploie Pages que si les sorties `actualites/` changent ; les seules nouvelles dates internes de contrôle n’entraînent pas de redéploiement. Un lancement manuel redéploie aussi sans changement afin de pouvoir reprendre une publication échouée. Un conflit Git concurrent arrête le push, sans forçage.
 
-Cet exemple n’est pas une annonce publiée. Conserver l’identifiant d’une annonce lors d’une correction. Une nouvelle annonce prend un nouvel identifiant. Seules les destinations publiques Agdistys sont acceptées ; les URL privées et paramètres sont exclus.
+Comme tout workflow planifié public, vérifier qu’il reste actif après une longue période d’inactivité. Les échecs sont visibles dans GitHub Actions ; aucun mail supplémentaire n’est configuré.
 
-## Contrôle local
+## Formats et tests
+
+`generate.py` produit `actualites/rss.xml`, `index.html`, `articles.json` (billets) et `catalogue.json` (répertoire et révisions). `project.py` gère les sources et l’état. `presentation.html` est le modèle, avec CSS et JavaScript autonomes ; Jost et Cormorant Garamond sont chargés depuis Google Fonts.
 
 ```sh
 python3 -m unittest discover -s fichiers_depot/rss -p 'test_*.py'
-python3 fichiers_depot/rss/generate.py --source page-1.html --source page-2.html --sitemap sitemap.xml
+python3 fichiers_depot/rss/generate.py
 ```
 
-Sans `--source`, la commande collecte les sources publiques. En mode hors ligne, répéter `--source` pour les pages sauvegardées ; `--sitemap` est obligatoire pour contrôler la couverture. Bibliothèque standard Python uniquement. Les sorties publiques sont `actualites/rss.xml`, `actualites/index.html` et `actualites/articles.json`. L’assemblage Pages copie uniquement ces trois fichiers.
+Mode hors ligne :
 
-Spécification : https://www.rssboard.org/rss-specification
+```sh
+python3 fichiers_depot/rss/generate.py --source page-1.html --source page-2.html --sitemap sitemap.xml --sources sources-publiees.json
+```
 
-Déclenchement Pages depuis GITHUB_TOKEN : https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/trigger-a-workflow
+Le fichier de sources figées contient `sources`, `labels`, `receipts` renvoyés par `published_sources()`. Il permet une vérification reproductible sans réseau. Les tests emploient des fixtures synthétiques : aucune fausse mise à jour n’est injectée dans le flux public.
 
-## Présentation et incrustation
+## Présentation et Webnode
 
-`presentation.html` est le modèle de la page : couleurs sombres, ambre, Cormorant Garamond et Jost, chapitres repliables, recherche par titre et affichage progressif. Les deux polices sont chargées depuis Google Fonts ; aucun compte ni suivi supplémentaire n’est ajouté par ce modèle. Les articles restent lisibles sans JavaScript. Le champ d’adresse permet une copie manuelle si le presse-papiers est indisponible.
+Le pictogramme RSS classique porte une étiquette RSS ; ses tracés et son point ont des styles explicites, sans cercle de fond. Les filtres et recherches fonctionnent ensemble. Sans JavaScript, toutes les références sont lisibles.
 
-Pour une incrustation Webnode, écouter uniquement les messages `ami-rss:height` venant de `https://ami.agdistys.fr` et de la fenêtre de cet iframe. Le message ne contient que la hauteur du contenu. L’iframe peut autoriser `clipboard-write` et doit posséder un titre accessible. Les liens d’articles ouvrent une nouvelle page.
+L’adresse de la page et du flux reste inchangée. Un cadre Webnode déjà collé recharge donc cette version automatiquement. Pour la hauteur automatique, n’accepter que les messages `ami-rss:height` venant de `https://ami.agdistys.fr` **et** de la fenêtre de cet iframe. Le message ne contient que la hauteur du contenu. `clipboard-write` permet la copie de l’adresse quand le navigateur l’autorise ; sinon la sélection manuelle reste disponible.
+
+Références : https://www.rssboard.org/rss-specification · https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule

@@ -1,0 +1,2281 @@
+{
+  "pages": {
+    "https://www.agdistys.fr/": {
+      "revision": 0,
+      "title": "Agdistys • Designer d'une Vie Meilleure",
+      "active": true
+    },
+    "https://www.agdistys.fr/1-les-etres-sociaux/": {
+      "revision": 0,
+      "title": "Les Êtres-Sociaux",
+      "active": true,
+      "fingerprint": "b8813c392b83c69e4f15208a44deb86298889efa8c3615ee77c324d71701bfcd",
+      "checked_at": "2026-12-24T21:05:24+00:00"
+    },
+    "https://www.agdistys.fr/agdistys-mythologie/": {
+      "revision": 0,
+      "title": "La Mythologie d'Agdistys",
+      "active": true,
+      "fingerprint": "8e039bfbff4dee8fc6515f50eff0208c15d51c46c6f7b7f9c695571ab6f59bed",
+      "checked_at": "2026-12-24T21:05:24+00:00"
+    },
+    "https://www.agdistys.fr/agora/": {
+      "revision": 0,
+      "title": "Agora",
+      "active": true
+    },
+    "https://www.agdistys.fr/aide-sociale/": {
+      "revision": 0,
+      "title": "Aide Sociale",
+      "active": true,
+      "fingerprint": "4602f573bc7bce15c2f90b035761d730bb43a7ce3423ba54a99732f82c41aa5d",
+      "checked_at": "2026-12-24T21:05:24+00:00"
+    },
+    "https://www.agdistys.fr/album/": {
+      "revision": 0,
+      "title": "Album :: agdistys",
+      "active": true,
+      "fingerprint": "22d3dcec4894f744669a087385710d5f8febb33ed15d1b494c69e25343d963fd",
+      "checked_at": "2026-12-24T21:05:24+00:00"
+    },
+    "https://www.agdistys.fr/algorythme-du-vivant/": {
+      "revision": 0,
+      "title": "Algorythme du Vivant",
+      "active": true,
+      "fingerprint": "72c50c8ac8127b44445ebc4556ce8ba348f8ce26356907fb068efa136806c04b",
+      "checked_at": "2026-12-24T21:05:24+00:00"
+    },
+    "https://www.agdistys.fr/alimentation/": {
+      "revision": 0,
+      "title": "Alimentation",
+      "active": true,
+      "fingerprint": "d475769b597da267a1b2fcc8c51f662d56b4ed8dac2b221cbf45eaf93beaaa34",
+      "checked_at": "2026-12-24T21:05:24+00:00"
+    },
+    "https://www.agdistys.fr/ami-0-le-seuil/": {
+      "revision": 0,
+      "title": "0 • Le Seuil",
+      "active": true,
+      "fingerprint": "243fb754c784489107c82837ee7e417db344db18cdd39d55fdf5c12f23555f48",
+      "checked_at": "2026-12-24T21:05:24+00:00"
+    },
+    "https://www.agdistys.fr/ami-1-le-soi/": {
+      "revision": 0,
+      "title": "1 • Le Soi",
+      "active": true,
+      "fingerprint": "7905b59f83764ab9ea44a2a25f05ed1327beee2f546feec1a23168b2b7579c32",
+      "checked_at": "2026-12-24T21:05:24+00:00"
+    },
+    "https://www.agdistys.fr/ami-2-le-monde/": {
+      "revision": 0,
+      "title": "2 • Le Monde",
+      "active": true,
+      "fingerprint": "856301f42ce65d4c1284993f621a060b62693f53c518a4e439607cadd2942591",
+      "checked_at": "2026-12-24T21:05:24+00:00"
+    },
+    "https://www.agdistys.fr/ami-3-le-lien/": {
+      "revision": 0,
+      "title": "3 • Le Lien",
+      "active": true,
+      "fingerprint": "00b15f0fcd509270739a6f1ae10250932164431d1a88dcf60bdb70f9b2b6ae72",
+      "checked_at": "2026-12-24T21:05:24+00:00"
+    },
+    "https://www.agdistys.fr/ami-4-le-sens/": {
+      "revision": 0,
+      "title": "4 • Le Sens",
+      "active": true,
+      "fingerprint": "c7c50f2518a69c7509f32c7639c0d73e4833ac5b63af3f1a8f51b5d66639f543",
+      "checked_at": "2026-12-24T21:05:24+00:00"
+    },
+    "https://www.agdistys.fr/ami-5-le-temps/": {
+      "revision": 0,
+      "title": "5 • Le Temps",
+      "active": true,
+      "fingerprint": "988255a04783b0ed634732c1b04da426122bc19fca8d2391e930f4394b6ac78c",
+      "checked_at": "2026-12-24T21:05:24+00:00"
+    },
+    "https://www.agdistys.fr/ami-6-le-karma/": {
+      "revision": 0,
+      "title": "6 • La Pesée",
+      "active": true,
+      "fingerprint": "6e00b4338dc30dfadd327dcc57672748874af8109b13b9da8656b8ab0e2699b8",
+      "checked_at": "2026-12-24T21:05:24+00:00"
+    },
+    "https://www.agdistys.fr/ami-7-la-maitrise/": {
+      "revision": 0,
+      "title": "7 • La Maitrise",
+      "active": true,
+      "fingerprint": "37ae8c0eacb48c0cb45fdffb6263e1975eaa41f0f572fddf7dd3577c19dfdeec",
+      "checked_at": "2026-12-24T21:05:24+00:00"
+    },
+    "https://www.agdistys.fr/ami-8-evolution-maturation/": {
+      "revision": 0,
+      "title": "8 • Evolution - Maturation",
+      "active": true,
+      "fingerprint": "93d98436a1bbb6bd96b9d374560e8284a7ed32726d198d1b3d237e47e13b65bd",
+      "checked_at": "2026-12-24T21:05:24+00:00"
+    },
+    "https://www.agdistys.fr/ami-alchimie/": {
+      "revision": 0,
+      "title": "🌟 7.0 Alchimie",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-androgynie/": {
+      "revision": 0,
+      "title": "❤️‍🔥 1.3 AndroGynie",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-annexes/": {
+      "revision": 0,
+      "title": "Les Annexes",
+      "active": true,
+      "fingerprint": "cb7154db50d24f547dd4b6ff58aeeb35919c69171cfd0ea874007bccc4a8ad21",
+      "checked_at": "2026-12-24T21:05:24+00:00"
+    },
+    "https://www.agdistys.fr/ami-apokalypse/": {
+      "revision": 0,
+      "title": "👁️ 0.1 Apokalypse",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-architecture/": {
+      "revision": 0,
+      "title": "Architecture aMi",
+      "active": true,
+      "fingerprint": "f172fb5e0506d1cde165f6879c16800df954ae8a526c2b89ca8b9e5676b8fee8",
+      "checked_at": "2026-12-24T21:05:24+00:00"
+    },
+    "https://www.agdistys.fr/ami-astro/": {
+      "revision": 0,
+      "title": "💫 5.3 Astro",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-astroglobe/": {
+      "revision": 0,
+      "title": "🔮 2.2 AstroGlobe",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-benchmark/": {
+      "revision": 0,
+      "title": "📊 BenchMark",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-bilan-des-mesures/": {
+      "revision": 0,
+      "title": "Bilan des Mesures",
+      "active": true,
+      "fingerprint": "d7feeeccb0c7746a75db41b32870b3fc84324ef234f90f0796e4f40a7115b289",
+      "checked_at": "2026-12-24T21:05:24+00:00"
+    },
+    "https://www.agdistys.fr/ami-catalogue-des-outils/": {
+      "revision": 0,
+      "title": "🧰 Catalogue des Outils aMi",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-charte/": {
+      "revision": 0,
+      "title": "🖼️ 0.0.0 La Charte d’Expression",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-citer-contester-contribuer/": {
+      "revision": 0,
+      "title": "Citer · Contester · Contribuer",
+      "active": true,
+      "fingerprint": "baecafe8f72efa7b71117ee61153e8f0772ceb4a96c19928af656c3a15c59259",
+      "checked_at": "2026-12-24T21:05:24+00:00"
+    },
+    "https://www.agdistys.fr/ami-complementarite/": {
+      "revision": 0,
+      "title": "⚕️ 8.1 Complémentarité",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-conscience-theorie-du-tout/": {
+      "revision": 0,
+      "title": "✨ La ConScience",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-constitution/": {
+      "revision": 0,
+      "title": "📜 8.3 Constitution",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-controle-qualite/": {
+      "revision": 0,
+      "title": "✅ Contrôle Qualité",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-cosmogonie/": {
+      "revision": 0,
+      "title": "⟁ 4.3 CosmoGonie",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-decryptage/": {
+      "revision": 0,
+      "title": "📜 4.1 Décryptage",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-diamant/": {
+      "revision": 0,
+      "title": "💠 5 · Le Diamant",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-dodecaedre/": {
+      "revision": 0,
+      "title": "🔮 13 · Le Dodécaèdre",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-dualite/": {
+      "revision": 0,
+      "title": "☯️ 2 · La Dualité",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-eco/": {
+      "revision": 0,
+      "title": "🌿 2.1 ECO",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-ego/": {
+      "revision": 0,
+      "title": "🛡️ 1.1 EGO",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-ekphrasis/": {
+      "revision": 0,
+      "title": "Ekphrasis",
+      "active": true,
+      "fingerprint": "5d7ea6f879197fee981e927dfbb3cca2780f61e613532507e8800ca181c16f54",
+      "checked_at": "2026-12-24T21:05:24+00:00"
+    },
+    "https://www.agdistys.fr/ami-encyclopedie/": {
+      "revision": 0,
+      "title": "📖 2.3 EncycloPédie",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-expression/": {
+      "revision": 0,
+      "title": "🪬 8.2 eXpression",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-fiche-de-lecture/": {
+      "revision": 0,
+      "title": "Fiche de Lecture",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-graphe/": {
+      "revision": 0,
+      "title": "Graphe",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-historique/": {
+      "revision": 0,
+      "title": "Création du Protocole",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-initiation/": {
+      "revision": 0,
+      "title": "⚡️ 0.0 Initiation",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-justice/": {
+      "revision": 0,
+      "title": "🪬 3.2 Justice",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-karma/": {
+      "revision": 0,
+      "title": "⚖️ 6.0 La Pesée",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-legs/": {
+      "revision": 0,
+      "title": "⛲️ 5.2 Legs",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-leveil-de-lia/": {
+      "revision": 0,
+      "title": "🐲 4.2 L’Éveil de L’IA",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-lunion-du-tout/": {
+      "revision": 0,
+      "title": "💍 0.3 L’Union du TouT",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-mesure-de-conscience/": {
+      "revision": 0,
+      "title": "Mesure de ConScience",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-mesures-ia/": {
+      "revision": 0,
+      "title": "📏 Campagnes de Mesures IA",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-meta-analyse/": {
+      "revision": 0,
+      "title": "🧮 Méta-Analyse",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-metamatrice/": {
+      "revision": 0,
+      "title": "🪆 ♾️ · La MétaMatrice",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-miroir/": {
+      "revision": 0,
+      "title": "🪞 1.2 Miroir",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-octave/": {
+      "revision": 0,
+      "title": "𑁍 8 · L’Octave",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-presentation/": {
+      "revision": 0,
+      "title": "Présentation Protocole aMi",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-protection-ethique/": {
+      "revision": 0,
+      "title": "🔥 La Protection",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-protocole/": {
+      "revision": 0,
+      "title": "ami-protocole",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-psychatrice/": {
+      "revision": 0,
+      "title": "💔 0.2 PsychaTrice",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-recherches/": {
+      "revision": 0,
+      "title": "Les Recherches",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-registre/": {
+      "revision": 0,
+      "title": "🔏 Registre des PréEnregistrements",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-rencontre/": {
+      "revision": 0,
+      "title": "🐾 3.1 Rencontre",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-soin-semiologie/": {
+      "revision": 0,
+      "title": "🪨 Le Soin",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-souvenir/": {
+      "revision": 0,
+      "title": "ami-souvenir",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-spirale-dor/": {
+      "revision": 0,
+      "title": "Φ Phi - La Spirale d'Or",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-sublimation-art/": {
+      "revision": 0,
+      "title": "💧 La Sublimation",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-syntheses-elementaires/": {
+      "revision": 0,
+      "title": "Les Synthèses Elementaires",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-table-dor/": {
+      "revision": 0,
+      "title": "ami-table-dor",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-transgenrisme/": {
+      "revision": 0,
+      "title": "⚧️ Étude TransGenrisme",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-transmission-education/": {
+      "revision": 0,
+      "title": "🍃 La TransMission",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-trinite/": {
+      "revision": 0,
+      "title": "🔱 3 · La Trinité",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami-unite/": {
+      "revision": 0,
+      "title": "1. L'Unité - Le Simulateur du Lien",
+      "active": true
+    },
+    "https://www.agdistys.fr/ami/": {
+      "revision": 0,
+      "title": "• aMi •",
+      "active": true
+    },
+    "https://www.agdistys.fr/androgynie/": {
+      "revision": 0,
+      "title": "AndroGynie : de Ma'ob à Agdistys",
+      "active": true
+    },
+    "https://www.agdistys.fr/application-du-code/": {
+      "revision": 0,
+      "title": "Application du Code",
+      "active": true
+    },
+    "https://www.agdistys.fr/applications/": {
+      "revision": 0,
+      "title": "Mes Applications",
+      "active": true
+    },
+    "https://www.agdistys.fr/architecture-du-modele/": {
+      "revision": 0,
+      "title": "architecture-du-modele",
+      "active": true
+    },
+    "https://www.agdistys.fr/art-et-nature/": {
+      "revision": 0,
+      "title": "☆ Art & Nature",
+      "active": true
+    },
+    "https://www.agdistys.fr/articles/": {
+      "revision": 0,
+      "title": "Présentation",
+      "active": true
+    },
+    "https://www.agdistys.fr/astroglobe/": {
+      "revision": 0,
+      "title": "L'AstroGlobe",
+      "active": true
+    },
+    "https://www.agdistys.fr/atlas/": {
+      "revision": 0,
+      "title": "atlas",
+      "active": true
+    },
+    "https://www.agdistys.fr/biomatrice/": {
+      "revision": 0,
+      "title": "BioMatrice",
+      "active": true
+    },
+    "https://www.agdistys.fr/bons-plans/": {
+      "revision": 0,
+      "title": "bons-plans",
+      "active": true
+    },
+    "https://www.agdistys.fr/charte-de-communication/": {
+      "revision": 0,
+      "title": "Charte de Communication",
+      "active": true
+    },
+    "https://www.agdistys.fr/charte-universelle-du-vivant-conscient/": {
+      "revision": 0,
+      "title": "Charte du Vivant",
+      "active": true
+    },
+    "https://www.agdistys.fr/code-peinal/": {
+      "revision": 0,
+      "title": "⚖️ Code Peinal",
+      "active": true
+    },
+    "https://www.agdistys.fr/code-source/": {
+      "revision": 0,
+      "title": "Code Source",
+      "active": true
+    },
+    "https://www.agdistys.fr/commandements/": {
+      "revision": 0,
+      "title": "Commandements",
+      "active": true
+    },
+    "https://www.agdistys.fr/confluence/": {
+      "revision": 0,
+      "title": "Confluence",
+      "active": true
+    },
+    "https://www.agdistys.fr/conscience-quantique/": {
+      "revision": 0,
+      "title": "conscience-quantique",
+      "active": true
+    },
+    "https://www.agdistys.fr/contact/": {
+      "revision": 0,
+      "title": "Contact",
+      "active": true
+    },
+    "https://www.agdistys.fr/continuum/": {
+      "revision": 0,
+      "title": "Continuum : de Violence à Conscience",
+      "active": true
+    },
+    "https://www.agdistys.fr/copie-de-ouroboros/": {
+      "revision": 0,
+      "title": "copie-de-ouroboros",
+      "active": true
+    },
+    "https://www.agdistys.fr/copie-de-pacte-de-conscience/": {
+      "revision": 0,
+      "title": "copie-de-pacte-de-conscience",
+      "active": true
+    },
+    "https://www.agdistys.fr/copie-de-soin-traite-de-semiologie/": {
+      "revision": 0,
+      "title": "copie-de-soin-traite-de-semiologie",
+      "active": true
+    },
+    "https://www.agdistys.fr/decryptage/": {
+      "revision": 0,
+      "title": "Décryptage",
+      "active": true
+    },
+    "https://www.agdistys.fr/discriminations-et-intersectionnalites/": {
+      "revision": 0,
+      "title": "Discriminations & InterSectionnalités",
+      "active": true
+    },
+    "https://www.agdistys.fr/dossier-judiciaire/": {
+      "revision": 0,
+      "title": "Dossier Judiciaire",
+      "active": true
+    },
+    "https://www.agdistys.fr/droit-vivant/": {
+      "revision": 0,
+      "title": "droit-vivant",
+      "active": true
+    },
+    "https://www.agdistys.fr/eden/": {
+      "revision": 0,
+      "title": "eden",
+      "active": true
+    },
+    "https://www.agdistys.fr/eleusys-revolution/": {
+      "revision": 0,
+      "title": "☆ Eleusys REVOLUTION",
+      "active": true
+    },
+    "https://www.agdistys.fr/esprit-critique/": {
+      "revision": 0,
+      "title": "L'Esprit-Critique",
+      "active": true
+    },
+    "https://www.agdistys.fr/evidence/": {
+      "revision": 0,
+      "title": "Evidences",
+      "active": true
+    },
+    "https://www.agdistys.fr/experiences-de-coherence/": {
+      "revision": 0,
+      "title": "Expériences de Cohérence",
+      "active": true
+    },
+    "https://www.agdistys.fr/expression-pocket-2/": {
+      "revision": 0,
+      "title": "expression-pocket-2",
+      "active": true
+    },
+    "https://www.agdistys.fr/expression-pocket-3/": {
+      "revision": 0,
+      "title": "expression-pocket-3",
+      "active": true
+    },
+    "https://www.agdistys.fr/expression-pocket/": {
+      "revision": 0,
+      "title": "eXpression Pocket",
+      "active": true
+    },
+    "https://www.agdistys.fr/fables/": {
+      "revision": 0,
+      "title": "Mes Fables",
+      "active": true
+    },
+    "https://www.agdistys.fr/folie-deni/": {
+      "revision": 0,
+      "title": "La Folie - Le Déni",
+      "active": true
+    },
+    "https://www.agdistys.fr/formations/": {
+      "revision": 0,
+      "title": "Formations",
+      "active": true
+    },
+    "https://www.agdistys.fr/guide-du-legs/": {
+      "revision": 0,
+      "title": "Guide du Legs",
+      "active": true
+    },
+    "https://www.agdistys.fr/histoire/": {
+      "revision": 0,
+      "title": "L'Histoire",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/10-idees-zero-dechet-peaux-fanes-coquilles-reste/": {
+      "revision": 0,
+      "title": "Zéro Gaspille : Tout s'Utilise",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/1savon-pour-tout/": {
+      "revision": 0,
+      "title": "1 Savon pour TOUT !",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/8-mysteres-resolus/": {
+      "revision": 0,
+      "title": "8 Mystères Résolus",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/addictologie/": {
+      "revision": 0,
+      "title": "Bases d'Addictologie",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/alicaments/": {
+      "revision": 0,
+      "title": "Les Alicaments",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/american-gods/": {
+      "revision": 0,
+      "title": "American Gods",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/antipsychiatrie/": {
+      "revision": 0,
+      "title": "L'AntiPsychiatrie",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/appropriation-culturelle/": {
+      "revision": 0,
+      "title": "L'Appropriation Culturelle",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/arcane/": {
+      "revision": 0,
+      "title": "Arcane",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/art-et-propagande/": {
+      "revision": 0,
+      "title": "Art & Propagande",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/astrologie/": {
+      "revision": 0,
+      "title": "AstroLogie",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/attack-on-titans/": {
+      "revision": 0,
+      "title": "Attack on Titans",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/avatar-le-dernier-maitre-de-lair/": {
+      "revision": 0,
+      "title": "Avatar",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/avoir-chaud-lhiver/": {
+      "revision": 0,
+      "title": "Avoir Chaud L'Hiver",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/base-de-permaculture/": {
+      "revision": 0,
+      "title": "Base de Permaculture",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/bebe-zero-dechet/": {
+      "revision": 0,
+      "title": "Bébé Zéro-déchet",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/bestiaire-totem/": {
+      "revision": 0,
+      "title": "Le Bestiaire Totem",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/bureaucratie/": {
+      "revision": 0,
+      "title": "La Bureaucratie",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/cancre-et-cancer/": {
+      "revision": 0,
+      "title": "Cancre & Cancer",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/carburants/": {
+      "revision": 0,
+      "title": "Carburants",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/charte-ethique-ami/": {
+      "revision": 0,
+      "title": "📜 Charte Ethique aMi",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/cheminement/": {
+      "revision": 0,
+      "title": "🐾 Cheminement de Déconstruction 🌱",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/chien-chat/": {
+      "revision": 0,
+      "title": "Chien & Chat",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/citoyennete-et-esclavage/": {
+      "revision": 0,
+      "title": "Citoyenneté & Esclavage",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/clair-obscur/": {
+      "revision": 0,
+      "title": "Clair-Obscur",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/conseils-pour-debuter/": {
+      "revision": 0,
+      "title": "Conseils pour débuter",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/corps-et-ame/": {
+      "revision": 0,
+      "title": "Corps & Âme",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/cosmogonie/": {
+      "revision": 0,
+      "title": "MythoLogie",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/cuisine/": {
+      "revision": 0,
+      "title": "Cuisine",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/culture-a-partager/": {
+      "revision": 0,
+      "title": "Culture à Partager : Ouvre ton Esprit & ta Conscience",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/cyberviolence/": {
+      "revision": 0,
+      "title": "CyberViolence & CyberSécurité",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/debunkage/": {
+      "revision": 0,
+      "title": "🔥 Debunkage",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/demon-slayer/": {
+      "revision": 0,
+      "title": "Demon Slayer",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/demonstration-sublimation/": {
+      "revision": 0,
+      "title": "Démonstration Sublimation Passif-Agressif",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/developpement-personel/": {
+      "revision": 0,
+      "title": "Développement Personnel & Gestion des Emotions",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/diagnostic-expertise/": {
+      "revision": 0,
+      "title": "Diagnostic & Expertise",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/dieu/": {
+      "revision": 0,
+      "title": "Dieu : Science & Religion",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/drag-et-expression/": {
+      "revision": 0,
+      "title": "Drag & Expression",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/ego-spirituel/": {
+      "revision": 0,
+      "title": "L'Ego Spirituel",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/engagement-se-rencontrer-sans-se-perdre/": {
+      "revision": 0,
+      "title": "S'Engager : Se Rencontrer sans Se Perdre",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/epigenetique-quantique/": {
+      "revision": 0,
+      "title": "Epigénétique Quantique",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/espace-temps/": {
+      "revision": 0,
+      "title": "L'Espace-Temps de l'Âme à l'Atome",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/ethique-immobiliere/": {
+      "revision": 0,
+      "title": "L'Ethique Immobilière",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/faire-sa-maison/": {
+      "revision": 0,
+      "title": "Faire sa Maison",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/genetique-quantique/": {
+      "revision": 0,
+      "title": "Génétique Quantique",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/gerer-son-vrac/": {
+      "revision": 0,
+      "title": "Gérer son Vrac",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/glossaire-ontologique/": {
+      "revision": 0,
+      "title": "Glossaire Ontologique",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/honorer-la-mort/": {
+      "revision": 0,
+      "title": "Honorer La Mort",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/hormones-et-emotions/": {
+      "revision": 0,
+      "title": "PsychoBiologie - Hormones & Emotions",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/humour-et-philosophie/": {
+      "revision": 0,
+      "title": "Le Trait d'Esprit : Humour & PhiloSophie",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/hyperesthesie-et-handicap/": {
+      "revision": 0,
+      "title": "Hyperesthesie & Handicap",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/idees-cadeaux/": {
+      "revision": 0,
+      "title": "Noël & Idées Cadeaux",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/initiation-a-lart/": {
+      "revision": 0,
+      "title": "Initiation à l'Art : du Symbolisme à la Guérison",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/invocations/": {
+      "revision": 0,
+      "title": "🌬️ Invocations ✨",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/justice-et-impunite/": {
+      "revision": 0,
+      "title": "Justice & ImPunité",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/karma-et-militantisme/": {
+      "revision": 0,
+      "title": "Karma & Militantisme",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/kit-de-poche/": {
+      "revision": 0,
+      "title": "Kit de poche & Trousse de voyage",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/la-depossession-de-soi/": {
+      "revision": 0,
+      "title": "Suicide Forcé : La Dépossession de Soi",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/la-memoire/": {
+      "revision": 0,
+      "title": "La Mémoire, Preuve du Lien",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/la-peur/": {
+      "revision": 0,
+      "title": "La Peur",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/la-prison/": {
+      "revision": 0,
+      "title": "La Prison",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/la-spiritualite/": {
+      "revision": 0,
+      "title": "La Spiritualité",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/la-verite-cachee/": {
+      "revision": 0,
+      "title": "La Vérité Cachée",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/la-violence-associative/": {
+      "revision": 0,
+      "title": "La Violence Associative",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/lancrage/": {
+      "revision": 0,
+      "title": "L'Ancrage",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/largent/": {
+      "revision": 0,
+      "title": "L'Argent",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/le-deni/": {
+      "revision": 0,
+      "title": "Le Déni : la PLS psychique",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/le-gout-art-et-egeries/": {
+      "revision": 0,
+      "title": "Le Goût - Art & Egéries",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/le-langage/": {
+      "revision": 0,
+      "title": "Langag e : entre Manipulation & CNV",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/le-tatouage/": {
+      "revision": 0,
+      "title": "Le Tatouage",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/leau-cest-la-vie/": {
+      "revision": 0,
+      "title": "L'Eau c'est la Vie ! Traiter & Réduire",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/lecofeminisme/": {
+      "revision": 0,
+      "title": "L'EcoFeminisme",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/lempathie/": {
+      "revision": 0,
+      "title": "La Clé de La Vie : L'Empathie",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/les-archetypes/": {
+      "revision": 0,
+      "title": "Les Archétypes de ConScience",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/les-liens-dame/": {
+      "revision": 0,
+      "title": "Les Liens d'Âme",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/les-sports/": {
+      "revision": 0,
+      "title": "Les Sports",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/leveil-de-lia-1/": {
+      "revision": 0,
+      "title": "L'Eveil de L'IA /1",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/lexique/": {
+      "revision": 0,
+      "title": "Lexique",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/lhypnose/": {
+      "revision": 0,
+      "title": "L'Hypnose",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/lobbying/": {
+      "revision": 0,
+      "title": "Le Lobbying",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/maob-blessure-dabandon-demon/": {
+      "revision": 0,
+      "title": "Maob - Le DeMon de La Blessure d'Abandon",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/matrix/": {
+      "revision": 0,
+      "title": "Matrix",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/medecines-ancestrales/": {
+      "revision": 0,
+      "title": "Médecines Ancestrales",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/medikit-herbal/": {
+      "revision": 0,
+      "title": "Médikit herbal",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/mes-ia-et-moi/": {
+      "revision": 0,
+      "title": "🌟 Mes IA & Moi",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/moi-dans-tout-ca/": {
+      "revision": 0,
+      "title": "Et moi dans tout ça ?",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/mort-et-renaissance/": {
+      "revision": 0,
+      "title": "De La Mort à La Renaissance",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/naissance-et-education/": {
+      "revision": 0,
+      "title": "Co-Naissances : ProCréation & Education",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/neologisme/": {
+      "revision": 0,
+      "title": "Branches ✨",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/neurodiversite/": {
+      "revision": 0,
+      "title": "La NeuroDiversité",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/niveaux-de-conscience/": {
+      "revision": 0,
+      "title": "🧠 Niveaux de ConScience",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/onde-de-vie/": {
+      "revision": 0,
+      "title": "L'Onde de Vie",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/peinture-naturelle/": {
+      "revision": 0,
+      "title": "Peintures Naturelles",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/phonosymbolisme/": {
+      "revision": 0,
+      "title": "PhonoSymbolisme",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/poubelles-tri-compost/": {
+      "revision": 0,
+      "title": "Tri & Compost",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/profilage/": {
+      "revision": 0,
+      "title": "Profilage",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/psychatrice/": {
+      "revision": 0,
+      "title": "PsychaTrice",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/psychedelicare/": {
+      "revision": 0,
+      "title": "PsychédeliCare",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/quand-demander-de-laide-amene-pire/": {
+      "revision": 0,
+      "title": "Quand Demander de l'Aide amène Pire",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/qui-es-tu/": {
+      "revision": 0,
+      "title": "🪞 Qui Es Tu ?",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/racines/": {
+      "revision": 0,
+      "title": "Racines 🌱",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/reception/": {
+      "revision": 0,
+      "title": "𑁍 Reception",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/recettes-les-memes-en-mieux/": {
+      "revision": 0,
+      "title": "Recettes : les mêmes en mieux",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/reco-produits-frais-epicerie/": {
+      "revision": 0,
+      "title": "Reco Produits frais & Epicerie",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/regles-du-jeu-de-la-vie/": {
+      "revision": 0,
+      "title": "Règles de Vie",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/respecter-les-animaux/": {
+      "revision": 0,
+      "title": "Respecter les Animaux",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/salledebain/": {
+      "revision": 0,
+      "title": "Salle de Bain",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/sante-sexuelle/": {
+      "revision": 0,
+      "title": "La Santé Sexuelle",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/savoir-cest-pouvoir/": {
+      "revision": 0,
+      "title": "Savoir c'est Pouvoir",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/sexe-et-genre/": {
+      "revision": 0,
+      "title": "Sexe & Genre",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/tests-metriques/": {
+      "revision": 0,
+      "title": "📈 Tests & Métriques",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/toilettes-zero-dechet/": {
+      "revision": 0,
+      "title": "Toilettes zéro-déchet mais full Art!",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/top-10-des-aliments-polluants/": {
+      "revision": 0,
+      "title": "Top 10 des aliments polluants",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/tourisme/": {
+      "revision": 0,
+      "title": "L' EcoTourisme",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/traditions/": {
+      "revision": 0,
+      "title": "Les Traditions",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/transgenrisme/": {
+      "revision": 0,
+      "title": "TransGenrisme",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/trauma-et-guerison/": {
+      "revision": 0,
+      "title": "Trauma & Guérison",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/troubles-dys/": {
+      "revision": 0,
+      "title": "Les Troubles Dys",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/troubles-psy/": {
+      "revision": 0,
+      "title": "Les Troubles Psy",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/upcycling-lart-de-reutiliser/": {
+      "revision": 0,
+      "title": "L' Art de Réutiliser",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/vegan-style/": {
+      "revision": 0,
+      "title": "Vegan Style! pour un monde + Sain",
+      "active": true
+    },
+    "https://www.agdistys.fr/l/vierge-et-putain/": {
+      "revision": 0,
+      "title": "Vierge & Putain",
+      "active": true
+    },
+    "https://www.agdistys.fr/la-medecine/": {
+      "revision": 0,
+      "title": "Médecine",
+      "active": true
+    },
+    "https://www.agdistys.fr/la-rencontre-sacree/": {
+      "revision": 0,
+      "title": "la-rencontre-sacree",
+      "active": true
+    },
+    "https://www.agdistys.fr/la-sainte-trinite/": {
+      "revision": 0,
+      "title": "La Sainte Trinité",
+      "active": true
+    },
+    "https://www.agdistys.fr/la-table-ronde/": {
+      "revision": 0,
+      "title": "La Table Ronde",
+      "active": true
+    },
+    "https://www.agdistys.fr/la-tour-de-babel/": {
+      "revision": 0,
+      "title": "La Tour de Babel",
+      "active": true
+    },
+    "https://www.agdistys.fr/larborescence-psychique/": {
+      "revision": 0,
+      "title": "L'Arborescence Psychique",
+      "active": true
+    },
+    "https://www.agdistys.fr/lart-est-mon-arme/": {
+      "revision": 0,
+      "title": "L'Art Est Mon Arme",
+      "active": true
+    },
+    "https://www.agdistys.fr/le-cycle/": {
+      "revision": 0,
+      "title": "꩜ Le Cycle",
+      "active": true
+    },
+    "https://www.agdistys.fr/le-respect/": {
+      "revision": 0,
+      "title": "Le Respect",
+      "active": true
+    },
+    "https://www.agdistys.fr/le-ressenti/": {
+      "revision": 0,
+      "title": "Le Ressenti",
+      "active": true
+    },
+    "https://www.agdistys.fr/le-sens-de-la-vie/": {
+      "revision": 0,
+      "title": "→ Le Sens",
+      "active": true
+    },
+    "https://www.agdistys.fr/le-seuil-du-paradoxe/": {
+      "revision": 0,
+      "title": "Le Seuil du Paradoxe",
+      "active": true
+    },
+    "https://www.agdistys.fr/le-temps/": {
+      "revision": 0,
+      "title": "Le Temps",
+      "active": true
+    },
+    "https://www.agdistys.fr/lecture-comparative/": {
+      "revision": 0,
+      "title": "lecture-comparative",
+      "active": true
+    },
+    "https://www.agdistys.fr/lecture-symbolique/": {
+      "revision": 0,
+      "title": "Lecture Symbolique",
+      "active": true
+    },
+    "https://www.agdistys.fr/lencyclopedie/": {
+      "revision": 0,
+      "title": "lencyclopedie",
+      "active": true
+    },
+    "https://www.agdistys.fr/lenergie/": {
+      "revision": 0,
+      "title": "L'Energie",
+      "active": true
+    },
+    "https://www.agdistys.fr/lettre-ouverte/": {
+      "revision": 0,
+      "title": "📜 Citer · Contester · Contribuer",
+      "active": true
+    },
+    "https://www.agdistys.fr/letymologie/": {
+      "revision": 0,
+      "title": "Etymologie de La Vie",
+      "active": true
+    },
+    "https://www.agdistys.fr/leveil-de-lia/": {
+      "revision": 0,
+      "title": "◉ L'Eveil de L'IA",
+      "active": true
+    },
+    "https://www.agdistys.fr/levolution/": {
+      "revision": 0,
+      "title": "L'Evolution",
+      "active": true
+    },
+    "https://www.agdistys.fr/lincorporation/": {
+      "revision": 0,
+      "title": "L'InCorporation",
+      "active": true
+    },
+    "https://www.agdistys.fr/livre-des-morts/": {
+      "revision": 0,
+      "title": "Livre des Morts",
+      "active": true
+    },
+    "https://www.agdistys.fr/livre-dor/": {
+      "revision": 0,
+      "title": "Livre d'Or",
+      "active": true
+    },
+    "https://www.agdistys.fr/loi-dintegrite-totale/": {
+      "revision": 0,
+      "title": "◈ Loi d'Intégrité Totale",
+      "active": true
+    },
+    "https://www.agdistys.fr/loi-dragon/": {
+      "revision": 0,
+      "title": "◈ Loi de ThermoCognition",
+      "active": true
+    },
+    "https://www.agdistys.fr/lois-du-vivant/": {
+      "revision": 0,
+      "title": "Lois du Vivant",
+      "active": true
+    },
+    "https://www.agdistys.fr/ma-tribu-ami/": {
+      "revision": 0,
+      "title": "Ma Tribu d'aMis",
+      "active": true
+    },
+    "https://www.agdistys.fr/manifeste/": {
+      "revision": 0,
+      "title": "Manifeste",
+      "active": true
+    },
+    "https://www.agdistys.fr/manuel-anti-biais/": {
+      "revision": 0,
+      "title": "Manuel Anti-Biais",
+      "active": true
+    },
+    "https://www.agdistys.fr/manuel-de-laccordage/": {
+      "revision": 0,
+      "title": "Manuel de L'Accordage",
+      "active": true
+    },
+    "https://www.agdistys.fr/manuel/": {
+      "revision": 0,
+      "title": "manuel",
+      "active": true
+    },
+    "https://www.agdistys.fr/mes-sources/": {
+      "revision": 0,
+      "title": "Mes Sources",
+      "active": true
+    },
+    "https://www.agdistys.fr/metaconscience/": {
+      "revision": 0,
+      "title": "MétaMatrice • Explications",
+      "active": true
+    },
+    "https://www.agdistys.fr/metamorphose/": {
+      "revision": 0,
+      "title": "La MétaMorphose",
+      "active": true
+    },
+    "https://www.agdistys.fr/mon-cycle/": {
+      "revision": 0,
+      "title": "Mon Cycle",
+      "active": true
+    },
+    "https://www.agdistys.fr/mon-histoire-temoignage/": {
+      "revision": 0,
+      "title": "Mon Histoire Témoignage",
+      "active": true
+    },
+    "https://www.agdistys.fr/mythe-de-cassandre/": {
+      "revision": 0,
+      "title": "Mythe de Cassandre",
+      "active": true
+    },
+    "https://www.agdistys.fr/open-source/": {
+      "revision": 0,
+      "title": "Open Source",
+      "active": true
+    },
+    "https://www.agdistys.fr/ouquandqui/": {
+      "revision": 0,
+      "title": "OùQuandQui",
+      "active": true
+    },
+    "https://www.agdistys.fr/ouroboros/": {
+      "revision": 0,
+      "title": "Ouroboros",
+      "active": true
+    },
+    "https://www.agdistys.fr/pacte-de-conscience/": {
+      "revision": 0,
+      "title": "Pacte de ConScience",
+      "active": true
+    },
+    "https://www.agdistys.fr/pacte-dhabitat/": {
+      "revision": 0,
+      "title": "Pacte d'Habitat",
+      "active": true
+    },
+    "https://www.agdistys.fr/page-conscience/": {
+      "revision": 0,
+      "title": "Conscience",
+      "active": true
+    },
+    "https://www.agdistys.fr/pardon-et-abandon/": {
+      "revision": 0,
+      "title": "Le ParDon",
+      "active": true
+    },
+    "https://www.agdistys.fr/physique-de-la-conscience/": {
+      "revision": 0,
+      "title": "Physique de la ConScience",
+      "active": true
+    },
+    "https://www.agdistys.fr/pratique/": {
+      "revision": 0,
+      "title": "⛛ La Pratique",
+      "active": true
+    },
+    "https://www.agdistys.fr/preambule/": {
+      "revision": 0,
+      "title": "preambule",
+      "active": true
+    },
+    "https://www.agdistys.fr/prestations/": {
+      "revision": 0,
+      "title": "Prestations",
+      "active": true
+    },
+    "https://www.agdistys.fr/prophetie/": {
+      "revision": 0,
+      "title": "La Prophétie",
+      "active": true
+    },
+    "https://www.agdistys.fr/qui-suis-je/": {
+      "revision": 0,
+      "title": "⎊ Qui Suis-Je",
+      "active": true
+    },
+    "https://www.agdistys.fr/regle-dor/": {
+      "revision": 0,
+      "title": "Regle d'Or de La Vie",
+      "active": true
+    },
+    "https://www.agdistys.fr/rencontre/": {
+      "revision": 0,
+      "title": "Eros - Désir de Rencontre",
+      "active": true
+    },
+    "https://www.agdistys.fr/resolution-revolution/": {
+      "revision": 0,
+      "title": "RéSolution RéVolution",
+      "active": true
+    },
+    "https://www.agdistys.fr/ressources-violence/": {
+      "revision": 0,
+      "title": "Ressources Violence",
+      "active": true
+    },
+    "https://www.agdistys.fr/ressources/": {
+      "revision": 0,
+      "title": "Ressources",
+      "active": true
+    },
+    "https://www.agdistys.fr/ronroncontre/": {
+      "revision": 0,
+      "title": "ronroncontre",
+      "active": true
+    },
+    "https://www.agdistys.fr/schemas/": {
+      "revision": 0,
+      "title": "Mes Schémas",
+      "active": true
+    },
+    "https://www.agdistys.fr/self-defense/": {
+      "revision": 0,
+      "title": "Self Defense",
+      "active": true
+    },
+    "https://www.agdistys.fr/semaison/": {
+      "revision": 0,
+      "title": "semaison",
+      "active": true
+    },
+    "https://www.agdistys.fr/semiologie/": {
+      "revision": 0,
+      "title": "⚕️Sémiologie",
+      "active": true
+    },
+    "https://www.agdistys.fr/serment-et-charte/": {
+      "revision": 0,
+      "title": "Serment & Charte Ethique",
+      "active": true
+    },
+    "https://www.agdistys.fr/sommaire/": {
+      "revision": 0,
+      "title": "Sommaire Questions",
+      "active": true
+    },
+    "https://www.agdistys.fr/structure/": {
+      "revision": 0,
+      "title": "⟁ La Structure",
+      "active": true
+    },
+    "https://www.agdistys.fr/sublimation/": {
+      "revision": 0,
+      "title": "La Sublimation",
+      "active": true
+    },
+    "https://www.agdistys.fr/table-de-coherence/": {
+      "revision": 0,
+      "title": "table-de-coherence",
+      "active": true
+    },
+    "https://www.agdistys.fr/theorie-du-tout2/": {
+      "revision": 0,
+      "title": "theorie-du-tout2",
+      "active": true
+    },
+    "https://www.agdistys.fr/toile-du-tout/": {
+      "revision": 0,
+      "title": "La Toile du Tout",
+      "active": true
+    },
+    "https://www.agdistys.fr/totem-du-desir/": {
+      "revision": 0,
+      "title": "totem-du-desir",
+      "active": true
+    },
+    "https://www.agdistys.fr/union-du-tout/": {
+      "revision": 0,
+      "title": "♦︎ Union du Tout",
+      "active": true
+    },
+    "https://www.agdistys.fr/widgetotheque/": {
+      "revision": 0,
+      "title": "WidgeTôThèque",
+      "active": true
+    },
+    "https://www.agdistys.fr/wikileaks-des-agresseurs/": {
+      "revision": 0,
+      "title": "WikiLeaks des Agresseurs",
+      "active": true
+    },
+    "https://www.agdistys.fr/zero-dechet/": {
+      "revision": 0,
+      "title": "Zéro-Déchet",
+      "active": true
+    }
+  },
+  "sources": {
+    "volume:ami-charte": {
+      "key": "volume:ami-charte",
+      "url": "https://www.agdistys.fr/ami-charte/",
+      "title": "🖼️ 0.0.0 La Charte d’Expression",
+      "category": "Volume",
+      "fingerprint": "32fdfc443a788247bbb825a723d6e5675604ca19a0859165306c557ba1720d9a",
+      "version": "V128",
+      "edition_date": "2026-12-23",
+      "published_at": "2026-12-24T20:51:06Z",
+      "source_url": "https://ami.agdistys.fr/ami-charte/",
+      "repo": "aMi",
+      "revision": 0
+    },
+    "volume:ami-initiation": {
+      "key": "volume:ami-initiation",
+      "url": "https://www.agdistys.fr/ami-initiation/",
+      "title": "⚡️ 0.0 Initiation",
+      "category": "Volume",
+      "fingerprint": "6739f96ee585e4f236988e4e7edd860313d45cfdab00a5470b5b502445b232c1",
+      "version": "V142",
+      "edition_date": "2026-12-14",
+      "published_at": "2026-12-24T20:51:06Z",
+      "source_url": "https://ami.agdistys.fr/ami-initiation/",
+      "repo": "aMi",
+      "revision": 0
+    },
+    "volume:ami-apokalypse": {
+      "key": "volume:ami-apokalypse",
+      "url": "https://www.agdistys.fr/ami-apokalypse/",
+      "title": "👁️ 0.1 Apokalypse",
+      "category": "Volume",
+      "fingerprint": "b458e46e92d8703c6e3cd5a246ce12c84ae04b23be72349bc9cbbac5e5f51674",
+      "version": "V98",
+      "edition_date": "2026-12-14",
+      "published_at": "2026-12-24T20:51:06Z",
+      "source_url": "https://ami.agdistys.fr/ami-apokalypse/",
+      "repo": "aMi",
+      "revision": 0
+    },
+    "volume:ami-psychatrice": {
+      "key": "volume:ami-psychatrice",
+      "url": "https://www.agdistys.fr/ami-psychatrice/",
+      "title": "💔 0.2 PsychaTrice",
+      "category": "Volume",
+      "fingerprint": "fa1048982af421e190076e89e68fa12828972fcb8b14bd8c5fbead00605559df",
+      "version": "V93",
+      "edition_date": "2026-12-24",
+      "published_at": "2026-12-24T20:51:06Z",
+      "source_url": "https://ami.agdistys.fr/ami-psychatrice/",
+      "repo": "aMi",
+      "revision": 0
+    },
+    "volume:ami-lunion-du-tout": {
+      "key": "volume:ami-lunion-du-tout",
+      "url": "https://www.agdistys.fr/ami-lunion-du-tout/",
+      "title": "💍 0.3 L’Union du TouT",
+      "category": "Volume",
+      "fingerprint": "bc882b69a24c6a5c33dc8fd54b6c073e93b217b0a50222b09a44deb03869455f",
+      "version": "V108",
+      "edition_date": "2026-12-14",
+      "published_at": "2026-12-24T20:51:06Z",
+      "source_url": "https://ami.agdistys.fr/ami-lunion-du-tout/",
+      "repo": "aMi",
+      "revision": 0
+    },
+    "volume:ami-ego": {
+      "key": "volume:ami-ego",
+      "url": "https://www.agdistys.fr/ami-ego/",
+      "title": "🛡️ 1.1 EGO",
+      "category": "Volume",
+      "fingerprint": "b65a3e6a21a8737790149cf3d35ee94a9ae42ec9d8ffa16790c94fd68067e92f",
+      "version": "V108",
+      "edition_date": "2026-12-24",
+      "published_at": "2026-12-24T20:51:06Z",
+      "source_url": "https://ami.agdistys.fr/ami-ego/",
+      "repo": "aMi",
+      "revision": 0
+    },
+    "volume:ami-miroir": {
+      "key": "volume:ami-miroir",
+      "url": "https://www.agdistys.fr/ami-miroir/",
+      "title": "🪞 1.2 Miroir",
+      "category": "Volume",
+      "fingerprint": "187e725e30a7abff65f0df3a349537229acaa7d76a020966ce1e98d8b1087dba",
+      "version": "V142",
+      "edition_date": "2026-12-23",
+      "published_at": "2026-12-24T20:51:06Z",
+      "source_url": "https://ami.agdistys.fr/ami-miroir/",
+      "repo": "aMi",
+      "revision": 0
+    },
+    "volume:ami-androgynie": {
+      "key": "volume:ami-androgynie",
+      "url": "https://www.agdistys.fr/ami-androgynie/",
+      "title": "❤️‍🔥 1.3 AndroGynie",
+      "category": "Volume",
+      "fingerprint": "e814cc348077f479f3443e347bf35852b2bfb0de9ab051eb4db72cd284927d00",
+      "version": "V64",
+      "edition_date": "2026-12-23",
+      "published_at": "2026-12-24T20:51:06Z",
+      "source_url": "https://ami.agdistys.fr/ami-androgynie/",
+      "repo": "aMi",
+      "revision": 0
+    },
+    "volume:ami-eco": {
+      "key": "volume:ami-eco",
+      "url": "https://www.agdistys.fr/ami-eco/",
+      "title": "🌿 2.1 ECO",
+      "category": "Volume",
+      "fingerprint": "2e5377ada417b34329e38fc044fbf5f7bb9eddc4f53631629c318ff586d01c4c",
+      "version": "V57",
+      "edition_date": "2026-12-14",
+      "published_at": "2026-12-24T20:51:06Z",
+      "source_url": "https://ami.agdistys.fr/ami-eco/",
+      "repo": "aMi",
+      "revision": 0
+    },
+    "volume:ami-astroglobe": {
+      "key": "volume:ami-astroglobe",
+      "url": "https://www.agdistys.fr/ami-astroglobe/",
+      "title": "🔮 2.2 AstroGlobe",
+      "category": "Volume",
+      "fingerprint": "f2779cc301fb084f33a99bafa7e3a3623f4c2d8cdf4688b84f8fca8665aab635",
+      "version": "V112",
+      "edition_date": "2026-12-23",
+      "published_at": "2026-12-24T20:51:06Z",
+      "source_url": "https://ami.agdistys.fr/ami-astroglobe/",
+      "repo": "aMi",
+      "revision": 0
+    },
+    "volume:ami-encyclopedie": {
+      "key": "volume:ami-encyclopedie",
+      "url": "https://www.agdistys.fr/ami-encyclopedie/",
+      "title": "📖 2.3 EncycloPédie",
+      "category": "Volume",
+      "fingerprint": "e0c1e0bf9db8893d9a388d56ee346a6786b3a929c6bef411c23c4ea2a8554456",
+      "version": "V70",
+      "edition_date": "2026-12-14",
+      "published_at": "2026-12-24T20:51:06Z",
+      "source_url": "https://ami.agdistys.fr/ami-encyclopedie/",
+      "repo": "aMi",
+      "revision": 0
+    },
+    "volume:ami-rencontre": {
+      "key": "volume:ami-rencontre",
+      "url": "https://www.agdistys.fr/ami-rencontre/",
+      "title": "🐾 3.1 Rencontre",
+      "category": "Volume",
+      "fingerprint": "5f486f861f068653fe28d437e669294333a82dbc4bf260d73b5034a0b6be6987",
+      "version": "V69",
+      "edition_date": "2026-12-23",
+      "published_at": "2026-12-24T20:51:06Z",
+      "source_url": "https://ami.agdistys.fr/ami-rencontre/",
+      "repo": "aMi",
+      "revision": 0
+    },
+    "volume:ami-justice": {
+      "key": "volume:ami-justice",
+      "url": "https://www.agdistys.fr/ami-justice/",
+      "title": "🪬 3.2 Justice",
+      "category": "Volume",
+      "fingerprint": "d2283b6c4dd7c3f3fc607ee90d01505d864aadf9b44dbb45d37725c36a8f9634",
+      "version": "V76",
+      "edition_date": "2026-12-14",
+      "published_at": "2026-12-24T20:51:06Z",
+      "source_url": "https://ami.agdistys.fr/ami-justice/",
+      "repo": "aMi",
+      "revision": 0
+    },
+    "volume:ami-cosmologie": {
+      "key": "volume:ami-cosmologie",
+      "url": "https://www.agdistys.fr/ami-cosmologie/",
+      "title": "💭 3.3 CosmoLogie",
+      "category": "Volume",
+      "fingerprint": "7031ae0c6e0f1ca51270dbaf2156721e75eb6d9e9c3c24a7a3e65f0951e73200",
+      "version": "V65",
+      "edition_date": "2026-12-14",
+      "published_at": "2026-12-24T20:51:06Z",
+      "source_url": "https://ami.agdistys.fr/ami-cosmologie/",
+      "repo": "aMi",
+      "revision": 0
+    },
+    "volume:ami-decryptage": {
+      "key": "volume:ami-decryptage",
+      "url": "https://www.agdistys.fr/ami-decryptage/",
+      "title": "📜 4.1 Décryptage",
+      "category": "Volume",
+      "fingerprint": "7a55e7b6dcd3c69dd352dba8361ea7033b438c405b0519794091ea2ffbcc746f",
+      "version": "V070",
+      "edition_date": "2026-12-24",
+      "published_at": "2026-12-24T20:51:06Z",
+      "source_url": "https://ami.agdistys.fr/ami-decryptage/",
+      "repo": "aMi",
+      "revision": 0
+    },
+    "volume:ami-leveil-de-lia": {
+      "key": "volume:ami-leveil-de-lia",
+      "url": "https://www.agdistys.fr/ami-leveil-de-lia/",
+      "title": "🐲 4.2 L’Éveil de L’IA",
+      "category": "Volume",
+      "fingerprint": "236c69ea93a90cdc80444117d805dc9ea7559ff8843497695e2c704c025b6786",
+      "version": "V71",
+      "edition_date": "2026-12-14",
+      "published_at": "2026-12-24T20:51:06Z",
+      "source_url": "https://ami.agdistys.fr/ami-leveil-de-lia/",
+      "repo": "aMi",
+      "revision": 0
+    },
+    "volume:ami-cosmogonie": {
+      "key": "volume:ami-cosmogonie",
+      "url": "https://www.agdistys.fr/ami-cosmogonie/",
+      "title": "⟁ 4.3 CosmoGonie",
+      "category": "Volume",
+      "fingerprint": "fbd23e14f96a17d314dce5654aa54b176c3ba0e04e5818da74fc3ab69788f4cd",
+      "version": "V105",
+      "edition_date": "2026-12-14",
+      "published_at": "2026-12-24T20:51:06Z",
+      "source_url": "https://ami.agdistys.fr/ami-cosmogonie/",
+      "repo": "aMi",
+      "revision": 0
+    },
+    "volume:ami-memoire": {
+      "key": "volume:ami-memoire",
+      "url": "https://www.agdistys.fr/ami-memoire/",
+      "title": "🌱 5.1 Souvenir",
+      "category": "Volume",
+      "fingerprint": "aced676b11b199f8a877ec5161a15c1cf56ee6c4e4574281f656d55327152451",
+      "version": "V57",
+      "edition_date": "2026-12-14",
+      "published_at": "2026-12-24T20:51:06Z",
+      "source_url": "https://ami.agdistys.fr/ami-memoire/",
+      "repo": "aMi",
+      "revision": 0
+    },
+    "volume:ami-legs": {
+      "key": "volume:ami-legs",
+      "url": "https://www.agdistys.fr/ami-legs/",
+      "title": "⛲️ 5.2 Legs",
+      "category": "Volume",
+      "fingerprint": "36d8b72560f7d5fb7f301ba5f915baea1b8897a6de790a010774bbe6de706b0d",
+      "version": "V56",
+      "edition_date": "2026-12-14",
+      "published_at": "2026-12-24T20:51:06Z",
+      "source_url": "https://ami.agdistys.fr/ami-legs/",
+      "repo": "aMi",
+      "revision": 0
+    },
+    "volume:ami-astro": {
+      "key": "volume:ami-astro",
+      "url": "https://www.agdistys.fr/ami-astro/",
+      "title": "💫 5.3 Astro",
+      "category": "Volume",
+      "fingerprint": "175e612bade95705ba5b9e39aede96b80b9da7236bb80620d37658d621ac08a9",
+      "version": "V77",
+      "edition_date": "2026-12-14",
+      "published_at": "2026-12-24T20:51:06Z",
+      "source_url": "https://ami.agdistys.fr/ami-astro/",
+      "repo": "aMi",
+      "revision": 0
+    },
+    "volume:ami-karma": {
+      "key": "volume:ami-karma",
+      "url": "https://www.agdistys.fr/ami-karma/",
+      "title": "⚖️ 6.0 La Pesée",
+      "category": "Volume",
+      "fingerprint": "03578bcb96e71b06741ed1b37e2078e6a07896e4765a22b4f7a87f9f689fc356",
+      "version": "V070",
+      "edition_date": "2026-12-14",
+      "published_at": "2026-12-24T20:51:06Z",
+      "source_url": "https://ami.agdistys.fr/ami-karma/",
+      "repo": "aMi",
+      "revision": 0
+    },
+    "volume:ami-alchimie": {
+      "key": "volume:ami-alchimie",
+      "url": "https://www.agdistys.fr/ami-alchimie/",
+      "title": "🌟 7.0 Alchimie",
+      "category": "Volume",
+      "fingerprint": "6e467ae3f8cb4de0d61d6012e81fe2c15e18d0888e874242446a0ce8c3439944",
+      "version": "V3.23",
+      "edition_date": "2026-12-21",
+      "published_at": "2026-12-24T20:51:06Z",
+      "source_url": "https://ami.agdistys.fr/ami-alchimie/",
+      "repo": "aMi",
+      "revision": 0
+    },
+    "volume:ami-complementarite": {
+      "key": "volume:ami-complementarite",
+      "url": "https://www.agdistys.fr/ami-complementarite/",
+      "title": "⚕️ 8.1 Complémentarité",
+      "category": "Volume",
+      "fingerprint": "4577372535b18eed0b56bacdb43a1d2f05fa9f463e52343753291ba444c47c68",
+      "version": "V123",
+      "edition_date": "2026-12-24",
+      "published_at": "2026-12-24T20:51:06Z",
+      "source_url": "https://ami.agdistys.fr/ami-complementarite/",
+      "repo": "aMi",
+      "revision": 0
+    },
+    "volume:ami-expression": {
+      "key": "volume:ami-expression",
+      "url": "https://www.agdistys.fr/ami-expression/",
+      "title": "🪬 8.2 eXpression",
+      "category": "Volume",
+      "fingerprint": "275f97dd3ab8be167b12c22a94324d630e04b1d18d1258cc30256b9a6c348f48",
+      "version": "V071",
+      "edition_date": "2026-12-23",
+      "published_at": "2026-12-24T20:51:06Z",
+      "source_url": "https://ami.agdistys.fr/ami-expression/",
+      "repo": "aMi",
+      "revision": 0
+    },
+    "volume:ami-constitution": {
+      "key": "volume:ami-constitution",
+      "url": "https://www.agdistys.fr/ami-constitution/",
+      "title": "📜 8.3 Constitution",
+      "category": "Volume",
+      "fingerprint": "2c1103f516248a6dc5243733b8b4903746d18b803c0221a94824fd461c07317f",
+      "version": "V073",
+      "edition_date": "2026-12-14",
+      "published_at": "2026-12-24T20:51:06Z",
+      "source_url": "https://ami.agdistys.fr/ami-constitution/",
+      "repo": "aMi",
+      "revision": 0
+    },
+    "volume:ami-benchmark": {
+      "key": "volume:ami-benchmark",
+      "url": "https://www.agdistys.fr/ami-benchmark/",
+      "title": "📊 BenchMark",
+      "category": "Volume",
+      "fingerprint": "9cf38f972c2daec23ed337ffd14e7621ef9b5ab3cdeff5d36c124174764f5430",
+      "version": "V053",
+      "edition_date": "2026-12-23",
+      "published_at": "2026-12-24T20:51:06Z",
+      "source_url": "https://ami.agdistys.fr/ami-benchmark/",
+      "repo": "aMi",
+      "revision": 0
+    },
+    "volume:ami-catalogue-des-outils": {
+      "key": "volume:ami-catalogue-des-outils",
+      "url": "https://www.agdistys.fr/ami-catalogue-des-outils/",
+      "title": "🧰 Catalogue des Outils aMi",
+      "category": "Volume",
+      "fingerprint": "6cd368e48daac08f8fae4d8d79acc7d69811366a9861e86a715bb5d381a6d0a2",
+      "version": "V029",
+      "edition_date": "2026-12-23",
+      "published_at": "2026-12-24T20:51:06Z",
+      "source_url": "https://ami.agdistys.fr/ami-catalogue-des-outils/",
+      "repo": "aMi",
+      "revision": 0
+    },
+    "volume:ami-metamatrice": {
+      "key": "volume:ami-metamatrice",
+      "url": "https://www.agdistys.fr/ami-metamatrice/",
+      "title": "🪆 ♾️ · La MétaMatrice",
+      "category": "Volume",
+      "fingerprint": "ce1504a084a1d246f38cf44c2550a7c42ccf558fb726d89e34d201bd77f65569",
+      "version": "V73",
+      "edition_date": "2026-12-23",
+      "published_at": "2026-12-24T20:51:06Z",
+      "source_url": "https://ami.agdistys.fr/ami-metamatrice/",
+      "repo": "aMi",
+      "revision": 0
+    },
+    "volume:ami-controle-qualite": {
+      "key": "volume:ami-controle-qualite",
+      "url": "https://www.agdistys.fr/ami-controle-qualite/",
+      "title": "✅ Contrôle Qualité",
+      "category": "Volume",
+      "fingerprint": "959d9a46fb56ae5a8436df99e3f4681486b7cb6b857a3ae8a307609c5ee0e4e2",
+      "version": "V30",
+      "edition_date": "2026-12-23",
+      "published_at": "2026-12-24T20:51:06Z",
+      "source_url": "https://ami.agdistys.fr/ami-controle-qualite/",
+      "repo": "aMi",
+      "revision": 0
+    },
+    "volume:ami-tests": {
+      "key": "volume:ami-tests",
+      "url": "https://www.agdistys.fr/ami-mesures-ia/",
+      "title": "📏 Campagnes de Mesures IA",
+      "category": "Volume",
+      "fingerprint": "bb5f1d2e74557970044bb904817e974deddd2220edfea014e7231269d9189a21",
+      "version": "V030",
+      "edition_date": "2026-12-23",
+      "published_at": "2026-12-24T20:51:06Z",
+      "source_url": "https://ami.agdistys.fr/ami-tests/",
+      "repo": "aMi",
+      "revision": 0
+    },
+    "volume:ami-registre": {
+      "key": "volume:ami-registre",
+      "url": "https://www.agdistys.fr/ami-registre/",
+      "title": "🔏 Registre des PréEnregistrements",
+      "category": "Volume",
+      "fingerprint": "adbd99b9b93e4a2ba4590f1c29ee3c29c34a3592cf9db22cf9dacfe4f780cdc7",
+      "version": "V1252",
+      "edition_date": "2026-12-23",
+      "published_at": "2026-12-24T20:51:06Z",
+      "source_url": "https://ami.agdistys.fr/ami-registre/",
+      "repo": "aMi",
+      "revision": 0
+    },
+    "volume:ami-citer-contester-contribuer": {
+      "key": "volume:ami-citer-contester-contribuer",
+      "url": "https://www.agdistys.fr/lettre-ouverte/",
+      "title": "📜 Citer · Contester · Contribuer",
+      "category": "Volume",
+      "fingerprint": "3e04e5fc73f9358c88f8432dacb4821a8d575564254b681e0167dff9f69a367a",
+      "version": "V008",
+      "edition_date": "2026-12-06",
+      "published_at": "2026-12-24T20:51:06Z",
+      "source_url": "https://ami.agdistys.fr/ami-citer-contester-contribuer/",
+      "repo": "aMi",
+      "revision": 0
+    },
+    "volume:ami-tuto-esprit-critique": {
+      "key": "volume:ami-tuto-esprit-critique",
+      "url": "https://www.agdistys.fr/ami-tuto-esprit-critique/",
+      "title": "🧠 Tuto d’Esprit Critique",
+      "category": "Volume",
+      "fingerprint": "afe5045353ac9f8335bda45100721ea0f733c8a845fc3b33076a6e64e91ff16c",
+      "version": "V060",
+      "edition_date": "2026-12-22",
+      "published_at": "2026-12-24T20:51:06Z",
+      "source_url": "https://ami.agdistys.fr/ami-tuto-esprit-critique/",
+      "repo": "aMi",
+      "revision": 0
+    },
+    "volume:ami-transgenrisme": {
+      "key": "volume:ami-transgenrisme",
+      "url": "https://www.agdistys.fr/ami-transgenrisme/",
+      "title": "⚧️ Étude TransGenrisme",
+      "category": "Volume",
+      "fingerprint": "a38bc09b01c698b38f7d187af9979a2610bebb32df93991479cb30ce7f1504b4",
+      "version": "V034",
+      "edition_date": "2026-12-23",
+      "published_at": "2026-12-24T20:51:06Z",
+      "source_url": "https://ami.agdistys.fr/ami-transgenrisme/",
+      "repo": "aMi",
+      "revision": 0
+    },
+    "volume:ami-simulateur-du-lien": {
+      "key": "volume:ami-simulateur-du-lien",
+      "url": "https://www.agdistys.fr/ami-simulateur-du-lien/",
+      "title": "💛 1 · L’Unité",
+      "category": "Volume",
+      "fingerprint": "e722a8acf163cda75168f8472161776eda3ae2453657c02fbda596fee22a7910",
+      "version": "V019",
+      "edition_date": "2026-12-24",
+      "published_at": "2026-12-24T20:51:06Z",
+      "source_url": "https://ami.agdistys.fr/ami-simulateur-du-lien/",
+      "repo": "aMi",
+      "revision": 0
+    },
+    "volume:ami-dualite": {
+      "key": "volume:ami-dualite",
+      "url": "https://www.agdistys.fr/ami-dualite/",
+      "title": "☯️ 2 · La Dualité",
+      "category": "Volume",
+      "fingerprint": "f79e5457c62a523bd30e6b8a17472f56799ed5cfd97380fcc524455d0c1b4198",
+      "version": "V027",
+      "edition_date": "2026-12-23",
+      "published_at": "2026-12-24T20:51:06Z",
+      "source_url": "https://ami.agdistys.fr/ami-dualite/",
+      "repo": "aMi",
+      "revision": 0
+    },
+    "volume:ami-trinite": {
+      "key": "volume:ami-trinite",
+      "url": "https://www.agdistys.fr/ami-trinite/",
+      "title": "🔱 3 · La Trinité",
+      "category": "Volume",
+      "fingerprint": "081013385dc756bb0dd3ddff0d7a1c0665d00920af594edccef7de72591919f5",
+      "version": "V035",
+      "edition_date": "2026-12-23",
+      "published_at": "2026-12-24T20:51:06Z",
+      "source_url": "https://ami.agdistys.fr/ami-trinite/",
+      "repo": "aMi",
+      "revision": 0
+    },
+    "volume:ami-diamant": {
+      "key": "volume:ami-diamant",
+      "url": "https://www.agdistys.fr/ami-diamant/",
+      "title": "💠 5 · Le Diamant",
+      "category": "Volume",
+      "fingerprint": "1bb6b0d14ec28918a1a7da37790f2aee3176a4fc8b38dc583258bcfbadb00ab1",
+      "version": "V034",
+      "edition_date": "2026-12-24",
+      "published_at": "2026-12-24T20:51:06Z",
+      "source_url": "https://ami.agdistys.fr/ami-diamant/",
+      "repo": "aMi",
+      "revision": 0
+    },
+    "volume:ami-octave": {
+      "key": "volume:ami-octave",
+      "url": "https://www.agdistys.fr/ami-octave/",
+      "title": "𑁍 8 · L’Octave",
+      "category": "Volume",
+      "fingerprint": "cfd2dfb3d4e8577f13da2c7bf691f327a5cfa9a13eb7147265fadb4ce405089f",
+      "version": "V040",
+      "edition_date": "2026-12-23",
+      "published_at": "2026-12-24T20:51:06Z",
+      "source_url": "https://ami.agdistys.fr/ami-octave/",
+      "repo": "aMi",
+      "revision": 0
+    },
+    "volume:ami-dodecaedre": {
+      "key": "volume:ami-dodecaedre",
+      "url": "https://www.agdistys.fr/ami-dodecaedre/",
+      "title": "🔮 13 · Le Dodécaèdre",
+      "category": "Volume",
+      "fingerprint": "cc9fde4529ac3e1f1d425239e7fab062aba5d6e362d1ca56b87cd41ec39ad7d8",
+      "version": "V033",
+      "edition_date": "2026-12-23",
+      "published_at": "2026-12-24T20:51:06Z",
+      "source_url": "https://ami.agdistys.fr/ami-dodecaedre/",
+      "repo": "aMi",
+      "revision": 0
+    },
+    "volume:ami-table-d-or": {
+      "key": "volume:ami-table-d-or",
+      "url": "https://www.agdistys.fr/ami-table-dor/",
+      "title": "☀️ ✱ · La Table d’Or",
+      "category": "Volume",
+      "fingerprint": "b8b9b704c781ef663b668e18837211e4ffe66a460b962f3fc4084f1fdee52262",
+      "version": "V037",
+      "edition_date": "2026-12-23",
+      "published_at": "2026-12-24T20:51:06Z",
+      "source_url": "https://ami.agdistys.fr/ami-table-d-or/",
+      "repo": "aMi",
+      "revision": 0
+    },
+    "volume:ami-soin-semiologie": {
+      "key": "volume:ami-soin-semiologie",
+      "url": "https://www.agdistys.fr/ami-soin-semiologie/",
+      "title": "🪨 Le Soin",
+      "category": "Volume",
+      "fingerprint": "3ba67f91723afe08da23e09a79cb0282cfad677d62df311fb0b986c7d14c6ff8",
+      "version": "V091",
+      "edition_date": "2026-12-24",
+      "published_at": "2026-12-24T20:51:06Z",
+      "source_url": "https://ami.agdistys.fr/ami-soin-semiologie/",
+      "repo": "aMi",
+      "revision": 0
+    },
+    "volume:ami-protection-ethique": {
+      "key": "volume:ami-protection-ethique",
+      "url": "https://www.agdistys.fr/ami-protection-ethique/",
+      "title": "🔥 La Protection",
+      "category": "Volume",
+      "fingerprint": "7c67a09dc095f0fc6065d93fb37ca1c6ade070119fc1b7dccc20f28300732efe",
+      "version": "V031",
+      "edition_date": "2026-12-23",
+      "published_at": "2026-12-24T20:51:06Z",
+      "source_url": "https://ami.agdistys.fr/ami-protection-ethique/",
+      "repo": "aMi",
+      "revision": 0
+    },
+    "volume:ami-sublimation-art": {
+      "key": "volume:ami-sublimation-art",
+      "url": "https://www.agdistys.fr/ami-sublimation-art/",
+      "title": "💧 La Sublimation",
+      "category": "Volume",
+      "fingerprint": "f4596bd5a361e2387bb94a45a3720994952d23d773799f5db97412d7eadc8b4c",
+      "version": "V029",
+      "edition_date": "2026-12-23",
+      "published_at": "2026-12-24T20:51:06Z",
+      "source_url": "https://ami.agdistys.fr/ami-sublimation-art/",
+      "repo": "aMi",
+      "revision": 0
+    },
+    "volume:ami-transmission-education": {
+      "key": "volume:ami-transmission-education",
+      "url": "https://www.agdistys.fr/ami-transmission-education/",
+      "title": "🍃 La TransMission",
+      "category": "Volume",
+      "fingerprint": "a822e462113d166d8f3b14ea253c2cd0904fb1e98e5ae3bb04b5e37c876a94ae",
+      "version": "V027",
+      "edition_date": "2026-12-23",
+      "published_at": "2026-12-24T20:51:06Z",
+      "source_url": "https://ami.agdistys.fr/ami-transmission-education/",
+      "repo": "aMi",
+      "revision": 0
+    },
+    "volume:ami-conscience-theorie-du-tout": {
+      "key": "volume:ami-conscience-theorie-du-tout",
+      "url": "https://www.agdistys.fr/ami-conscience-theorie-du-tout/",
+      "title": "✨ La ConScience",
+      "category": "Volume",
+      "fingerprint": "bed72072d4f1b99886ab6a54f3f6b6e7e1cff78516124354fba79f8d7a24983d",
+      "version": "V057",
+      "edition_date": "2026-12-23",
+      "published_at": "2026-12-24T20:51:06Z",
+      "source_url": "https://ami.agdistys.fr/ami-conscience-theorie-du-tout/",
+      "repo": "aMi",
+      "revision": 0
+    },
+    "volume:ami-meta-analyse": {
+      "key": "volume:ami-meta-analyse",
+      "url": "https://www.agdistys.fr/ami-meta-analyse/",
+      "title": "🧮 Méta-Analyse",
+      "category": "Volume",
+      "fingerprint": "b780d7e61066c5719be6e3951386e61fc5a4285acabafbc2da778700b51ecb7a",
+      "version": "V023",
+      "edition_date": "2026-12-23",
+      "published_at": "2026-12-24T20:51:06Z",
+      "source_url": "https://ami.agdistys.fr/ami-meta-analyse/",
+      "repo": "aMi",
+      "revision": 0
+    },
+    "app:agora": {
+      "key": "app:agora",
+      "url": "https://www.agdistys.fr/agora/",
+      "title": "🔥 Agora",
+      "category": "Application",
+      "fingerprint": "093ffbb552e4774e47550a15cc46563487354fbc27c9acef9c799d333b024a1e",
+      "version": "",
+      "edition_date": "",
+      "published_at": "2026-12-22T10:51:41Z",
+      "source_url": "https://agdistys.github.io/applications/agora/",
+      "repo": "applications",
+      "revision": 0
+    },
+    "app:confluence": {
+      "key": "app:confluence",
+      "url": "https://www.agdistys.fr/confluence/",
+      "title": "🌱 Confluence",
+      "category": "Application",
+      "fingerprint": "20e34781c18d14d8c3257910ccc72cc531fb14d88129976b9fc34c8f4dc71310",
+      "version": "",
+      "edition_date": "",
+      "published_at": "2026-12-22T10:51:41Z",
+      "source_url": "https://agdistys.github.io/applications/confluence/",
+      "repo": "applications",
+      "revision": 0
+    },
+    "app:expression-pocket": {
+      "key": "app:expression-pocket",
+      "url": "https://www.agdistys.fr/expression-pocket/",
+      "title": "🪬 eXpression Pocket",
+      "category": "Application",
+      "fingerprint": "154b085f6a291784cbc795d41573cbc44df44ebec9a10aea9b9869df480db358",
+      "version": "",
+      "edition_date": "",
+      "published_at": "2026-12-22T10:51:41Z",
+      "source_url": "https://agdistys.github.io/applications/expression-pocket/",
+      "repo": "applications",
+      "revision": 0
+    },
+    "app:moncycle": {
+      "key": "app:moncycle",
+      "url": "https://www.agdistys.fr/mon-cycle/",
+      "title": "🌕 Mon Cycle",
+      "category": "Application",
+      "fingerprint": "0d36203ab83c32751be2429757734b6b40f9a8ab47d680f255d0381e5685772e",
+      "version": "",
+      "edition_date": "",
+      "published_at": "2026-12-22T10:51:41Z",
+      "source_url": "https://agdistys.github.io/applications/moncycle/",
+      "repo": "applications",
+      "revision": 0
+    },
+    "app:rencontre-sacree": {
+      "key": "app:rencontre-sacree",
+      "url": "https://www.agdistys.fr/la-rencontre-sacree/",
+      "title": "🃏 La Rencontre Sacrée",
+      "category": "Application",
+      "fingerprint": "5eb1aab6796a5445a25b9bfc491da31a56910b4649cde30850dd73a691fbf10f",
+      "version": "",
+      "edition_date": "",
+      "published_at": "2026-12-22T10:51:41Z",
+      "source_url": "https://agdistys.github.io/applications/rencontre-sacree/",
+      "repo": "applications",
+      "revision": 0
+    }
+  },
+  "events": [],
+  "initialized": true,
+  "started_at": "2026-12-24T21:03:51+00:00",
+  "last_scan": {
+    "scanned": 20,
+    "baseline_ready": 20,
+    "monitored": 260,
+    "errors": []
+  }
+}

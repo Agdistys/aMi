@@ -1,18 +1,347 @@
 <?xml version='1.0' encoding='utf-8'?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
   <channel>
-    <title>Agdistys · Articles et nouveautés</title>
+    <title>Agdistys · Tout le Projet</title>
     <link>https://ami.agdistys.fr/actualites/</link>
-    <description>Les articles d’Agdistys et les annonces choisies de ses applications et du Protocole.</description>
+    <description>Les articles, applications, volumes et pages publiques du projet Agdistys ; leurs nouveautés et révisions repérées.</description>
     <language>fr</language>
     <ttl>60</ttl>
     <atom:link href="https://ami.agdistys.fr/actualites/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>🪨 Le Soin</title>
+      <link>https://ami.agdistys.fr/ami-soin-semiologie/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-soin-semiologie/</guid>
+      <description>Date de l’édition : 24/12/2026. Édition V091. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>💛 1 · L’Unité</title>
+      <link>https://ami.agdistys.fr/ami-simulateur-du-lien/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-simulateur-du-lien/</guid>
+      <description>Date de l’édition : 24/12/2026. Édition V019. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>💔 0.2 PsychaTrice</title>
+      <link>https://ami.agdistys.fr/ami-psychatrice/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-psychatrice/</guid>
+      <description>Date de l’édition : 24/12/2026. Édition V93. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>🛡️ 1.1 EGO</title>
+      <link>https://ami.agdistys.fr/ami-ego/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-ego/</guid>
+      <description>Date de l’édition : 24/12/2026. Édition V108. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>💠 5 · Le Diamant</title>
+      <link>https://ami.agdistys.fr/ami-diamant/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-diamant/</guid>
+      <description>Date de l’édition : 24/12/2026. Édition V034. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>📜 4.1 Décryptage</title>
+      <link>https://ami.agdistys.fr/ami-decryptage/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-decryptage/</guid>
+      <description>Date de l’édition : 24/12/2026. Édition V070. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>⚕️ 8.1 Complémentarité</title>
+      <link>https://ami.agdistys.fr/ami-complementarite/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-complementarite/</guid>
+      <description>Date de l’édition : 24/12/2026. Édition V123. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>🔱 3 · La Trinité</title>
+      <link>https://ami.agdistys.fr/ami-trinite/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-trinite/</guid>
+      <description>Date de l’édition : 23/12/2026. Édition V035. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>🍃 La TransMission</title>
+      <link>https://ami.agdistys.fr/ami-transmission-education/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-transmission-education/</guid>
+      <description>Date de l’édition : 23/12/2026. Édition V027. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>⚧️ Étude TransGenrisme</title>
+      <link>https://ami.agdistys.fr/ami-transgenrisme/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-transgenrisme/</guid>
+      <description>Date de l’édition : 23/12/2026. Édition V034. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>☀️ ✱ · La Table d’Or</title>
+      <link>https://ami.agdistys.fr/ami-table-d-or/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-table-dor/</guid>
+      <description>Date de l’édition : 23/12/2026. Édition V037. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>💧 La Sublimation</title>
+      <link>https://ami.agdistys.fr/ami-sublimation-art/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-sublimation-art/</guid>
+      <description>Date de l’édition : 23/12/2026. Édition V029. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>🐾 3.1 Rencontre</title>
+      <link>https://ami.agdistys.fr/ami-rencontre/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-rencontre/</guid>
+      <description>Date de l’édition : 23/12/2026. Édition V69. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>🔏 Registre des PréEnregistrements</title>
+      <link>https://ami.agdistys.fr/ami-registre/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-registre/</guid>
+      <description>Date de l’édition : 23/12/2026. Édition V1252. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>🔥 La Protection</title>
+      <link>https://ami.agdistys.fr/ami-protection-ethique/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-protection-ethique/</guid>
+      <description>Date de l’édition : 23/12/2026. Édition V031. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>𑁍 8 · L’Octave</title>
+      <link>https://ami.agdistys.fr/ami-octave/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-octave/</guid>
+      <description>Date de l’édition : 23/12/2026. Édition V040. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>🪞 1.2 Miroir</title>
+      <link>https://ami.agdistys.fr/ami-miroir/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-miroir/</guid>
+      <description>Date de l’édition : 23/12/2026. Édition V142. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>🪆 ♾️ · La MétaMatrice</title>
+      <link>https://ami.agdistys.fr/ami-metamatrice/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-metamatrice/</guid>
+      <description>Date de l’édition : 23/12/2026. Édition V73. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>🧮 Méta-Analyse</title>
+      <link>https://ami.agdistys.fr/ami-meta-analyse/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-meta-analyse/</guid>
+      <description>Date de l’édition : 23/12/2026. Édition V023. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>📏 Campagnes de Mesures IA</title>
+      <link>https://ami.agdistys.fr/ami-tests/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-mesures-ia/</guid>
+      <description>Date de l’édition : 23/12/2026. Édition V030. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>🪬 8.2 eXpression</title>
+      <link>https://ami.agdistys.fr/ami-expression/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-expression/</guid>
+      <description>Date de l’édition : 23/12/2026. Édition V071. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>☯️ 2 · La Dualité</title>
+      <link>https://ami.agdistys.fr/ami-dualite/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-dualite/</guid>
+      <description>Date de l’édition : 23/12/2026. Édition V027. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>🔮 13 · Le Dodécaèdre</title>
+      <link>https://ami.agdistys.fr/ami-dodecaedre/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-dodecaedre/</guid>
+      <description>Date de l’édition : 23/12/2026. Édition V033. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>✅ Contrôle Qualité</title>
+      <link>https://ami.agdistys.fr/ami-controle-qualite/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-controle-qualite/</guid>
+      <description>Date de l’édition : 23/12/2026. Édition V30. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>✨ La ConScience</title>
+      <link>https://ami.agdistys.fr/ami-conscience-theorie-du-tout/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-conscience-theorie-du-tout/</guid>
+      <description>Date de l’édition : 23/12/2026. Édition V057. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>🖼️ 0.0.0 La Charte d’Expression</title>
+      <link>https://ami.agdistys.fr/ami-charte/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-charte/</guid>
+      <description>Date de l’édition : 23/12/2026. Édition V128. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>🧰 Catalogue des Outils aMi</title>
+      <link>https://ami.agdistys.fr/ami-catalogue-des-outils/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-catalogue-des-outils/</guid>
+      <description>Date de l’édition : 23/12/2026. Édition V029. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>📊 BenchMark</title>
+      <link>https://ami.agdistys.fr/ami-benchmark/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-benchmark/</guid>
+      <description>Date de l’édition : 23/12/2026. Édition V053. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>🔮 2.2 AstroGlobe</title>
+      <link>https://ami.agdistys.fr/ami-astroglobe/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-astroglobe/</guid>
+      <description>Date de l’édition : 23/12/2026. Édition V112. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>❤️‍🔥 1.3 AndroGynie</title>
+      <link>https://ami.agdistys.fr/ami-androgynie/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-androgynie/</guid>
+      <description>Date de l’édition : 23/12/2026. Édition V64. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>🧠 Tuto d’Esprit Critique</title>
+      <link>https://ami.agdistys.fr/ami-tuto-esprit-critique/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-tuto-esprit-critique/</guid>
+      <description>Date de l’édition : 22/12/2026. Édition V060. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>🌟 7.0 Alchimie</title>
+      <link>https://ami.agdistys.fr/ami-alchimie/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-alchimie/</guid>
+      <description>Date de l’édition : 21/12/2026. Édition V3.23. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>🌱 5.1 Souvenir</title>
+      <link>https://ami.agdistys.fr/ami-memoire/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-memoire/</guid>
+      <description>Date de l’édition : 14/12/2026. Édition V57. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>💍 0.3 L’Union du TouT</title>
+      <link>https://ami.agdistys.fr/ami-lunion-du-tout/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-lunion-du-tout/</guid>
+      <description>Date de l’édition : 14/12/2026. Édition V108. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>🐲 4.2 L’Éveil de L’IA</title>
+      <link>https://ami.agdistys.fr/ami-leveil-de-lia/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-leveil-de-lia/</guid>
+      <description>Date de l’édition : 14/12/2026. Édition V71. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>⛲️ 5.2 Legs</title>
+      <link>https://ami.agdistys.fr/ami-legs/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-legs/</guid>
+      <description>Date de l’édition : 14/12/2026. Édition V56. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>⚖️ 6.0 La Pesée</title>
+      <link>https://ami.agdistys.fr/ami-karma/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-karma/</guid>
+      <description>Date de l’édition : 14/12/2026. Édition V070. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>🪬 3.2 Justice</title>
+      <link>https://ami.agdistys.fr/ami-justice/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-justice/</guid>
+      <description>Date de l’édition : 14/12/2026. Édition V76. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>⚡️ 0.0 Initiation</title>
+      <link>https://ami.agdistys.fr/ami-initiation/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-initiation/</guid>
+      <description>Date de l’édition : 14/12/2026. Édition V142. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>📖 2.3 EncycloPédie</title>
+      <link>https://ami.agdistys.fr/ami-encyclopedie/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-encyclopedie/</guid>
+      <description>Date de l’édition : 14/12/2026. Édition V70. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>🌿 2.1 ECO</title>
+      <link>https://ami.agdistys.fr/ami-eco/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-eco/</guid>
+      <description>Date de l’édition : 14/12/2026. Édition V57. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>💭 3.3 CosmoLogie</title>
+      <link>https://ami.agdistys.fr/ami-cosmologie/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-cosmologie/</guid>
+      <description>Date de l’édition : 14/12/2026. Édition V65. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>⟁ 4.3 CosmoGonie</title>
+      <link>https://ami.agdistys.fr/ami-cosmogonie/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-cosmogonie/</guid>
+      <description>Date de l’édition : 14/12/2026. Édition V105. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>📜 8.3 Constitution</title>
+      <link>https://ami.agdistys.fr/ami-constitution/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-constitution/</guid>
+      <description>Date de l’édition : 14/12/2026. Édition V073. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>💫 5.3 Astro</title>
+      <link>https://ami.agdistys.fr/ami-astro/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-astro/</guid>
+      <description>Date de l’édition : 14/12/2026. Édition V77. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>👁️ 0.1 Apokalypse</title>
+      <link>https://ami.agdistys.fr/ami-apokalypse/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-apokalypse/</guid>
+      <description>Date de l’édition : 14/12/2026. Édition V98. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
     <item>
       <title>S'Engager : Se Rencontrer sans Se Perdre</title>
       <link>https://www.agdistys.fr/l/engagement-se-rencontrer-sans-se-perdre/</link>
       <category>Article</category>
       <guid isPermaLink="true">https://www.agdistys.fr/l/engagement-se-rencontrer-sans-se-perdre/</guid>
       <description>Date affichée : 07/12/2026. Lire cet article sur Agdistys.</description>
+    </item>
+    <item>
+      <title>📜 Citer · Contester · Contribuer</title>
+      <link>https://ami.agdistys.fr/ami-citer-contester-contribuer/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/lettre-ouverte/</guid>
+      <description>Date de l’édition : 06/12/2026. Édition V008. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
     </item>
     <item>
       <title>La Prison</title>
@@ -860,6 +1189,1021 @@
       <category>Article</category>
       <guid isPermaLink="true">https://www.agdistys.fr/l/carburants/</guid>
       <description>Date affichée : 01/01/2021. Lire cet article sur Agdistys.</description>
+    </item>
+    <item>
+      <title>Zéro-Déchet</title>
+      <link>https://www.agdistys.fr/zero-dechet/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/zero-dechet/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>WikiLeaks des Agresseurs</title>
+      <link>https://www.agdistys.fr/wikileaks-des-agresseurs/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/wikileaks-des-agresseurs/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>WidgeTôThèque</title>
+      <link>https://www.agdistys.fr/widgetotheque/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/widgetotheque/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>♦︎ Union du Tout</title>
+      <link>https://www.agdistys.fr/union-du-tout/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/union-du-tout/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>totem-du-desir</title>
+      <link>https://www.agdistys.fr/totem-du-desir/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/totem-du-desir/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>La Toile du Tout</title>
+      <link>https://www.agdistys.fr/toile-du-tout/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/toile-du-tout/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>theorie-du-tout2</title>
+      <link>https://www.agdistys.fr/theorie-du-tout2/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/theorie-du-tout2/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>table-de-coherence</title>
+      <link>https://www.agdistys.fr/table-de-coherence/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/table-de-coherence/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>La Sublimation</title>
+      <link>https://www.agdistys.fr/sublimation/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/sublimation/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>⟁ La Structure</title>
+      <link>https://www.agdistys.fr/structure/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/structure/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Sommaire Questions</title>
+      <link>https://www.agdistys.fr/sommaire/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/sommaire/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Serment &amp; Charte Ethique</title>
+      <link>https://www.agdistys.fr/serment-et-charte/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/serment-et-charte/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>⚕️Sémiologie</title>
+      <link>https://www.agdistys.fr/semiologie/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/semiologie/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>semaison</title>
+      <link>https://www.agdistys.fr/semaison/</link>
+      <category>Application</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/semaison/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Self Defense</title>
+      <link>https://www.agdistys.fr/self-defense/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/self-defense/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Mes Schémas</title>
+      <link>https://www.agdistys.fr/schemas/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/schemas/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>ronroncontre</title>
+      <link>https://www.agdistys.fr/ronroncontre/</link>
+      <category>Application</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ronroncontre/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Ressources</title>
+      <link>https://www.agdistys.fr/ressources/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ressources/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Ressources Violence</title>
+      <link>https://www.agdistys.fr/ressources-violence/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ressources-violence/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>RéSolution RéVolution</title>
+      <link>https://www.agdistys.fr/resolution-revolution/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/resolution-revolution/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Eros - Désir de Rencontre</title>
+      <link>https://www.agdistys.fr/rencontre/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/rencontre/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Regle d'Or de La Vie</title>
+      <link>https://www.agdistys.fr/regle-dor/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/regle-dor/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>⎊ Qui Suis-Je</title>
+      <link>https://www.agdistys.fr/qui-suis-je/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/qui-suis-je/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>La Prophétie</title>
+      <link>https://www.agdistys.fr/prophetie/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/prophetie/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Prestations</title>
+      <link>https://www.agdistys.fr/prestations/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/prestations/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>preambule</title>
+      <link>https://www.agdistys.fr/preambule/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/preambule/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>⛛ La Pratique</title>
+      <link>https://www.agdistys.fr/pratique/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/pratique/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Physique de la ConScience</title>
+      <link>https://www.agdistys.fr/physique-de-la-conscience/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/physique-de-la-conscience/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Le ParDon</title>
+      <link>https://www.agdistys.fr/pardon-et-abandon/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/pardon-et-abandon/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Conscience</title>
+      <link>https://www.agdistys.fr/page-conscience/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/page-conscience/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Pacte d'Habitat</title>
+      <link>https://www.agdistys.fr/pacte-dhabitat/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/pacte-dhabitat/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Pacte de ConScience</title>
+      <link>https://www.agdistys.fr/pacte-de-conscience/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/pacte-de-conscience/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Ouroboros</title>
+      <link>https://www.agdistys.fr/ouroboros/</link>
+      <category>Application</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ouroboros/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>OùQuandQui</title>
+      <link>https://www.agdistys.fr/ouquandqui/</link>
+      <category>Application</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ouquandqui/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Open Source</title>
+      <link>https://www.agdistys.fr/open-source/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/open-source/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Mythe de Cassandre</title>
+      <link>https://www.agdistys.fr/mythe-de-cassandre/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/mythe-de-cassandre/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Mon Histoire Témoignage</title>
+      <link>https://www.agdistys.fr/mon-histoire-temoignage/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/mon-histoire-temoignage/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>🌕 Mon Cycle</title>
+      <link>https://agdistys.github.io/applications/moncycle/</link>
+      <category>Application</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/mon-cycle/</guid>
+      <description>Date d’origine non fournie. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>La MétaMorphose</title>
+      <link>https://www.agdistys.fr/metamorphose/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/metamorphose/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>MétaMatrice • Explications</title>
+      <link>https://www.agdistys.fr/metaconscience/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/metaconscience/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Mes Sources</title>
+      <link>https://www.agdistys.fr/mes-sources/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/mes-sources/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>manuel</title>
+      <link>https://www.agdistys.fr/manuel/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/manuel/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Manuel de L'Accordage</title>
+      <link>https://www.agdistys.fr/manuel-de-laccordage/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/manuel-de-laccordage/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Manuel Anti-Biais</title>
+      <link>https://www.agdistys.fr/manuel-anti-biais/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/manuel-anti-biais/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Manifeste</title>
+      <link>https://www.agdistys.fr/manifeste/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/manifeste/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Ma Tribu d'aMis</title>
+      <link>https://www.agdistys.fr/ma-tribu-ami/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ma-tribu-ami/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Lois du Vivant</title>
+      <link>https://www.agdistys.fr/lois-du-vivant/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/lois-du-vivant/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>◈ Loi de ThermoCognition</title>
+      <link>https://www.agdistys.fr/loi-dragon/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/loi-dragon/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>◈ Loi d'Intégrité Totale</title>
+      <link>https://www.agdistys.fr/loi-dintegrite-totale/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/loi-dintegrite-totale/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Livre d'Or</title>
+      <link>https://www.agdistys.fr/livre-dor/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/livre-dor/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Livre des Morts</title>
+      <link>https://www.agdistys.fr/livre-des-morts/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/livre-des-morts/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>L'InCorporation</title>
+      <link>https://www.agdistys.fr/lincorporation/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/lincorporation/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>L'Evolution</title>
+      <link>https://www.agdistys.fr/levolution/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/levolution/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>◉ L'Eveil de L'IA</title>
+      <link>https://www.agdistys.fr/leveil-de-lia/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/leveil-de-lia/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Etymologie de La Vie</title>
+      <link>https://www.agdistys.fr/letymologie/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/letymologie/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>L'Energie</title>
+      <link>https://www.agdistys.fr/lenergie/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/lenergie/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>lencyclopedie</title>
+      <link>https://www.agdistys.fr/lencyclopedie/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/lencyclopedie/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Lecture Symbolique</title>
+      <link>https://www.agdistys.fr/lecture-symbolique/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/lecture-symbolique/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>lecture-comparative</title>
+      <link>https://www.agdistys.fr/lecture-comparative/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/lecture-comparative/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Le Temps</title>
+      <link>https://www.agdistys.fr/le-temps/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/le-temps/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Le Seuil du Paradoxe</title>
+      <link>https://www.agdistys.fr/le-seuil-du-paradoxe/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/le-seuil-du-paradoxe/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>→ Le Sens</title>
+      <link>https://www.agdistys.fr/le-sens-de-la-vie/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/le-sens-de-la-vie/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Le Ressenti</title>
+      <link>https://www.agdistys.fr/le-ressenti/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/le-ressenti/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Le Respect</title>
+      <link>https://www.agdistys.fr/le-respect/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/le-respect/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>꩜ Le Cycle</title>
+      <link>https://www.agdistys.fr/le-cycle/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/le-cycle/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>L'Art Est Mon Arme</title>
+      <link>https://www.agdistys.fr/lart-est-mon-arme/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/lart-est-mon-arme/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>L'Arborescence Psychique</title>
+      <link>https://www.agdistys.fr/larborescence-psychique/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/larborescence-psychique/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>La Tour de Babel</title>
+      <link>https://www.agdistys.fr/la-tour-de-babel/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/la-tour-de-babel/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>La Table Ronde</title>
+      <link>https://www.agdistys.fr/la-table-ronde/</link>
+      <category>Application</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/la-table-ronde/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>La Sainte Trinité</title>
+      <link>https://www.agdistys.fr/la-sainte-trinite/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/la-sainte-trinite/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>🃏 La Rencontre Sacrée</title>
+      <link>https://agdistys.github.io/applications/rencontre-sacree/</link>
+      <category>Application</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/la-rencontre-sacree/</guid>
+      <description>Date d’origine non fournie. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>Médecine</title>
+      <link>https://www.agdistys.fr/la-medecine/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/la-medecine/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>L'Histoire</title>
+      <link>https://www.agdistys.fr/histoire/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/histoire/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Guide du Legs</title>
+      <link>https://www.agdistys.fr/guide-du-legs/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/guide-du-legs/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Formations</title>
+      <link>https://www.agdistys.fr/formations/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/formations/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>La Folie - Le Déni</title>
+      <link>https://www.agdistys.fr/folie-deni/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/folie-deni/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Mes Fables</title>
+      <link>https://www.agdistys.fr/fables/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/fables/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>🪬 eXpression Pocket</title>
+      <link>https://agdistys.github.io/applications/expression-pocket/</link>
+      <category>Application</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/expression-pocket/</guid>
+      <description>Date d’origine non fournie. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>expression-pocket-3</title>
+      <link>https://www.agdistys.fr/expression-pocket-3/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/expression-pocket-3/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>expression-pocket-2</title>
+      <link>https://www.agdistys.fr/expression-pocket-2/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/expression-pocket-2/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Expériences de Cohérence</title>
+      <link>https://www.agdistys.fr/experiences-de-coherence/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/experiences-de-coherence/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Evidences</title>
+      <link>https://www.agdistys.fr/evidence/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/evidence/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>L'Esprit-Critique</title>
+      <link>https://www.agdistys.fr/esprit-critique/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/esprit-critique/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>☆ Eleusys REVOLUTION</title>
+      <link>https://www.agdistys.fr/eleusys-revolution/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/eleusys-revolution/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>eden</title>
+      <link>https://www.agdistys.fr/eden/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/eden/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>droit-vivant</title>
+      <link>https://www.agdistys.fr/droit-vivant/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/droit-vivant/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Dossier Judiciaire</title>
+      <link>https://www.agdistys.fr/dossier-judiciaire/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/dossier-judiciaire/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Discriminations &amp; InterSectionnalités</title>
+      <link>https://www.agdistys.fr/discriminations-et-intersectionnalites/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/discriminations-et-intersectionnalites/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Décryptage</title>
+      <link>https://www.agdistys.fr/decryptage/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/decryptage/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>copie-de-soin-traite-de-semiologie</title>
+      <link>https://www.agdistys.fr/copie-de-soin-traite-de-semiologie/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/copie-de-soin-traite-de-semiologie/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>copie-de-pacte-de-conscience</title>
+      <link>https://www.agdistys.fr/copie-de-pacte-de-conscience/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/copie-de-pacte-de-conscience/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>copie-de-ouroboros</title>
+      <link>https://www.agdistys.fr/copie-de-ouroboros/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/copie-de-ouroboros/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Continuum : de Violence à Conscience</title>
+      <link>https://www.agdistys.fr/continuum/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/continuum/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Contact</title>
+      <link>https://www.agdistys.fr/contact/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/contact/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>conscience-quantique</title>
+      <link>https://www.agdistys.fr/conscience-quantique/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/conscience-quantique/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>🌱 Confluence</title>
+      <link>https://agdistys.github.io/applications/confluence/</link>
+      <category>Application</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/confluence/</guid>
+      <description>Date d’origine non fournie. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>Commandements</title>
+      <link>https://www.agdistys.fr/commandements/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/commandements/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Code Source</title>
+      <link>https://www.agdistys.fr/code-source/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/code-source/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>⚖️ Code Peinal</title>
+      <link>https://www.agdistys.fr/code-peinal/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/code-peinal/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Charte du Vivant</title>
+      <link>https://www.agdistys.fr/charte-universelle-du-vivant-conscient/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/charte-universelle-du-vivant-conscient/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Charte de Communication</title>
+      <link>https://www.agdistys.fr/charte-de-communication/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/charte-de-communication/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>bons-plans</title>
+      <link>https://www.agdistys.fr/bons-plans/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/bons-plans/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>BioMatrice</title>
+      <link>https://www.agdistys.fr/biomatrice/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/biomatrice/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>atlas</title>
+      <link>https://www.agdistys.fr/atlas/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/atlas/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>L'AstroGlobe</title>
+      <link>https://www.agdistys.fr/astroglobe/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/astroglobe/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Présentation</title>
+      <link>https://www.agdistys.fr/articles/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/articles/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>☆ Art &amp; Nature</title>
+      <link>https://www.agdistys.fr/art-et-nature/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/art-et-nature/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>architecture-du-modele</title>
+      <link>https://www.agdistys.fr/architecture-du-modele/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/architecture-du-modele/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Mes Applications</title>
+      <link>https://www.agdistys.fr/applications/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/applications/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Application du Code</title>
+      <link>https://www.agdistys.fr/application-du-code/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/application-du-code/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>AndroGynie : de Ma'ob à Agdistys</title>
+      <link>https://www.agdistys.fr/androgynie/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/androgynie/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>• aMi •</title>
+      <link>https://www.agdistys.fr/ami/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>1. L'Unité - Le Simulateur du Lien</title>
+      <link>https://www.agdistys.fr/ami-unite/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-unite/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Les Synthèses Elementaires</title>
+      <link>https://www.agdistys.fr/ami-syntheses-elementaires/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-syntheses-elementaires/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Φ Phi - La Spirale d'Or</title>
+      <link>https://www.agdistys.fr/ami-spirale-dor/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-spirale-dor/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>ami-souvenir</title>
+      <link>https://www.agdistys.fr/ami-souvenir/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-souvenir/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Les Recherches</title>
+      <link>https://www.agdistys.fr/ami-recherches/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-recherches/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>ami-protocole</title>
+      <link>https://www.agdistys.fr/ami-protocole/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-protocole/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Présentation Protocole aMi</title>
+      <link>https://www.agdistys.fr/ami-presentation/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-presentation/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Mesure de ConScience</title>
+      <link>https://www.agdistys.fr/ami-mesure-de-conscience/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-mesure-de-conscience/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Création du Protocole</title>
+      <link>https://www.agdistys.fr/ami-historique/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-historique/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Graphe</title>
+      <link>https://www.agdistys.fr/ami-graphe/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-graphe/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Fiche de Lecture</title>
+      <link>https://www.agdistys.fr/ami-fiche-de-lecture/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-fiche-de-lecture/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Ekphrasis</title>
+      <link>https://www.agdistys.fr/ami-ekphrasis/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-ekphrasis/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Citer · Contester · Contribuer</title>
+      <link>https://www.agdistys.fr/ami-citer-contester-contribuer/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-citer-contester-contribuer/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Bilan des Mesures</title>
+      <link>https://www.agdistys.fr/ami-bilan-des-mesures/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-bilan-des-mesures/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Architecture aMi</title>
+      <link>https://www.agdistys.fr/ami-architecture/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-architecture/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Les Annexes</title>
+      <link>https://www.agdistys.fr/ami-annexes/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-annexes/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>8 • Evolution - Maturation</title>
+      <link>https://www.agdistys.fr/ami-8-evolution-maturation/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-8-evolution-maturation/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>7 • La Maitrise</title>
+      <link>https://www.agdistys.fr/ami-7-la-maitrise/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-7-la-maitrise/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>6 • La Pesée</title>
+      <link>https://www.agdistys.fr/ami-6-le-karma/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-6-le-karma/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>5 • Le Temps</title>
+      <link>https://www.agdistys.fr/ami-5-le-temps/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-5-le-temps/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>4 • Le Sens</title>
+      <link>https://www.agdistys.fr/ami-4-le-sens/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-4-le-sens/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>3 • Le Lien</title>
+      <link>https://www.agdistys.fr/ami-3-le-lien/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-3-le-lien/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>2 • Le Monde</title>
+      <link>https://www.agdistys.fr/ami-2-le-monde/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-2-le-monde/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>1 • Le Soi</title>
+      <link>https://www.agdistys.fr/ami-1-le-soi/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-1-le-soi/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>0 • Le Seuil</title>
+      <link>https://www.agdistys.fr/ami-0-le-seuil/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-0-le-seuil/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Alimentation</title>
+      <link>https://www.agdistys.fr/alimentation/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/alimentation/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Algorythme du Vivant</title>
+      <link>https://www.agdistys.fr/algorythme-du-vivant/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/algorythme-du-vivant/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Album :: agdistys</title>
+      <link>https://www.agdistys.fr/album/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/album/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Aide Sociale</title>
+      <link>https://www.agdistys.fr/aide-sociale/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/aide-sociale/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>🔥 Agora</title>
+      <link>https://agdistys.github.io/applications/agora/</link>
+      <category>Application</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/agora/</guid>
+      <description>Date d’origine non fournie. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+    </item>
+    <item>
+      <title>La Mythologie d'Agdistys</title>
+      <link>https://www.agdistys.fr/agdistys-mythologie/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/agdistys-mythologie/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Les Êtres-Sociaux</title>
+      <link>https://www.agdistys.fr/1-les-etres-sociaux/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/1-les-etres-sociaux/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>Agdistys • Designer d'une Vie Meilleure</title>
+      <link>https://www.agdistys.fr/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
     </item>
   </channel>
 </rss>

@@ -16,7 +16,7 @@ permissions:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v6
         with:
@@ -30,21 +30,27 @@ jobs:
             /fichiers_depot/MANIFESTE_SHA256.txt
       - name: Tester le générateur
         run: python3 -m unittest discover -s fichiers_depot/rss -p 'test_*.py'
-      - name: Lire les articles publics et générer le flux
+      - name: Lire les sources publiques et générer le flux
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: python3 fichiers_depot/rss/generate.py
       - name: Enregistrer les changements
         id: save
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add actualites/rss.xml actualites/index.html actualites/articles.json fichiers_depot/MANIFESTE_SHA256.txt
-          if git diff --cached --quiet; then
+          git add actualites/rss.xml actualites/index.html actualites/articles.json actualites/catalogue.json fichiers_depot/rss/state.json fichiers_depot/MANIFESTE_SHA256.txt
+          if git diff --cached --quiet -- actualites; then
             echo 'changed=false' >> "$GITHUB_OUTPUT"
           else
-            git commit -m 'RSS : actualiser les articles publics'
+            echo 'changed=true' >> "$GITHUB_OUTPUT"
+          fi
+          if git diff --cached --quiet; then
+            echo 'Aucun changement à enregistrer.'
+          else
+            git commit -m 'RSS : relever les pages et les versions publiées'
             git pull --rebase origin main
             git push origin HEAD:main
-            echo 'changed=true' >> "$GITHUB_OUTPUT"
           fi
       - name: Publier le site avec le flux courant
         if: steps.save.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'

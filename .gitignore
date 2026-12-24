@@ -17,3 +17,4 @@ __pycache__/
 !/actualites/rss.xml
 !/actualites/index.html
 !/actualites/articles.json
+!/actualites/catalogue.json
