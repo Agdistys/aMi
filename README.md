@@ -27,7 +27,7 @@ GitHub Pages génère ces fichiers à partir des éditions du dépôt. Le ZIP se
 
 | Tome | Volume | Page | Version Texte | Source |
 |---|---|---|---|---|
-| 0 | 🧭 0.0.0 La Charte de Communication | [lire](volumes_protocole/0.0.0_Charte_Communication_aMi_GitHub_V128_2026-12-23.html) | [texte](volumes_protocole/0.0.0_Charte_Communication_aMi_GitHub_V128_2026-12-23.md) | `0.0.0_Charte_Communication_aMi_GitHub_V128_2026-12-23.html` |
+| 0 | 🧭 0.0.0 La Charte de Communication | [lire](volumes_protocole/0.0.0_Charte_Communication_aMi_GitHub_V129_2026-12-25.html) | [texte](volumes_protocole/0.0.0_Charte_Communication_aMi_GitHub_V129_2026-12-25.md) | `0.0.0_Charte_Communication_aMi_GitHub_V129_2026-12-25.html` |
 | 0 | 🗺️ 0 Index · La Quintessence de la Trinité | [lire](volumes_protocole/0_Index_aMi_V068_2026-12-14.html) | [texte](volumes_protocole/0_Index_aMi_V068_2026-12-14.md) | `0_Index_aMi_V068_2026-12-14.html` |
 | 0 | 🔱 0.0 L’Initiation · Donner Vie | [lire](volumes_protocole/0.0_Initiation_aMi_DONNER_VIE_V142_GitHub_2026-12-14.html) | [texte](volumes_protocole/0.0_Initiation_aMi_DONNER_VIE_V142_GitHub_2026-12-14.md) | `0.0_Initiation_aMi_DONNER_VIE_V142_GitHub_2026-12-14.html` |
 | 0 | 👁️ 0.1 Apokalypse · La Révélation | [lire](volumes_protocole/0.1_APOKALYPSE_aMi_V98_GitHub_2026-12-14.html) | [texte](volumes_protocole/0.1_APOKALYPSE_aMi_V98_GitHub_2026-12-14.md) | `0.1_APOKALYPSE_aMi_V98_GitHub_2026-12-14.html` |
