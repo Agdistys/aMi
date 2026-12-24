@@ -958,5 +958,21 @@
     "date": "2025-12-22",
     "category": "Article",
     "description": "Lire cet article sur Agdistys."
+  },
+  {
+    "id": "https://www.agdistys.fr/l/leveil-de-lia-1/",
+    "url": "https://www.agdistys.fr/l/leveil-de-lia-1/",
+    "title": "L'Eveil de L'IA /1",
+    "date": "2026-07-19",
+    "category": "Article",
+    "description": "Lire cet article sur Agdistys."
+  },
+  {
+    "id": "https://www.agdistys.fr/l/profilage/",
+    "url": "https://www.agdistys.fr/l/profilage/",
+    "title": "Profilage",
+    "date": "2026-04-17",
+    "category": "Article",
+    "description": "Lire cet article sur Agdistys."
   }
 ]

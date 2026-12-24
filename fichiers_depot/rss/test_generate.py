@@ -67,6 +67,43 @@ class FeedTests(unittest.TestCase):
         p = extract(block())
         self.assertEqual(render(p), render(json.loads(json.dumps(p))))
 
+class CoverageTests(unittest.TestCase):
+    @staticmethod
+    def sitemap(*paths):
+        return '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join('<url><loc>https://www.agdistys.fr' + p + '</loc></url>' for p in paths) + '</urlset>'
+
+    def test_full_pagination_including_not_yet_in_sitemap(self):
+        from generate import collect, SOURCE, SITEMAP
+        responses = {SITEMAP: self.sitemap('/l/test/'), SOURCE: block() + '<a class="pager-next" href="/articles/p-test/1/">Suite</a>', 'https://www.agdistys.fr/articles/p-test/1/': block(url='/l/new/') + '<a class="pager-next wnd-disabled" href="#">Fin</a>'}
+        self.assertEqual(len(extract(collect(responses.__getitem__))), 2)
+
+    def test_missing_sitemap_article_blocks_publish(self):
+        from generate import collect, SOURCE, SITEMAP
+        responses = {SITEMAP: self.sitemap('/l/test/', '/l/missing/'), SOURCE: block()}
+        with self.assertRaisesRegex(ValueError, 'absents'):
+            collect(responses.__getitem__)
+
+    def test_loop_blocks_publish(self):
+        from generate import collect, SOURCE, SITEMAP
+        responses = {SITEMAP: self.sitemap('/l/test/'), SOURCE: block() + '<a class="pager-next" href="/articles/">Loop</a>'}
+        with self.assertRaisesRegex(ValueError, 'Boucle'):
+            collect(responses.__getitem__)
+
+    def test_pager_external_is_rejected(self):
+        from generate import next_pages
+        with self.assertRaises(ValueError):
+            next_pages('<a class="pager-next" href="https://example.com/articles/">Suite</a>')
+
+    def test_conflicting_title_between_pages_blocks_publish(self):
+        from generate import collect, SOURCE, SITEMAP
+        responses = {SITEMAP: self.sitemap('/l/test/'), SOURCE: block() + '<a class="pager-next" href="/articles/p-test/1/">Suite</a>', 'https://www.agdistys.fr/articles/p-test/1/': block(title='Changed')}
+        with self.assertRaisesRegex(ValueError, 'contradictoires'):
+            collect(responses.__getitem__)
+
+    def test_sitemap_does_not_count_applications_as_articles(self):
+        from generate import sitemap_articles
+        self.assertEqual(sitemap_articles(self.sitemap('/l/test/', '/mon-cycle/', '/ami-initiation/')), {'https://www.agdistys.fr/l/test/'})
+
 
 if __name__ == '__main__':
     unittest.main()

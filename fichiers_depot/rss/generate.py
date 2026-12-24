@@ -5,6 +5,7 @@ import hashlib
 import html
 import json
 import re
+import time
 from datetime import datetime
 from html.parser import HTMLParser
 from pathlib import Path
@@ -14,6 +15,7 @@ from xml.etree import ElementTree as ET
 
 SOURCE = 'https://www.agdistys.fr/articles/'
 BASE = 'https://ami.agdistys.fr/actualites/'
+SITEMAP = 'https://www.agdistys.fr/sitemap.xml'
 ATOM = 'http://www.w3.org/2005/Atom'
 ET.register_namespace('atom', ATOM)
 
@@ -68,6 +70,87 @@ def extract(source):
     return list(posts.values())
 
 
+class Pagers(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.links = []
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        classes = a.get('class', '').split()
+        if tag == 'a' and 'pager-next' in classes and not {'disabled', 'wnd-disabled'}.intersection(classes) and a.get('aria-disabled') != 'true' and a.get('href'):
+            u = safe_url(a['href'])
+            parts = urlsplit(u)
+            if parts.hostname != 'www.agdistys.fr' or not parts.path.startswith('/articles/'):
+                raise ValueError('Pagination hors de la liste des articles')
+            self.links.append(u)
+
+
+def next_pages(source):
+    parser = Pagers()
+    parser.feed(source)
+    return list(dict.fromkeys(parser.links))
+
+
+def sitemap_articles(source):
+    root = ET.fromstring(source)
+    if root.tag.split('}')[-1] != 'urlset':
+        raise ValueError('Structure du plan du site modifiée : vérifier avant publication')
+    urls = set()
+    for item in root.iter():
+        if item.tag.split('}')[-1] == 'loc' and item.text and urlsplit(item.text.strip()).path.startswith('/l/'):
+            urls.add(safe_url(item.text.strip(), article=True))
+    if not urls:
+        raise ValueError('Plan du site sans article : conserver le flux publié')
+    return urls
+
+
+def require_coverage(source, expected):
+    found = {row['url'] for row in extract(source)}
+    missing = expected - found
+    if missing:
+        raise ValueError('Articles du plan du site absents de la collecte : ' + ', '.join(sorted(missing)))
+
+
+def collect(fetch):
+    expected = sitemap_articles(fetch(SITEMAP))
+    pending, visited, pages = [SOURCE], set(), []
+    while pending:
+        url = pending.pop(0)
+        if url in visited:
+            raise ValueError('Boucle de pagination : conserver le flux publié')
+        if len(visited) >= 30:
+            raise ValueError('Limite de pagination atteinte : étendre après contrôle')
+        visited.add(url)
+        source = fetch(url)
+        extract(source)  # Reject a failed intermediate listing.
+        pages.append(source)
+        for nxt in next_pages(source):
+            if nxt not in pending:
+                pending.append(nxt)
+    source = '\n'.join(pages)
+    require_coverage(source, expected)
+    return source
+
+
+def live_fetch():
+    last = [None]
+    def fetch(url):
+        # Public robots.txt requests ten seconds between crawls.
+        if last[0] is not None:
+            time.sleep(max(0, 10 - (time.monotonic() - last[0])))
+        last[0] = time.monotonic()
+        request = Request(url, headers={'User-Agent': 'Agdistys-RSS/2.0 (+https://ami.agdistys.fr/actualites/)'})
+        with urlopen(request, timeout=40) as response:
+            if urlsplit(response.geturl()).hostname not in {'agdistys.fr', 'www.agdistys.fr'}:
+                raise ValueError('Redirection de source inattendue')
+            data = response.read(4_000_001)
+            if len(data) > 4_000_000:
+                raise ValueError('Source trop volumineuse')
+            return data.decode('utf-8')
+    return fetch
+
+
 def announcements(rows):
     result = []
     for row in rows:
@@ -87,7 +170,7 @@ def render(rows):
     rows = sorted(rows, key=lambda x: (x['date'], x['id']), reverse=True)
     rss = ET.Element('rss', version='2.0')
     channel = ET.SubElement(rss, 'channel')
-    for k, v in [('title', 'Agdistys · Articles et nouveautés'), ('link', BASE), ('description', 'Les articles d’Agdistys et les annonces choisies de ses applications et du Protocole.'), ('language', 'fr'), ('ttl', '1440')]:
+    for k, v in [('title', 'Agdistys · Articles et nouveautés'), ('link', BASE), ('description', 'Les articles d’Agdistys et les annonces choisies de ses applications et du Protocole.'), ('language', 'fr'), ('ttl', '60')]:
         ET.SubElement(channel, k).text = v
     ET.SubElement(channel, '{' + ATOM + '}link', href=BASE + 'rss.xml', rel='self', type='application/rss+xml')
     for row in rows:
@@ -101,8 +184,13 @@ def render(rows):
     ET.indent(rss)
     xml = ET.tostring(rss, encoding='utf-8', xml_declaration=True) + b'\n'
     ET.fromstring(xml)
-    links = ''.join('<li><time datetime="' + x['date'] + '">' + datetime.strptime(x['date'], '%Y-%m-%d').strftime('%d/%m/%Y') + '</time> · <a href="' + html.escape(x['url'], quote=True) + '">' + html.escape(x['title']) + '</a></li>' for x in rows)
-    page = '''<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Agdistys · Articles et nouveautés</title><link rel="alternate" type="application/rss+xml" title="Agdistys · Articles et nouveautés" href="rss.xml"><style>body{margin:0;background:#09090e;color:#f5eee3;font:1.1rem/1.7 system-ui,sans-serif}main{max-width:780px;margin:auto;padding:2rem 1.2rem}h1{text-align:center;color:#ffd06a;font-family:Georgia,serif}a{color:#ffd06a;overflow-wrap:anywhere}a:focus-visible{outline:3px solid #fff;outline-offset:4px}li{margin:1rem 0}time{color:#ddd}code{overflow-wrap:anywhere}.subscribe{display:inline-block;padding:.7rem 1.2rem;border:1px solid #ffd06a;border-radius:2rem;text-decoration:none;box-shadow:0 0 16px #ffd06a22}</style><main><h1>✧ Articles et nouveautés</h1><p>Retrouve les articles d’Agdistys dans ton lecteur RSS, sans compte sur le site ni inscription par courriel.</p><p><a class="subscribe" href="rss.xml">S’abonner au flux RSS</a></p><p>Copie cette adresse dans ton lecteur :<br><code>''' + BASE + '''rss.xml</code></p><p>Les nouveaux articles sont recherchés chaque jour. Les grandes mises à jour des applications et du Protocole peuvent faire l’objet d’annonces choisies.</p><p><a href="https://www.agdistys.fr/articles/">Lire les articles sur Agdistys</a></p><h2>À lire</h2><ul>''' + links + '</ul></main></html>\n'
+    cards = []
+    for x in rows:
+        date = datetime.strptime(x['date'], '%Y-%m-%d').strftime('%d / %m / %Y')
+        cards.append('<article class="post"><div class="post-meta"><span>' + html.escape(x['category']) + '</span><time datetime="' + x['date'] + '">' + date + '</time></div><h3><a target="_blank" rel="noopener" href="' + html.escape(x['url'], quote=True) + '">' + html.escape(x['title']) + '</a></h3><span class="read" aria-hidden="true">Lire sur Agdistys ↗</span></article>')
+    template = Path(__file__).with_name('presentation.html').read_text()
+    page = template.replace('__COUNT__', str(len(rows))).replace('__CARDS__', '\n'.join(cards))
+
     return xml, page
 
 
@@ -131,19 +219,16 @@ def update_manifest(root):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--root', type=Path, default=Path('.'))
-    parser.add_argument('--source', type=Path, help='Use a saved public HTML page without network')
+    parser.add_argument('--source', type=Path, action='append', help='Saved listing page; repeat for each page (offline mode)')
+    parser.add_argument('--sitemap', type=Path, help='Saved public sitemap, required for offline mode')
     args = parser.parse_args()
     if args.source:
-        source = args.source.read_text()
+        if not args.sitemap:
+            parser.error('--source requires --sitemap for coverage validation')
+        source = '\n'.join(p.read_text() for p in args.source)
+        require_coverage(source, sitemap_articles(args.sitemap.read_text()))
     else:
-        request = Request(SOURCE, headers={'User-Agent': 'Agdistys-RSS/1.0 (+https://ami.agdistys.fr/actualites/)'})
-        with urlopen(request, timeout=40) as response:
-            if urlsplit(response.geturl()).hostname not in {'agdistys.fr', 'www.agdistys.fr'}:
-                raise ValueError('Redirection de source inattendue')
-            data = response.read(4_000_001)
-            if len(data) > 4_000_000:
-                raise ValueError('Source trop volumineuse')
-            source = data.decode('utf-8')
+        source = collect(live_fetch())
     target = args.root / 'actualites'
     previous = target / 'articles.json'
     old = json.loads(previous.read_text()) if previous.exists() else []

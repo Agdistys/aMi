@@ -5,7 +5,7 @@
     <link>https://ami.agdistys.fr/actualites/</link>
     <description>Les articles d’Agdistys et les annonces choisies de ses applications et du Protocole.</description>
     <language>fr</language>
-    <ttl>1440</ttl>
+    <ttl>60</ttl>
     <atom:link href="https://ami.agdistys.fr/actualites/rss.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>S'Engager : Se Rencontrer sans Se Perdre</title>
@@ -148,6 +148,13 @@
       <description>Date affichée : 29/07/2026. Lire cet article sur Agdistys.</description>
     </item>
     <item>
+      <title>L'Eveil de L'IA /1</title>
+      <link>https://www.agdistys.fr/l/leveil-de-lia-1/</link>
+      <category>Article</category>
+      <guid isPermaLink="true">https://www.agdistys.fr/l/leveil-de-lia-1/</guid>
+      <description>Date affichée : 19/07/2026. Lire cet article sur Agdistys.</description>
+    </item>
+    <item>
       <title>Suicide Forcé : La Dépossession de Soi</title>
       <link>https://www.agdistys.fr/l/la-depossession-de-soi/</link>
       <category>Article</category>
@@ -202,6 +209,13 @@
       <category>Article</category>
       <guid isPermaLink="true">https://www.agdistys.fr/l/la-peur/</guid>
       <description>Date affichée : 18/04/2026. Lire cet article sur Agdistys.</description>
+    </item>
+    <item>
+      <title>Profilage</title>
+      <link>https://www.agdistys.fr/l/profilage/</link>
+      <category>Article</category>
+      <guid isPermaLink="true">https://www.agdistys.fr/l/profilage/</guid>
+      <description>Date affichée : 17/04/2026. Lire cet article sur Agdistys.</description>
     </item>
     <item>
       <title>Les Troubles Psy</title>
