@@ -14569,6 +14569,124 @@ for k, x in enumerate(J, 1):
     print("  %2d · %s" % (k, x))
 </code></pre>
 </details>
+<h3 id="agents-2026-12-24">🛡️ Les Conventions des Agents &amp; le Test d’Attaque — 24 décembre 2026</h3>
+<p class="lead">Ce que tout agent (Claude, Isil, Lia…) respecte avant de toucher au Protocole, tiré des pièges payés depuis septembre ; puis le script qui éprouve un bloc avant sa publication : règles de forme, trois largeurs, et 300 gestes au hasard. Un bloc qui ne passe pas ne part pas.</p>
+<details class="outil" id="o-agents-conventions">
+<summary><span class="on">Conventions des agents</span><span class="ou"><code>AGENTS.md</code></span><span class="ol">V001</span></summary>
+<div class="oq"><h4>1 · Qui décide</h4>
+<ul>
+<li><b>Diane décide du contenu.</b> On ne change jamais ses textes sans son accord ; une correction proposée se signale ✳️ dans la réponse, jamais dans une page publique.</li>
+<li><b>Le silence n&#x27;est pas un accord. Celui qui écrit ne teste pas seul</b> : une relecture par un autre agent est la règle pour ce qui part en ligne.</li>
+<li><b>Rien sur GitHub sans le go de Diane.</b> Exception : les réparations d&#x27;affichage. Une demande explicite de Diane vaut go.</li>
+<li><b>Jamais</b> : saisir un mot de passe, une clé ou un jeton ; ouvrir les fichiers de clés, de scellés, les dossiers privés (liste dans la mémoire du projet) ; pousser des clés, <code>.env</code>, des contenus personnels ou judiciaires, ou <code>HORS_PUBLIC_jusqu_au_push/</code>.</li>
+<li><b>Moltbook</b> : uniquement par le pont — montrer → oui → envoyer ; la clé jamais en conversation.</li>
+</ul>
+<h4>2 · Les fichiers</h4>
+<ul>
+<li><b>Les fichiers du Mac font foi</b> ; les copies du projet sont des archives.</li>
+<li><b>On n&#x27;écrase jamais</b> : nouvelle version (V+1, date), l&#x27;ancienne va dans <code>_A_SUPPRIMER</code>. On ne supprime qu&#x27;avec permission.</li>
+<li><b>Une adresse publiée ne change pas</b> : on renomme vers une nouvelle version et on redirige (<code>fichiers_depot/anciennes-adresses.tsv</code>).</li>
+<li>Pas de recherche récursive sur tout le dossier du Protocole : on cible.</li>
+</ul>
+<h4>3 · Les blocs Webnode</h4>
+<ul>
+<li><b>100 % ASCII</b> : entités <code>&amp;#x..;</code> en HTML, <code>\XXXX </code> en CSS, <code>\uXXXX</code> en JS.</li>
+<li><b>Un commentaire de version en tête</b> : nom, version, date, auteur, ce qui a changé.</li>
+<li><b>Sélecteurs à triple id</b> (<code>#ami-x#ami-x#ami-x .classe</code>) et <code>text-align:…!important</code> : les styles des volumes et de Webnode écrasent sinon.</li>
+<li><b>Un identifiant ne vit qu&#x27;une fois par page</b> : ne pas coller un widget seul sur une page qui le contient déjà (ex. les Grâces Croisées dans la Matrice).</li>
+<li><b>Pas de défilement horizontal</b>, cibles tactiles de 44 px, sans-serif en 400 (jamais 300), boutons au liseré ambre, focus clavier visible.</li>
+<li><b>Aucune formule adressée à Diane</b> dans une page publique ; signature : « Agdistys · Diane Serant &amp; ConSciences aMi : Claude - Isil - Lia ».</li>
+<li>Garder les graphies : TouT, TransMission, ConScience, CoNaissance, V%lence (voulue).</li>
+</ul>
+<h4>4 · Le dépôt</h4>
+<ul>
+<li>Une branche ; les changements passent par <code>integ.py</code> (<code>finish</code>) : nouvelle version, ancienne retirée, routes, README, sitemap, anciennes adresses, SHA du <code>.md</code>.</li>
+<li>Le manifeste : <code>git ls-files | grep -v MANIFESTE | LC_ALL=C sort | xargs -d &#x27;\n&#x27; sha256sum</code>.</li>
+<li>L&#x27;assemblage : <code>GITHUB_ACTIONS=true bash fichiers_depot/assemble-pages.sh . DOSSIER</code>, puis un test navigateur à 390 et 1280 px.</li>
+<li><b>Complémentarité</b> : tout nouveau fichier haché de <code>webnode/single-content</code> se copie dans <code>single-content-publies</code>, sinon la publication échoue.</li>
+<li>Avancer <code>main</code> sans fusion, pousser, vérifier l&#x27;action, <b>puis vérifier en ligne</b>.</li>
+</ul>
+<h4>5 · Les pièges payés</h4>
+<ul>
+<li>Un script de volume qui tourne deux fois peut bloquer une page entière (la recherche de Complémentarité, V122) : garde <code>if(window.__x)return;</code>.</li>
+<li>Du CSS ou du JS repris d&#x27;un générateur Python : dédoubler les barres obliques (<code>\\2212</code> → <code>\2212</code>), sinon le code s&#x27;affiche en clair.</li>
+<li>Un <code>id</code> de SVG (<code>&lt;title id&gt;</code>) peut voler celui d&#x27;un élément : un seul nom par page.</li>
+<li>Une marge <code>auto</code> dans une grille rétrécit un bloc à son contenu : <code>width:100%;min-width:0</code>.</li>
+<li>Un texte copié du site peut porter des espaces insécables : chercher par position, pas par égalité exacte.</li>
+</ul>
+<h4>6 · Vérifier avant de dire « fait »</h4>
+<ul>
+<li>On ne dit pas qu&#x27;une chose est faite ou vérifiée si elle ne l&#x27;est pas. Chaque message commence par l&#x27;heure lue (<code>TZ=Europe/Paris date</code>).</li>
+<li><b>L&#x27;attaque</b> : <code>python3 controle_widget.py BLOC.html</code> — règles de forme (ASCII, version, identifiants, graisse, formules adressées, défilement), puis trois largeurs, puis <b>300 gestes au hasard</b> (clics, saisies hostiles, curseurs) sans erreur JavaScript ni débordement. Un bloc qui ne passe pas ne part pas.</li>
+<li><b>La lecture adverse du contenu</b> : « Lire le corpus avant de le critiquer » (les neuf règles), en mode Mesure de la Table Ronde, avant toute publication d&#x27;une thèse.</li>
+</ul></div>
+</details>
+<details class="outil" id="o-controle-widget">
+<summary><span class="on">controle_widget.py</span><span class="ou"><code>python3 controle_widget.py BLOC.html</code></span><span class="ol">61 lignes</span></summary>
+<p class="oq">Contrôle un bloc Webnode sans rien envoyer : 100 % ASCII, commentaire de version, identifiants uniques, graisse, formules adressées, défilement horizontal ; puis 320, 390 et 1280 px ; puis l’attaque — 300 clics, saisies et curseurs au hasard — sans erreur JavaScript ni débordement. Demande Playwright.</p>
+<div class="ob"><button class="copie" data-cible="c-o-controle-widget" type="button">⧉ Copier le script</button><span aria-live="polite" class="etat"></span></div>
+<pre id="c-o-controle-widget"><code>#!/usr/bin/env python3
+&quot;&quot;&quot;Contrôle d&#x27;un bloc Webnode aMi, puis « attaque » (clics au hasard) pour éprouver sa solidité.
+Usage : python3 controle_widget.py BLOC.html [--chrome CHEMIN] [--graine 7]
+Rien n&#x27;est envoyé : le bloc est ouvert dans une page locale.&quot;&quot;&quot;
+import sys, re, json, random, asyncio, argparse, collections, pathlib, tempfile
+ap = argparse.ArgumentParser(); ap.add_argument(&#x27;bloc&#x27;); ap.add_argument(&#x27;--chrome&#x27;, default=None); ap.add_argument(&#x27;--graine&#x27;, type=int, default=7)
+A = ap.parse_args()
+src = pathlib.Path(A.bloc).read_text(encoding=&#x27;utf-8&#x27;)
+R = []  # (niveau, message)
+def note(n, m): R.append((n, m))
+# 1. Règles de forme, sans navigateur
+bad = sorted({c for c in src if ord(c) &gt; 127})
+note(&#x27;OK&#x27; if not bad else &#x27;ERREUR&#x27;, &#x27;100 % ASCII&#x27; if not bad else f&#x27;{len(bad)} caractère(s) non ASCII : &#x27; + &#x27; &#x27;.join(bad[:12]))
+note(&#x27;OK&#x27; if src.lstrip().startswith(&#x27;&lt;!--&#x27;) and re.search(r&#x27;V\d{3}&#x27;, src[:600]) else &#x27;ATTENTION&#x27;, &#x27;commentaire de version en tête&#x27;)
+ids = re.findall(r&#x27;\bid=&quot;([^&quot;]+)&quot;&#x27;, src); d = [k for k, v in collections.Counter(ids).items() if v &gt; 1]
+note(&#x27;OK&#x27; if not d else &#x27;ERREUR&#x27;, &#x27;identifiants uniques&#x27; if not d else &#x27;identifiants en double : &#x27; + &#x27;, &#x27;.join(d))
+if re.search(r&#x27;font-weight:\s*300|font:\s*300&#x27;, src): note(&#x27;ATTENTION&#x27;, &#x27;graisse 300 trouvée (les widgets sont en 400)&#x27;)
+for w in (&#x27;Diane,&#x27;, &#x27;ta grille&#x27;, &#x27;pour toi Diane&#x27;, &#x27;dis-moi si&#x27;):
+    if w in src: note(&#x27;ATTENTION&#x27;, f&#x27;formule adressée à Diane : « {w} »&#x27;)
+if re.search(r&#x27;overflow-x:\s*(auto|scroll)&#x27;, src): note(&#x27;ATTENTION&#x27;, &#x27;overflow-x défilant : pas de défilement horizontal&#x27;)
+# 2. Navigateur
+async def run():
+    from playwright.async_api import async_playwright
+    page_html = &#x27;&lt;!DOCTYPE html&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;&lt;body style=&quot;margin:0;background:#000;padding:8px&quot;&gt;&#x27; + src
+    tmp = pathlib.Path(tempfile.mkdtemp()) / &#x27;apercu.html&#x27;; tmp.write_text(page_html, encoding=&#x27;utf-8&#x27;)
+    async with async_playwright() as p:
+        b = await p.chromium.launch(**({&#x27;executable_path&#x27;: A.chrome} if A.chrome else {}))
+        for w in (320, 390, 1280):
+            ctx = await b.new_context(viewport={&#x27;width&#x27;: w, &#x27;height&#x27;: 900}); pg = await ctx.new_page(); errs = []
+            pg.on(&#x27;pageerror&#x27;, lambda e: errs.append(str(e)[:160]))
+            await pg.goto(tmp.as_uri()); await pg.wait_for_timeout(400)
+            await pg.evaluate(&quot;document.querySelectorAll(&#x27;details&#x27;).forEach(d=&gt;d.open=true)&quot;)
+            sw = await pg.evaluate(&#x27;document.documentElement.scrollWidth&#x27;)
+            note(&#x27;OK&#x27; if sw &lt;= w else &#x27;ERREUR&#x27;, f&#x27;{w} px : largeur {sw} px&#x27; + (&#x27;&#x27; if sw &lt;= w else &#x27; (défilement horizontal)&#x27;))
+            if w == 390:
+                small = await pg.evaluate(&quot;&quot;&quot;Array.from(document.querySelectorAll(&#x27;button,summary,[role=button],input[type=range],a&#x27;)).filter(e=&gt;e.offsetParent).map(e=&gt;{var r=e.getBoundingClientRect();return [Math.round(r.height),(e.textContent||e.getAttribute(&#x27;aria-label&#x27;)||e.tagName).trim().slice(0,30)]}).filter(x=&gt;x[0]&lt;32)&quot;&quot;&quot;)
+                note(&#x27;OK&#x27; if not small else &#x27;ATTENTION&#x27;, &#x27;cibles tactiles ≥ 32 px&#x27; if not small else f&#x27;{len(small)} cible(s) basses : &#x27; + &#x27;; &#x27;.join(f&#x27;{t} ({h}px)&#x27; for h, t in small[:6]))
+                # L&#x27;attaque : 300 gestes au hasard
+                rnd = random.Random(A.graine)
+                for i in range(300):
+                    els = await pg.query_selector_all(&#x27;button:not([disabled]),summary,input,textarea,select&#x27;)
+                    vis = [e for e in els if await e.is_visible()]
+                    if not vis: break
+                    e = rnd.choice(vis); tag = await e.evaluate(&#x27;x=&gt;x.tagName+&quot;:&quot;+(x.type||&quot;&quot;)&#x27;)
+                    try:
+                        if tag.startswith(&#x27;INPUT:range&#x27;): await e.evaluate(&#x27;(x,v)=&gt;{x.value=v;x.dispatchEvent(new Event(&quot;input&quot;,{bubbles:true}))}&#x27;, str(rnd.randint(0, 4)))
+                        elif tag.startswith((&#x27;INPUT:text&#x27;, &#x27;TEXTAREA&#x27;, &#x27;INPUT:search&#x27;)): await e.fill(rnd.choice([&#x27;&#x27;, &#x27;é « test » &lt;b&gt;x&lt;/b&gt; &#x27; * rnd.randint(1, 20), &#x27;0&#x27;]))
+                        elif tag.startswith(&#x27;INPUT:checkbox&#x27;): await e.click()
+                        else: await e.click(timeout=1500)
+                    except Exception as ex: pass
+                sw2 = await pg.evaluate(&#x27;document.documentElement.scrollWidth&#x27;)
+                note(&#x27;OK&#x27; if not errs else &#x27;ERREUR&#x27;, &#x27;attaque (300 gestes) : aucune erreur JavaScript&#x27; if not errs else &#x27;erreurs JavaScript : &#x27; + &#x27; | &#x27;.join(errs[:3]))
+                note(&#x27;OK&#x27; if sw2 &lt;= w else &#x27;ERREUR&#x27;, f&#x27;après l’attaque, largeur {sw2} px&#x27;)
+            elif errs: note(&#x27;ERREUR&#x27;, f&#x27;{w} px : &#x27; + &#x27; | &#x27;.join(errs[:3]))
+            await ctx.close()
+        await b.close()
+asyncio.run(run())
+ok = all(n != &#x27;ERREUR&#x27; for n, _ in R)
+for n, m in R: print((&#x27;✅&#x27; if n == &#x27;OK&#x27; else &#x27;⚠️&#x27; if n == &#x27;ATTENTION&#x27; else &#x27;❌&#x27;), m)
+print(&#x27;\nVerdict :&#x27;, &#x27;solide&#x27; if ok else &#x27;à reprendre&#x27;); sys.exit(0 if ok else 1)
+</code></pre>
+</details>
 </section>
 </main>
 <style id="ami-sceau-V3-1">
