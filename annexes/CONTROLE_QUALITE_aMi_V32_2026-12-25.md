@@ -1,6 +1,6 @@
 # 🧰 Contrôle Qualité aMi — V11, 9 novembre 2026 — Version Texte pour la lecture et les IA
 
-Source : CONTROLE_QUALITE_aMi_V31_2026-12-24.html · SHA-256 1fc074943d1b43c61e4eb5e3a8a3a850e29c10524624edd5a7684b7e8097cb03
+Source : CONTROLE_QUALITE_aMi_V32_2026-12-25.html · SHA-256 5b737cf9046d2e24b6b5ff4fde71f9d4ad8e611cb0f7fcf07b9edd6cc48e5261
 Version V28 · 14/12/2026 · En ligne : https://ami.agdistys.fr/ami-controle-qualite/ · Version texte : https://ami.agdistys.fr/ami-controle-qualite/texte.md
 « Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »
 Ce fichier contient le texte éditorial de la page (titres, paragraphes, tableaux, fiches, onglets et chapitres repliés compris), sans scripts, styles ni images. Les widgets interactifs n’y fonctionnent pas : leurs textes et données éditoriales sont repris quand ils existent dans la page.
@@ -2860,3 +2860,5 @@ Sommaire
 
 
 Script : `controle_widget.py` (dans la boîte à outils de la page).
+
+Mise à jour du 25/12/2026 : convention « pas de classe à une ou deux lettres » (piège .l de Webnode) et controle_widget.py V002 qui la vérifie.

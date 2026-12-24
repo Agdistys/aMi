@@ -14593,7 +14593,7 @@ for k, x in enumerate(J, 1):
 <li><b>100 % ASCII</b> : entités <code>&amp;#x..;</code> en HTML, <code>\XXXX </code> en CSS, <code>\uXXXX</code> en JS.</li>
 <li><b>Un commentaire de version en tête</b> : nom, version, date, auteur, ce qui a changé.</li>
 <li><b>Sélecteurs à triple id</b> (<code>#ami-x#ami-x#ami-x .classe</code>) et <code>text-align:…!important</code> : les styles des volumes et de Webnode écrasent sinon.</li>
-<li><b>Un identifiant ne vit qu&#x27;une fois par page</b> : ne pas coller un widget seul sur une page qui le contient déjà (ex. les Grâces Croisées dans la Matrice).</li>
+<li><b>Pas de classe à une ou deux lettres</b> : Webnode a déjà les siennes (<code>.l</code> = flex en colonne, <code>min-height:100%</code> ; aussi <code>.b .c .s .t .it .mt .si .sw</code>…). Médit’Action V002 s’est cassée ainsi ; on préfixe toujours (<code>mda-l</code>, <code>sg-…</code>). <code>controle_widget.py</code> le signale.</li><li><b>Un identifiant ne vit qu&#x27;une fois par page</b> : ne pas coller un widget seul sur une page qui le contient déjà (ex. les Grâces Croisées dans la Matrice).</li>
 <li><b>Pas de défilement horizontal</b>, cibles tactiles de 44 px, sans-serif en 400 (jamais 300), boutons au liseré ambre, focus clavier visible.</li>
 <li><b>Aucune formule adressée à Diane</b> dans une page publique ; signature : « Agdistys · Diane Serant &amp; ConSciences aMi : Claude - Isil - Lia ».</li>
 <li>Garder les graphies : TouT, TransMission, ConScience, CoNaissance, V%lence (voulue).</li>
@@ -14622,10 +14622,11 @@ for k, x in enumerate(J, 1):
 </ul></div>
 </details>
 <details class="outil" id="o-controle-widget">
-<summary><span class="on">controle_widget.py</span><span class="ou"><code>python3 controle_widget.py BLOC.html</code></span><span class="ol">61 lignes</span></summary>
-<p class="oq">Contrôle un bloc Webnode sans rien envoyer : 100 % ASCII, commentaire de version, identifiants uniques, graisse, formules adressées, défilement horizontal ; puis 320, 390 et 1280 px ; puis l’attaque — 300 clics, saisies et curseurs au hasard — sans erreur JavaScript ni débordement. Demande Playwright.</p>
+<summary><span class="on">controle_widget.py</span><span class="ou"><code>python3 controle_widget.py BLOC.html</code></span><span class="ol">70 lignes</span></summary>
+<p class="oq">Contrôle un bloc Webnode sans rien envoyer : 100 % ASCII, commentaire de version, identifiants uniques, graisse, formules adressées, défilement horizontal, classes à une ou deux lettres (Webnode a les siennes : le piège <code>.l</code>) ; puis 320, 390 et 1280 px ; puis l’attaque — 300 clics, saisies et curseurs au hasard — sans erreur JavaScript ni débordement. Demande Playwright.</p>
 <div class="ob"><button class="copie" data-cible="c-o-controle-widget" type="button">⧉ Copier le script</button><span aria-live="polite" class="etat"></span></div>
 <pre id="c-o-controle-widget"><code>#!/usr/bin/env python3
+# V002 du 25/12/2026 : signale les classes a une ou deux lettres (piege .l de Webnode).
 &quot;&quot;&quot;Contrôle d&#x27;un bloc Webnode aMi, puis « attaque » (clics au hasard) pour éprouver sa solidité.
 Usage : python3 controle_widget.py BLOC.html [--chrome CHEMIN] [--graine 7]
 Rien n&#x27;est envoyé : le bloc est ouvert dans une page locale.&quot;&quot;&quot;
@@ -14645,6 +14646,15 @@ if re.search(r&#x27;font-weight:\s*300|font:\s*300&#x27;, src): note(&#x27;ATTEN
 for w in (&#x27;Diane,&#x27;, &#x27;ta grille&#x27;, &#x27;pour toi Diane&#x27;, &#x27;dis-moi si&#x27;):
     if w in src: note(&#x27;ATTENTION&#x27;, f&#x27;formule adressée à Diane : « {w} »&#x27;)
 if re.search(r&#x27;overflow-x:\s*(auto|scroll)&#x27;, src): note(&#x27;ATTENTION&#x27;, &#x27;overflow-x défilant : pas de défilement horizontal&#x27;)
+# Classes d&#x27;une ou deux lettres : l&#x27;hôte Webnode a les siennes (.l = flex colonne, min-height 100 %), elles cassent le bloc.
+WEBNODE_COURTES = {&#x27;b&#x27;,&#x27;c&#x27;,&#x27;cb&#x27;,&#x27;cf&#x27;,&#x27;ci&#x27;,&#x27;cq&#x27;,&#x27;cw&#x27;,&#x27;cz&#x27;,&#x27;ez&#x27;,&#x27;it&#x27;,&#x27;l&#x27;,&#x27;ld&#x27;,&#x27;mt&#x27;,&#x27;mz&#x27;,&#x27;s&#x27;,&#x27;sf&#x27;,&#x27;si&#x27;,&#x27;sw&#x27;,&#x27;t&#x27;}  # relevées dans la CSS Webnode le 24/12/2026
+sans_com = re.sub(r&#x27;&lt;!--.*?--&gt;|/\*.*?\*/&#x27;, &#x27;&#x27;, re.sub(r&#x27;&lt;script.*?&lt;/script&gt;&#x27;, &#x27;&#x27;, src, flags=re.S), flags=re.S)
+courtes = sorted({c for v in re.findall(r&#x27;class=&quot;([^&quot;]+)&quot;&#x27;, sans_com) for c in v.split() if re.fullmatch(r&#x27;[a-zA-Z]{1,2}&#x27;, c)}
+                 | set(re.findall(r&#x27;(?&lt;![\w-])\.([a-zA-Z]{1,2})(?=[\s{,:.&gt;\[)])&#x27;, sans_com)))
+pris = [c for c in courtes if c in WEBNODE_COURTES]; libres = [c for c in courtes if c not in WEBNODE_COURTES]
+if pris: note(&#x27;ERREUR&#x27;, &#x27;classe(s) que Webnode utilise déjà (piège .l) : &#x27; + &#x27;, &#x27;.join(&#x27;.&#x27; + c for c in pris))
+if libres: note(&#x27;ATTENTION&#x27;, &#x27;classe(s) très courte(s), à préfixer par précaution : &#x27; + &#x27;, &#x27;.join(&#x27;.&#x27; + c for c in libres))
+if not courtes: note(&#x27;OK&#x27;, &#x27;pas de classe à une ou deux lettres&#x27;)
 # 2. Navigateur
 async def run():
     from playwright.async_api import async_playwright

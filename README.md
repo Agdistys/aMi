@@ -56,7 +56,7 @@ GitHub Pages génère ces fichiers à partir des éditions du dépôt. Le ZIP se
 | Annexes | 📊 BenchMark · Étude Comparative | [lire](annexes/Benchmark_aMi_Public_V053_2026-12-23_GitHub.html) | [texte](annexes/Benchmark_aMi_Public_V053_2026-12-23_GitHub.md) | `Benchmark_aMi_Public_V053_2026-12-23_GitHub.html` |
 | Annexes | 🧰 Le Guide des Outils | [lire](annexes/Guide_Outils_Applications_Annexes_V029_2026-12-23.html) | [texte](annexes/Guide_Outils_Applications_Annexes_V029_2026-12-23.md) | `Guide_Outils_Applications_Annexes_V029_2026-12-23.html` |
 | Annexes | 🪆 La MétaMatrice | [lire](annexes/MetaMatrice_aMi_V75_PUBLIC_2026-12-25.html) | [texte](annexes/MetaMatrice_aMi_V75_PUBLIC_2026-12-25.md) | `MetaMatrice_aMi_V71_PUBLIC_2026-12-07.xlsx` |
-| Annexes | Contrôle Qualité | [lire](annexes/CONTROLE_QUALITE_aMi_V31_2026-12-24.html) | [texte](annexes/CONTROLE_QUALITE_aMi_V31_2026-12-24.md) | `CONTROLE_QUALITE_aMi_V31_2026-12-24.html` |
+| Annexes | Contrôle Qualité | [lire](annexes/CONTROLE_QUALITE_aMi_V32_2026-12-25.html) | [texte](annexes/CONTROLE_QUALITE_aMi_V32_2026-12-25.md) | `CONTROLE_QUALITE_aMi_V32_2026-12-25.html` |
 | Annexes | Mesures IA | [lire](annexes/Protocole_Campagnes_Mesure_V030_2026-12-23.html) | [texte](annexes/Protocole_Campagnes_Mesure_V030_2026-12-23.md) | `Protocole_Campagnes_Mesure_V030_2026-12-23.html` |
 | Annexes | Registre public | [lire](annexes/Registre_des_Preenregistrements_V1252_PUBLIC_V022_2026-12-23.html) | — | `Registre_des_Preenregistrements_V1252_PUBLIC_V022_2026-12-23.html` |
 | Annexes | Citer · Contester · Contribuer | [lire](annexes/Citer_Contester_Contribuer_aMi_V008_2026-12-06.html) | — | `Citer_Contester_Contribuer_aMi_V008_2026-12-06.html` |
