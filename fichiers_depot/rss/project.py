@@ -11,6 +11,7 @@ from email.utils import format_datetime
 from html.parser import HTMLParser
 from urllib.parse import urljoin, urlsplit
 from urllib.request import Request, urlopen
+from urllib.error import HTTPError
 from xml.etree import ElementTree as ET
 
 SITE = 'https://www.agdistys.fr/'
@@ -90,8 +91,18 @@ def github(path):
     headers = {'User-Agent':'Agdistys-RSS/3.0', 'Accept':'application/vnd.github+json'}
     token = os.environ.get('GITHUB_TOKEN')
     if token: headers['Authorization'] = 'Bearer ' + token
-    with urlopen(Request('https://api.github.com/repos/Agdistys/' + path, headers=headers), timeout=40) as response:
-        return json.load(response)
+    url = 'https://api.github.com/repos/Agdistys/' + path
+    try:
+        with urlopen(Request(url, headers=headers), timeout=40) as response:
+            return json.load(response)
+    except HTTPError as exc:
+        if not token or exc.code not in {401,403}:
+            raise
+        # A repository token may not cover another public repository. Read the
+        # same public endpoint anonymously; a private resource still fails.
+        public_headers = {k:v for k,v in headers.items() if k != 'Authorization'}
+        with urlopen(Request(url, headers=public_headers), timeout=40) as response:
+            return json.load(response)
 
 
 def deployed(repo, api=github):
