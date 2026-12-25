@@ -233,7 +233,7 @@
       "title": "🔮 2.2 AstroGlobe",
       "date": "2026-12-25",
       "category": "Volume",
-      "description": "Édition V118. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "description": "Édition V120. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
       "kind": "edition",
       "source_url": "https://ami.agdistys.fr/ami-astroglobe/"
     },
@@ -455,9 +455,9 @@
       "id": "https://www.agdistys.fr/ami-initiation/",
       "url": "https://www.agdistys.fr/ami-initiation/",
       "title": "⚡️ 0.0 Initiation",
-      "date": "2026-12-14",
+      "date": "2026-12-25",
       "category": "Volume",
-      "description": "Édition V142. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "description": "Édition V144. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
       "kind": "edition",
       "source_url": "https://ami.agdistys.fr/ami-initiation/"
     },
@@ -546,7 +546,7 @@
       "title": "🪆 ♾️ · La MétaMatrice",
       "date": "2026-12-25",
       "category": "Volume",
-      "description": "Édition V76. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "description": "Édition V78. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
       "kind": "edition",
       "source_url": "https://ami.agdistys.fr/ami-metamatrice/"
     },
@@ -3100,6 +3100,42 @@
       "kind": "update",
       "source_url": "https://ami.agdistys.fr/ami-metamatrice/",
       "deployment_at": "2026-12-25T16:25:12Z"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-initiation/#rss-volume-ami-initiation-1",
+      "url": "https://www.agdistys.fr/ami-initiation/",
+      "title": "⚡️ 0.0 Initiation",
+      "date": "2026-12-25",
+      "observed_at": "2026-12-25T21:59:50+00:00",
+      "category": "Volume",
+      "description": "Une nouvelle version des fichiers publiés a été détectée. Édition V144. Ouvrir la version disponible pour consulter les changements. Aucun détail fonctionnel n’est déduit automatiquement.",
+      "kind": "update",
+      "source_url": "https://ami.agdistys.fr/ami-initiation/",
+      "deployment_at": "2026-12-25T20:29:14Z"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-astroglobe/#rss-volume-ami-astroglobe-4",
+      "url": "https://www.agdistys.fr/ami-astroglobe/",
+      "title": "🔮 2.2 AstroGlobe",
+      "date": "2026-12-25",
+      "observed_at": "2026-12-25T21:59:50+00:00",
+      "category": "Volume",
+      "description": "Une nouvelle version des fichiers publiés a été détectée. Édition V120. Ouvrir la version disponible pour consulter les changements. Aucun détail fonctionnel n’est déduit automatiquement.",
+      "kind": "update",
+      "source_url": "https://ami.agdistys.fr/ami-astroglobe/",
+      "deployment_at": "2026-12-25T20:29:14Z"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-metamatrice/#rss-volume-ami-metamatrice-3",
+      "url": "https://www.agdistys.fr/ami-metamatrice/",
+      "title": "🪆 ♾️ · La MétaMatrice",
+      "date": "2026-12-25",
+      "observed_at": "2026-12-25T21:59:50+00:00",
+      "category": "Volume",
+      "description": "Une nouvelle version des fichiers publiés a été détectée. Édition V78. Ouvrir la version disponible pour consulter les changements. Aucun détail fonctionnel n’est déduit automatiquement.",
+      "kind": "update",
+      "source_url": "https://ami.agdistys.fr/ami-metamatrice/",
+      "deployment_at": "2026-12-25T20:29:14Z"
     }
   ]
 }
