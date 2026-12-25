@@ -55,7 +55,7 @@ GitHub Pages génère ces fichiers à partir des éditions du dépôt. Le ZIP se
 | 8 | 🔱 8.3 Constitution | [lire](volumes_protocole/8.3_CONSTITUTION_V073_GitHub_2026-12-14.html) | [texte](volumes_protocole/8.3_CONSTITUTION_V073_GitHub_2026-12-14.md) | `8.3_CONSTITUTION_V073_GitHub_2026-12-14.html` |
 | Annexes | 📊 BenchMark · Étude Comparative | [lire](annexes/Benchmark_aMi_Public_V055_2026-12-25_GitHub.html) | [texte](annexes/Benchmark_aMi_Public_V055_2026-12-25_GitHub.md) | `Benchmark_aMi_Public_V055_2026-12-25_GitHub.html` |
 | Annexes | 🧰 Le Guide des Outils | [lire](annexes/Guide_Outils_Applications_Annexes_V029_2026-12-23.html) | [texte](annexes/Guide_Outils_Applications_Annexes_V029_2026-12-23.md) | `Guide_Outils_Applications_Annexes_V029_2026-12-23.html` |
-| Annexes | 🪆 La MétaMatrice | [lire](annexes/MetaMatrice_aMi_V75_PUBLIC_2026-12-25.html) | [texte](annexes/MetaMatrice_aMi_V75_PUBLIC_2026-12-25.md) | `MetaMatrice_aMi_V71_PUBLIC_2026-12-07.xlsx` |
+| Annexes | 🪆 La MétaMatrice | [lire](annexes/MetaMatrice_aMi_V76_PUBLIC_2026-12-25.html) | [texte](annexes/MetaMatrice_aMi_V76_PUBLIC_2026-12-25.md) | `MetaMatrice_aMi_V71_PUBLIC_2026-12-07.xlsx` |
 | Annexes | Contrôle Qualité | [lire](annexes/CONTROLE_QUALITE_aMi_V32_2026-12-25.html) | [texte](annexes/CONTROLE_QUALITE_aMi_V32_2026-12-25.md) | `CONTROLE_QUALITE_aMi_V32_2026-12-25.html` |
 | Annexes | Mesures IA | [lire](annexes/Protocole_Campagnes_Mesure_V030_2026-12-23.html) | [texte](annexes/Protocole_Campagnes_Mesure_V030_2026-12-23.md) | `Protocole_Campagnes_Mesure_V030_2026-12-23.html` |
 | Annexes | Registre public | [lire](annexes/Registre_des_Preenregistrements_V1252_PUBLIC_V022_2026-12-23.html) | — | `Registre_des_Preenregistrements_V1252_PUBLIC_V022_2026-12-23.html` |

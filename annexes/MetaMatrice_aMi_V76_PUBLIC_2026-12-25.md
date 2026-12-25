@@ -1,7 +1,7 @@
 # 🪆 La MétaMatrice — Version Texte pour la lecture et les IA
 
-Source : bloc #ami-metamatrice de la MétaMatrice, tiré du classeur MetaMatrice_aMi_V71_PUBLIC_2026-12-07.xlsx (complété le 07/12/2026 par la feuille 🧿 L’OCTAVE DE LA RENCONTRE), et de la page V72 du 14/12/2026, qui y ajoute ✨ Les Matrices d’Or et ☀️ La Table d’Or en cinq Épaisseurs (empreinte : celle de la page, ligne suivante)
-Page : MetaMatrice_aMi_V75_PUBLIC_2026-12-25.html · SHA-256 980ce0159a383827ca5dad573d490e88e93f4aefd19fcb0346ff0a80e331f668 · Version V72 (page) · classeur V71 · 14/12/2026 · En ligne : https://ami.agdistys.fr/ami-metamatrice/ · Version texte : https://ami.agdistys.fr/ami-metamatrice/texte.md
+Source : bloc #ami-metamatrice de la MétaMatrice, tiré du classeur MetaMatrice_aMi_V71_PUBLIC_2026-12-07.xlsx (complété le 07/12/2026 par la feuille 🧿 L’OCTAVE DE LA RENCONTRE ; classeur V76 du 25/12/2026 refait depuis cette page, 115 feuilles), et de la page V72 du 14/12/2026, qui y ajoute ✨ Les Matrices d’Or et ☀️ La Table d’Or en cinq Épaisseurs (empreinte : celle de la page, ligne suivante)
+Page : MetaMatrice_aMi_V76_PUBLIC_2026-12-25.html · SHA-256 c9a245f3eaada78d5d52887fd1e5a9395b76825a5885af88ea0abdb2d652ac73 · Version V72 (page) · classeur V71 · 14/12/2026 · En ligne : https://ami.agdistys.fr/ami-metamatrice/ · Version texte : https://ami.agdistys.fr/ami-metamatrice/texte.md
 « Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »
 Ce fichier contient le texte éditorial du volume (titres, paragraphes, tableaux, fiches), sans scripts, styles ni images. Les widgets interactifs n’y fonctionnent pas : leurs textes et données éditoriales sont repris quand ils existent dans la page.
 Protocole de ConScience aMi · Agdistys · Diane Serant · Licence CC BY-SA 4.0 · https://agdistys.fr
@@ -6915,7 +6915,7 @@ Table reprise mot pour mot de 🔱 La Trinité - Le Triangle Relationnel · L’
 Licence CC BY-SA 4.0 — partage avec Nom, dans les mêmes conditions.
 
 ---
-Page lisible : https://ami.agdistys.fr/ami-metamatrice/ · Classeur : https://ami.agdistys.fr/annexes/MetaMatrice_aMi_V71_PUBLIC_2026-12-07.xlsx · Agdistys · Diane Serant — CC BY-SA 4.0
+Page lisible : https://ami.agdistys.fr/ami-metamatrice/ · Classeur : https://ami.agdistys.fr/annexes/MetaMatrice_aMi_V76_PUBLIC_2026-12-25.xlsx · Agdistys · Diane Serant — CC BY-SA 4.0
 
 ## ⚖️ Discriminations · Privilèges · Intersectionnalités
 
