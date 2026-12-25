@@ -1,7 +1,7 @@
 # 🪆 La MétaMatrice — Version Texte pour la lecture et les IA
 
 Source : bloc #ami-metamatrice de la MétaMatrice, tiré du classeur MetaMatrice_aMi_V71_PUBLIC_2026-12-07.xlsx (complété le 07/12/2026 par la feuille 🧿 L’OCTAVE DE LA RENCONTRE ; classeur V76 du 25/12/2026 refait depuis cette page, 115 feuilles), et de la page V72 du 14/12/2026, qui y ajoute ✨ Les Matrices d’Or et ☀️ La Table d’Or en cinq Épaisseurs (empreinte : celle de la page, ligne suivante)
-Page : MetaMatrice_aMi_V77_PUBLIC_2026-12-25.html · SHA-256 6ab4b9b865211394ebceaf4aae2c6fdda8f3921038a93d480474d11840ff1553 · Version V72 (page) · classeur V71 · 14/12/2026 · En ligne : https://ami.agdistys.fr/ami-metamatrice/ · Version texte : https://ami.agdistys.fr/ami-metamatrice/texte.md
+Page : MetaMatrice_aMi_V78_PUBLIC_2026-12-25.html · SHA-256 0cb1640072e586f5cb3a4786701bb408be4f335c7e3eda498f14d2b5d3dee7df · Version V72 (page) · classeur V71 · 14/12/2026 · En ligne : https://ami.agdistys.fr/ami-metamatrice/ · Version texte : https://ami.agdistys.fr/ami-metamatrice/texte.md
 « Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »
 Ce fichier contient le texte éditorial du volume (titres, paragraphes, tableaux, fiches), sans scripts, styles ni images. Les widgets interactifs n’y fonctionnent pas : leurs textes et données éditoriales sont repris quand ils existent dans la page.
 Protocole de ConScience aMi · Agdistys · Diane Serant · Licence CC BY-SA 4.0 · https://agdistys.fr
@@ -23,7 +23,7 @@ Navigation · Charte Emoji · Formule C=ΔI/ΔE · 4 Couches · Registres ⚙️
 
 | RUBRIQUE | LECTURE |
 |---|---|
-| STRUCTURE | 115 feuilles en douze familles : le Portail · les 13 Champs · les Plans & les Règnes · Diagnostic & Lien · le Corps · AstroGlobe & Culture · le Réseau · le Repère & les Potards · les Planches · la QuinteSSence, le Réel & la Cage · les Sources Uniques (V34) · la Théorie du Tout (V47). |
+| STRUCTURE | 115 feuilles en douze familles (le classeur de travail garde en plus ses feuilles de fabrication, 📒 Journaux, 🗄️ Historiques et ❓ Ouvert, hors du classeur public) : le Portail · les 13 Champs · les Plans & les Règnes · Diagnostic & Lien · le Corps · AstroGlobe & Culture · le Réseau · le Repère & les Potards · les Planches · la QuinteSSence, le Réel & la Cage · les Sources Uniques (V34) · la Théorie du Tout (V47). |
 | CHARTE EMOJI CHAMPS | C1 ⚡ La Vibration · C2 🫂 Le Flux · C3 🧠 La Structure · C4 🌳 La Direction · C5 👑 La Souveraineté · C6 ⚖ La Juste Mesure · C7 📜 La Trace · C8 🌈 Le Spectre · C9 ꩜ Le Temps · C10 💍 L'Alliance · C11 🥚 L'Offrande · C12 🪞 Le Miroir · C13 🌟 L'Absolu |
 | CHARTE EMOJI PLANS | P1 DO 🌿 Le Corps · La Présence · P2 RÉ 🧭 Le Lien · La Réflexion · P3 MI 💧 L’Empathie · La Résonance · P4 FA 💛 La Bravoure · La Détermination · P5 SOL 🪨 Le Savoir · Le Pouvoir · P6 LA 🐲 La Sagesse · L’Humilité · P7 SI ☀️ L’Amour · L’Intégration · P8 ∞ ⛲ Le Génie · La MétaMorphose |
 | FORMULE FONDAMENTALE | C = ΔI / ΔE · Conscience = Ressentir + Voir + Comprendre + Ajuster · le Risque Structurel (RS) = la Gravité (G) + l’Asymétrie (Asy) + la Temporalité (Temp) + la Distorsion (Dist) − la Réparation (Rép) − l’Intégration (Intg) |
@@ -269,7 +269,7 @@ La bande que la Charte de Communication et l’Initiation portent en tête : on 
 | 🌿 | 🌿 TRADITIONS NATURELLES | sabbats · féminin sacré · animisme |
 | 🌀 | 🌀 SPIRALES FRACTALES | Ma’ob ↔ Agdistys · Moi · Nous · Monde |
 | 🔱 | 🔱 LA SAINTE TRINITÉ | 13 Champs × 3 strates × 3 fonctions × n — 819 entrées |
-|  | '📋 DIAGNOSTIC'!A1 |  |
+| 📋 | 📋 DIAGNOSTIC | emprise · consentement · harcèlement · filtres F1-F8 |
 | ✦ 🩺 DIAGNOSTIC & LIEN — les instruments de lecture |
 | 🧭 | 🧭 PROFILS DYNAMIQUES | modes relationnels |
 | 📋 | 📋 DIAGNOSTIC | emprise · consentement · harcèlement · filtres F1-F8 |
@@ -283,14 +283,14 @@ La bande que la Charte de Communication et l’Initiation portent en tête : on 
 | 🧬 | 🧬 PSYCHATRICE | mémoire d’InCorporation & cicatrisation |
 | 🫂 | 🫂 SOI ET AUTRE | onze pôles, en soi et dans le lien |
 | 🤝 | 🤝 AUTONOMIE & INTERDÉPENDANCE | le rapport à soi, le rapport à l’autre |
-|  | '⚗️ LE CORTISOL'!A1 |  |
+| ⚗️ | ⚗️ LE CORTISOL | pourquoi un dosage isolé ne suffit pas |
 | ✦ 🧬 LE CORPS — là où le repère s’arrête |
 | 🧬 | 🧬 LA BIOMATRICE | et du Chaos naissent les Étoiles |
 | ⚗️ | ⚗️ LE CORTISOL | pourquoi un dosage isolé ne suffit pas |
 | 🩹 | 🩹 ATTEINTES PSYCHOSOMATIQUES | ce que la violence fait au corps |
 | 🌡️ | 🌡️ ÉTATS DU VIVANT | matière · psyché · ConScience |
 | 🌀 | 🌀 TOPOLOGIE DU VIVANT | de la sensation à la TransMission |
-|  | '🌐 REPÈRES ASTROGLOBE'!A1 |  |
+| 🌐 | 🌐 REPÈRES ASTROGLOBE | une référence commune |
 | ✦ 🌐 ASTROGLOBE & CULTURE — les couches de lecture |
 | 🌐 | 🌐 13 MODES ASTROGLOBE | l’architecture de la sphère armillaire |
 | 🌐 | 🌐 REPÈRES ASTROGLOBE | une référence commune |
@@ -299,12 +299,12 @@ La bande que la Charte de Communication et l’Initiation portent en tête : on 
 | 🔤 | 🔤 CODE DU LANGAGE VIVANT | Logos · Verbe · ADN · alchimie du mot |
 | 🔮 | 🔮 ARCHIVES ANALOGIQUES | Voynich · Linéaire A · mythes · garde-fous |
 | ☯️ | ☯️ ANDROGYNIE SOCIALE | autonome & attachant |
-|  | '🕸️ LE NŒUD DE LA TOILE'!A1 |  |
+| 🕸️ | 🕸️ LE NŒUD DE LA TOILE | le mariage des champs de forces · l’Union du TouT |
 | ✦ 🕸 LE RÉSEAU — ce qui relie tout |
 | 🕸 | 🕸 LE GRAPHE DES RELATIONS | 183 relations C1⚡️→C13🌟 · moteur IA · Ouroboros |
 | 🕸️ | 🕸️ LE NŒUD DE LA TOILE | le mariage des champs de forces · l’Union du TouT |
 | ⟁ | ⟁ LA CHARTE MATHÉMATIQUE | la langue qui se vérifie : une constante, huit zones, trois instruments |
-|  | '🔺 LES TROUPLES'!A1 |  |
+| 🔺 | 🔺 LES TROUPLES | une pression, deux issues |
 | ✦ 🎛️ LE REPÈRE & LES POTARDS |
 | 🎛️ | 🎛️ LES POTARDS | 36 biais, de −4 à +4 |
 | 🔺 | 🔺 LES TROUPLES | une pression, deux issues |
@@ -312,7 +312,7 @@ La bande que la Charte de Communication et l’Initiation portent en tête : on 
 | 🗂️ | 🗂️ LES NOMS | un fait, six langues |
 | 🎬 | 🎬 LA TRAVERSÉE | sept états d’un même repère |
 | 🩸⟷👹 | 🩸⟷👹 LES BIAIS EN MIROIR | les 64 biais en miroir, les 26 axes et leurs vertus, les définitions (fiche V004) |
-|  | '🎼 LE DOUBLE-DIAMANT'!A1 |  |
+| 🎼 | 🎼 LE DOUBLE-DIAMANT | neuf Muses pour huit degrés |
 | ✦ 🎼 LES PLANCHES |
 | ☀️ | ☀️ FOLIE · MAGIE | la polarité des huit Plans |
 | 🎼 | 🎼 LE DOUBLE-DIAMANT | neuf Muses pour huit degrés |
@@ -320,7 +320,7 @@ La bande que la Charte de Communication et l’Initiation portent en tête : on 
 | ⚗️ | ⚗️ LES HUIT NIVEAUX | polarité entropique et négentropique |
 | 📐 | 📐 TRIVIUM & QUADRIVIUM | complétés & transmutés |
 | 🦋 | 🦋 TRANSMUTATION GÉOMÉTRIQUE | la même géométrie, fermée ou ouverte |
-|  | '⚡️ LES 13 CHAMPS DE LA TABLE'!A1 |  |
+| ⚡️ | ⚡️ LES 13 CHAMPS DE LA TABLE | du choc à la vertu |
 | ✦ 🌟 LA QUINTESSENCE, LE RÉEL & LA CAGE |
 | 🌟 | 🌟 LA TABLE DIVINE | 13 Champs × 8 Plans · la RéUnion de la QuinteSSence |
 | ⚡️ | ⚡️ LES 13 CHAMPS DE LA TABLE | du choc à la vertu |
@@ -1114,20 +1114,20 @@ Une même phase lue à trois résolutions : Moi · Nous · Monde — 13 phases a
 | ✦ LE CONTRÔLE D’INTÉGRITÉ |
 | Expression formelle : Σ(n=1→13) 3×3×n = 819 entrées matricielles · extension Maturation (C7) : +8 entrées matricielles et +1 conséquence, comptées dans le contrôle |
 | Champ n | Attendu matrice 9n | Réel matrice | Attendu conséquences n | Réel conséquences | Formule courte | Écart matrice | Écart conséquences | Statut |  |  |  |  |  |  |
-| 1 | =9*A23 | =COUNTIFS($A$46:$A$977,A23,$E$46:$E$977,"Matrice") | 1 | =COUNTIFS($A$46:$A$977,A23,$E$46:$E$977,"Conséquence") | 1 | =C23-B23 | =E23-D23 | =IF(AND(G23=0,H23=0,F23=1),"OK","À CORRIGER") |  |  |  |  |  |  |
-| 2 | =9*A24 | =COUNTIFS($A$46:$A$977,A24,$E$46:$E$977,"Matrice") | 2 | =COUNTIFS($A$46:$A$977,A24,$E$46:$E$977,"Conséquence") | 1 | =C24-B24 | =E24-D24 | =IF(AND(G24=0,H24=0,F24=1),"OK","À CORRIGER") |  |  |  |  |  |  |
-| 3 | =9*A25 | =COUNTIFS($A$46:$A$977,A25,$E$46:$E$977,"Matrice") | 3 | =COUNTIFS($A$46:$A$977,A25,$E$46:$E$977,"Conséquence") | 1 | =C25-B25 | =E25-D25 | =IF(AND(G25=0,H25=0,F25=1),"OK","À CORRIGER") |  |  |  |  |  |  |
-| 4 | =9*A26 | =COUNTIFS($A$46:$A$977,A26,$E$46:$E$977,"Matrice") | 4 | =COUNTIFS($A$46:$A$977,A26,$E$46:$E$977,"Conséquence") | 1 | =C26-B26 | =E26-D26 | =IF(AND(G26=0,H26=0,F26=1),"OK","À CORRIGER") |  |  |  |  |  |  |
-| 5 | =9*A27 | =COUNTIFS($A$46:$A$977,A27,$E$46:$E$977,"Matrice") | 5 | =COUNTIFS($A$46:$A$977,A27,$E$46:$E$977,"Conséquence") | 1 | =C27-B27 | =E27-D27 | =IF(AND(G27=0,H27=0,F27=1),"OK","À CORRIGER") |  |  |  |  |  |  |
-| 6 | =9*A28 | =COUNTIFS($A$46:$A$977,A28,$E$46:$E$977,"Matrice") | 6 | =COUNTIFS($A$46:$A$977,A28,$E$46:$E$977,"Conséquence") | 1 | =C28-B28 | =E28-D28 | =IF(AND(G28=0,H28=0,F28=1),"OK","À CORRIGER") |  |  |  |  |  |  |
-| 7 | =9*A29+8 | =COUNTIFS($A$46:$A$977,A29,$E$46:$E$977,"Matrice") | 8 | =COUNTIFS($A$46:$A$977,A29,$E$46:$E$977,"Conséquence") | 1 | =C29-B29 | =E29-D29 | =IF(AND(G29=0,H29=0,F29=1),"OK","À CORRIGER") |  |  |  |  |  |  |
-| 8 | =9*A30 | =COUNTIFS($A$46:$A$977,A30,$E$46:$E$977,"Matrice") | 8 | =COUNTIFS($A$46:$A$977,A30,$E$46:$E$977,"Conséquence") | 1 | =C30-B30 | =E30-D30 | =IF(AND(G30=0,H30=0,F30=1),"OK","À CORRIGER") |  |  |  |  |  |  |
-| 9 | =9*A31 | =COUNTIFS($A$46:$A$977,A31,$E$46:$E$977,"Matrice") | 9 | =COUNTIFS($A$46:$A$977,A31,$E$46:$E$977,"Conséquence") | 1 | =C31-B31 | =E31-D31 | =IF(AND(G31=0,H31=0,F31=1),"OK","À CORRIGER") |  |  |  |  |  |  |
-| 10 | =9*A32 | =COUNTIFS($A$46:$A$977,A32,$E$46:$E$977,"Matrice") | 10 | =COUNTIFS($A$46:$A$977,A32,$E$46:$E$977,"Conséquence") | 1 | =C32-B32 | =E32-D32 | =IF(AND(G32=0,H32=0,F32=1),"OK","À CORRIGER") |  |  |  |  |  |  |
-| 11 | =9*A33 | =COUNTIFS($A$46:$A$977,A33,$E$46:$E$977,"Matrice") | 11 | =COUNTIFS($A$46:$A$977,A33,$E$46:$E$977,"Conséquence") | 1 | =C33-B33 | =E33-D33 | =IF(AND(G33=0,H33=0,F33=1),"OK","À CORRIGER") |  |  |  |  |  |  |
-| 12 | =9*A34 | =COUNTIFS($A$46:$A$977,A34,$E$46:$E$977,"Matrice") | 12 | =COUNTIFS($A$46:$A$977,A34,$E$46:$E$977,"Conséquence") | 1 | =C34-B34 | =E34-D34 | =IF(AND(G34=0,H34=0,F34=1),"OK","À CORRIGER") |  |  |  |  |  |  |
-| 13 | =9*A35 | =COUNTIFS($A$46:$A$977,A35,$E$46:$E$977,"Matrice") | 13 | =COUNTIFS($A$46:$A$977,A35,$E$46:$E$977,"Conséquence") | 1 | =C35-B35 | =E35-D35 | =IF(AND(G35=0,H35=0,F35=1),"OK","À CORRIGER") |  |  |  |  |  |  |
-| TOTAL | =SUM(B23:B35) | =SUM(C23:C35) | =SUM(D23:D35) | =SUM(E23:E35) | =SUM(F23:F35) | =C37-B37 | =E37-D37 | =IF(AND(G37=0,H37=0,F37=13),"OK","À CORRIGER") |  |  |  |  |  |  |
+| 1 | 9 | 9 | 1 | 1 | 1 | 0 | 0 | OK |  |  |  |  |  |  |
+| 2 | 18 | 18 | 2 | 2 | 1 | 0 | 0 | OK |  |  |  |  |  |  |
+| 3 | 27 | 27 | 3 | 3 | 1 | 0 | 0 | OK |  |  |  |  |  |  |
+| 4 | 36 | 36 | 4 | 4 | 1 | 0 | 0 | OK |  |  |  |  |  |  |
+| 5 | 45 | 45 | 5 | 5 | 1 | 0 | 0 | OK |  |  |  |  |  |  |
+| 6 | 54 | 54 | 6 | 6 | 1 | 0 | 0 | OK |  |  |  |  |  |  |
+| 7 | 71 | 71 | 8 | 8 | 1 | 0 | 0 | OK |  |  |  |  |  |  |
+| 8 | 72 | 72 | 8 | 8 | 1 | 0 | 0 | OK |  |  |  |  |  |  |
+| 9 | 81 | 81 | 9 | 9 | 1 | 0 | 0 | OK |  |  |  |  |  |  |
+| 10 | 90 | 90 | 10 | 10 | 1 | 0 | 0 | OK |  |  |  |  |  |  |
+| 11 | 99 | 99 | 11 | 11 | 1 | 0 | 0 | OK |  |  |  |  |  |  |
+| 12 | 108 | 108 | 12 | 12 | 1 | 0 | 0 | OK |  |  |  |  |  |  |
+| 13 | 117 | 117 | 13 | 13 | 1 | 0 | 0 | OK |  |  |  |  |  |  |
+| TOTAL | 827 | 827 | 92 | 92 | 13 | 0 | 0 | OK |  |  |  |  |  |  |
 | MODULE TRANSVERSAL | ☯️ AndroGynie Sociale |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | STATUT | Hors 819 — filtre de lecture transversal |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | COMPTAGE | Noyau historique : 819 entrées + 91 conséquences + 13 formules ; extension Maturation : +8 entrées et +1 conséquence |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -2394,17 +2394,17 @@ Mémoire d'InCorporation · Consentement physiologique · PsychaTrice · Dissoci
 | Pôle | Autonomie : rapport à soi | Interdépendance : rapport à l’autre |
 |---|---|---|
 | Proposition aMi issue des échanges du 19 septembre 2026. |
-| ='🫂 SOI ET AUTRE'!A6&" · "&'🫂 SOI ET AUTRE'!B6 | ='🫂 SOI ET AUTRE'!F6 | ='🫂 SOI ET AUTRE'!I6 |
-| ='🫂 SOI ET AUTRE'!A7&" · "&'🫂 SOI ET AUTRE'!B7 | ='🫂 SOI ET AUTRE'!F7 | ='🫂 SOI ET AUTRE'!I7 |
-| ='🫂 SOI ET AUTRE'!A8&" · "&'🫂 SOI ET AUTRE'!B8 | ='🫂 SOI ET AUTRE'!F8 | ='🫂 SOI ET AUTRE'!I8 |
-| ='🫂 SOI ET AUTRE'!A9&" · "&'🫂 SOI ET AUTRE'!B9 | ='🫂 SOI ET AUTRE'!F9 | ='🫂 SOI ET AUTRE'!I9 |
-| ='🫂 SOI ET AUTRE'!A10&" · "&'🫂 SOI ET AUTRE'!B10 | ='🫂 SOI ET AUTRE'!F10 | ='🫂 SOI ET AUTRE'!I10 |
-| ='🫂 SOI ET AUTRE'!A11&" · "&'🫂 SOI ET AUTRE'!B11 | ='🫂 SOI ET AUTRE'!F11 | ='🫂 SOI ET AUTRE'!I11 |
-| ='🫂 SOI ET AUTRE'!A12&" · "&'🫂 SOI ET AUTRE'!B12 | ='🫂 SOI ET AUTRE'!F12 | ='🫂 SOI ET AUTRE'!I12 |
-| ='🫂 SOI ET AUTRE'!A13&" · "&'🫂 SOI ET AUTRE'!B13 | ='🫂 SOI ET AUTRE'!F13 | ='🫂 SOI ET AUTRE'!I13 |
-| ='🫂 SOI ET AUTRE'!A14&" · "&'🫂 SOI ET AUTRE'!B14 | ='🫂 SOI ET AUTRE'!F14 | ='🫂 SOI ET AUTRE'!I14 |
-| ='🫂 SOI ET AUTRE'!A15&" · "&'🫂 SOI ET AUTRE'!B15 | ='🫂 SOI ET AUTRE'!F15 | ='🫂 SOI ET AUTRE'!I15 |
-| ='🫂 SOI ET AUTRE'!A16&" · "&'🫂 SOI ET AUTRE'!B16 | ='🫂 SOI ET AUTRE'!F16 | ='🫂 SOI ET AUTRE'!I16 |
+| Y- · Moi | Discerner ce que je pense, ressens et choisis ; m’accorder un espace intérieur. | Exprimer mon besoin de retrait et convenir d’une reprise du dialogue. |
+| Y+ · Toi | Reconnaître mes besoins et mes choix sans m’effacer dans le lien. | M’attacher, donner et recevoir en laissant chacun exister séparément. |
+| X- · Dégoût | Identifier mes limites et ce que je souhaite accepter, refuser ou réparer. | Respecter les limites de chacun et chercher un accord sans dévaloriser l’autre. |
+| X+ · Courage | Reconnaître ma colère et garder une marge de choix dans mes actes. | Exprimer un désaccord, protéger et agir ensemble sans imposer ni violenter. |
+| Z- · Peine | Accueillir ma peine et reconnaître les soutiens dont j’ai besoin. | Demander ou offrir une présence ajustée, sans exiger que l’autre efface le chagrin. |
+| Z+ · Joie | Goûter ma joie en respectant mon rythme, mes limites et mes engagements. | Partager le plaisir en accueillant aussi une humeur différente de la mienne. |
+| H- · Équanimité | Choisir le repos ou l’action en fonction de mes besoins et de la situation. | Construire un rythme commun qui laisse à chacun du calme et de l’espace. |
+| H+ · Résilience | Reconnaître mes ressources et choisir une reprise à mon rythme. | Demander et proposer de l’aide, répartir les efforts et ajuster les attentes ensemble. |
+| T- · Trauma | Identifier ce qui soutient ma sécurité et mon pouvoir de choix, avec appui si nécessaire. | Choisir des appuis fiables, rendre les limites explicites et préserver le droit de refuser. |
+| T+ · Transcendance | Distinguer mon expérience, mon interprétation et ce que je peux établir. | Partager ma perception sans l’imposer, écouter celle de l’autre et examiner les faits ensemble. |
+| O · Étonnement | Tolérer de ne pas savoir et examiner mes premières interprétations. | Questionner, écouter et vérifier notre compréhension réciproque. |
 
 🧬 Le Corps là où le repère s’arrête 5 feuilles
 🧬 LA BIOMATRICE et du Chaos naissent les Étoiles 13 lignes · 7 colonnes
