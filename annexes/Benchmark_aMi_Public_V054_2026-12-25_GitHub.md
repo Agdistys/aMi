@@ -1,7 +1,7 @@
 # 📊 BenchMark · Étude Comparative — Version Texte pour la lecture et les IA
 
-Source : Benchmark_aMi_Public_V053_2026-12-23_GitHub.html · SHA-256 5d2012651af1401c69885c8c8774fc9658985df12599458f9d1523818d94e959
-Version V052 · 23/12/2026 · En ligne : https://ami.agdistys.fr/ami-benchmark/ · Version texte : https://ami.agdistys.fr/ami-benchmark/texte.md
+Source : Benchmark_aMi_Public_V054_2026-12-25_GitHub.html · SHA-256 923870e722e9c49955a9adbc815b91adcd91fddb5ea07577594607775d193653
+Version V054 · 25/12/2026 · En ligne : https://ami.agdistys.fr/ami-benchmark/ · Version texte : https://ami.agdistys.fr/ami-benchmark/texte.md
 « Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »
 Ce fichier contient le texte éditorial de la page (titres, paragraphes, tableaux, fiches, onglets et chapitres repliés compris), sans scripts, styles ni images. Les widgets interactifs n’y fonctionnent pas : leurs textes et données éditoriales sont repris quand ils existent dans la page.
 Protocole de ConScience aMi · Agdistys · Diane Serant · Licence CC BY-SA 4.0 · https://agdistys.fr
@@ -1236,7 +1236,7 @@ Chaque prédiction est scellée avant l’observation, au Registre des Préenreg
 ▲
 Chaque registre est défini dans la Charte de Communication
 — avec ce que son niveau n’autorise pas.
-Le Sommaire3 parties · 44 entrées
+Le Sommaire3 parties · 46 entrées
 Entrer dans l’Étude
 - ⚓️ La Règle d’Or – L’Esprit Critique 🔱
 - Ce que ce Modèle fait
@@ -1266,6 +1266,8 @@ II · Comparer les Domaines
 - II.12 · 🩺 La Sémiologie face aux Classifications
 - II.13 · 📚 Les Synthèses Élémentaires
 - II.14 · 🔄 Le DARVO & aMi
+- II.15 · 🩸 Les Mots du Tort
+- II.16 · 🎭 Les 8 Paires, les Grâces & le Repère
 III · Pratiquer, Vérifier & Approfondir
 - III.1 · 🧭 Les Outils & Parcours Actuels
 - III.2 · Les Applications
@@ -1286,7 +1288,7 @@ III · Pratiquer, Vérifier & Approfondir
 - III.17 · 🕸️ La Science Formelle du Lien
 - III.18 · 🕸️ La Toile des Spiritualités
 −100%+
-• Le Sommaire de l’ÉtudeOuverture + 3 parties · 44 entrées
+• Le Sommaire de l’ÉtudeOuverture + 3 parties · 46 entrées
 OuvertureEntrer dans l’Étude4
 - ⚓️ La Règle d’Or – L’Esprit Critique 🔱
 - Ce que ce Modèle fait
@@ -1316,6 +1318,8 @@ IIComparer les Domaines14
 - II.12 · 🩺 La Sémiologie face aux Classifications
 - II.13 · 📚 Les Synthèses Élémentaires
 - II.14 · 🔄 Le DARVO & aMi
+- II.15 · 🩸 Les Mots du Tort
+- II.16 · 🎭 Les 8 Paires, les Grâces & le Repère
 IIIPratiquer, Vérifier & Approfondir18
 - III.1 · 🧭 Les Outils & Parcours Actuels
 - III.2 · Les Applications
@@ -2359,6 +2363,57 @@ Jennifer Freyd a nommé en 1997 le geste de l’auteur qui, confronté, nie, att
 - Le vide appliqué au DARVO : quand le témoin ne peut rien coter (Ø), le score DARVO de la victime reste-t-il prédictif ? Le DARVO ne peut pas poser cette question seul.
 
 En une phrase (formulation de cette étude) : le DARVO a la preuve ; aMi a l’étendue. Leur convergence est préenregistrée (PRÉ-033) ; le Profilage applique déjà les deux lectures.
+
+## II.15 🩸 Les Mots du Tort · Agression, Attaque, V%lence & Méchanceté
+
+Les définitions établies nouent ensemble l’acte, son effet et l’intention. L’OMS définit la violence par l’usage intentionnel de la force ou du pouvoir (OMS, Rapport mondial sur la violence et la santé, 2002). La psychologie sociale définit l’agression par l’intention immédiate de nuire (Anderson & Bushman, 2002). Le Code pénal réprime les violences « quelle que soit leur nature, y compris s’il s’agit de violences psychologiques » (Code pénal, art. 222-14-3) et définit la préméditation comme « le dessein formé avant l’action » (Code pénal, art. 132-72). aMi sépare ce qu’elles nouent : quatre mots, quatre axes.
+
+| Critère | OMS · 2002 | Psychologie sociale | Droit pénal français | aMi · les Quatre Mots |
+| --- | --- | --- | --- | --- |
+| Ce qui définit | L’intention d’user de la force ou du pouvoir, et ses effets : blessure, dommage psychologique, maldéveloppement, privation | L’intention immédiate de nuire ; la violence est l’agression qui vise un dommage extrême | L’acte et sa nature, physique ou psychologique, et ses suites | 🩸 l’Agression par laConséquence· 💥 l’Attaque par l’Action· ⚖️ la V%lence par l’Éthique(le Coût du Non) · 👹 la Méchanceté par l’Intention |
+| L’intention | Requise pour qu’il y ait violence ; l’intention d’user de la force ne suppose pas celle de nuire | Requise : un dommage accidentel n’est pas une agression | Violences volontaires et atteintes involontaires sont distinguées ; la préméditation aggrave | L’absence d’intention n’efface pas la V%lence ; l’intention définit la Méchanceté, et l’aggrave |
+| L’absence d’acte | La privation et la négligence font partie des formes de violence | L’ostracisme et le silence blessent sans coup ni insulte (Williams, 2007) | Certaines omissions sont réprimées | 🏃 la Fuite est une forme de l’Agression : se retirer quand on était engagé, abandonner, punir par le silence |
+| L’usage | Épidémiologie, prévention | Recherche expérimentale, questionnaires validés | Qualification, peine | Lecture d’une scène, geste par geste, et la calibration des lecteurs |
+
+### Ce qui se rejoint
+
+- Le pouvoir, pas seulement la force.L’OMS inclut le pouvoir et la privation ; aMi lit la V%lence au Coût du Non, qui naît du pouvoir.
+- Le psychique compte.Le droit français reconnaît les violences psychologiques ; aMi met la psyché, le lien et le sens dans l’intégrité atteinte.
+- Le retrait peut blesser.La recherche sur l’ostracisme montre qu’être ignoré menace des besoins fondamentaux ; aMi en fait la Fuite, une agression sans attaque.
+
+### Ce que chacun a, et pas l’autre
+
+- Les définitions établies apportentdes critères opérationnels, des instruments validés et une jurisprudence.
+- aMi apportedes axes séparés : on peut coder une conséquence sans attaque (la Fuite), une attaque sans intention visible, et une intention sans passage à l’acte. Partir de la Conséquence protège la personne atteinte de l’argument « il ne voulait pas ».
+
+### Ce qui diverge
+
+- L’intention.L’OMS et la psychologie sociale la requièrent pour parler de violence ou d’agression ; aMi ne la requiert que pour la Méchanceté.
+- Le seuil.La psychologie sociale réserve « violence » au dommage extrême ; aMi parle de V%lence dès que le Coût du Non augmente.
+
+### Deux épreuves préenregistrables
+
+- La calibration attaque · fuite · défense: deux lecteurs indépendants codent les mêmes extraits anonymisés ; on mesure leur accord par un kappa.
+- Le gain des axes séparés: l’accord entre lecteurs est-il plus haut quand la Conséquence et l’Action se codent à part, que lorsqu’on code un seul « agression » ?
+
+En une phrase(formulation de cette étude) :les institutions lient la violence à l’intention ; aMi la lie au Coût du Non, et garde l’intention pour la Méchanceté.
+
+## II.16 🎭 Les 8 Paires, les Grâces Croisées & le Repère Dynamique
+
+Trois outils du corpus : les 8 Paires (chaque dynamique a un pôle consenti, le Respect, et un pôle de V%lence, séparés par le Seuil du Non), les 28 Grâces Croisées (huit postures, leurs croisements, et un retour vécu) et le Repère Dynamique (le Geste croisé avec le Motif).
+
+| Outil aMi | Équivalent établi | Ce qui se rejoint | Ce qu’aMi ajoute | Ce qui manque encore |
+| --- | --- | --- | --- | --- |
+| 🎭 Les 8 Paires | Le contrôle coercitif : intimidation, isolement, contrôle (Stark, 2007 ; Stark & Hester, 2019) · les Quatre Cavaliers : critique, mépris, attitude défensive, mur de silence (Gottman ; Carrère et al., 2000) · l’ostracisme (Williams, 2007) | ⛓️ Contrôle & Isolement rejoint le contrôle coercitif ; 🧱 Stonewalling rejoint le mur de silence ; 🤡 Dévalorisation rejoint le mépris ; 📦 Accaparement & Rejet rejoint l’ostracisme | Pour chaque V%lence, sa forme consentie et le Seuil du Non qui les sépare : la même dynamique peut être un jeu ou une emprise | L’accord entre lecteurs n’est pas encore mesuré |
+| 🙏 Les 28 Grâces Croisées | La théorie de l’autodétermination : autonomie, compétence, appartenance (Ryan & Deci, 2000) | Laisser choisir rejoint l’autonomie ; Faire place, l’appartenance ; Reconnaître et Laisser apprendre, la compétence | Huit postures au lieu de trois besoins, leurs 28 croisements, quatre rôles (reçue · offerte · que je m’accorde · souhaitée) et un retour vécu (Pleinement · Partiellement · Pas ressentie · Pas encore vécu) | Pas de questionnaire validé |
+| 🧭 Le Repère Dynamique | L’agression réactive et proactive (Dodge & Coie, 1987 ; Raine et al., 2006) | Le motif compte : l’agression réactive (répondre à une menace ou une provocation) approche le Compensé ; l’agression proactive (planifiée, pour obtenir) approche le Choisi | Le Geste (Respect · Neutre / Conflit · Violence) croisé avec le Motif (Choisi · Compensé · Addictif) : 9 croisements ; l’Addictif, que le couple réactif / proactif n’a pas ; un départ aligné d’où l’on voit ce qui désaxe | La recherche débat encore si réactif et proactif sont deux types distincts ; le Repère n’a pas encore d’épreuve |
+
+### Ce qui diverge
+
+- Le consentement.Les modèles établis décrivent l’emprise ; les 8 Paires décrivent aussi la même dynamique quand elle est consentie, et le seuil qui fait basculer de l’une à l’autre.
+- Le soin.La théorie de l’autodétermination nomme des besoins ; les Grâces nomment des gestes offerts à l’autre, et vérifient qu’ils ont été reçus.
+
+En une phrase(formulation de cette étude) :les modèles établis décrivent la violence et les besoins ; aMi les met en paires, avec le seuil entre elles et le geste qui répare.
 
 ↑ Revenir au sommaire
 PARTIE IIIPratiquer, Vérifier & ApprofondirLes outils, leurs résultats, les épreuves et les références.
