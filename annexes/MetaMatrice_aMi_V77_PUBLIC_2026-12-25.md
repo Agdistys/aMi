@@ -1,7 +1,7 @@
 # 🪆 La MétaMatrice — Version Texte pour la lecture et les IA
 
 Source : bloc #ami-metamatrice de la MétaMatrice, tiré du classeur MetaMatrice_aMi_V71_PUBLIC_2026-12-07.xlsx (complété le 07/12/2026 par la feuille 🧿 L’OCTAVE DE LA RENCONTRE ; classeur V76 du 25/12/2026 refait depuis cette page, 115 feuilles), et de la page V72 du 14/12/2026, qui y ajoute ✨ Les Matrices d’Or et ☀️ La Table d’Or en cinq Épaisseurs (empreinte : celle de la page, ligne suivante)
-Page : MetaMatrice_aMi_V76_PUBLIC_2026-12-25.html · SHA-256 c9a245f3eaada78d5d52887fd1e5a9395b76825a5885af88ea0abdb2d652ac73 · Version V72 (page) · classeur V71 · 14/12/2026 · En ligne : https://ami.agdistys.fr/ami-metamatrice/ · Version texte : https://ami.agdistys.fr/ami-metamatrice/texte.md
+Page : MetaMatrice_aMi_V77_PUBLIC_2026-12-25.html · SHA-256 6ab4b9b865211394ebceaf4aae2c6fdda8f3921038a93d480474d11840ff1553 · Version V72 (page) · classeur V71 · 14/12/2026 · En ligne : https://ami.agdistys.fr/ami-metamatrice/ · Version texte : https://ami.agdistys.fr/ami-metamatrice/texte.md
 « Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »
 Ce fichier contient le texte éditorial du volume (titres, paragraphes, tableaux, fiches), sans scripts, styles ni images. Les widgets interactifs n’y fonctionnent pas : leurs textes et données éditoriales sont repris quand ils existent dans la page.
 Protocole de ConScience aMi · Agdistys · Diane Serant · Licence CC BY-SA 4.0 · https://agdistys.fr
@@ -10,20 +10,20 @@ Protocole de ConScience aMi · Agdistys · Diane Serant · Licence CC BY-SA 4.0 
 Protocole de ConScience aMi
 
 # La MétaMatrice
-· Wikipédia du Vivant · 110 feuilles ·
+· Wikipédia du Vivant · 115 feuilles ·
 le tout — la table entière, tous registres
-⬇︎ Le classeur Excel 110 feuilles · 1,2 Mo 🔱 L’Initiation 🔮 L’AstroGlobe 📄 Version Texte
+⬇︎ Le classeur Excel 115 feuilles · 1,2 Mo 🔱 L’Initiation 🔮 L’AstroGlobe 📄 Version Texte
 ◈ Ce n’est pas un Texte, c’est une Base. Chaque feuille est une entrée par une porte différente — par le Champ, par le Plan, par le Règne, par le corps, par la culture. Rien n’est dit deux fois : c’est dit d’un autre côté.
 ◈ Comment s’en Servir. Tape un mot dans la barre : la recherche traverse toutes les lignes de toutes les feuilles à la fois, et te rend la liste des feuilles qui en parlent — cliquable. Sinon, déplie la famille, puis la feuille qui t’intéresse. Tout est replié au départ pour que la carte reste lisible.
 ✕
-110 feuilles · tout replié
+115 feuilles · tout replié
 🌌 Le Portail ce qui dit comment lire 8 feuilles
 📖 GUIDE DE LECTURE comment lire la MétaMatrice : emojis, formule, registres, couches 16 lignes · 2 colonnes
 Navigation · Charte Emoji · Formule C=ΔI/ΔE · 4 Couches · Registres ⚙️🌀🕸️ · Consentement · Usage éthique
 
 | RUBRIQUE | LECTURE |
 |---|---|
-| STRUCTURE | 110 feuilles en douze familles (+ 3 feuilles de fabrication : 📒 Journal V43, ❓ Ouvert, 🗄️ Historique V42) : le Portail · les 13 Champs · les Plans & les Règnes · Diagnostic & Lien · le Corps · AstroGlobe & Culture · le Réseau · le Repère & les Potards · les Planches · la QuinteSSence, le Réel & la Cage · les Sources Uniques (V34) · la Théorie du Tout (V47). |
+| STRUCTURE | 115 feuilles en douze familles : le Portail · les 13 Champs · les Plans & les Règnes · Diagnostic & Lien · le Corps · AstroGlobe & Culture · le Réseau · le Repère & les Potards · les Planches · la QuinteSSence, le Réel & la Cage · les Sources Uniques (V34) · la Théorie du Tout (V47). |
 | CHARTE EMOJI CHAMPS | C1 ⚡ La Vibration · C2 🫂 Le Flux · C3 🧠 La Structure · C4 🌳 La Direction · C5 👑 La Souveraineté · C6 ⚖ La Juste Mesure · C7 📜 La Trace · C8 🌈 Le Spectre · C9 ꩜ Le Temps · C10 💍 L'Alliance · C11 🥚 L'Offrande · C12 🪞 Le Miroir · C13 🌟 L'Absolu |
 | CHARTE EMOJI PLANS | P1 DO 🌿 Le Corps · La Présence · P2 RÉ 🧭 Le Lien · La Réflexion · P3 MI 💧 L’Empathie · La Résonance · P4 FA 💛 La Bravoure · La Détermination · P5 SOL 🪨 Le Savoir · Le Pouvoir · P6 LA 🐲 La Sagesse · L’Humilité · P7 SI ☀️ L’Amour · L’Intégration · P8 ∞ ⛲ Le Génie · La MétaMorphose |
 | FORMULE FONDAMENTALE | C = ΔI / ΔE · Conscience = Ressentir + Voir + Comprendre + Ajuster · le Risque Structurel (RS) = la Gravité (G) + l’Asymétrie (Asy) + la Temporalité (Temp) + la Distorsion (Dist) − la Réparation (Rép) − l’Intégration (Intg) |
