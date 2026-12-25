@@ -1,5 +1,13 @@
 [
   {
+    "id": "https://www.agdistys.fr/l/meditaction/",
+    "url": "https://www.agdistys.fr/l/meditaction/",
+    "title": "La Médit'Action",
+    "date": "2026-12-24",
+    "category": "Article",
+    "description": "Lire cet article sur Agdistys."
+  },
+  {
     "id": "https://www.agdistys.fr/l/engagement-se-rencontrer-sans-se-perdre/",
     "url": "https://www.agdistys.fr/l/engagement-se-rencontrer-sans-se-perdre/",
     "title": "S'Engager : Se Rencontrer sans Se Perdre",
@@ -140,14 +148,6 @@
     "url": "https://www.agdistys.fr/l/cyberviolence/",
     "title": "CyberViolence & CyberSécurité",
     "date": "2026-09-24",
-    "category": "Article",
-    "description": "Lire cet article sur Agdistys."
-  },
-  {
-    "id": "https://www.agdistys.fr/l/lexique/",
-    "url": "https://www.agdistys.fr/l/lexique/",
-    "title": "Lexique",
-    "date": "2026-08-04",
     "category": "Article",
     "description": "Lire cet article sur Agdistys."
   },
@@ -852,6 +852,14 @@
     "url": "https://www.agdistys.fr/l/lobbying/",
     "title": "Le Lobbying",
     "date": "2021-01-01",
+    "category": "Article",
+    "description": "Lire cet article sur Agdistys."
+  },
+  {
+    "id": "https://www.agdistys.fr/l/lexique/",
+    "url": "https://www.agdistys.fr/l/lexique/",
+    "title": "Lexique",
+    "date": "2026-08-04",
     "category": "Article",
     "description": "Lire cet article sur Agdistys."
   },

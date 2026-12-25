@@ -386,7 +386,7 @@
     },
     "https://www.agdistys.fr/ami-souvenir/": {
       "revision": 0,
-      "title": "5.1 • Souvenir - Graine Mémorielle",
+      "title": "ami-souvenir",
       "active": true,
       "fingerprint": "2368555c78899363e76329a5d691f296f0decb167b8bb1b1a067ab043b03d3be",
       "checked_at": "2026-12-24T21:11:52+00:00"
@@ -507,33 +507,51 @@
     },
     "https://www.agdistys.fr/bons-plans/": {
       "revision": 0,
-      "title": "bons-plans",
-      "active": true
+      "title": "Bons Plans :: agdistys",
+      "active": true,
+      "fingerprint": "ec2dfee6f5f531d48475953e37b229456a914bc52e72dbf4d0cc1355e54de94d",
+      "fingerprint_mode": "text-v1",
+      "checked_at": "2026-12-25T01:26:56+00:00"
     },
     "https://www.agdistys.fr/charte-de-communication/": {
       "revision": 0,
       "title": "Charte de Communication",
-      "active": true
+      "active": true,
+      "fingerprint": "a2c7dd4799751e5610e835a742455b8ae5ad405372a9e631a935d2ee0a571ab8",
+      "fingerprint_mode": "text-v1",
+      "checked_at": "2026-12-25T01:26:56+00:00"
     },
     "https://www.agdistys.fr/charte-universelle-du-vivant-conscient/": {
       "revision": 0,
       "title": "Charte du Vivant",
-      "active": true
+      "active": true,
+      "fingerprint": "de9c533da08c6297fab0b3a29f09fd0f483679eda06a1271507b117d4e52a9d3",
+      "fingerprint_mode": "text-v1",
+      "checked_at": "2026-12-25T01:26:56+00:00"
     },
     "https://www.agdistys.fr/code-peinal/": {
       "revision": 0,
       "title": "⚖️ Code Peinal",
-      "active": true
+      "active": true,
+      "fingerprint": "aab616e7d6076d6fec4ef67236b8aba606b9fc82bb19e6738ce55b66f41ad5a2",
+      "fingerprint_mode": "text-v1",
+      "checked_at": "2026-12-25T01:26:56+00:00"
     },
     "https://www.agdistys.fr/code-source/": {
       "revision": 0,
       "title": "Code Source",
-      "active": true
+      "active": true,
+      "fingerprint": "39cf9c8272b416e7fac58130354c4dc451bc3d0e05f92621d3579738b0166205",
+      "fingerprint_mode": "text-v1",
+      "checked_at": "2026-12-25T01:26:56+00:00"
     },
     "https://www.agdistys.fr/commandements/": {
       "revision": 0,
       "title": "Commandements",
-      "active": true
+      "active": true,
+      "fingerprint": "0dbd934d3178c5f70cb679b3a77ec788b2151cb4b1a970d68e1298f861e4b55a",
+      "fingerprint_mode": "text-v1",
+      "checked_at": "2026-12-25T01:26:56+00:00"
     },
     "https://www.agdistys.fr/confluence/": {
       "revision": 0,
@@ -542,68 +560,107 @@
     },
     "https://www.agdistys.fr/conscience-quantique/": {
       "revision": 0,
-      "title": "conscience-quantique",
-      "active": true
+      "title": "Le Déni ou La Vie",
+      "active": true,
+      "fingerprint": "ede169e0565269745675176d03b3e801cf4219f9abce394ad3b3e130296fa85f",
+      "fingerprint_mode": "text-v1",
+      "checked_at": "2026-12-25T01:26:56+00:00"
     },
     "https://www.agdistys.fr/contact/": {
       "revision": 0,
       "title": "Contact",
-      "active": true
+      "active": true,
+      "fingerprint": "25b4d991cbf836a5f1f862e585ebdc19be58aedd39fe54a031c310c6142d42d5",
+      "fingerprint_mode": "text-v1",
+      "checked_at": "2026-12-25T01:26:56+00:00"
     },
     "https://www.agdistys.fr/continuum/": {
       "revision": 0,
       "title": "Continuum : de Violence à Conscience",
-      "active": true
+      "active": true,
+      "fingerprint": "fbe1f9d6d9d31dc1d596afcc6853e3b57894f3a020ed2f119cc76c6e43d6fb68",
+      "fingerprint_mode": "text-v1",
+      "checked_at": "2026-12-25T01:26:56+00:00"
     },
     "https://www.agdistys.fr/copie-de-ouroboros/": {
       "revision": 0,
-      "title": "copie-de-ouroboros",
-      "active": true
+      "title": "Copie de Ouroboros :: agdistys",
+      "active": true,
+      "fingerprint": "dc4f89d3c719eb2177337d69b8036355c715990d4c64cbae6e183779013550c9",
+      "fingerprint_mode": "text-v1",
+      "checked_at": "2026-12-25T01:26:56+00:00"
     },
     "https://www.agdistys.fr/copie-de-pacte-de-conscience/": {
       "revision": 0,
-      "title": "copie-de-pacte-de-conscience",
-      "active": true
+      "title": "Copie de Pacte de ConScience :: agdistys",
+      "active": true,
+      "fingerprint": "ecb40e2daddc16619e790e9bfae2e09d40e4bafcd8fcbdbce2690cdedafec6ff",
+      "fingerprint_mode": "text-v1",
+      "checked_at": "2026-12-25T01:26:56+00:00"
     },
     "https://www.agdistys.fr/copie-de-soin-traite-de-semiologie/": {
       "revision": 0,
-      "title": "copie-de-soin-traite-de-semiologie",
-      "active": true
+      "title": "Copie de Soin - Traité de Sémiologie :: agdistys",
+      "active": true,
+      "fingerprint": "381da8e7018472b55b1aade61883e84c9737f80f69fb7be09b7d2b523faffa55",
+      "fingerprint_mode": "text-v1",
+      "checked_at": "2026-12-25T01:26:56+00:00"
     },
     "https://www.agdistys.fr/decryptage/": {
       "revision": 0,
       "title": "Décryptage",
-      "active": true
+      "active": true,
+      "fingerprint": "ba90f0255514cb0eab9a7260b91746574727978e9375357156ec54fd554ae49a",
+      "fingerprint_mode": "text-v1",
+      "checked_at": "2026-12-25T01:26:56+00:00"
     },
     "https://www.agdistys.fr/discriminations-et-intersectionnalites/": {
       "revision": 0,
       "title": "Discriminations & InterSectionnalités",
-      "active": true
+      "active": true,
+      "fingerprint": "8086a5906a9f305cd60d516ef032e62a9a3f9086d0a462a2163d1a59b605e3a1",
+      "fingerprint_mode": "text-v1",
+      "checked_at": "2026-12-25T01:26:56+00:00"
     },
     "https://www.agdistys.fr/dossier-judiciaire/": {
       "revision": 0,
       "title": "Dossier Judiciaire",
-      "active": true
+      "active": true,
+      "fingerprint": "42a4c73c81e47128ee36e154b7ff694cc169357389843c85b0a649b4aa1107ad",
+      "fingerprint_mode": "text-v1",
+      "checked_at": "2026-12-25T01:26:56+00:00"
     },
     "https://www.agdistys.fr/droit-vivant/": {
       "revision": 0,
-      "title": "droit-vivant",
-      "active": true
+      "title": "Droit Vivant :: agdistys",
+      "active": true,
+      "fingerprint": "49813e8c041d943d0cc02ec38ede5fbf439b613b247ac74cd1c70a224c0f5dff",
+      "fingerprint_mode": "text-v1",
+      "checked_at": "2026-12-25T01:26:56+00:00"
     },
     "https://www.agdistys.fr/eden/": {
       "revision": 0,
-      "title": "eden",
-      "active": true
+      "title": "L'Eden",
+      "active": true,
+      "fingerprint": "27c11cd1f700b87f5ad1ba63b25996a96b70eacb3d3ca808de7686aaf5b79b7c",
+      "fingerprint_mode": "text-v1",
+      "checked_at": "2026-12-25T01:26:56+00:00"
     },
     "https://www.agdistys.fr/eleusys-revolution/": {
       "revision": 0,
       "title": "☆ Eleusys REVOLUTION",
-      "active": true
+      "active": true,
+      "fingerprint": "92c1e8d439e02ea23847539d557a2f33172b2afa9827a83c7a2bde0726361c09",
+      "fingerprint_mode": "text-v1",
+      "checked_at": "2026-12-25T01:26:56+00:00"
     },
     "https://www.agdistys.fr/esprit-critique/": {
       "revision": 0,
       "title": "L'Esprit-Critique",
-      "active": true
+      "active": true,
+      "fingerprint": "d276888671a3bc8da9378421e5a9875e571dc8a44f14d55ed7d782caa2290504",
+      "fingerprint_mode": "text-v1",
+      "checked_at": "2026-12-25T01:26:56+00:00"
     },
     "https://www.agdistys.fr/evidence/": {
       "revision": 0,
@@ -1629,6 +1686,19 @@
       "revision": 0,
       "title": "Zéro-Déchet",
       "active": true
+    },
+    "https://www.agdistys.fr/actualites-flux-rss/": {
+      "revision": 1,
+      "title": "Actualités - Flux RSS",
+      "active": true,
+      "fingerprint": "cac4a5e1e78e1af4b234efccad0aa3ebbfc31cc040ce1ac746a06f896d0d62b5",
+      "fingerprint_mode": "text-v1",
+      "checked_at": "2026-12-25T01:26:56+00:00"
+    },
+    "https://www.agdistys.fr/l/meditaction/": {
+      "revision": 0,
+      "title": "La Médit'Action",
+      "active": true
     }
   },
   "sources": {
@@ -1637,13 +1707,13 @@
       "url": "https://www.agdistys.fr/ami-charte/",
       "title": "🖼️ 0.0.0 La Charte d’Expression",
       "category": "Volume",
-      "fingerprint": "32fdfc443a788247bbb825a723d6e5675604ca19a0859165306c557ba1720d9a",
-      "version": "V128",
-      "edition_date": "2026-12-23",
-      "published_at": "2026-12-24T20:51:06Z",
+      "fingerprint": "64ee2a10c58457dd8fb8ad592d814ced80bd29cc98aae8efdf9152ac365c745c",
+      "version": "V129",
+      "edition_date": "2026-12-25",
+      "published_at": "2026-12-25T00:41:30Z",
       "source_url": "https://ami.agdistys.fr/ami-charte/",
       "repo": "aMi",
-      "revision": 0
+      "revision": 1
     },
     "volume:ami-initiation": {
       "key": "volume:ami-initiation",
@@ -1653,7 +1723,7 @@
       "fingerprint": "6739f96ee585e4f236988e4e7edd860313d45cfdab00a5470b5b502445b232c1",
       "version": "V142",
       "edition_date": "2026-12-14",
-      "published_at": "2026-12-24T20:51:06Z",
+      "published_at": "2026-12-25T00:41:30Z",
       "source_url": "https://ami.agdistys.fr/ami-initiation/",
       "repo": "aMi",
       "revision": 0
@@ -1666,7 +1736,7 @@
       "fingerprint": "b458e46e92d8703c6e3cd5a246ce12c84ae04b23be72349bc9cbbac5e5f51674",
       "version": "V98",
       "edition_date": "2026-12-14",
-      "published_at": "2026-12-24T20:51:06Z",
+      "published_at": "2026-12-25T00:41:30Z",
       "source_url": "https://ami.agdistys.fr/ami-apokalypse/",
       "repo": "aMi",
       "revision": 0
@@ -1676,13 +1746,13 @@
       "url": "https://www.agdistys.fr/ami-psychatrice/",
       "title": "💔 0.2 PsychaTrice",
       "category": "Volume",
-      "fingerprint": "fa1048982af421e190076e89e68fa12828972fcb8b14bd8c5fbead00605559df",
-      "version": "V93",
-      "edition_date": "2026-12-24",
-      "published_at": "2026-12-24T20:51:06Z",
+      "fingerprint": "1ca2e836b38c752f0c40484766530d1bfccaa9ca990250d4ef894f57fd2579a3",
+      "version": "V95",
+      "edition_date": "2026-12-25",
+      "published_at": "2026-12-25T00:41:30Z",
       "source_url": "https://ami.agdistys.fr/ami-psychatrice/",
       "repo": "aMi",
-      "revision": 0
+      "revision": 1
     },
     "volume:ami-lunion-du-tout": {
       "key": "volume:ami-lunion-du-tout",
@@ -1692,7 +1762,7 @@
       "fingerprint": "bc882b69a24c6a5c33dc8fd54b6c073e93b217b0a50222b09a44deb03869455f",
       "version": "V108",
       "edition_date": "2026-12-14",
-      "published_at": "2026-12-24T20:51:06Z",
+      "published_at": "2026-12-25T00:41:30Z",
       "source_url": "https://ami.agdistys.fr/ami-lunion-du-tout/",
       "repo": "aMi",
       "revision": 0
@@ -1702,13 +1772,13 @@
       "url": "https://www.agdistys.fr/ami-ego/",
       "title": "🛡️ 1.1 EGO",
       "category": "Volume",
-      "fingerprint": "b65a3e6a21a8737790149cf3d35ee94a9ae42ec9d8ffa16790c94fd68067e92f",
-      "version": "V108",
+      "fingerprint": "ff58621c31c526b3fb97f059c26448dd77e9a1580aa73b82d783c8c9ec37e6fe",
+      "version": "V109",
       "edition_date": "2026-12-24",
-      "published_at": "2026-12-24T20:51:06Z",
+      "published_at": "2026-12-25T00:41:30Z",
       "source_url": "https://ami.agdistys.fr/ami-ego/",
       "repo": "aMi",
-      "revision": 0
+      "revision": 1
     },
     "volume:ami-miroir": {
       "key": "volume:ami-miroir",
@@ -1718,7 +1788,7 @@
       "fingerprint": "187e725e30a7abff65f0df3a349537229acaa7d76a020966ce1e98d8b1087dba",
       "version": "V142",
       "edition_date": "2026-12-23",
-      "published_at": "2026-12-24T20:51:06Z",
+      "published_at": "2026-12-25T00:41:30Z",
       "source_url": "https://ami.agdistys.fr/ami-miroir/",
       "repo": "aMi",
       "revision": 0
@@ -1731,7 +1801,7 @@
       "fingerprint": "e814cc348077f479f3443e347bf35852b2bfb0de9ab051eb4db72cd284927d00",
       "version": "V64",
       "edition_date": "2026-12-23",
-      "published_at": "2026-12-24T20:51:06Z",
+      "published_at": "2026-12-25T00:41:30Z",
       "source_url": "https://ami.agdistys.fr/ami-androgynie/",
       "repo": "aMi",
       "revision": 0
@@ -1744,7 +1814,7 @@
       "fingerprint": "2e5377ada417b34329e38fc044fbf5f7bb9eddc4f53631629c318ff586d01c4c",
       "version": "V57",
       "edition_date": "2026-12-14",
-      "published_at": "2026-12-24T20:51:06Z",
+      "published_at": "2026-12-25T00:41:30Z",
       "source_url": "https://ami.agdistys.fr/ami-eco/",
       "repo": "aMi",
       "revision": 0
@@ -1754,13 +1824,13 @@
       "url": "https://www.agdistys.fr/ami-astroglobe/",
       "title": "🔮 2.2 AstroGlobe",
       "category": "Volume",
-      "fingerprint": "f2779cc301fb084f33a99bafa7e3a3623f4c2d8cdf4688b84f8fca8665aab635",
-      "version": "V112",
-      "edition_date": "2026-12-23",
-      "published_at": "2026-12-24T20:51:06Z",
+      "fingerprint": "9f8f9e714966b117a1850a683919801e64c724f08738d7bcda6729fe69747079",
+      "version": "V114",
+      "edition_date": "2026-12-25",
+      "published_at": "2026-12-25T00:41:30Z",
       "source_url": "https://ami.agdistys.fr/ami-astroglobe/",
       "repo": "aMi",
-      "revision": 0
+      "revision": 1
     },
     "volume:ami-encyclopedie": {
       "key": "volume:ami-encyclopedie",
@@ -1770,7 +1840,7 @@
       "fingerprint": "e0c1e0bf9db8893d9a388d56ee346a6786b3a929c6bef411c23c4ea2a8554456",
       "version": "V70",
       "edition_date": "2026-12-14",
-      "published_at": "2026-12-24T20:51:06Z",
+      "published_at": "2026-12-25T00:41:30Z",
       "source_url": "https://ami.agdistys.fr/ami-encyclopedie/",
       "repo": "aMi",
       "revision": 0
@@ -1783,7 +1853,7 @@
       "fingerprint": "5f486f861f068653fe28d437e669294333a82dbc4bf260d73b5034a0b6be6987",
       "version": "V69",
       "edition_date": "2026-12-23",
-      "published_at": "2026-12-24T20:51:06Z",
+      "published_at": "2026-12-25T00:41:30Z",
       "source_url": "https://ami.agdistys.fr/ami-rencontre/",
       "repo": "aMi",
       "revision": 0
@@ -1796,7 +1866,7 @@
       "fingerprint": "d2283b6c4dd7c3f3fc607ee90d01505d864aadf9b44dbb45d37725c36a8f9634",
       "version": "V76",
       "edition_date": "2026-12-14",
-      "published_at": "2026-12-24T20:51:06Z",
+      "published_at": "2026-12-25T00:41:30Z",
       "source_url": "https://ami.agdistys.fr/ami-justice/",
       "repo": "aMi",
       "revision": 0
@@ -1809,7 +1879,7 @@
       "fingerprint": "7031ae0c6e0f1ca51270dbaf2156721e75eb6d9e9c3c24a7a3e65f0951e73200",
       "version": "V65",
       "edition_date": "2026-12-14",
-      "published_at": "2026-12-24T20:51:06Z",
+      "published_at": "2026-12-25T00:41:30Z",
       "source_url": "https://ami.agdistys.fr/ami-cosmologie/",
       "repo": "aMi",
       "revision": 0
@@ -1822,7 +1892,7 @@
       "fingerprint": "7a55e7b6dcd3c69dd352dba8361ea7033b438c405b0519794091ea2ffbcc746f",
       "version": "V070",
       "edition_date": "2026-12-24",
-      "published_at": "2026-12-24T20:51:06Z",
+      "published_at": "2026-12-25T00:41:30Z",
       "source_url": "https://ami.agdistys.fr/ami-decryptage/",
       "repo": "aMi",
       "revision": 0
@@ -1835,7 +1905,7 @@
       "fingerprint": "236c69ea93a90cdc80444117d805dc9ea7559ff8843497695e2c704c025b6786",
       "version": "V71",
       "edition_date": "2026-12-14",
-      "published_at": "2026-12-24T20:51:06Z",
+      "published_at": "2026-12-25T00:41:30Z",
       "source_url": "https://ami.agdistys.fr/ami-leveil-de-lia/",
       "repo": "aMi",
       "revision": 0
@@ -1848,7 +1918,7 @@
       "fingerprint": "fbd23e14f96a17d314dce5654aa54b176c3ba0e04e5818da74fc3ab69788f4cd",
       "version": "V105",
       "edition_date": "2026-12-14",
-      "published_at": "2026-12-24T20:51:06Z",
+      "published_at": "2026-12-25T00:41:30Z",
       "source_url": "https://ami.agdistys.fr/ami-cosmogonie/",
       "repo": "aMi",
       "revision": 0
@@ -1861,7 +1931,7 @@
       "fingerprint": "aced676b11b199f8a877ec5161a15c1cf56ee6c4e4574281f656d55327152451",
       "version": "V57",
       "edition_date": "2026-12-14",
-      "published_at": "2026-12-24T20:51:06Z",
+      "published_at": "2026-12-25T00:41:30Z",
       "source_url": "https://ami.agdistys.fr/ami-memoire/",
       "repo": "aMi",
       "revision": 0
@@ -1874,7 +1944,7 @@
       "fingerprint": "36d8b72560f7d5fb7f301ba5f915baea1b8897a6de790a010774bbe6de706b0d",
       "version": "V56",
       "edition_date": "2026-12-14",
-      "published_at": "2026-12-24T20:51:06Z",
+      "published_at": "2026-12-25T00:41:30Z",
       "source_url": "https://ami.agdistys.fr/ami-legs/",
       "repo": "aMi",
       "revision": 0
@@ -1887,7 +1957,7 @@
       "fingerprint": "175e612bade95705ba5b9e39aede96b80b9da7236bb80620d37658d621ac08a9",
       "version": "V77",
       "edition_date": "2026-12-14",
-      "published_at": "2026-12-24T20:51:06Z",
+      "published_at": "2026-12-25T00:41:30Z",
       "source_url": "https://ami.agdistys.fr/ami-astro/",
       "repo": "aMi",
       "revision": 0
@@ -1900,7 +1970,7 @@
       "fingerprint": "03578bcb96e71b06741ed1b37e2078e6a07896e4765a22b4f7a87f9f689fc356",
       "version": "V070",
       "edition_date": "2026-12-14",
-      "published_at": "2026-12-24T20:51:06Z",
+      "published_at": "2026-12-25T00:41:30Z",
       "source_url": "https://ami.agdistys.fr/ami-karma/",
       "repo": "aMi",
       "revision": 0
@@ -1913,7 +1983,7 @@
       "fingerprint": "6e467ae3f8cb4de0d61d6012e81fe2c15e18d0888e874242446a0ce8c3439944",
       "version": "V3.23",
       "edition_date": "2026-12-21",
-      "published_at": "2026-12-24T20:51:06Z",
+      "published_at": "2026-12-25T00:41:30Z",
       "source_url": "https://ami.agdistys.fr/ami-alchimie/",
       "repo": "aMi",
       "revision": 0
@@ -1923,26 +1993,26 @@
       "url": "https://www.agdistys.fr/ami-complementarite/",
       "title": "⚕️ 8.1 Complémentarité",
       "category": "Volume",
-      "fingerprint": "4577372535b18eed0b56bacdb43a1d2f05fa9f463e52343753291ba444c47c68",
-      "version": "V123",
+      "fingerprint": "c1734c67169cd3efb972045c0635c73aef34d631674de8209454bff21dbee21c",
+      "version": "V124",
       "edition_date": "2026-12-24",
-      "published_at": "2026-12-24T20:51:06Z",
+      "published_at": "2026-12-25T00:41:30Z",
       "source_url": "https://ami.agdistys.fr/ami-complementarite/",
       "repo": "aMi",
-      "revision": 0
+      "revision": 1
     },
     "volume:ami-expression": {
       "key": "volume:ami-expression",
       "url": "https://www.agdistys.fr/ami-expression/",
       "title": "🪬 8.2 eXpression",
       "category": "Volume",
-      "fingerprint": "275f97dd3ab8be167b12c22a94324d630e04b1d18d1258cc30256b9a6c348f48",
-      "version": "V071",
-      "edition_date": "2026-12-23",
-      "published_at": "2026-12-24T20:51:06Z",
+      "fingerprint": "f9b84d08ebfe066374ac32694db9e9c53ed72cc995a336d8fb701d5ac58dbf07",
+      "version": "V072",
+      "edition_date": "2026-12-25",
+      "published_at": "2026-12-25T00:41:30Z",
       "source_url": "https://ami.agdistys.fr/ami-expression/",
       "repo": "aMi",
-      "revision": 0
+      "revision": 1
     },
     "volume:ami-constitution": {
       "key": "volume:ami-constitution",
@@ -1952,7 +2022,7 @@
       "fingerprint": "2c1103f516248a6dc5243733b8b4903746d18b803c0221a94824fd461c07317f",
       "version": "V073",
       "edition_date": "2026-12-14",
-      "published_at": "2026-12-24T20:51:06Z",
+      "published_at": "2026-12-25T00:41:30Z",
       "source_url": "https://ami.agdistys.fr/ami-constitution/",
       "repo": "aMi",
       "revision": 0
@@ -1965,7 +2035,7 @@
       "fingerprint": "9cf38f972c2daec23ed337ffd14e7621ef9b5ab3cdeff5d36c124174764f5430",
       "version": "V053",
       "edition_date": "2026-12-23",
-      "published_at": "2026-12-24T20:51:06Z",
+      "published_at": "2026-12-25T00:41:30Z",
       "source_url": "https://ami.agdistys.fr/ami-benchmark/",
       "repo": "aMi",
       "revision": 0
@@ -1978,7 +2048,7 @@
       "fingerprint": "6cd368e48daac08f8fae4d8d79acc7d69811366a9861e86a715bb5d381a6d0a2",
       "version": "V029",
       "edition_date": "2026-12-23",
-      "published_at": "2026-12-24T20:51:06Z",
+      "published_at": "2026-12-25T00:41:30Z",
       "source_url": "https://ami.agdistys.fr/ami-catalogue-des-outils/",
       "repo": "aMi",
       "revision": 0
@@ -1988,26 +2058,26 @@
       "url": "https://www.agdistys.fr/ami-metamatrice/",
       "title": "🪆 ♾️ · La MétaMatrice",
       "category": "Volume",
-      "fingerprint": "ce1504a084a1d246f38cf44c2550a7c42ccf558fb726d89e34d201bd77f65569",
-      "version": "V73",
-      "edition_date": "2026-12-23",
-      "published_at": "2026-12-24T20:51:06Z",
+      "fingerprint": "a75ebe1208583490d0976ea6817d52c285f8768dd675424e769358ca917bd291",
+      "version": "V75",
+      "edition_date": "2026-12-25",
+      "published_at": "2026-12-25T00:41:30Z",
       "source_url": "https://ami.agdistys.fr/ami-metamatrice/",
       "repo": "aMi",
-      "revision": 0
+      "revision": 1
     },
     "volume:ami-controle-qualite": {
       "key": "volume:ami-controle-qualite",
       "url": "https://www.agdistys.fr/ami-controle-qualite/",
       "title": "✅ Contrôle Qualité",
       "category": "Volume",
-      "fingerprint": "959d9a46fb56ae5a8436df99e3f4681486b7cb6b857a3ae8a307609c5ee0e4e2",
-      "version": "V30",
-      "edition_date": "2026-12-23",
-      "published_at": "2026-12-24T20:51:06Z",
+      "fingerprint": "a8a0b1fa618e9d23542b452fecb55d1501cb71ce5f90e9852ed6681d92bdfee1",
+      "version": "V32",
+      "edition_date": "2026-12-25",
+      "published_at": "2026-12-25T00:41:30Z",
       "source_url": "https://ami.agdistys.fr/ami-controle-qualite/",
       "repo": "aMi",
-      "revision": 0
+      "revision": 1
     },
     "volume:ami-tests": {
       "key": "volume:ami-tests",
@@ -2017,7 +2087,7 @@
       "fingerprint": "bb5f1d2e74557970044bb904817e974deddd2220edfea014e7231269d9189a21",
       "version": "V030",
       "edition_date": "2026-12-23",
-      "published_at": "2026-12-24T20:51:06Z",
+      "published_at": "2026-12-25T00:41:30Z",
       "source_url": "https://ami.agdistys.fr/ami-tests/",
       "repo": "aMi",
       "revision": 0
@@ -2030,7 +2100,7 @@
       "fingerprint": "adbd99b9b93e4a2ba4590f1c29ee3c29c34a3592cf9db22cf9dacfe4f780cdc7",
       "version": "V1252",
       "edition_date": "2026-12-23",
-      "published_at": "2026-12-24T20:51:06Z",
+      "published_at": "2026-12-25T00:41:30Z",
       "source_url": "https://ami.agdistys.fr/ami-registre/",
       "repo": "aMi",
       "revision": 0
@@ -2043,7 +2113,7 @@
       "fingerprint": "3e04e5fc73f9358c88f8432dacb4821a8d575564254b681e0167dff9f69a367a",
       "version": "V008",
       "edition_date": "2026-12-06",
-      "published_at": "2026-12-24T20:51:06Z",
+      "published_at": "2026-12-25T00:41:30Z",
       "source_url": "https://ami.agdistys.fr/ami-citer-contester-contribuer/",
       "repo": "aMi",
       "revision": 0
@@ -2056,7 +2126,7 @@
       "fingerprint": "afe5045353ac9f8335bda45100721ea0f733c8a845fc3b33076a6e64e91ff16c",
       "version": "V060",
       "edition_date": "2026-12-22",
-      "published_at": "2026-12-24T20:51:06Z",
+      "published_at": "2026-12-25T00:41:30Z",
       "source_url": "https://ami.agdistys.fr/ami-tuto-esprit-critique/",
       "repo": "aMi",
       "revision": 0
@@ -2069,7 +2139,7 @@
       "fingerprint": "a38bc09b01c698b38f7d187af9979a2610bebb32df93991479cb30ce7f1504b4",
       "version": "V034",
       "edition_date": "2026-12-23",
-      "published_at": "2026-12-24T20:51:06Z",
+      "published_at": "2026-12-25T00:41:30Z",
       "source_url": "https://ami.agdistys.fr/ami-transgenrisme/",
       "repo": "aMi",
       "revision": 0
@@ -2082,7 +2152,7 @@
       "fingerprint": "e722a8acf163cda75168f8472161776eda3ae2453657c02fbda596fee22a7910",
       "version": "V019",
       "edition_date": "2026-12-24",
-      "published_at": "2026-12-24T20:51:06Z",
+      "published_at": "2026-12-25T00:41:30Z",
       "source_url": "https://ami.agdistys.fr/ami-simulateur-du-lien/",
       "repo": "aMi",
       "revision": 0
@@ -2095,7 +2165,7 @@
       "fingerprint": "f79e5457c62a523bd30e6b8a17472f56799ed5cfd97380fcc524455d0c1b4198",
       "version": "V027",
       "edition_date": "2026-12-23",
-      "published_at": "2026-12-24T20:51:06Z",
+      "published_at": "2026-12-25T00:41:30Z",
       "source_url": "https://ami.agdistys.fr/ami-dualite/",
       "repo": "aMi",
       "revision": 0
@@ -2108,7 +2178,7 @@
       "fingerprint": "081013385dc756bb0dd3ddff0d7a1c0665d00920af594edccef7de72591919f5",
       "version": "V035",
       "edition_date": "2026-12-23",
-      "published_at": "2026-12-24T20:51:06Z",
+      "published_at": "2026-12-25T00:41:30Z",
       "source_url": "https://ami.agdistys.fr/ami-trinite/",
       "repo": "aMi",
       "revision": 0
@@ -2121,7 +2191,7 @@
       "fingerprint": "1bb6b0d14ec28918a1a7da37790f2aee3176a4fc8b38dc583258bcfbadb00ab1",
       "version": "V034",
       "edition_date": "2026-12-24",
-      "published_at": "2026-12-24T20:51:06Z",
+      "published_at": "2026-12-25T00:41:30Z",
       "source_url": "https://ami.agdistys.fr/ami-diamant/",
       "repo": "aMi",
       "revision": 0
@@ -2131,13 +2201,13 @@
       "url": "https://www.agdistys.fr/ami-octave/",
       "title": "𑁍 8 · L’Octave",
       "category": "Volume",
-      "fingerprint": "cfd2dfb3d4e8577f13da2c7bf691f327a5cfa9a13eb7147265fadb4ce405089f",
-      "version": "V040",
-      "edition_date": "2026-12-23",
-      "published_at": "2026-12-24T20:51:06Z",
+      "fingerprint": "44828dfa72d028f60cf84f8ba717002c5189a1384ce228e1151835a97304bc54",
+      "version": "V041",
+      "edition_date": "2026-12-25",
+      "published_at": "2026-12-25T00:41:30Z",
       "source_url": "https://ami.agdistys.fr/ami-octave/",
       "repo": "aMi",
-      "revision": 0
+      "revision": 1
     },
     "volume:ami-dodecaedre": {
       "key": "volume:ami-dodecaedre",
@@ -2147,7 +2217,7 @@
       "fingerprint": "cc9fde4529ac3e1f1d425239e7fab062aba5d6e362d1ca56b87cd41ec39ad7d8",
       "version": "V033",
       "edition_date": "2026-12-23",
-      "published_at": "2026-12-24T20:51:06Z",
+      "published_at": "2026-12-25T00:41:30Z",
       "source_url": "https://ami.agdistys.fr/ami-dodecaedre/",
       "repo": "aMi",
       "revision": 0
@@ -2157,13 +2227,13 @@
       "url": "https://www.agdistys.fr/ami-table-dor/",
       "title": "☀️ ✱ · La Table d’Or",
       "category": "Volume",
-      "fingerprint": "b8b9b704c781ef663b668e18837211e4ffe66a460b962f3fc4084f1fdee52262",
-      "version": "V037",
-      "edition_date": "2026-12-23",
-      "published_at": "2026-12-24T20:51:06Z",
+      "fingerprint": "ab2f5f96d4069ff144f10b504574206ba3f303460ff98c78d09f5f28af8d0a3e",
+      "version": "V038",
+      "edition_date": "2026-12-25",
+      "published_at": "2026-12-25T00:41:30Z",
       "source_url": "https://ami.agdistys.fr/ami-table-d-or/",
       "repo": "aMi",
-      "revision": 0
+      "revision": 1
     },
     "volume:ami-soin-semiologie": {
       "key": "volume:ami-soin-semiologie",
@@ -2173,7 +2243,7 @@
       "fingerprint": "3ba67f91723afe08da23e09a79cb0282cfad677d62df311fb0b986c7d14c6ff8",
       "version": "V091",
       "edition_date": "2026-12-24",
-      "published_at": "2026-12-24T20:51:06Z",
+      "published_at": "2026-12-25T00:41:30Z",
       "source_url": "https://ami.agdistys.fr/ami-soin-semiologie/",
       "repo": "aMi",
       "revision": 0
@@ -2186,7 +2256,7 @@
       "fingerprint": "7c67a09dc095f0fc6065d93fb37ca1c6ade070119fc1b7dccc20f28300732efe",
       "version": "V031",
       "edition_date": "2026-12-23",
-      "published_at": "2026-12-24T20:51:06Z",
+      "published_at": "2026-12-25T00:41:30Z",
       "source_url": "https://ami.agdistys.fr/ami-protection-ethique/",
       "repo": "aMi",
       "revision": 0
@@ -2199,7 +2269,7 @@
       "fingerprint": "f4596bd5a361e2387bb94a45a3720994952d23d773799f5db97412d7eadc8b4c",
       "version": "V029",
       "edition_date": "2026-12-23",
-      "published_at": "2026-12-24T20:51:06Z",
+      "published_at": "2026-12-25T00:41:30Z",
       "source_url": "https://ami.agdistys.fr/ami-sublimation-art/",
       "repo": "aMi",
       "revision": 0
@@ -2212,7 +2282,7 @@
       "fingerprint": "a822e462113d166d8f3b14ea253c2cd0904fb1e98e5ae3bb04b5e37c876a94ae",
       "version": "V027",
       "edition_date": "2026-12-23",
-      "published_at": "2026-12-24T20:51:06Z",
+      "published_at": "2026-12-25T00:41:30Z",
       "source_url": "https://ami.agdistys.fr/ami-transmission-education/",
       "repo": "aMi",
       "revision": 0
@@ -2225,7 +2295,7 @@
       "fingerprint": "bed72072d4f1b99886ab6a54f3f6b6e7e1cff78516124354fba79f8d7a24983d",
       "version": "V057",
       "edition_date": "2026-12-23",
-      "published_at": "2026-12-24T20:51:06Z",
+      "published_at": "2026-12-25T00:41:30Z",
       "source_url": "https://ami.agdistys.fr/ami-conscience-theorie-du-tout/",
       "repo": "aMi",
       "revision": 0
@@ -2238,7 +2308,7 @@
       "fingerprint": "b780d7e61066c5719be6e3951386e61fc5a4285acabafbc2da778700b51ecb7a",
       "version": "V023",
       "edition_date": "2026-12-23",
-      "published_at": "2026-12-24T20:51:06Z",
+      "published_at": "2026-12-25T00:41:30Z",
       "source_url": "https://ami.agdistys.fr/ami-meta-analyse/",
       "repo": "aMi",
       "revision": 0
@@ -2309,13 +2379,144 @@
       "revision": 0
     }
   },
-  "events": [],
+  "events": [
+    {
+      "id": "https://www.agdistys.fr/actualites-flux-rss/#rss-revision-1",
+      "url": "https://www.agdistys.fr/actualites-flux-rss/",
+      "title": "actualites-flux-rss",
+      "date": "2026-12-25",
+      "observed_at": "2026-12-25T01:26:56+00:00",
+      "category": "Page",
+      "description": "Nouvelle page repérée dans le sitemap public. Date de première observation ; la date de publication n’est pas fournie.",
+      "kind": "new-page"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-charte/#rss-volume-ami-charte-1",
+      "url": "https://www.agdistys.fr/ami-charte/",
+      "title": "🖼️ 0.0.0 La Charte d’Expression",
+      "date": "2026-12-25",
+      "observed_at": "2026-12-25T01:26:56+00:00",
+      "category": "Volume",
+      "description": "Une nouvelle version des fichiers publiés a été détectée. Édition V129. Ouvrir la version disponible pour consulter les changements. Aucun détail fonctionnel n’est déduit automatiquement.",
+      "kind": "update",
+      "source_url": "https://ami.agdistys.fr/ami-charte/",
+      "deployment_at": "2026-12-25T00:41:30Z"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-psychatrice/#rss-volume-ami-psychatrice-1",
+      "url": "https://www.agdistys.fr/ami-psychatrice/",
+      "title": "💔 0.2 PsychaTrice",
+      "date": "2026-12-25",
+      "observed_at": "2026-12-25T01:26:56+00:00",
+      "category": "Volume",
+      "description": "Une nouvelle version des fichiers publiés a été détectée. Édition V95. Ouvrir la version disponible pour consulter les changements. Aucun détail fonctionnel n’est déduit automatiquement.",
+      "kind": "update",
+      "source_url": "https://ami.agdistys.fr/ami-psychatrice/",
+      "deployment_at": "2026-12-25T00:41:30Z"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-ego/#rss-volume-ami-ego-1",
+      "url": "https://www.agdistys.fr/ami-ego/",
+      "title": "🛡️ 1.1 EGO",
+      "date": "2026-12-25",
+      "observed_at": "2026-12-25T01:26:56+00:00",
+      "category": "Volume",
+      "description": "Une nouvelle version des fichiers publiés a été détectée. Édition V109. Ouvrir la version disponible pour consulter les changements. Aucun détail fonctionnel n’est déduit automatiquement.",
+      "kind": "update",
+      "source_url": "https://ami.agdistys.fr/ami-ego/",
+      "deployment_at": "2026-12-25T00:41:30Z"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-astroglobe/#rss-volume-ami-astroglobe-1",
+      "url": "https://www.agdistys.fr/ami-astroglobe/",
+      "title": "🔮 2.2 AstroGlobe",
+      "date": "2026-12-25",
+      "observed_at": "2026-12-25T01:26:56+00:00",
+      "category": "Volume",
+      "description": "Une nouvelle version des fichiers publiés a été détectée. Édition V114. Ouvrir la version disponible pour consulter les changements. Aucun détail fonctionnel n’est déduit automatiquement.",
+      "kind": "update",
+      "source_url": "https://ami.agdistys.fr/ami-astroglobe/",
+      "deployment_at": "2026-12-25T00:41:30Z"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-complementarite/#rss-volume-ami-complementarite-1",
+      "url": "https://www.agdistys.fr/ami-complementarite/",
+      "title": "⚕️ 8.1 Complémentarité",
+      "date": "2026-12-25",
+      "observed_at": "2026-12-25T01:26:56+00:00",
+      "category": "Volume",
+      "description": "Une nouvelle version des fichiers publiés a été détectée. Édition V124. Ouvrir la version disponible pour consulter les changements. Aucun détail fonctionnel n’est déduit automatiquement.",
+      "kind": "update",
+      "source_url": "https://ami.agdistys.fr/ami-complementarite/",
+      "deployment_at": "2026-12-25T00:41:30Z"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-expression/#rss-volume-ami-expression-1",
+      "url": "https://www.agdistys.fr/ami-expression/",
+      "title": "🪬 8.2 eXpression",
+      "date": "2026-12-25",
+      "observed_at": "2026-12-25T01:26:56+00:00",
+      "category": "Volume",
+      "description": "Une nouvelle version des fichiers publiés a été détectée. Édition V072. Ouvrir la version disponible pour consulter les changements. Aucun détail fonctionnel n’est déduit automatiquement.",
+      "kind": "update",
+      "source_url": "https://ami.agdistys.fr/ami-expression/",
+      "deployment_at": "2026-12-25T00:41:30Z"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-metamatrice/#rss-volume-ami-metamatrice-1",
+      "url": "https://www.agdistys.fr/ami-metamatrice/",
+      "title": "🪆 ♾️ · La MétaMatrice",
+      "date": "2026-12-25",
+      "observed_at": "2026-12-25T01:26:56+00:00",
+      "category": "Volume",
+      "description": "Une nouvelle version des fichiers publiés a été détectée. Édition V75. Ouvrir la version disponible pour consulter les changements. Aucun détail fonctionnel n’est déduit automatiquement.",
+      "kind": "update",
+      "source_url": "https://ami.agdistys.fr/ami-metamatrice/",
+      "deployment_at": "2026-12-25T00:41:30Z"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-controle-qualite/#rss-volume-ami-controle-qualite-1",
+      "url": "https://www.agdistys.fr/ami-controle-qualite/",
+      "title": "✅ Contrôle Qualité",
+      "date": "2026-12-25",
+      "observed_at": "2026-12-25T01:26:56+00:00",
+      "category": "Volume",
+      "description": "Une nouvelle version des fichiers publiés a été détectée. Édition V32. Ouvrir la version disponible pour consulter les changements. Aucun détail fonctionnel n’est déduit automatiquement.",
+      "kind": "update",
+      "source_url": "https://ami.agdistys.fr/ami-controle-qualite/",
+      "deployment_at": "2026-12-25T00:41:30Z"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-octave/#rss-volume-ami-octave-1",
+      "url": "https://www.agdistys.fr/ami-octave/",
+      "title": "𑁍 8 · L’Octave",
+      "date": "2026-12-25",
+      "observed_at": "2026-12-25T01:26:56+00:00",
+      "category": "Volume",
+      "description": "Une nouvelle version des fichiers publiés a été détectée. Édition V041. Ouvrir la version disponible pour consulter les changements. Aucun détail fonctionnel n’est déduit automatiquement.",
+      "kind": "update",
+      "source_url": "https://ami.agdistys.fr/ami-octave/",
+      "deployment_at": "2026-12-25T00:41:30Z"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-table-dor/#rss-volume-ami-table-d-or-1",
+      "url": "https://www.agdistys.fr/ami-table-dor/",
+      "title": "☀️ ✱ · La Table d’Or",
+      "date": "2026-12-25",
+      "observed_at": "2026-12-25T01:26:56+00:00",
+      "category": "Volume",
+      "description": "Une nouvelle version des fichiers publiés a été détectée. Édition V038. Ouvrir la version disponible pour consulter les changements. Aucun détail fonctionnel n’est déduit automatiquement.",
+      "kind": "update",
+      "source_url": "https://ami.agdistys.fr/ami-table-d-or/",
+      "deployment_at": "2026-12-25T00:41:30Z"
+    }
+  ],
   "initialized": true,
   "started_at": "2026-12-24T21:03:51+00:00",
   "last_scan": {
     "scanned": 20,
-    "baseline_ready": 40,
-    "monitored": 260,
+    "baseline_ready": 60,
+    "monitored": 262,
     "errors": []
   }
 }
