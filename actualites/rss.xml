@@ -8,6 +8,14 @@
     <ttl>60</ttl>
     <atom:link href="https://ami.agdistys.fr/actualites/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>🔮 2.2 AstroGlobe</title>
+      <link>https://ami.agdistys.fr/ami-astroglobe/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-astroglobe/#rss-volume-ami-astroglobe-2</guid>
+      <pubDate>Fri, 25 Dec 2026 09:09:13 +0000</pubDate>
+      <description>Date du relevé : 25/12/2026. Une nouvelle version des fichiers publiés a été détectée. Édition V117. Ouvrir la version disponible pour consulter les changements. Aucun détail fonctionnel n’est déduit automatiquement.</description>
+    </item>
+    <item>
       <title>☀️ ✱ · La Table d’Or</title>
       <link>https://ami.agdistys.fr/ami-table-d-or/</link>
       <category>Volume</category>
@@ -149,7 +157,7 @@
       <link>https://ami.agdistys.fr/ami-astroglobe/</link>
       <category>Volume</category>
       <guid isPermaLink="false">https://www.agdistys.fr/ami-astroglobe/</guid>
-      <description>Date de l’édition : 25/12/2026. Édition V114. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
+      <description>Date de l’édition : 25/12/2026. Édition V117. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
     </item>
     <item>
       <title>La Médit'Action</title>
@@ -1832,7 +1840,7 @@
       <description>Date d’origine non fournie. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
     </item>
     <item>
-      <title>expression-pocket-3</title>
+      <title>eXpression Pocket 3 :: agdistys</title>
       <link>https://www.agdistys.fr/expression-pocket-3/</link>
       <category>Page</category>
       <guid isPermaLink="false">https://www.agdistys.fr/expression-pocket-3/</guid>

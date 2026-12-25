@@ -233,7 +233,7 @@
       "title": "🔮 2.2 AstroGlobe",
       "date": "2026-12-25",
       "category": "Volume",
-      "description": "Édition V114. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "description": "Édition V117. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
       "kind": "edition",
       "source_url": "https://ami.agdistys.fr/ami-astroglobe/"
     },
@@ -1034,7 +1034,7 @@
     {
       "id": "https://www.agdistys.fr/expression-pocket-3/",
       "url": "https://www.agdistys.fr/expression-pocket-3/",
-      "title": "expression-pocket-3",
+      "title": "eXpression Pocket 3 :: agdistys",
       "date": "",
       "category": "Page",
       "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
@@ -3033,6 +3033,18 @@
       "kind": "update",
       "source_url": "https://ami.agdistys.fr/ami-table-d-or/",
       "deployment_at": "2026-12-25T00:41:30Z"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-astroglobe/#rss-volume-ami-astroglobe-2",
+      "url": "https://www.agdistys.fr/ami-astroglobe/",
+      "title": "🔮 2.2 AstroGlobe",
+      "date": "2026-12-25",
+      "observed_at": "2026-12-25T09:09:13+00:00",
+      "category": "Volume",
+      "description": "Une nouvelle version des fichiers publiés a été détectée. Édition V117. Ouvrir la version disponible pour consulter les changements. Aucun détail fonctionnel n’est déduit automatiquement.",
+      "kind": "update",
+      "source_url": "https://ami.agdistys.fr/ami-astroglobe/",
+      "deployment_at": "2026-12-25T06:32:10Z"
     }
   ]
 }
