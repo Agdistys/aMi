@@ -1,6 +1,6 @@
 {
   "summary": {
-    "site_pages": 313,
+    "site_pages": 314,
     "volumes": 47,
     "apps": 5,
     "rotation_hours": 14
@@ -173,9 +173,9 @@
       "id": "https://www.agdistys.fr/ami-alchimie/",
       "url": "https://www.agdistys.fr/ami-alchimie/",
       "title": "🌟 7.0 Alchimie",
-      "date": "2026-12-21",
+      "date": "2026-12-26",
       "category": "Volume",
-      "description": "Édition V3.23. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "description": "Édition V3.24. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
       "kind": "edition",
       "source_url": "https://ami.agdistys.fr/ami-alchimie/"
     },
@@ -221,9 +221,9 @@
       "id": "https://www.agdistys.fr/ami-astro/",
       "url": "https://www.agdistys.fr/ami-astro/",
       "title": "💫 5.3 Astro",
-      "date": "2026-12-14",
+      "date": "2026-12-26",
       "category": "Volume",
-      "description": "Édition V77. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "description": "Édition V78. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
       "kind": "edition",
       "source_url": "https://ami.agdistys.fr/ami-astro/"
     },
@@ -231,9 +231,9 @@
       "id": "https://www.agdistys.fr/ami-astroglobe/",
       "url": "https://www.agdistys.fr/ami-astroglobe/",
       "title": "🔮 2.2 AstroGlobe",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "category": "Volume",
-      "description": "Édition V120. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "description": "Édition V122. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
       "kind": "edition",
       "source_url": "https://ami.agdistys.fr/ami-astroglobe/"
     },
@@ -309,9 +309,9 @@
       "id": "https://www.agdistys.fr/ami-constitution/",
       "url": "https://www.agdistys.fr/ami-constitution/",
       "title": "📜 8.3 Constitution",
-      "date": "2026-12-14",
+      "date": "2026-12-26",
       "category": "Volume",
-      "description": "Édition V073. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "description": "Édition V074. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
       "kind": "edition",
       "source_url": "https://ami.agdistys.fr/ami-constitution/"
     },
@@ -389,9 +389,9 @@
       "id": "https://www.agdistys.fr/ami-ego/",
       "url": "https://www.agdistys.fr/ami-ego/",
       "title": "🛡️ 1.1 EGO",
-      "date": "2026-12-24",
+      "date": "2026-12-26",
       "category": "Volume",
-      "description": "Édition V109. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "description": "Édition V110. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
       "kind": "edition",
       "source_url": "https://ami.agdistys.fr/ami-ego/"
     },
@@ -455,9 +455,9 @@
       "id": "https://www.agdistys.fr/ami-initiation/",
       "url": "https://www.agdistys.fr/ami-initiation/",
       "title": "⚡️ 0.0 Initiation",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "category": "Volume",
-      "description": "Édition V144. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "description": "Édition V145. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
       "kind": "edition",
       "source_url": "https://ami.agdistys.fr/ami-initiation/"
     },
@@ -544,9 +544,9 @@
       "id": "https://www.agdistys.fr/ami-metamatrice/",
       "url": "https://www.agdistys.fr/ami-metamatrice/",
       "title": "🪆 ♾️ · La MétaMatrice",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "category": "Volume",
-      "description": "Édition V78. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "description": "Édition V79. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
       "kind": "edition",
       "source_url": "https://ami.agdistys.fr/ami-metamatrice/"
     },
@@ -631,9 +631,9 @@
       "id": "https://www.agdistys.fr/ami-rencontre/",
       "url": "https://www.agdistys.fr/ami-rencontre/",
       "title": "🐾 3.1 Rencontre",
-      "date": "2026-12-23",
+      "date": "2026-12-26",
       "category": "Volume",
-      "description": "Édition V69. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "description": "Édition V70. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
       "kind": "edition",
       "source_url": "https://ami.agdistys.fr/ami-rencontre/"
     },
@@ -2294,6 +2294,15 @@
       "kind": "reference"
     },
     {
+      "id": "https://www.agdistys.fr/le-ressenti3/",
+      "url": "https://www.agdistys.fr/le-ressenti3/",
+      "title": "Le Ressenti",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
       "id": "https://www.agdistys.fr/le-sens-de-la-vie/",
       "url": "https://www.agdistys.fr/le-sens-de-la-vie/",
       "title": "→ Le Sens",
@@ -3136,6 +3145,112 @@
       "kind": "update",
       "source_url": "https://ami.agdistys.fr/ami-metamatrice/",
       "deployment_at": "2026-12-25T20:29:14Z"
+    },
+    {
+      "id": "https://www.agdistys.fr/le-ressenti3/#rss-revision-1",
+      "url": "https://www.agdistys.fr/le-ressenti3/",
+      "title": "Le Ressenti",
+      "date": "2026-12-26",
+      "observed_at": "2026-12-26T10:14:49+00:00",
+      "category": "Page",
+      "description": "Nouvelle page repérée dans le sitemap public. Date de première observation ; la date de publication n’est pas fournie.",
+      "kind": "new-page"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-initiation/#rss-volume-ami-initiation-2",
+      "url": "https://www.agdistys.fr/ami-initiation/",
+      "title": "⚡️ 0.0 Initiation",
+      "date": "2026-12-26",
+      "observed_at": "2026-12-26T10:14:49+00:00",
+      "category": "Volume",
+      "description": "Une nouvelle version des fichiers publiés a été détectée. Édition V145. Ouvrir la version disponible pour consulter les changements. Aucun détail fonctionnel n’est déduit automatiquement.",
+      "kind": "update",
+      "source_url": "https://ami.agdistys.fr/ami-initiation/",
+      "deployment_at": "2026-12-26T07:48:08Z"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-ego/#rss-volume-ami-ego-2",
+      "url": "https://www.agdistys.fr/ami-ego/",
+      "title": "🛡️ 1.1 EGO",
+      "date": "2026-12-26",
+      "observed_at": "2026-12-26T10:14:49+00:00",
+      "category": "Volume",
+      "description": "Une nouvelle version des fichiers publiés a été détectée. Édition V110. Ouvrir la version disponible pour consulter les changements. Aucun détail fonctionnel n’est déduit automatiquement.",
+      "kind": "update",
+      "source_url": "https://ami.agdistys.fr/ami-ego/",
+      "deployment_at": "2026-12-26T07:48:08Z"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-astroglobe/#rss-volume-ami-astroglobe-5",
+      "url": "https://www.agdistys.fr/ami-astroglobe/",
+      "title": "🔮 2.2 AstroGlobe",
+      "date": "2026-12-26",
+      "observed_at": "2026-12-26T10:14:49+00:00",
+      "category": "Volume",
+      "description": "Une nouvelle version des fichiers publiés a été détectée. Édition V122. Ouvrir la version disponible pour consulter les changements. Aucun détail fonctionnel n’est déduit automatiquement.",
+      "kind": "update",
+      "source_url": "https://ami.agdistys.fr/ami-astroglobe/",
+      "deployment_at": "2026-12-26T07:48:08Z"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-rencontre/#rss-volume-ami-rencontre-1",
+      "url": "https://www.agdistys.fr/ami-rencontre/",
+      "title": "🐾 3.1 Rencontre",
+      "date": "2026-12-26",
+      "observed_at": "2026-12-26T10:14:49+00:00",
+      "category": "Volume",
+      "description": "Une nouvelle version des fichiers publiés a été détectée. Édition V70. Ouvrir la version disponible pour consulter les changements. Aucun détail fonctionnel n’est déduit automatiquement.",
+      "kind": "update",
+      "source_url": "https://ami.agdistys.fr/ami-rencontre/",
+      "deployment_at": "2026-12-26T07:48:08Z"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-astro/#rss-volume-ami-astro-1",
+      "url": "https://www.agdistys.fr/ami-astro/",
+      "title": "💫 5.3 Astro",
+      "date": "2026-12-26",
+      "observed_at": "2026-12-26T10:14:49+00:00",
+      "category": "Volume",
+      "description": "Une nouvelle version des fichiers publiés a été détectée. Édition V78. Ouvrir la version disponible pour consulter les changements. Aucun détail fonctionnel n’est déduit automatiquement.",
+      "kind": "update",
+      "source_url": "https://ami.agdistys.fr/ami-astro/",
+      "deployment_at": "2026-12-26T07:48:08Z"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-alchimie/#rss-volume-ami-alchimie-1",
+      "url": "https://www.agdistys.fr/ami-alchimie/",
+      "title": "🌟 7.0 Alchimie",
+      "date": "2026-12-26",
+      "observed_at": "2026-12-26T10:14:49+00:00",
+      "category": "Volume",
+      "description": "Une nouvelle version des fichiers publiés a été détectée. Édition V3.24. Ouvrir la version disponible pour consulter les changements. Aucun détail fonctionnel n’est déduit automatiquement.",
+      "kind": "update",
+      "source_url": "https://ami.agdistys.fr/ami-alchimie/",
+      "deployment_at": "2026-12-26T07:48:08Z"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-constitution/#rss-volume-ami-constitution-1",
+      "url": "https://www.agdistys.fr/ami-constitution/",
+      "title": "📜 8.3 Constitution",
+      "date": "2026-12-26",
+      "observed_at": "2026-12-26T10:14:49+00:00",
+      "category": "Volume",
+      "description": "Une nouvelle version des fichiers publiés a été détectée. Édition V074. Ouvrir la version disponible pour consulter les changements. Aucun détail fonctionnel n’est déduit automatiquement.",
+      "kind": "update",
+      "source_url": "https://ami.agdistys.fr/ami-constitution/",
+      "deployment_at": "2026-12-26T07:48:08Z"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-metamatrice/#rss-volume-ami-metamatrice-4",
+      "url": "https://www.agdistys.fr/ami-metamatrice/",
+      "title": "🪆 ♾️ · La MétaMatrice",
+      "date": "2026-12-26",
+      "observed_at": "2026-12-26T10:14:49+00:00",
+      "category": "Volume",
+      "description": "Une nouvelle version des fichiers publiés a été détectée. Édition V79. Ouvrir la version disponible pour consulter les changements. Aucun détail fonctionnel n’est déduit automatiquement.",
+      "kind": "update",
+      "source_url": "https://ami.agdistys.fr/ami-metamatrice/",
+      "deployment_at": "2026-12-26T07:48:08Z"
     }
   ]
 }
