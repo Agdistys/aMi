@@ -1,6 +1,6 @@
 {
   "summary": {
-    "site_pages": 314,
+    "site_pages": 313,
     "volumes": 47,
     "apps": 5,
     "rotation_hours": 14
@@ -391,7 +391,7 @@
       "title": "🛡️ 1.1 EGO",
       "date": "2026-12-26",
       "category": "Volume",
-      "description": "Édition V110. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "description": "Édition V111. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
       "kind": "edition",
       "source_url": "https://ami.agdistys.fr/ami-ego/"
     },
@@ -633,7 +633,7 @@
       "title": "🐾 3.1 Rencontre",
       "date": "2026-12-26",
       "category": "Volume",
-      "description": "Édition V70. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
+      "description": "Édition V71. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.",
       "kind": "edition",
       "source_url": "https://ami.agdistys.fr/ami-rencontre/"
     },
@@ -2294,15 +2294,6 @@
       "kind": "reference"
     },
     {
-      "id": "https://www.agdistys.fr/le-ressenti3/",
-      "url": "https://www.agdistys.fr/le-ressenti3/",
-      "title": "Le Ressenti",
-      "date": "",
-      "category": "Page",
-      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
-      "kind": "reference"
-    },
-    {
       "id": "https://www.agdistys.fr/le-sens-de-la-vie/",
       "url": "https://www.agdistys.fr/le-sens-de-la-vie/",
       "title": "→ Le Sens",
@@ -3251,6 +3242,30 @@
       "kind": "update",
       "source_url": "https://ami.agdistys.fr/ami-metamatrice/",
       "deployment_at": "2026-12-26T07:48:08Z"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-ego/#rss-volume-ami-ego-3",
+      "url": "https://www.agdistys.fr/ami-ego/",
+      "title": "🛡️ 1.1 EGO",
+      "date": "2026-12-26",
+      "observed_at": "2026-12-26T16:30:23+00:00",
+      "category": "Volume",
+      "description": "Une nouvelle version des fichiers publiés a été détectée. Édition V111. Ouvrir la version disponible pour consulter les changements. Aucun détail fonctionnel n’est déduit automatiquement.",
+      "kind": "update",
+      "source_url": "https://ami.agdistys.fr/ami-ego/",
+      "deployment_at": "2026-12-26T12:54:12Z"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-rencontre/#rss-volume-ami-rencontre-2",
+      "url": "https://www.agdistys.fr/ami-rencontre/",
+      "title": "🐾 3.1 Rencontre",
+      "date": "2026-12-26",
+      "observed_at": "2026-12-26T16:30:23+00:00",
+      "category": "Volume",
+      "description": "Une nouvelle version des fichiers publiés a été détectée. Édition V71. Ouvrir la version disponible pour consulter les changements. Aucun détail fonctionnel n’est déduit automatiquement.",
+      "kind": "update",
+      "source_url": "https://ami.agdistys.fr/ami-rencontre/",
+      "deployment_at": "2026-12-26T12:54:12Z"
     }
   ]
 }
