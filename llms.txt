@@ -96,7 +96,7 @@ Le Respect, Il n'y a que ça de Vrai
 
 - [BenchMark · Étude Comparative](https://ami.agdistys.fr/ami-benchmark/texte.md): Le Protocole aMi comparé aux autres cadres, outil par outil (page complète : https://ami.agdistys.fr/ami-benchmark/)
 - [Le Guide des Outils](https://ami.agdistys.fr/ami-catalogue-des-outils/texte.md): Les outils, applications et annexes du Protocole aMi (page complète : https://ami.agdistys.fr/ami-catalogue-des-outils/)
-- [La MétaMatrice](https://ami.agdistys.fr/ami-metamatrice/texte.md): Wikipédia du Vivant — 115 feuilles, la table entière, tous registres (page complète : https://ami.agdistys.fr/ami-metamatrice/ ; classeur : https://ami.agdistys.fr/annexes/MetaMatrice_aMi_V78_PUBLIC_2026-12-25.xlsx)
+- [La MétaMatrice](https://ami.agdistys.fr/ami-metamatrice/texte.md): Wikipédia du Vivant — 115 feuilles, la table entière, tous registres (page complète : https://ami.agdistys.fr/ami-metamatrice/ ; classeur : https://ami.agdistys.fr/annexes/MetaMatrice_aMi_V79_PUBLIC_2026-12-26.xlsx)
 
 - [Contrôle Qualité](https://ami.agdistys.fr/ami-controle-qualite/)
 - [Mesures IA](https://ami.agdistys.fr/ami-tests/)
