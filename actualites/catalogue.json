@@ -2730,7 +2730,7 @@
     {
       "id": "https://www.agdistys.fr/ronroncontre/",
       "url": "https://www.agdistys.fr/ronroncontre/",
-      "title": "ronroncontre",
+      "title": "RonRonContre - L",
       "date": "",
       "category": "Application",
       "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
@@ -2757,7 +2757,7 @@
     {
       "id": "https://www.agdistys.fr/semaison/",
       "url": "https://www.agdistys.fr/semaison/",
-      "title": "semaison",
+      "title": "SeMaison",
       "date": "",
       "category": "Application",
       "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
@@ -2811,7 +2811,7 @@
     {
       "id": "https://www.agdistys.fr/table-de-coherence/",
       "url": "https://www.agdistys.fr/table-de-coherence/",
-      "title": "table-de-coherence",
+      "title": "Table de Cohérence :: agdistys",
       "date": "",
       "category": "Page",
       "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
@@ -2820,7 +2820,7 @@
     {
       "id": "https://www.agdistys.fr/theorie-du-tout2/",
       "url": "https://www.agdistys.fr/theorie-du-tout2/",
-      "title": "theorie-du-tout2",
+      "title": "Théorie du Tout",
       "date": "",
       "category": "Page",
       "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
@@ -3297,6 +3297,18 @@
       "kind": "update",
       "source_url": "https://agdistys.github.io/applications/rencontre-sacree/",
       "deployment_at": "2026-12-27T13:03:11Z"
+    },
+    {
+      "id": "https://www.agdistys.fr/la-rencontre-sacree/#rss-app-rencontre-sacree-2",
+      "url": "https://www.agdistys.fr/la-rencontre-sacree/",
+      "title": "🃏 La Rencontre Sacrée",
+      "date": "2026-12-27",
+      "observed_at": "2026-12-27T20:44:54+00:00",
+      "category": "Application",
+      "description": "Une nouvelle version des fichiers publiés a été détectée. Ouvrir la version disponible pour consulter les changements. Aucun détail fonctionnel n’est déduit automatiquement.",
+      "kind": "update",
+      "source_url": "https://agdistys.github.io/applications/rencontre-sacree/",
+      "deployment_at": "2026-12-27T16:12:23Z"
     }
   ]
 }
