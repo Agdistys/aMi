@@ -8,6 +8,14 @@
     <ttl>60</ttl>
     <atom:link href="https://ami.agdistys.fr/actualites/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>la-bibliotheque-du-desir</title>
+      <link>https://www.agdistys.fr/la-bibliotheque-du-desir/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/la-bibliotheque-du-desir/#rss-revision-1</guid>
+      <pubDate>Sun, 27 Dec 2026 00:55:48 +0000</pubDate>
+      <description>Date du relevé : 27/12/2026. Nouvelle page repérée dans le sitemap public. Date de première observation ; la date de publication n’est pas fournie.</description>
+    </item>
+    <item>
       <title>🐾 3.1 Rencontre</title>
       <link>https://ami.agdistys.fr/ami-rencontre/</link>
       <category>Volume</category>
@@ -1946,6 +1954,13 @@
       <link>https://www.agdistys.fr/la-medecine/</link>
       <category>Page</category>
       <guid isPermaLink="false">https://www.agdistys.fr/la-medecine/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
+      <title>La Bibliothèque du Désir</title>
+      <link>https://www.agdistys.fr/la-bibliotheque-du-desir/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/la-bibliotheque-du-desir/</guid>
       <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
     </item>
     <item>

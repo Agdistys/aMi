@@ -1,6 +1,6 @@
 {
   "summary": {
-    "site_pages": 313,
+    "site_pages": 314,
     "volumes": 47,
     "apps": 5,
     "rotation_hours": 14
@@ -2203,6 +2203,15 @@
       "kind": "article"
     },
     {
+      "id": "https://www.agdistys.fr/la-bibliotheque-du-desir/",
+      "url": "https://www.agdistys.fr/la-bibliotheque-du-desir/",
+      "title": "La Bibliothèque du Désir",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
       "id": "https://www.agdistys.fr/la-medecine/",
       "url": "https://www.agdistys.fr/la-medecine/",
       "title": "Médecine",
@@ -3266,6 +3275,16 @@
       "kind": "update",
       "source_url": "https://ami.agdistys.fr/ami-rencontre/",
       "deployment_at": "2026-12-26T12:54:12Z"
+    },
+    {
+      "id": "https://www.agdistys.fr/la-bibliotheque-du-desir/#rss-revision-1",
+      "url": "https://www.agdistys.fr/la-bibliotheque-du-desir/",
+      "title": "la-bibliotheque-du-desir",
+      "date": "2026-12-27",
+      "observed_at": "2026-12-27T00:55:48+00:00",
+      "category": "Page",
+      "description": "Nouvelle page repérée dans le sitemap public. Date de première observation ; la date de publication n’est pas fournie.",
+      "kind": "new-page"
     }
   ]
 }
