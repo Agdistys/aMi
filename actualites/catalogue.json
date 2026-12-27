@@ -2495,7 +2495,7 @@
     {
       "id": "https://www.agdistys.fr/manuel/",
       "url": "https://www.agdistys.fr/manuel/",
-      "title": "manuel",
+      "title": "Manuel :: agdistys",
       "date": "",
       "category": "Page",
       "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
@@ -2640,7 +2640,7 @@
     {
       "id": "https://www.agdistys.fr/preambule/",
       "url": "https://www.agdistys.fr/preambule/",
-      "title": "preambule",
+      "title": "Préambule",
       "date": "",
       "category": "Page",
       "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
@@ -2658,7 +2658,7 @@
     {
       "id": "https://www.agdistys.fr/profiling/",
       "url": "https://www.agdistys.fr/profiling/",
-      "title": "profiling",
+      "title": "Profiling",
       "date": "",
       "category": "Page",
       "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
@@ -3285,6 +3285,18 @@
       "category": "Page",
       "description": "Nouvelle page repérée dans le sitemap public. Date de première observation ; la date de publication n’est pas fournie.",
       "kind": "new-page"
+    },
+    {
+      "id": "https://www.agdistys.fr/la-rencontre-sacree/#rss-app-rencontre-sacree-1",
+      "url": "https://www.agdistys.fr/la-rencontre-sacree/",
+      "title": "🃏 La Rencontre Sacrée",
+      "date": "2026-12-27",
+      "observed_at": "2026-12-27T15:26:29+00:00",
+      "category": "Application",
+      "description": "Une nouvelle version des fichiers publiés a été détectée. Ouvrir la version disponible pour consulter les changements. Aucun détail fonctionnel n’est déduit automatiquement.",
+      "kind": "update",
+      "source_url": "https://agdistys.github.io/applications/rencontre-sacree/",
+      "deployment_at": "2026-12-27T13:03:11Z"
     }
   ]
 }

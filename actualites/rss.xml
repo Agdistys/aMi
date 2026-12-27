@@ -8,6 +8,14 @@
     <ttl>60</ttl>
     <atom:link href="https://ami.agdistys.fr/actualites/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>🃏 La Rencontre Sacrée</title>
+      <link>https://agdistys.github.io/applications/rencontre-sacree/</link>
+      <category>Application</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/la-rencontre-sacree/#rss-app-rencontre-sacree-1</guid>
+      <pubDate>Sun, 27 Dec 2026 15:26:29 +0000</pubDate>
+      <description>Date du relevé : 27/12/2026. Une nouvelle version des fichiers publiés a été détectée. Ouvrir la version disponible pour consulter les changements. Aucun détail fonctionnel n’est déduit automatiquement.</description>
+    </item>
+    <item>
       <title>la-bibliotheque-du-desir</title>
       <link>https://www.agdistys.fr/la-bibliotheque-du-desir/</link>
       <category>Page</category>
@@ -1614,7 +1622,7 @@
       <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
     </item>
     <item>
-      <title>profiling</title>
+      <title>Profiling</title>
       <link>https://www.agdistys.fr/profiling/</link>
       <category>Page</category>
       <guid isPermaLink="false">https://www.agdistys.fr/profiling/</guid>
@@ -1628,7 +1636,7 @@
       <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
     </item>
     <item>
-      <title>preambule</title>
+      <title>Préambule</title>
       <link>https://www.agdistys.fr/preambule/</link>
       <category>Page</category>
       <guid isPermaLink="false">https://www.agdistys.fr/preambule/</guid>
@@ -1740,7 +1748,7 @@
       <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
     </item>
     <item>
-      <title>manuel</title>
+      <title>Manuel :: agdistys</title>
       <link>https://www.agdistys.fr/manuel/</link>
       <category>Page</category>
       <guid isPermaLink="false">https://www.agdistys.fr/manuel/</guid>
