@@ -650,7 +650,7 @@
     {
       "id": "https://www.agdistys.fr/ami-souvenir/",
       "url": "https://www.agdistys.fr/ami-souvenir/",
-      "title": "5.1 • Souvenir - Graine Mémorielle",
+      "title": "ami-souvenir",
       "date": "",
       "category": "Volume",
       "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
@@ -2629,6 +2629,15 @@
       "kind": "reference"
     },
     {
+      "id": "https://www.agdistys.fr/plan/",
+      "url": "https://www.agdistys.fr/plan/",
+      "title": "Plan du Site par Questions Répondues",
+      "date": "",
+      "category": "Page",
+      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
+      "kind": "reference"
+    },
+    {
       "id": "https://www.agdistys.fr/pratique/",
       "url": "https://www.agdistys.fr/pratique/",
       "title": "⛛ La Pratique",
@@ -2776,15 +2785,6 @@
       "id": "https://www.agdistys.fr/serment-et-charte/",
       "url": "https://www.agdistys.fr/serment-et-charte/",
       "title": "Serment & Charte Ethique",
-      "date": "",
-      "category": "Page",
-      "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
-      "kind": "reference"
-    },
-    {
-      "id": "https://www.agdistys.fr/sommaire/",
-      "url": "https://www.agdistys.fr/sommaire/",
-      "title": "Sommaire Questions",
       "date": "",
       "category": "Page",
       "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
@@ -3337,6 +3337,68 @@
       "date": "2026-12-28",
       "observed_at": "2026-12-28T09:56:05+00:00",
       "category": "Volume",
+      "description": "Le contenu principal de cette page (texte, médias ou outil intégré) a changé depuis le précédent relevé. Date de détection ; le site ne fournit pas la date de modification.",
+      "kind": "page-update"
+    },
+    {
+      "id": "https://www.agdistys.fr/plan/#rss-revision-1",
+      "url": "https://www.agdistys.fr/plan/",
+      "title": "Plan du Site par Questions Répondues",
+      "date": "2026-12-28",
+      "observed_at": "2026-12-28T20:53:23+00:00",
+      "category": "Page",
+      "description": "Nouvelle page repérée dans le sitemap public. Date de première observation ; la date de publication n’est pas fournie.",
+      "kind": "new-page"
+    },
+    {
+      "id": "https://www.agdistys.fr/la-rencontre-sacree/#rss-app-rencontre-sacree-3",
+      "url": "https://www.agdistys.fr/la-rencontre-sacree/",
+      "title": "🃏 La Rencontre Sacrée",
+      "date": "2026-12-28",
+      "observed_at": "2026-12-28T20:53:23+00:00",
+      "category": "Application",
+      "description": "Une nouvelle version des fichiers publiés a été détectée. Ouvrir la version disponible pour consulter les changements. Aucun détail fonctionnel n’est déduit automatiquement.",
+      "kind": "update",
+      "source_url": "https://agdistys.github.io/applications/rencontre-sacree/",
+      "deployment_at": "2026-12-28T16:26:11Z"
+    },
+    {
+      "id": "https://www.agdistys.fr/art-et-nature/#rss-revision-1",
+      "url": "https://www.agdistys.fr/art-et-nature/",
+      "title": "☆ Art & Nature",
+      "date": "2026-12-28",
+      "observed_at": "2026-12-28T20:53:23+00:00",
+      "category": "Page",
+      "description": "Le contenu principal de cette page (texte, médias ou outil intégré) a changé depuis le précédent relevé. Date de détection ; le site ne fournit pas la date de modification.",
+      "kind": "page-update"
+    },
+    {
+      "id": "https://www.agdistys.fr/astroglobe/#rss-revision-1",
+      "url": "https://www.agdistys.fr/astroglobe/",
+      "title": "L'AstroGlobe",
+      "date": "2026-12-28",
+      "observed_at": "2026-12-28T20:53:23+00:00",
+      "category": "Page",
+      "description": "Le contenu principal de cette page (texte, médias ou outil intégré) a changé depuis le précédent relevé. Date de détection ; le site ne fournit pas la date de modification.",
+      "kind": "page-update"
+    },
+    {
+      "id": "https://www.agdistys.fr/contact/#rss-revision-1",
+      "url": "https://www.agdistys.fr/contact/",
+      "title": "Contact",
+      "date": "2026-12-28",
+      "observed_at": "2026-12-28T20:53:23+00:00",
+      "category": "Page",
+      "description": "Le contenu principal de cette page (texte, médias ou outil intégré) a changé depuis le précédent relevé. Date de détection ; le site ne fournit pas la date de modification.",
+      "kind": "page-update"
+    },
+    {
+      "id": "https://www.agdistys.fr/discriminations-et-intersectionnalites/#rss-revision-1",
+      "url": "https://www.agdistys.fr/discriminations-et-intersectionnalites/",
+      "title": "Discriminations & InterSectionnalités",
+      "date": "2026-12-28",
+      "observed_at": "2026-12-28T20:53:23+00:00",
+      "category": "Page",
       "description": "Le contenu principal de cette page (texte, médias ou outil intégré) a changé depuis le précédent relevé. Date de détection ; le site ne fournit pas la date de modification.",
       "kind": "page-update"
     }
