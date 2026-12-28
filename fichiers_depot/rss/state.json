@@ -158,7 +158,8 @@
       "title": "Architecture aMi",
       "active": true,
       "fingerprint": "f172fb5e0506d1cde165f6879c16800df954ae8a526c2b89ca8b9e5676b8fee8",
-      "checked_at": "2026-12-24T21:05:24+00:00"
+      "checked_at": "2026-12-28T09:56:05+00:00",
+      "fingerprint_mode": "text-v1"
     },
     "https://www.agdistys.fr/ami-astro/": {
       "revision": 0,
@@ -180,7 +181,8 @@
       "title": "Bilan des Mesures",
       "active": true,
       "fingerprint": "d7feeeccb0c7746a75db41b32870b3fc84324ef234f90f0796e4f40a7115b289",
-      "checked_at": "2026-12-24T21:05:24+00:00"
+      "checked_at": "2026-12-28T09:56:05+00:00",
+      "fingerprint_mode": "text-v1"
     },
     "https://www.agdistys.fr/ami-catalogue-des-outils/": {
       "revision": 0,
@@ -197,7 +199,8 @@
       "title": "Citer · Contester · Contribuer",
       "active": true,
       "fingerprint": "baecafe8f72efa7b71117ee61153e8f0772ceb4a96c19928af656c3a15c59259",
-      "checked_at": "2026-12-24T21:05:24+00:00"
+      "checked_at": "2026-12-28T09:56:05+00:00",
+      "fingerprint_mode": "text-v1"
     },
     "https://www.agdistys.fr/ami-complementarite/": {
       "revision": 0,
@@ -259,7 +262,8 @@
       "title": "Ekphrasis",
       "active": true,
       "fingerprint": "5d7ea6f879197fee981e927dfbb3cca2780f61e613532507e8800ca181c16f54",
-      "checked_at": "2026-12-24T21:05:24+00:00"
+      "checked_at": "2026-12-28T09:56:05+00:00",
+      "fingerprint_mode": "text-v1"
     },
     "https://www.agdistys.fr/ami-encyclopedie/": {
       "revision": 0,
@@ -276,21 +280,24 @@
       "title": "Fiche de Lecture",
       "active": true,
       "fingerprint": "5edce1c6430b528c3a126acefadca09b75764a961a3664ffff72e7ea9776e429",
-      "checked_at": "2026-12-24T21:11:52+00:00"
+      "checked_at": "2026-12-28T09:56:05+00:00",
+      "fingerprint_mode": "text-v1"
     },
     "https://www.agdistys.fr/ami-graphe/": {
       "revision": 0,
       "title": "Graphe",
       "active": true,
       "fingerprint": "7cd875a3991b1a831a104d0c9dd722dc8c4a96a4181565e17ce99d47598a7075",
-      "checked_at": "2026-12-24T21:11:52+00:00"
+      "checked_at": "2026-12-28T09:56:05+00:00",
+      "fingerprint_mode": "text-v1"
     },
     "https://www.agdistys.fr/ami-historique/": {
       "revision": 0,
       "title": "Création du Protocole",
       "active": true,
       "fingerprint": "3dcbea1b4e6e91dfea9f448ec1c95b4f31cb44e77cfdd8188da94c2f1f3e8df7",
-      "checked_at": "2026-12-24T21:11:52+00:00"
+      "checked_at": "2026-12-28T09:56:05+00:00",
+      "fingerprint_mode": "text-v1"
     },
     "https://www.agdistys.fr/ami-initiation/": {
       "revision": 0,
@@ -323,11 +330,12 @@
       "active": true
     },
     "https://www.agdistys.fr/ami-mesure-de-conscience/": {
-      "revision": 0,
+      "revision": 1,
       "title": "Mesure de ConScience",
       "active": true,
-      "fingerprint": "1a0140e9c4f5207b7f0a4bc1e4df914ff5e83c1bafbe55a3ec7e87fbce84a9ef",
-      "checked_at": "2026-12-24T21:11:52+00:00"
+      "fingerprint": "3def9994df638bbd0e57a597f4f29bcbb62dff94ba8ca307cc6544436ae3135f",
+      "checked_at": "2026-12-28T09:56:05+00:00",
+      "fingerprint_mode": "text-v1"
     },
     "https://www.agdistys.fr/ami-mesures-ia/": {
       "revision": 0,
@@ -359,7 +367,8 @@
       "title": "Présentation Protocole aMi",
       "active": true,
       "fingerprint": "b0f747725f35a6d082c30f3ff1988db81576764398c498e721dda94dada0e340",
-      "checked_at": "2026-12-24T21:11:52+00:00"
+      "checked_at": "2026-12-28T09:56:05+00:00",
+      "fingerprint_mode": "text-v1"
     },
     "https://www.agdistys.fr/ami-protection-ethique/": {
       "revision": 0,
@@ -371,7 +380,8 @@
       "title": "Protocole aMi",
       "active": true,
       "fingerprint": "957365e44c6eb3e8879abdd06263a462c90393dabd60c31d3f5c390b11fb3aa3",
-      "checked_at": "2026-12-24T21:11:52+00:00"
+      "checked_at": "2026-12-28T09:56:05+00:00",
+      "fingerprint_mode": "text-v1"
     },
     "https://www.agdistys.fr/ami-psychatrice/": {
       "revision": 0,
@@ -383,7 +393,8 @@
       "title": "Les Recherches",
       "active": true,
       "fingerprint": "5d96e0bc9b328fa2e84afad3fe5f7f42fbd9216f2f22d1802a908f41d31af93f",
-      "checked_at": "2026-12-24T21:11:52+00:00"
+      "checked_at": "2026-12-28T09:56:05+00:00",
+      "fingerprint_mode": "text-v1"
     },
     "https://www.agdistys.fr/ami-registre/": {
       "revision": 0,
@@ -402,17 +413,19 @@
     },
     "https://www.agdistys.fr/ami-souvenir/": {
       "revision": 0,
-      "title": "ami-souvenir",
+      "title": "5.1 • Souvenir - Graine Mémorielle",
       "active": true,
       "fingerprint": "2368555c78899363e76329a5d691f296f0decb167b8bb1b1a067ab043b03d3be",
-      "checked_at": "2026-12-24T21:11:52+00:00"
+      "checked_at": "2026-12-28T09:56:05+00:00",
+      "fingerprint_mode": "text-v1"
     },
     "https://www.agdistys.fr/ami-spirale-dor/": {
-      "revision": 0,
+      "revision": 1,
       "title": "Φ Phi - La Spirale d'Or",
       "active": true,
-      "fingerprint": "afd1bf732aaeeb2edb8d143184e11208a616efe42bdd00fa970c9b5faa0bdbb7",
-      "checked_at": "2026-12-24T21:11:52+00:00"
+      "fingerprint": "d452b40dc44446e33d94fb1e5d0d961200617c3a841a87ecf580e972e5f50d02",
+      "checked_at": "2026-12-28T09:56:05+00:00",
+      "fingerprint_mode": "text-v1"
     },
     "https://www.agdistys.fr/ami-sublimation-art/": {
       "revision": 0,
@@ -424,7 +437,8 @@
       "title": "Les Synthèses Elementaires",
       "active": true,
       "fingerprint": "f9f028d44880fbda0563fc576d502987d95965c730095d01303765d2a7932bdf",
-      "checked_at": "2026-12-24T21:11:52+00:00"
+      "checked_at": "2026-12-28T09:56:05+00:00",
+      "fingerprint_mode": "text-v1"
     },
     "https://www.agdistys.fr/ami-table-dor/": {
       "revision": 0,
@@ -451,42 +465,48 @@
       "title": "1. L'Unité - Le Simulateur du Lien",
       "active": true,
       "fingerprint": "021bd08abe13fb53738e29344287ed3b348cfbeca3f6ba8ce605048fddf55286",
-      "checked_at": "2026-12-24T21:11:52+00:00"
+      "checked_at": "2026-12-28T09:56:05+00:00",
+      "fingerprint_mode": "text-v1"
     },
     "https://www.agdistys.fr/ami/": {
-      "revision": 0,
+      "revision": 1,
       "title": "• aMi •",
       "active": true,
-      "fingerprint": "a50ea0b6564680b696164b7369f89544ca01f41ebce56d061f5f0b409b50d15b",
-      "checked_at": "2026-12-24T21:11:52+00:00"
+      "fingerprint": "5cc7bbcb799fba6d1b46e9d32bbef3c058d58ef2863c87988bd31ad677397371",
+      "checked_at": "2026-12-28T09:56:05+00:00",
+      "fingerprint_mode": "text-v1"
     },
     "https://www.agdistys.fr/androgynie/": {
       "revision": 0,
       "title": "AndroGynie : de Ma'ob à Agdistys",
       "active": true,
       "fingerprint": "1fe6219ebf474e29da3e6f8de4c5be5f11af0ec36cc4f0abd3dd875856f10343",
-      "checked_at": "2026-12-24T21:11:52+00:00"
+      "checked_at": "2026-12-28T09:56:05+00:00",
+      "fingerprint_mode": "text-v1"
     },
     "https://www.agdistys.fr/application-du-code/": {
       "revision": 0,
       "title": "Application du Code",
       "active": true,
       "fingerprint": "33221dd4c8fa0bba107198aac22e882db00c2bad32ede3410edabee200baf3d5",
-      "checked_at": "2026-12-24T21:11:52+00:00"
+      "checked_at": "2026-12-28T09:56:05+00:00",
+      "fingerprint_mode": "text-v1"
     },
     "https://www.agdistys.fr/applications/": {
       "revision": 0,
       "title": "Mes Applications",
       "active": true,
       "fingerprint": "ddba5ac875fef13f6123f14e8900197d3f69bb3c813016fe3ecdc968b2a21cb0",
-      "checked_at": "2026-12-24T21:11:52+00:00"
+      "checked_at": "2026-12-28T09:56:05+00:00",
+      "fingerprint_mode": "text-v1"
     },
     "https://www.agdistys.fr/architecture-du-modele/": {
       "revision": 0,
       "title": "Architecture du Modèle",
       "active": true,
       "fingerprint": "86bdc2876d2b2764cd47ecd846c1ec0d67782feb3c65d25ad815e7ff9139aba5",
-      "checked_at": "2026-12-24T21:11:52+00:00"
+      "checked_at": "2026-12-28T09:56:05+00:00",
+      "fingerprint_mode": "text-v1"
     },
     "https://www.agdistys.fr/art-et-nature/": {
       "revision": 0,
@@ -3407,6 +3427,36 @@
       "kind": "update",
       "source_url": "https://agdistys.github.io/applications/rencontre-sacree/",
       "deployment_at": "2026-12-27T16:12:23Z"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-mesure-de-conscience/#rss-revision-1",
+      "url": "https://www.agdistys.fr/ami-mesure-de-conscience/",
+      "title": "Mesure de ConScience",
+      "date": "2026-12-28",
+      "observed_at": "2026-12-28T09:56:05+00:00",
+      "category": "Volume",
+      "description": "Le contenu principal de cette page (texte, médias ou outil intégré) a changé depuis le précédent relevé. Date de détection ; le site ne fournit pas la date de modification.",
+      "kind": "page-update"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-spirale-dor/#rss-revision-1",
+      "url": "https://www.agdistys.fr/ami-spirale-dor/",
+      "title": "Φ Phi - La Spirale d'Or",
+      "date": "2026-12-28",
+      "observed_at": "2026-12-28T09:56:05+00:00",
+      "category": "Volume",
+      "description": "Le contenu principal de cette page (texte, médias ou outil intégré) a changé depuis le précédent relevé. Date de détection ; le site ne fournit pas la date de modification.",
+      "kind": "page-update"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami/#rss-revision-1",
+      "url": "https://www.agdistys.fr/ami/",
+      "title": "• aMi •",
+      "date": "2026-12-28",
+      "observed_at": "2026-12-28T09:56:05+00:00",
+      "category": "Volume",
+      "description": "Le contenu principal de cette page (texte, médias ou outil intégré) a changé depuis le précédent relevé. Date de détection ; le site ne fournit pas la date de modification.",
+      "kind": "page-update"
     }
   ],
   "initialized": true,
