@@ -8,6 +8,22 @@
     <ttl>60</ttl>
     <atom:link href="https://ami.agdistys.fr/actualites/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Pacte de ConScience</title>
+      <link>https://www.agdistys.fr/totem-du-desir2/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/totem-du-desir2/#rss-revision-1</guid>
+      <pubDate>Tue, 29 Dec 2026 03:46:02 +0000</pubDate>
+      <description>Date du relevé : 29/12/2026. Nouvelle page repérée dans le sitemap public. Date de première observation ; la date de publication n’est pas fournie.</description>
+    </item>
+    <item>
+      <title>Dossier Judiciaire</title>
+      <link>https://www.agdistys.fr/dossier-judiciaire/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/dossier-judiciaire/#rss-revision-1</guid>
+      <pubDate>Tue, 29 Dec 2026 03:46:02 +0000</pubDate>
+      <description>Date du relevé : 29/12/2026. Le contenu principal de cette page (texte, médias ou outil intégré) a changé depuis le précédent relevé. Date de détection ; le site ne fournit pas la date de modification.</description>
+    </item>
+    <item>
       <title>Plan du Site par Questions Répondues</title>
       <link>https://www.agdistys.fr/plan/</link>
       <category>Page</category>
@@ -1562,6 +1578,13 @@
       <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
     </item>
     <item>
+      <title>Pacte de ConScience</title>
+      <link>https://www.agdistys.fr/totem-du-desir2/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/totem-du-desir2/</guid>
+      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
+    </item>
+    <item>
       <title>totem-du-desir</title>
       <link>https://www.agdistys.fr/totem-du-desir/</link>
       <category>Page</category>
@@ -1755,13 +1778,6 @@
       <link>https://www.agdistys.fr/pacte-dhabitat/</link>
       <category>Page</category>
       <guid isPermaLink="false">https://www.agdistys.fr/pacte-dhabitat/</guid>
-      <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
-    </item>
-    <item>
-      <title>Pacte de ConScience</title>
-      <link>https://www.agdistys.fr/pacte-de-conscience/</link>
-      <category>Page</category>
-      <guid isPermaLink="false">https://www.agdistys.fr/pacte-de-conscience/</guid>
       <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
     </item>
     <item>
