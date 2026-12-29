@@ -1,7 +1,7 @@
 # 🪬 8.2 · eXpression — Version Texte pour la lecture et les IA
 
-Source : eXpression_V072_GitHub_2026-12-25.html · SHA-256 71c4f2a1c01279c441fdad4be929496ee4c462cfeed584d320f9231c9d39062e
-Version V070 · 14/12/2026 · En ligne : https://ami.agdistys.fr/ami-expression/ · Version texte : https://ami.agdistys.fr/ami-expression/texte.md
+Source : eXpression_V073_GitHub_2026-12-29.html · SHA-256 fd593f6bc695b0ed37338f5532b6b5d22bb1a12d33bef1360637780cdb34acc0
+Version V073 · 29/12/2026 · En ligne : https://ami.agdistys.fr/ami-expression/ · Version texte : https://ami.agdistys.fr/ami-expression/texte.md
 « Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »
 Ce fichier contient le texte éditorial de la page (titres, paragraphes, tableaux, fiches, onglets et chapitres repliés compris), sans scripts, styles ni images. Les widgets interactifs n’y fonctionnent pas : leurs textes et données éditoriales sont repris quand ils existent dans la page.
 Protocole de ConScience aMi · Agdistys · Diane Serant · Licence CC BY-SA 4.0 · https://agdistys.fr
