@@ -39,6 +39,11 @@
     "label": "🧠 Tuto d’Esprit Critique",
     "href": "https://ami.agdistys.fr/ami-tuto-esprit-critique/"
   },
+  "/ami-pack-ia/": {
+    "kind": "link",
+    "label": "🤖 Le Pack IA",
+    "href": "https://ami.agdistys.fr/ami-pack-ia/"
+  },
   "/ami-graphe/": {
     "kind": "link",
     "label": "🗺️ Graphe du corpus public",
