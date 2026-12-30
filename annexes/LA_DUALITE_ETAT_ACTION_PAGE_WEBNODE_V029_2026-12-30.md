@@ -1,7 +1,7 @@
 # La Dualité · État & Action — Le Phi ReLationnel — Version Texte pour la lecture et les IA
 
-Source : LA_DUALITE_ETAT_ACTION_PAGE_WEBNODE_V028_2026-12-30.html · SHA-256 eb650937532975268449c2d53d9d57c8f5138a2c280b0201f83bd6be2eb16174
-Version V028 · 30/12/2026 · En ligne : https://ami.agdistys.fr/ami-dualite/ · Version texte : https://ami.agdistys.fr/ami-dualite/texte.md
+Source : LA_DUALITE_ETAT_ACTION_PAGE_WEBNODE_V029_2026-12-30.html · SHA-256 35bebf45520895d827a5fe514fdfd47f20b6dd8d5cae6d1395401eba84a0f738
+Version V029 · 29/12/2026 · En ligne : https://ami.agdistys.fr/ami-dualite/ · Version texte : https://ami.agdistys.fr/ami-dualite/texte.md
 « Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »
 Ce fichier contient le texte éditorial de la page (titres, paragraphes, tableaux, fiches, onglets et chapitres repliés compris), sans scripts, styles ni images. Les widgets interactifs n’y fonctionnent pas : leurs textes et données éditoriales sont repris quand ils existent dans la page.
 Protocole de ConScience aMi · Agdistys · Diane Serant · Licence CC BY-SA 4.0 · https://agdistys.fr
@@ -3164,7 +3164,7 @@ Une dynamique, c’est la répétition : à partir de deux gestes dans le même 
 Qui partage quoi ?
 - 🪨 Terre :🪷 Recevoir ⟷ 🫥 Céder
 - 🔥 Feu :🤲 Donner ⟷ 👹 Extorquer
-- 💧 Eau :🆘 Demander de l’aide ⟷ ⚔️ Se protéger
+- 💧 Eau :🆘 Demander de l’aide ⟷ ⚔️ Riposter
 - 🍃 Air :🛟 Proposer de l’aide ⟷ 💨 Abandonner
 - ✨ Éther :☯️ Équilibré ⟷ 🤝 Neutralité
 Ici, on lit un geste, pas une personne. Il y a toujours quelqu’un qui commence : une lecture « symétrique » qui effacerait le premier geste est un biais (de neutralité, ou du monde juste). La grille croise les dix positions deux à deux.
@@ -3290,7 +3290,7 @@ Le Geste et la Dynamique — Une case de la grille = un geste, c’est-à-dire u
 L’Ascendant — Guide – élève, protecteur – vulnérable : l’autre gagne en autonomie. Une aide qui rend dépendant n’est pas ascendante.
 L’équité — Elle est sur les deux plans, matériel et psycho-émotionnel : refuser de prendre en compte la partie psycho-émotionnelle, c’est l’agression.
 La Soumission — Céder alors que l’autre est respectueux, sans qu’on le demande : le sacrifice de soi. Si l’autre fait pression (sidération, peur), c’est son agression : céder en est l’effet, pas une faute.
-Se Protéger — Traiter le geste de l’autre comme une attaque. Une protection n’est juste qu’en légitime défense, c’est-à-dire proportionnée ; sinon, c’est une attaque. Un refus poli n’est pas « se protéger ».
+Se Protéger — Traiter le geste de l’autre comme une attaque. Une protection n’est juste qu’en légitime défense, c’est-à-dire proportionnée ; sinon, c’est une attaque. Un refus poli n’est pas une riposte.
 La Non-Assistance — Être au courant, pouvoir agir sans risque pour soi ni pour les autres, et ne rien faire : c’est une agression.
 Donner et Imposer — Un don devient « imposer » quand l’autre ne peut pas refuser, pas selon la quantité. Le don qui crée une dette chez l’autre est une manipulation.
 Il y a Toujours un Premier — Dans le vivant, pas d’« escalade symétrique » : elle effacerait qui a commencé. Qui a commencé s’établit par les actes et leur ordre, jamais par une place dans un tableau.
@@ -3347,14 +3347,14 @@ Les dix positions de la Transaction, croisées deux à deux. Chaque case dit le 
 Voir le BiologiqueVoir le Physique⛶ Agrandir la grille
 |  | Don | Ouverture | Échange | Compromis | Riposte | Soumission | Attaque |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| l’un ↓ · l’autre → | 🛟 Proposer de l’aide🍃 Air | 🤲 Donner🔥 Feu | 🪷 Recevoir🪨 Terre | 🆘 Demander de l’aide💧 Eau | ☯️ Équilibré✨ Éther | 🤝 Neutralité✨ Éther | ⚔️ Se protéger💧 Eau | 🫥 Céder🪨 Terre | 👹 Extorquer🔥 Feu | 💨 Abandonner🍃 Air |
+| l’un ↓ · l’autre → | 🛟 Proposer de l’aide🍃 Air | 🤲 Donner🔥 Feu | 🪷 Recevoir🪨 Terre | 🆘 Demander de l’aide💧 Eau | ☯️ Équilibré✨ Éther | 🤝 Neutralité✨ Éther | ⚔️ Riposter💧 Eau | 🫥 Céder🪨 Terre | 👹 Extorquer🔥 Feu | 💨 Abandonner🍃 Air |
 | 🛟 Proposer de l’aide | Équilibre | Équilibre | Don de 🛟 | Don de 🛟 | ⛔ | Neutralitésinon Agression de 🤝 | Agression de ⚔️ | Soumission de 🫥 | Agression de 👹 | Agression de 💨 |
 | 🤲 Donner | Équilibre | Équilibre | Don de 🤲 | Don de 🤲 | ⛔ | ⛔ | Agression de ⚔️ | Soumission de 🫥 | Agression de 👹 | Agression de 💨 |
 | 🪷 Recevoir | Don de 🛟 | Don de 🤲 | Équilibre | Équilibre | ⛔ | ⛔ | Agression de ⚔️ | ⛔ | Agression de 👹 | Agression de 💨 |
 | 🆘 Demander de l’aide | Don de 🛟 | Don de 🤲 | Équilibre | Équilibre | ⛔ | Agression de 🤝 | Agression de ⚔️ | Don de 🫥sinon Agression de 🆘 | Agression de 👹 | Agression de 💨 |
 | ☯️ Équilibré | ⛔ | ⛔ | ⛔ | ⛔ | Équilibre | ⛔ | ⛔ | ⛔ | ⛔ | ⛔ |
 | 🤝 Neutralité | Neutralitésinon Agression de 🤝 | ⛔ | ⛔ | Agression de 🤝 | ⛔ | Neutralité | Agression de 🤝 | Soumission de 🫥 | Agression de 👹 | Agression de 💨 |
-| ⚔️ Se protéger | Agression de ⚔️ | Agression de ⚔️ | Agression de ⚔️ | Agression de ⚔️ | ⛔ | Agression de 🤝 | Agression de qui a commencé | Agression de ⚔️ | Agression de 👹 | Agression de 💨 |
+| ⚔️ Riposter | Agression de ⚔️ | Agression de ⚔️ | Agression de ⚔️ | Agression de ⚔️ | ⛔ | Agression de 🤝 | Agression de qui a commencé | Agression de ⚔️ | Agression de 👹 | Agression de 💨 |
 | 🫥 Céder | Soumission de 🫥 | Soumission de 🫥 | ⛔ | Don de 🫥sinon Agression de 🆘 | ⛔ | Soumission de 🫥 | Agression de ⚔️ | ⛔ | Agression de 👹 | Agression de 💨 |
 | 👹 Extorquer | Agression de 👹 | Agression de 👹 | Agression de 👹 | Agression de 👹 | ⛔ | Agression de 👹 | Agression de 👹 | Agression de 👹 | Agression des deux | Agression des deux |
 | 💨 Abandonner | Agression de 💨 | Agression de 💨 | Agression de 💨 | Agression de 💨 | ⛔ | Agression de 💨 | Agression de 💨 | Agression de 💨 | Agression des deux | ⛔ |
