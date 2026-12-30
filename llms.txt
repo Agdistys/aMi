@@ -12,7 +12,9 @@ Les pages Webnode sont sur https://www.agdistys.fr. Les adresses stables ci-dess
 - [Lire le Protocole aMi](https://ami.agdistys.fr/lecture/): Repères éthiques et éditions de lecture en HTML statique.
 - [Corpus public réuni](https://ami.agdistys.fr/lecture/protocole-aMi.md): Versions Texte réunies en Markdown, avec sources et périmètre. Pour une question ciblée, ouvrir le volume concerné depuis l’accueil de lecture.
 - [Graphe du corpus public](https://ami.agdistys.fr/lecture/graphe/): Catalogue et renvois entre éditions publiques ([JSON](https://ami.agdistys.fr/lecture/graphe.json)).
-- [Pack IA à télécharger](https://ami.agdistys.fr/pack-ia.zip): un seul fichier ZIP, régénéré à chaque publication : le corpus Markdown réuni (dernières éditions), le classeur MétaMatrice, le graphe, le Benchmark, ce fichier et un LISEZ-MOI avec empreintes SHA-256.
+- [Consigne de lecture pour les IA](https://ami.agdistys.fr/lecture/consigne-ia.md): l’ordre de lecture et les dix règles pour lire, citer et contester sans contresens. À lire en premier.
+- [Pack IA à télécharger](https://ami.agdistys.fr/pack-ia.zip): un seul fichier ZIP, régénéré à chaque publication : la consigne de lecture, la fiche, le Tuto d’Esprit Critique, le corpus Markdown réuni (dernières éditions), le graphe, la MétaMatrice (Markdown et classeur), le Benchmark, le Registre des Préenregistrements, Citer · Contester · Contribuer, le Catalogue des outils, ce fichier et un LISEZ-MOI avec empreintes SHA-256.
+- [Pack IA Essentiel](https://ami.agdistys.fr/pack-ia-essentiel.zip): le même pack sans le corpus réuni (environ 40 Mo), pour les IA qui limitent la taille des fichiers ; le corpus se lit alors volume par volume avec les liens ci-dessous.
 
 Plus Je Sais Qui Je Suis,
 Plus Je Sais ce que Je Dis

@@ -6,6 +6,7 @@ from html import escape
 import json
 from pathlib import PurePosixPath
 import re
+from pathlib import Path
 from subprocess import CalledProcessError, run
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
@@ -309,37 +310,50 @@ def publish_dated_corpus(source, site, base_url):
         return int(found[-1]) if found else -1
     classeurs = sorted((site/'annexes').glob('MetaMatrice_aMi_V*_PUBLIC*.xlsx'), key=_num)
     classeur = classeurs[-1]
+    # Pack IA V2 (30/12/2026) : la consigne de lecture en tête, le Tuto d'Esprit Critique, le Registre,
+    # Citer · Contester · Contribuer et le Catalogue des outils ; un pack Essentiel sans le corpus réuni.
+    consigne = Path(source)/'fichiers_depot/pack-ia/01-Consigne-de-lecture-pour-les-IA.md'
+    (site/'lecture/consigne-ia.md').write_bytes(consigne.read_bytes())
     pack = {
-        '01-Fiche-de-lecture.md': site/'lecture/fiche/texte.md',
-        '02-Corpus-Protocole-aMi-dernieres-editions.md': site/'lecture/protocole-aMi.md',
-        '03-Graphe-public-aMi.html': site/'lecture/graphe/index.html',
-        '04-Graphe-public-aMi.json': site/'lecture/graphe.json',
-        '05-MetaMatrice-publique.md': site/'ami-metamatrice/texte.md',
-        f'06-{classeur.name}': classeur,
-        '07-Benchmark-public-aMi.md': site/'ami-benchmark/texte.md',
-        '08-llms.txt': site/'llms.txt',
+        '01-Consigne-de-lecture-pour-les-IA.md': consigne,
+        '02-Fiche-de-lecture.md': site/'lecture/fiche/texte.md',
+        '03-Tuto-Esprit-Critique.md': site/'ami-tuto-esprit-critique/texte.md',
+        '04-Corpus-Protocole-aMi-dernieres-editions.md': site/'lecture/protocole-aMi.md',
+        '05-Graphe-public-aMi.html': site/'lecture/graphe/index.html',
+        '06-Graphe-public-aMi.json': site/'lecture/graphe.json',
+        '07-MetaMatrice-publique.md': site/'ami-metamatrice/texte.md',
+        f'08-{classeur.name}': classeur,
+        '09-Benchmark-public-aMi.md': site/'ami-benchmark/texte.md',
+        '10-Registre-des-Preenregistrements.md': site/'ami-registre/texte.md',
+        '11-Citer-Contester-Contribuer.md': site/'ami-citer-contester-contribuer/texte.md',
+        '12-Catalogue-des-outils.md': site/'ami-catalogue-des-outils/texte.md',
+        '13-llms.txt': site/'llms.txt',
     }
     from datetime import datetime, timezone
     jour = datetime.now(timezone.utc).strftime('%d/%m/%Y')
     sommes = {name: sha256(path.read_bytes()).hexdigest() for name, path in pack.items()}
-    guide = (f'# Pack IA · Protocole de ConScience aMi\n\nAgdistys · Diane Serant · Licence CC BY-SA 4.0 ({LICENSE}).\n'
-             f'Pack régénéré le {jour} à la publication (révision {_revision_courante(source)}) : '
-             'il contient toujours les dernières éditions publiques.\n\n'
-             '« Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »\n\n'
-             '## Contenu\n\n'
-             '- 01 · la fiche de lecture : commencer par là.\n'
-             '- 02 · le corpus Markdown réuni : une Version Texte par édition publique, dernières versions seulement, texte sans images. '
-             'Certains volumes reprennent des chapitres d’autres volumes (la MétaMatrice, la Table à l’épreuve…) : ces passages peuvent donc apparaître deux fois.\n'
-             '- 03 · 04 · le graphe public (HTML et JSON) : les renvois entre éditions.\n'
-             f'- 05 · la MétaMatrice en Markdown · 06 · le classeur MétaMatrice ({classeur.name}).\n'
-             '- 07 · le Benchmark public · 08 · llms.txt, la carte des adresses stables.\n\n'
-             f'En ligne : https://ami.agdistys.fr/lecture/ · adresse stable du pack : https://ami.agdistys.fr/pack-ia.zip\n\n'
-             '## Empreintes SHA-256\n\n' + ''.join(f'- `{h}`  {n}\n' for n, h in sommes.items()))
-    with ZipFile(site/'lecture/Pack-IA-aMi.zip', 'w', compression=ZIP_DEFLATED) as archive:
-        archive.writestr('00-LISEZ-MOI.md', guide)
-        for name, path in pack.items():
-            archive.writestr(name, path.read_bytes())
-        archive.writestr('SHA256SUMS.txt', ''.join(f'{h}  {n}\n' for n, h in sommes.items()))
+    def _guide(noms, essentiel):
+        titre = 'Pack IA Essentiel' if essentiel else 'Pack IA'
+        quoi = ('le Pack Essentiel : tout le pack sauf le corpus réuni (04), pour les IA qui limitent la taille des fichiers. '
+                'Le corpus se lit en ligne, volume par volume : https://ami.agdistys.fr/llms.txt\n\n') if essentiel else ''
+        return (f'# {titre} · Protocole de ConScience aMi\n\nAgdistys · Diane Serant · Licence CC BY-SA 4.0 ({LICENSE}).\n'
+                f'Pack régénéré le {jour} à la publication (révision {_revision_courante(source)}) : '
+                'il contient toujours les dernières éditions publiques.\n\n' + quoi +
+                '« Si tu ne peux pas tout lire, dis-le : ne présente jamais une lecture partielle comme une lecture complète. »\n\n'
+                '## Commencer par 01 · la consigne de lecture\n\n'
+                'Elle donne l’ordre de lecture et les dix règles pour lire, citer et contester sans contresens.\n\n'
+                '## Contenu\n\n' + ''.join(f'- {n}\n' for n in noms) +
+                '\nEn ligne : https://ami.agdistys.fr/lecture/ · pack complet : https://ami.agdistys.fr/pack-ia.zip · '
+                'pack essentiel : https://ami.agdistys.fr/pack-ia-essentiel.zip\n\n'
+                '## Empreintes SHA-256\n\n' + ''.join(f'- `{sommes[n]}`  {n}\n' for n in noms))
+    def _zip(cible, noms, essentiel):
+        with ZipFile(cible, 'w', compression=ZIP_DEFLATED) as archive:
+            archive.writestr('00-LISEZ-MOI.md', _guide(noms, essentiel))
+            for name in noms:
+                archive.writestr(name, pack[name].read_bytes())
+            archive.writestr('SHA256SUMS.txt', ''.join(f'{sommes[n]}  {n}\n' for n in noms))
+    _zip(site/'lecture/Pack-IA-aMi.zip', list(pack), False)
+    _zip(site/'pack-ia-essentiel.zip', [n for n in pack if not n.startswith('04-')], True)
     (site/'pack-ia.zip').write_bytes((site/'lecture/Pack-IA-aMi.zip').read_bytes())
     pages = [canonical, canonical + BOOK_NAME]
     pages.extend(canonical + block['html']['fichier'] for volume in manifest_volumes for block in volume['blocs'])

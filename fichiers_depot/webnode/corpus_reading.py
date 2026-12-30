@@ -159,7 +159,7 @@ def publish_corpus(site, entries, base_url):
 <p>{link(contribution, 'Citer · Contester · Contribuer')}</p>
 </section>
 <h2>Accès au corpus</h2>
-<p>{link(reading_page + 'Pack-IA-aMi.zip', 'Télécharger le pack IA')} · corpus Markdown des dernières éditions, classeur MétaMatrice, graphe, Benchmark et llms.txt, avec empreintes SHA-256 · adresse stable : {link(base_url + 'pack-ia.zip', 'ami.agdistys.fr/pack-ia.zip')}</p>
+<p>{link(reading_page + 'Pack-IA-aMi.zip', 'Télécharger le pack IA')} · consigne de lecture pour les IA, fiche, Tuto d’Esprit Critique, corpus Markdown des dernières éditions, graphe, MétaMatrice, Benchmark, Registre, Citer · Contester · Contribuer, Catalogue des outils et llms.txt, avec empreintes SHA-256 · adresse stable : {link(base_url + 'pack-ia.zip', 'ami.agdistys.fr/pack-ia.zip')} · sans le corpus réuni : {link(base_url + 'pack-ia-essentiel.zip', 'Pack Essentiel')} · {link(base_url + 'lecture/consigne-ia.md', 'la consigne seule')}</p>
 <p>{link(brief_url, 'Commencer par la fiche de lecture')} · {link(brief_url + 'texte.md', 'Fiche en Markdown')}</p>
 <p>{link(reading_page + 'V001_2026-11-14/', 'Édition unifiée du 14 novembre 2026 · Lire par chapitres')}</p>
 <p>{link(corpus_url, f'Télécharger les {len(md_entries)} Versions Texte réunies (Markdown, {file_size(len(corpus))})')}</p>
