@@ -3799,6 +3799,46 @@
       "category": "Page",
       "description": "Le contenu principal de cette page (texte, médias ou outil intégré) a changé depuis le précédent relevé. Date de détection ; le site ne fournit pas la date de modification.",
       "kind": "page-update"
+    },
+    {
+      "id": "https://www.agdistys.fr/profiling/#rss-revision-2",
+      "url": "https://www.agdistys.fr/profiling/",
+      "title": "Profiling",
+      "date": "2026-12-31",
+      "observed_at": "2026-12-31T21:56:23+00:00",
+      "category": "Page",
+      "description": "Le contenu principal de cette page (texte, médias ou outil intégré) a changé depuis le précédent relevé. Date de détection ; le site ne fournit pas la date de modification.",
+      "kind": "page-update"
+    },
+    {
+      "id": "https://www.agdistys.fr/resolution-revolution/#rss-revision-1",
+      "url": "https://www.agdistys.fr/resolution-revolution/",
+      "title": "RéSolution RéVolution",
+      "date": "2026-12-31",
+      "observed_at": "2026-12-31T21:56:23+00:00",
+      "category": "Page",
+      "description": "Le contenu principal de cette page (texte, médias ou outil intégré) a changé depuis le précédent relevé. Date de détection ; le site ne fournit pas la date de modification.",
+      "kind": "page-update"
+    },
+    {
+      "id": "https://www.agdistys.fr/ronroncontre/#rss-revision-1",
+      "url": "https://www.agdistys.fr/ronroncontre/",
+      "title": "RonRonContre - L",
+      "date": "2026-12-31",
+      "observed_at": "2026-12-31T21:56:23+00:00",
+      "category": "Application",
+      "description": "Le contenu principal de cette page (texte, médias ou outil intégré) a changé depuis le précédent relevé. Date de détection ; le site ne fournit pas la date de modification.",
+      "kind": "page-update"
+    },
+    {
+      "id": "https://www.agdistys.fr/self-defense/#rss-revision-1",
+      "url": "https://www.agdistys.fr/self-defense/",
+      "title": "Self Defense",
+      "date": "2026-12-31",
+      "observed_at": "2026-12-31T21:56:23+00:00",
+      "category": "Page",
+      "description": "Le contenu principal de cette page (texte, médias ou outil intégré) a changé depuis le précédent relevé. Date de détection ; le site ne fournit pas la date de modification.",
+      "kind": "page-update"
     }
   ]
 }
