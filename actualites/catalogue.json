@@ -660,7 +660,7 @@
     {
       "id": "https://www.agdistys.fr/ami-souvenir/",
       "url": "https://www.agdistys.fr/ami-souvenir/",
-      "title": "5.1 • Souvenir - Graine Mémorielle",
+      "title": "ami-souvenir",
       "date": "",
       "category": "Volume",
       "description": "Page du répertoire. Date de publication non fournie par le sitemap.",
@@ -3877,6 +3877,26 @@
       "date": "2027-01-01",
       "observed_at": "2027-01-01T11:19:10+00:00",
       "category": "Volume",
+      "description": "Le contenu principal de cette page (texte, médias ou outil intégré) a changé depuis le précédent relevé. Date de détection ; le site ne fournit pas la date de modification.",
+      "kind": "page-update"
+    },
+    {
+      "id": "https://www.agdistys.fr/biomatrice/#rss-revision-1",
+      "url": "https://www.agdistys.fr/biomatrice/",
+      "title": "BioMatrice",
+      "date": "2027-01-01",
+      "observed_at": "2027-01-01T19:59:02+00:00",
+      "category": "Page",
+      "description": "Le contenu principal de cette page (texte, médias ou outil intégré) a changé depuis le précédent relevé. Date de détection ; le site ne fournit pas la date de modification.",
+      "kind": "page-update"
+    },
+    {
+      "id": "https://www.agdistys.fr/contact/#rss-revision-2",
+      "url": "https://www.agdistys.fr/contact/",
+      "title": "Contact",
+      "date": "2027-01-01",
+      "observed_at": "2027-01-01T19:59:02+00:00",
+      "category": "Page",
       "description": "Le contenu principal de cette page (texte, médias ou outil intégré) a changé depuis le précédent relevé. Date de détection ; le site ne fournit pas la date de modification.",
       "kind": "page-update"
     }
