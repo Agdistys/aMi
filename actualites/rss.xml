@@ -8,6 +8,30 @@
     <ttl>60</ttl>
     <atom:link href="https://ami.agdistys.fr/actualites/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>WidgeTôThèque</title>
+      <link>https://www.agdistys.fr/widgetotheque/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/widgetotheque/#rss-revision-1</guid>
+      <pubDate>Fri, 01 Jan 2027 11:19:10 +0000</pubDate>
+      <description>Date du relevé : 01/01/2027. Le contenu principal de cette page (texte, médias ou outil intégré) a changé depuis le précédent relevé. Date de détection ; le site ne fournit pas la date de modification.</description>
+    </item>
+    <item>
+      <title>• Protocole de MétaConScience aMi •</title>
+      <link>https://www.agdistys.fr/ami/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami/#rss-revision-2</guid>
+      <pubDate>Fri, 01 Jan 2027 11:19:10 +0000</pubDate>
+      <description>Date du relevé : 01/01/2027. Le contenu principal de cette page (texte, médias ou outil intégré) a changé depuis le précédent relevé. Date de détection ; le site ne fournit pas la date de modification.</description>
+    </item>
+    <item>
+      <title>Φ Phi - La Spirale d'Or</title>
+      <link>https://www.agdistys.fr/ami-spirale-dor/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-spirale-dor/#rss-revision-2</guid>
+      <pubDate>Fri, 01 Jan 2027 11:19:10 +0000</pubDate>
+      <description>Date du relevé : 01/01/2027. Le contenu principal de cette page (texte, médias ou outil intégré) a changé depuis le précédent relevé. Date de détection ; le site ne fournit pas la date de modification.</description>
+    </item>
+    <item>
       <title>La Mythologie d'Agdistys</title>
       <link>https://www.agdistys.fr/agdistys-mythologie/</link>
       <category>Page</category>
@@ -2682,7 +2706,7 @@
       <description>Date d’origine non fournie. Page du répertoire. Date de publication non fournie par le sitemap.</description>
     </item>
     <item>
-      <title>ami-souvenir</title>
+      <title>5.1 • Souvenir - Graine Mémorielle</title>
       <link>https://www.agdistys.fr/ami-souvenir/</link>
       <category>Volume</category>
       <guid isPermaLink="false">https://www.agdistys.fr/ami-souvenir/</guid>
