@@ -8,6 +8,14 @@
     <ttl>60</ttl>
     <atom:link href="https://ami.agdistys.fr/actualites/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>La Mythologie d'Agdistys</title>
+      <link>https://www.agdistys.fr/agdistys-mythologie/</link>
+      <category>Page</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/agdistys-mythologie/#rss-revision-1</guid>
+      <pubDate>Fri, 01 Jan 2027 02:50:28 +0000</pubDate>
+      <description>Date du relevé : 01/01/2027. Le contenu principal de cette page (texte, médias ou outil intégré) a changé depuis le précédent relevé. Date de détection ; le site ne fournit pas la date de modification.</description>
+    </item>
+    <item>
       <title>Self Defense</title>
       <link>https://www.agdistys.fr/self-defense/</link>
       <category>Page</category>
