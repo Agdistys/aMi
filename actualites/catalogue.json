@@ -1340,6 +1340,15 @@
       "kind": "article"
     },
     {
+      "id": "https://www.agdistys.fr/l/consomaction/",
+      "url": "https://www.agdistys.fr/l/consomaction/",
+      "title": "La Consom'Action",
+      "date": "2025-01-17",
+      "category": "Article",
+      "description": "Lire cet article sur Agdistys.",
+      "kind": "article"
+    },
+    {
       "id": "https://www.agdistys.fr/l/corps-et-ame/",
       "url": "https://www.agdistys.fr/l/corps-et-ame/",
       "title": "Corps & Âme",
@@ -1857,15 +1866,6 @@
       "url": "https://www.agdistys.fr/l/medikit-herbal/",
       "title": "Médikit herbal",
       "date": "2021-08-01",
-      "category": "Article",
-      "description": "Lire cet article sur Agdistys.",
-      "kind": "article"
-    },
-    {
-      "id": "https://www.agdistys.fr/l/meditaction/",
-      "url": "https://www.agdistys.fr/l/meditaction/",
-      "title": "La Médit'Action",
-      "date": "2026-12-24",
       "category": "Article",
       "description": "Lire cet article sur Agdistys.",
       "kind": "article"
@@ -3957,6 +3957,16 @@
       "date": "2027-01-02",
       "observed_at": "2027-01-02T07:53:08+00:00",
       "category": "Article",
+      "description": "Le contenu principal de cette page (texte, médias ou outil intégré) a changé depuis le précédent relevé. Date de détection ; le site ne fournit pas la date de modification.",
+      "kind": "page-update"
+    },
+    {
+      "id": "https://www.agdistys.fr/ami-semaison/#rss-revision-2",
+      "url": "https://www.agdistys.fr/ami-semaison/",
+      "title": "SeMaison",
+      "date": "2027-01-02",
+      "observed_at": "2027-01-02T15:27:19+00:00",
+      "category": "Volume",
       "description": "Le contenu principal de cette page (texte, médias ou outil intégré) a changé depuis le précédent relevé. Date de détection ; le site ne fournit pas la date de modification.",
       "kind": "page-update"
     }

@@ -8,6 +8,14 @@
     <ttl>60</ttl>
     <atom:link href="https://ami.agdistys.fr/actualites/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>SeMaison</title>
+      <link>https://www.agdistys.fr/ami-semaison/</link>
+      <category>Volume</category>
+      <guid isPermaLink="false">https://www.agdistys.fr/ami-semaison/#rss-revision-2</guid>
+      <pubDate>Sat, 02 Jan 2027 15:27:19 +0000</pubDate>
+      <description>Date du relevé : 02/01/2027. Le contenu principal de cette page (texte, médias ou outil intégré) a changé depuis le précédent relevé. Date de détection ; le site ne fournit pas la date de modification.</description>
+    </item>
+    <item>
       <title>L'AntiPsychiatrie</title>
       <link>https://www.agdistys.fr/l/antipsychiatrie/</link>
       <category>Article</category>
@@ -943,13 +951,6 @@
       <description>Date de l’édition : 25/12/2026. Édition V055. Version publique disponible, application ou volume. Ce repère initial ne reconstitue pas son historique de publication.</description>
     </item>
     <item>
-      <title>La Médit'Action</title>
-      <link>https://www.agdistys.fr/l/meditaction/</link>
-      <category>Article</category>
-      <guid isPermaLink="true">https://www.agdistys.fr/l/meditaction/</guid>
-      <description>Date affichée : 24/12/2026. Lire cet article sur Agdistys.</description>
-    </item>
-    <item>
       <title>💛 1 · L’Unité</title>
       <link>https://ami.agdistys.fr/ami-simulateur-du-lien/</link>
       <category>Volume</category>
@@ -1599,6 +1600,13 @@
       <category>Article</category>
       <guid isPermaLink="true">https://www.agdistys.fr/l/espace-temps/</guid>
       <description>Date affichée : 10/03/2025. Lire cet article sur Agdistys.</description>
+    </item>
+    <item>
+      <title>La Consom'Action</title>
+      <link>https://www.agdistys.fr/l/consomaction/</link>
+      <category>Article</category>
+      <guid isPermaLink="true">https://www.agdistys.fr/l/consomaction/</guid>
+      <description>Date affichée : 17/01/2025. Lire cet article sur Agdistys.</description>
     </item>
     <item>
       <title>Savoir c'est Pouvoir</title>
