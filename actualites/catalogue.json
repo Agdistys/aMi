@@ -3899,6 +3899,56 @@
       "category": "Page",
       "description": "Le contenu principal de cette page (texte, médias ou outil intégré) a changé depuis le précédent relevé. Date de détection ; le site ne fournit pas la date de modification.",
       "kind": "page-update"
+    },
+    {
+      "id": "https://www.agdistys.fr/discriminations-et-intersectionnalites/#rss-revision-2",
+      "url": "https://www.agdistys.fr/discriminations-et-intersectionnalites/",
+      "title": "Discriminations & InterSectionnalités",
+      "date": "2027-01-02",
+      "observed_at": "2027-01-02T01:16:32+00:00",
+      "category": "Page",
+      "description": "Le contenu principal de cette page (texte, médias ou outil intégré) a changé depuis le précédent relevé. Date de détection ; le site ne fournit pas la date de modification.",
+      "kind": "page-update"
+    },
+    {
+      "id": "https://www.agdistys.fr/plan/#rss-revision-2",
+      "url": "https://www.agdistys.fr/plan/",
+      "title": "Plan du Site par Questions Répondues",
+      "date": "2027-01-02",
+      "observed_at": "2027-01-02T01:16:32+00:00",
+      "category": "Page",
+      "description": "Le contenu principal de cette page (texte, médias ou outil intégré) a changé depuis le précédent relevé. Date de détection ; le site ne fournit pas la date de modification.",
+      "kind": "page-update"
+    },
+    {
+      "id": "https://www.agdistys.fr/esprit-critique/#rss-revision-1",
+      "url": "https://www.agdistys.fr/esprit-critique/",
+      "title": "L'Esprit-Critique",
+      "date": "2027-01-02",
+      "observed_at": "2027-01-02T01:16:32+00:00",
+      "category": "Page",
+      "description": "Le contenu principal de cette page (texte, médias ou outil intégré) a changé depuis le précédent relevé. Date de détection ; le site ne fournit pas la date de modification.",
+      "kind": "page-update"
+    },
+    {
+      "id": "https://www.agdistys.fr/formations/#rss-revision-1",
+      "url": "https://www.agdistys.fr/formations/",
+      "title": "Formations",
+      "date": "2027-01-02",
+      "observed_at": "2027-01-02T01:16:32+00:00",
+      "category": "Page",
+      "description": "Le contenu principal de cette page (texte, médias ou outil intégré) a changé depuis le précédent relevé. Date de détection ; le site ne fournit pas la date de modification.",
+      "kind": "page-update"
+    },
+    {
+      "id": "https://www.agdistys.fr/histoire/#rss-revision-1",
+      "url": "https://www.agdistys.fr/histoire/",
+      "title": "L'Histoire",
+      "date": "2027-01-02",
+      "observed_at": "2027-01-02T01:16:32+00:00",
+      "category": "Page",
+      "description": "Le contenu principal de cette page (texte, médias ou outil intégré) a changé depuis le précédent relevé. Date de détection ; le site ne fournit pas la date de modification.",
+      "kind": "page-update"
     }
   ]
 }
